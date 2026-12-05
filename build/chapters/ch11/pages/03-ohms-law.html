@@ -1,0 +1,69 @@
+<!--META
+{"slug":"ohms-law-and-resistance","short":"Ohm's law and resistance","minutes":12,
+"title":"Ohm's Law (V = IR), V–I Graph and Resistance | Class 10 Science",
+"description":"Ohm's law explained with NCERT Activity 11.1 as a virtual experiment: add cells, read the ammeter and voltmeter, plot the V–I graph and find resistance. Learn V = IR, the ohm, rheostat, good and poor conductors, and solve NCERT Examples 11.3, 11.4 and Exercise Q7, Q8. Class 10 Science Chapter 11.",
+"h1":"Ohm's Law and Resistance",
+"teaches":["Ohm's law","V–I graph","Resistance and the ohm","Rheostat","Conductors, resistors and insulators"],
+"faqs":[
+["State Ohm's law.","The potential difference across the ends of a metallic wire is directly proportional to the current flowing through it, provided its temperature remains the same: V ∝ I, or V = IR."],
+["What is the SI unit of resistance?","The ohm (Ω). A conductor has a resistance of 1 Ω if a potential difference of 1 V across it produces a current of 1 A."],
+["What does the V–I graph for a nichrome wire look like?","A straight line passing through the origin. Its slope (V/I) is the resistance."],
+["What is a rheostat?","A variable resistance used to change the current in a circuit without changing the voltage source."],
+["What happens to the current if the resistance is doubled?","It is halved, because I = V/R."]]}
+META-->
+<h2>The question</h2>
+<p>If we push harder (more cells, more voltage), does more current flow? How much more? In 1827 <b>Georg Simon Ohm</b> found the exact answer. Do his experiment yourself below.</p>
+
+<h2>Activity 11.1: the virtual experiment</h2>
+<div class="tool" id="oh">
+  <div class="lab-tag">Virtual experiment · add cells and record readings</div>
+  <div class="pick" id="oh-n"><button data-n="1">1 cell</button><button data-n="2">2 cells</button><button data-n="3">3 cells</button><button data-n="4">4 cells</button></div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start">
+    <div style="flex:1 1 320px;overflow-x:auto"><svg viewBox="0 0 400 270" style="min-width:300px;width:100%;font-family:Nunito,sans-serif" role="img" aria-label="Circuit: cells, ammeter, plug key and nichrome wire with a voltmeter across it" id="oh-c"></svg></div>
+    <div style="flex:1 1 260px;overflow-x:auto"><svg viewBox="0 0 300 250" style="min-width:240px;width:100%;font-family:Nunito,sans-serif" role="img" aria-label="V–I graph" id="oh-g"></svg></div>
+  </div>
+  <div class="ctrl"><button id="oh-r">Record this reading</button><button class="ghost" id="oh-x">Clear table</button></div>
+  <div style="overflow-x:auto"><table class="rt-t" id="oh-t"><tr><th>Cells</th><th>Current I (A)</th><th>Potential difference V (V)</th><th>V/I (Ω)</th></tr></table></div>
+  <p class="obs" id="oh-o" aria-live="polite"></p>
+</div>
+<p>You'll find <b>V/I is the same</b> every time, and the V–I graph is a <b>straight line through the origin</b>.</p>
+
+<h2>Ohm's law</h2>
+<div class="box def"><span class="label">Ohm's law</span><p>The potential difference V across the ends of a metallic wire is <b>directly proportional</b> to the current I through it, <b>provided its temperature remains the same</b>.</p></div>
+<div class="big-eq">V ∝ I   →   V/I = constant = R   →   V = IR</div>
+<p>R is the <b>resistance</b> of the wire: its property of <b>resisting the flow of charge</b>. Rearranging:</p>
+<div class="big-eq">R = V/I        I = V/R</div>
+<p>The SI unit of resistance is the <b>ohm (Ω)</b>. 1 Ω = 1 V / 1 A: if 1 V across a conductor drives 1 A, its resistance is 1 Ω.</p>
+<p>I = V/R tells us the current is <b>inversely proportional</b> to resistance: double the resistance, and the current halves.</p>
+<p>A <b>rheostat</b> (variable resistance) lets us change the current without changing the battery.</p>
+
+<h2>Activity 11.2: same battery, different components</h2>
+<p>Connect a nichrome wire, then a torch bulb, then a 10 W bulb into the same gap in a circuit with four cells. The ammeter readings are <b>different</b>. Electrons in a conductor aren't completely free: the atoms they move among hold them back. Different materials hold them back by different amounts.</p>
+<table>
+  <thead><tr><th>Component</th><th>Resistance</th></tr></thead>
+  <tbody>
+    <tr><td>Good conductor</td><td>Low</td></tr>
+    <tr><td>Resistor</td><td>Appreciable resistance (useful in circuits)</td></tr>
+    <tr><td>Poor conductor</td><td>Higher</td></tr>
+    <tr><td>Insulator</td><td>Very high</td></tr>
+  </tbody>
+</table>
+
+<h2>Worked examples</h2>
+<p><b>NCERT Example 11.3.</b> (a) Current drawn by a bulb of 1200 Ω from 220 V: I = V/R = 220/1200 = <b>0.18 A</b>. (b) Heater coil of 100 Ω on 220 V: I = 220/100 = <b>2.2 A</b>. Notice: the heater draws far more current from the same supply.</p>
+<p><b>NCERT Example 11.4.</b> A heater draws 4 A at 60 V. What current at 120 V? R = V/I = 60/4 = 15 Ω. New I = 120/15 = <b>8 A</b>. (Double the voltage, double the current.)</p>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>V = IR (at constant temperature); V–I graph is a straight line through the origin.</li>
+  <li>R = V/I; unit ohm (Ω); 1 Ω = 1 V/A.</li>
+  <li>I ∝ 1/R: double R → half I. Rheostat varies R.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>The resistance of a component stays constant while the potential difference across it is halved. What happens to the current? <i>(NCERT)</i></summary>
+<div class="ans">I = V/R, so the current is also <b>halved</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>The values of current I for different potential differences V across a resistor are: I (A) 0.5, 1.0, 2.0, 3.0, 4.0; V (V) 1.6, 3.4, 6.7, 10.2, 13.2. Plot a graph between V and I and calculate the resistance. <i>(NCERT Exercise Q7)</i></summary>
+<div class="ans">Plot V (y-axis) against I (x-axis): the points lie almost on a straight line through the origin. Slope = R. Using the first and last points: R = (13.2 − 1.6)/(4.0 − 0.5) = 11.6/3.5 ≈ <b>3.3 Ω</b>. (Each ratio V/I is about 3.2–3.4 Ω.)</div></details>
+<details><summary><span class="q-num">Q3.</span>When a 12 V battery is connected across an unknown resistor, there is a current of 2.5 mA in the circuit. Find the resistance. <i>(NCERT Exercise Q8)</i></summary>
+<div class="ans">I = 2.5 mA = 2.5 × 10<sup>−3</sup> A. R = V/I = 12 / (2.5 × 10<sup>−3</sup>) = <b>4800 Ω (4.8 kΩ)</b>.</div></details>

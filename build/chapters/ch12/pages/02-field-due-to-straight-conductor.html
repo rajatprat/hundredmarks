@@ -1,0 +1,63 @@
+<!--META
+{"slug":"magnetic-field-straight-conductor-right-hand-thumb-rule","short":"Straight wire and right-hand thumb rule","minutes":10,
+"title":"Magnetic Field of a Straight Current-Carrying Wire and the Right-Hand Thumb Rule | Class 10",
+"description":"Magnetic field around a straight current-carrying conductor: concentric circles (Activities 12.4 and 12.5), how the field depends on current and distance, and the right-hand thumb rule (Maxwell's corkscrew rule) with an interactive top view and NCERT Example 12.1. Class 10 Science Chapter 12.",
+"h1":"Magnetic Field Due to a Straight Current-Carrying Conductor",
+"teaches":["Field lines around a straight wire","Effect of reversing current","Field increases with current","Field decreases with distance","Right-hand thumb rule"],
+"faqs":[
+["What is the pattern of magnetic field lines around a straight current-carrying wire?","Concentric circles centred on the wire, in planes perpendicular to it."],
+["State the right-hand thumb rule.","Hold the current-carrying straight conductor in your right hand with the thumb pointing in the direction of current. Your curled fingers then point in the direction of the magnetic field lines."],
+["How does the magnetic field of a straight wire change with current and distance?","It increases when the current increases, and decreases as the distance from the wire increases."],
+["What happens to the field if the current is reversed?","The direction of the magnetic field lines also reverses."]]}
+META-->
+<h2>Activity 12.4: reversing the current</h2>
+<p>Place a straight copper wire <b>over and parallel to</b> a compass needle and pass current. If the current flows <b>north to south</b>, the north pole of the needle moves <b>east</b>. Reverse the battery connections so the current flows <b>south to north</b>: the needle now moves <b>west</b>. Reversing the current <b>reverses the magnetic field</b>.</p>
+
+<h2>Activity 12.5: the shape of the field</h2>
+<p>Pass a thick wire vertically through a horizontal cardboard, sprinkle iron filings, switch on and tap. The filings form <b>concentric circles</b> around the wire. These are the field lines. A compass at point P on a circle shows their direction.</p>
+<figure class="photo"><img src="/images/ch12/iron-filings-wire.webp" alt="Iron filings forming concentric circles around a vertical copper wire passing through cardboard" loading="lazy" width="1200" height="900" onerror="this.closest('figure').remove()"><figcaption>Activity 12.5 for real: iron filings form concentric circles around a current-carrying wire.</figcaption></figure>
+<div class="tool" id="sw">
+  <div class="lab-tag">Interactive · looking down on the cardboard</div>
+  <div class="pick" id="sw-d"><button data-d="1">Current upward (out of the card) ⊙</button><button data-d="-1">Current downward (into the card) ⊗</button></div>
+  <div class="inrow" style="align-items:center"><span style="font-weight:700">Current:</span><input type="range" id="sw-i" min="0" max="5" step="0.5" value="3" aria-label="Current in amperes" style="flex:1;max-width:300px;border:0;padding:0"><b id="sw-il"></b></div>
+  <div style="overflow-x:auto"><svg viewBox="0 0 640 362" style="min-width:480px;width:100%;font-family:Nunito,sans-serif" role="img" aria-label="Top view of a straight wire with circular field lines and compasses at P and Q" id="sw-s"></svg></div>
+  <p class="obs" id="sw-o" aria-live="polite"></p>
+</div>
+<ul>
+  <li>Increase the current: the needle deflects <b>more</b>. The field gets <b>stronger</b> with current.</li>
+  <li>Move the compass farther (from P to Q): it deflects <b>less</b>. The field gets <b>weaker</b> with distance.</li>
+  <li>Reverse the current: the circles' direction <b>reverses</b>.</li>
+</ul>
+
+<h2>Right-hand thumb rule</h2>
+<figure>
+<svg viewBox="0 0 640 240" role="img" aria-label="Wire with current upward and circular field lines anticlockwise seen from above" style="font-family:Nunito,sans-serif">
+<line x1="320" y1="20" x2="320" y2="225" stroke="#c26a2b" stroke-width="10"/>
+<path d="M320 12 L310 34 L330 34 Z" fill="#d7261e"/><text x="335" y="28" font-weight="800" fill="#d7261e">current I</text>
+<ellipse cx="320" cy="130" rx="90" ry="26" fill="none" stroke="#1d6fd6" stroke-width="3" stroke-dasharray="1 0"/>
+<path d="M352 148 L366 156 L352 164" fill="none" stroke="#1d6fd6" stroke-width="3"/>
+<path d="M288 96 L274 104 L288 112" fill="none" stroke="#1d6fd6" stroke-width="3"/>
+<text x="420" y="140" font-weight="800" fill="#1d6fd6">field (fingers curl)</text>
+<text x="300" y="60" font-weight="800" fill="#d7261e" text-anchor="end">right thumb points this way ↑</text>
+</svg>
+<figcaption>Thumb along the current, fingers curl in the direction of the field.</figcaption>
+</figure>
+<div class="box def"><span class="label">Right-hand thumb rule</span><p>Imagine holding the current-carrying wire in your <b>right hand</b> with the <b>thumb pointing along the current</b>. Your <b>fingers wrap around</b> the wire in the direction of the magnetic field lines.</p></div>
+<p>It is also called <b>Maxwell's corkscrew rule</b>: if a corkscrew is driven forward in the direction of the current, its direction of rotation gives the direction of the field.</p>
+
+<h2>Worked example (NCERT Example 12.1)</h2>
+<p><b>Current in a horizontal power line flows from east to west. What is the direction of the magnetic field directly below and directly above it?</b></p>
+<p>Point your right thumb west (along the current). Your fingers curl around the wire: the field goes round in a vertical plane perpendicular to the wire, <b>clockwise when viewed from the east end</b> and anticlockwise from the west end. So directly <b>below</b> the wire the field points <b>south</b>, and directly <b>above</b> it points <b>north</b>.</p>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Field of a straight wire: concentric circles around it.</li>
+  <li>Stronger with more current; weaker farther away.</li>
+  <li>Direction by the right-hand thumb rule; reverses with the current.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Which of the following correctly describes the magnetic field near a long straight wire? (a) straight lines perpendicular to the wire (b) straight lines parallel to the wire (c) radial lines from the wire (d) concentric circles centred on the wire. <i>(NCERT Exercise Q1)</i></summary>
+<div class="ans"><b>(d) concentric circles centred on the wire.</b></div></details>
+<details><summary><span class="q-num">Q2.</span>State the rule to determine the direction of the magnetic field produced around a straight current-carrying conductor. <i>(NCERT Exercise Q7 i)</i></summary>
+<div class="ans">The <b>right-hand thumb rule</b>: hold the conductor in the right hand with the thumb along the current; the curled fingers give the direction of the magnetic field.</div></details>

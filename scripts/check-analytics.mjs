@@ -11,6 +11,6 @@ for(const hostname of ['hundredmarks.com','www.hundredmarks.com','localhost','hu
 }
 const routes=JSON.parse(await readFile(new URL('../routes.json',import.meta.url),'utf8'));
 for(const url of Object.keys(routes.pages)){
- const path='../site/'+(url==='/'?'index.html':url.slice(1)+'/index.html');const html=await readFile(new URL(path,import.meta.url),'utf8');assert.equal((html.match(/src="\/assets\/analytics\.js"/g)||[]).length,1,url);
+ const path='../site/'+(url==='/'?'index.html':url.slice(1)+'/index.html');const html=await readFile(new URL(path,import.meta.url),'utf8');assert.equal((html.match(/src="\/assets\/analytics\.js(?:\?[^"\s]*)?"/g)||[]).length,1,url);
 }
-console.log('PASS: Analytics on all 58 pages, production-only collection and duplicate-load protection');
+console.log('PASS: Analytics on all '+Object.keys(routes.pages).length+' pages, production-only collection and duplicate-load protection');

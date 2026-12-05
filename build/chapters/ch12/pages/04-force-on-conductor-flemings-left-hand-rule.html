@@ -1,0 +1,68 @@
+<!--META
+{"slug":"force-on-current-carrying-conductor-flemings-left-hand-rule","short":"Force on a conductor and Fleming's rule","minutes":11,
+"title":"Force on a Current-Carrying Conductor in a Magnetic Field: Fleming's Left-Hand Rule | Class 10",
+"description":"Why a current-carrying rod moves in a magnetic field (Activity 12.7 as an interactive experiment), when the force is largest, Fleming's left-hand rule, devices that use it, and solved NCERT Example 12.2 and questions on electrons, protons and alpha particles. Class 10 Science Chapter 12.",
+"h1":"Force on a Current-Carrying Conductor: Fleming's Left-Hand Rule",
+"teaches":["Force on a conductor in a magnetic field","Dependence on current and field direction","Maximum force when current ⊥ field","Fleming's left-hand rule","Direction of force on moving charges"],
+"faqs":[
+["When is the force on a current-carrying conductor in a magnetic field the largest?","When the direction of the current is at right angles (perpendicular) to the direction of the magnetic field."],
+["State Fleming's left-hand rule.","Stretch the thumb, forefinger and middle finger of the left hand mutually perpendicular. If the forefinger points along the magnetic field and the middle finger along the current, the thumb points in the direction of the force (motion) on the conductor."],
+["What happens to the force if the current or the field is reversed?","The direction of the force reverses."],
+["Which devices use the force on a current-carrying conductor in a magnetic field?","Electric motors, electric generators, loudspeakers, microphones and measuring instruments."]]}
+META-->
+<h2>Newton's third law, magnetic version</h2>
+<p>A current-carrying wire exerts a force on a nearby magnet (it deflects a compass). <b>André-Marie Ampère</b> suggested that the magnet must exert an <b>equal and opposite force</b> on the wire. Activity 12.7 tests this.</p>
+
+<h2>Activity 12.7: the rod that jumps</h2>
+<div class="tool" id="fl">
+  <div class="lab-tag">Virtual experiment · seen from above</div>
+  <div class="pick" id="fl-c"><button data-c="1">Current from B to A</button><button data-c="-1">Current from A to B</button><button data-c="0">Switch off</button></div>
+  <div class="pick" id="fl-b"><button data-b="1">Field upwards (N below, S above)</button><button data-b="-1">Field downwards (poles swapped)</button></div>
+  <div class="inrow" style="align-items:center"><span style="font-weight:700">Current:</span><input type="range" id="fl-i" min="1" max="5" value="3" aria-label="Current strength" style="flex:1;max-width:280px;border:0;padding:0"><b id="fl-il"></b></div>
+  <div style="overflow-x:auto"><svg viewBox="0 0 640 320" style="min-width:480px;width:100%;font-family:Nunito,sans-serif" role="img" aria-label="Top view of an aluminium rod between magnet poles, displaced by the magnetic force" id="fl-s"></svg></div>
+  <p class="obs" id="fl-o" aria-live="polite"></p>
+</div>
+<p><b>What we find:</b></p>
+<ul>
+  <li>The rod is pushed sideways: a <b>force</b> acts on a current-carrying conductor in a magnetic field.</li>
+  <li><b>Reverse the current</b> → the force reverses. <b>Reverse the field</b> → the force reverses. So the force depends on <b>both</b> directions.</li>
+  <li>The displacement is <b>largest</b> when the current is at <b>right angles</b> to the field. Then the force is perpendicular to <b>both</b> the current and the field.</li>
+</ul>
+
+<h2>Fleming's left-hand rule</h2>
+<div class="box def"><span class="label">Fleming's left-hand rule</span><p>Stretch the <b>thumb, forefinger and middle finger</b> of your <b>left hand</b> so they are mutually perpendicular. If the <b>forefinger</b> points along the <b>magnetic field</b> and the <b>middle finger</b> along the <b>current</b>, then the <b>thumb</b> points in the direction of the <b>force (motion)</b> on the conductor.</p></div>
+<table>
+  <thead><tr><th>Finger</th><th>Shows</th><th>Memory trick</th></tr></thead>
+  <tbody>
+    <tr><td>Forefinger (first)</td><td>Magnetic <b>F</b>ield</td><td><b>F</b>irst = <b>F</b>ield</td></tr>
+    <tr><td>Middle finger (second)</td><td><b>C</b>urrent</td><td>se<b>C</b>ond = <b>C</b>urrent</td></tr>
+    <tr><td>Thumb</td><td>Force / <b>M</b>otion</td><td>thu<b>M</b>b = <b>M</b>otion</td></tr>
+  </tbody>
+</table>
+<p>Devices that use current-carrying conductors in magnetic fields: <b>electric motors, generators, loudspeakers, microphones</b> and <b>measuring instruments</b>.</p>
+
+<h2>Moving charges: watch the sign!</h2>
+<p>A beam of moving charged particles is also a current. For <b>positive</b> particles (protons, alpha particles), the current is <b>along</b> their motion. For <b>electrons</b>, the current is <b>opposite</b> to their motion.</p>
+<p><b>NCERT Example 12.2.</b> In Fig. 12.14 the magnetic field points to the <b>right</b> and an electron moves <b>downward</b> into it, at right angles. Which way is the force? Since the electron is negative, the <b>current is upward</b>. Left hand: forefinger right (field), middle finger up (current) → thumb points <b>into the page</b>. Answer: <b>(d) into the page</b>.</p>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>A current-carrying conductor in a magnetic field feels a force.</li>
+  <li>Force reverses if current or field reverses; it's largest when current ⊥ field.</li>
+  <li>Fleming's left-hand rule: Forefinger–Field, Middle–Current, Thumb–Motion.</li>
+  <li>For electrons, take current opposite to their motion.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Which of the following properties of a proton can change while it moves freely in a magnetic field? (a) mass (b) speed (c) velocity (d) momentum <i>(NCERT)</i></summary>
+<div class="ans"><b>(c) velocity and (d) momentum.</b> The magnetic force is always perpendicular to the motion, so it changes the <b>direction</b> of motion but not the speed. Velocity and momentum (= mass × velocity) include direction, so they change. Mass and speed stay the same.</div></details>
+<details><summary><span class="q-num">Q2.</span>In Activity 12.7, how will the displacement of rod AB be affected if (i) the current is increased (ii) a stronger horse-shoe magnet is used (iii) the length of AB is increased? <i>(NCERT)</i></summary>
+<div class="ans">In all three cases the force increases, so the displacement <b>increases</b>: (i) more current → more force; (ii) stronger field → more force; (iii) a longer rod has more length in the field → more force.</div></details>
+<details><summary><span class="q-num">Q3.</span>A positively charged particle (alpha particle) projected towards the west is deflected towards the north by a magnetic field. The direction of the field is (a) south (b) east (c) downward (d) upward. <i>(NCERT)</i></summary>
+<div class="ans"><b>(d) upward.</b> Current is towards the west (positive particle), force towards the north. Using Fleming's left-hand rule (middle finger west, thumb north), the forefinger points <b>upward</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>When is the force experienced by a current-carrying conductor placed in a magnetic field largest? <i>(NCERT Exercise Q5)</i></summary>
+<div class="ans">When the current is <b>perpendicular</b> (at right angles) to the magnetic field.</div></details>
+<details><summary><span class="q-num">Q5.</span>You sit with your back to one wall. An electron beam moving horizontally from the back wall towards the front wall is deflected by a strong magnetic field to your right. What is the direction of the field? <i>(NCERT Exercise Q6)</i></summary>
+<div class="ans">Electron motion is forward, so the <b>current is backward</b> (towards the back wall). Force is to the right. Left hand: middle finger backward, thumb to the right → forefinger points <b>vertically downward</b>. The magnetic field is <b>downward</b>.</div></details>
+<details><summary><span class="q-num">Q6.</span>State the rule to determine the direction of the force on a current-carrying straight conductor placed in a magnetic field perpendicular to it. <i>(NCERT Exercise Q7 ii)</i></summary>
+<div class="ans"><b>Fleming's left-hand rule.</b></div></details>

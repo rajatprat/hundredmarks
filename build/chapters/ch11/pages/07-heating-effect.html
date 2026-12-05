@@ -1,0 +1,68 @@
+<!--META
+{"slug":"heating-effect-of-electric-current","short":"Heating effect of current","minutes":11,
+"title":"Heating Effect of Electric Current: Joule's Law H = I²Rt, Bulb and Fuse | Class 10",
+"description":"Why do wires and heaters get hot? Joule's law of heating H = I²Rt derived step by step, its three proportionalities, uses in irons, toasters, bulbs (tungsten) and fuses, with a heat calculator and solved NCERT examples 11.10, 11.11. Class 10 Science Chapter 11.",
+"h1":"Heating Effect of Electric Current",
+"teaches":["Heating effect of current","Joule's law of heating H = I²Rt","Electric bulb and tungsten filament","Electric fuse"],
+"faqs":[
+["What is Joule's law of heating?","The heat produced in a resistor is H = I²Rt: directly proportional to the square of the current, to the resistance, and to the time for which current flows."],
+["Why does the cord of a heater not glow while the heating element does?","The cord is made of copper with very low resistance, so very little heat is produced in it. The element is an alloy with high resistance, so much more heat (I²R) is produced there."],
+["Why is tungsten used for bulb filaments?","It is strong and has a very high melting point (3380 °C), so it can become white-hot and glow without melting."],
+["How does a fuse work?","A fuse wire of suitable melting point is connected in series. If the current becomes too large, the wire heats up, melts and breaks the circuit."],
+["Why are bulbs filled with nitrogen and argon?","These chemically inactive gases prolong the life of the filament."]]}
+META-->
+<h2>Where does the energy go?</h2>
+<p>A battery keeps spending energy to push current through a circuit. In a fan, part of it becomes motion, but the fan still gets <b>warm</b>. In a circuit with only resistors, <b>all</b> of the energy becomes <b>heat</b>. This is the <b>heating effect of electric current</b>, used in heaters and irons.</p>
+
+<h2>Deriving H = I²Rt</h2>
+<table><tbody>
+  <tr><td>Work done moving charge Q through p.d. V</td><td>W = VQ</td></tr>
+  <tr><td>Power supplied (work per second)</td><td>P = VQ/t = VI (since Q/t = I)</td></tr>
+  <tr><td>Energy (heat) in time t</td><td>H = VIt</td></tr>
+  <tr><td>Use Ohm's law, V = IR</td><td><b>H = I²Rt</b></td></tr>
+</tbody></table>
+<div class="box def"><span class="label">Joule's law of heating</span><p>The heat produced in a resistor is (i) directly proportional to the <b>square of the current</b>, (ii) directly proportional to the <b>resistance</b>, and (iii) directly proportional to the <b>time</b> the current flows.</p></div>
+<p>Because of the <b>square</b>, doubling the current makes <b>four times</b> as much heat.</p>
+
+<div class="tool" id="jh">
+  <div class="lab-tag">Calculator · heat produced</div>
+  <div class="inrow"><label>Current I (A)<br><input id="jh-i" type="number" value="5" step="any" min="0"></label><label>Resistance R (Ω)<br><input id="jh-r" type="number" value="20" step="any" min="0"></label><label>Time t (s)<br><input id="jh-t" type="number" value="30" step="any" min="0"></label></div>
+  <div class="obs" id="jh-o" aria-live="polite"></div>
+</div>
+
+<h2>Uses of the heating effect</h2>
+<ul>
+  <li><b>Heating devices:</b> electric iron, toaster, oven, kettle, room heater.</li>
+  <li><b>Electric bulb:</b> the filament gets so hot that it glows. It must keep as much heat as possible and must not melt, so it's made of <b>tungsten</b> (melting point 3380 °C), held by insulating supports. The bulb is filled with inactive <b>nitrogen and argon</b> to make the filament last longer. Most of the energy still comes out as heat; only a small part is light.</li>
+  <li><b>Electric fuse:</b> protects circuits and appliances. It's a wire of a metal or alloy with a suitable <b>melting point</b> (aluminium, copper, iron, lead…), in a porcelain cartridge, connected <b>in series</b>. If too much current flows, the wire heats up, <b>melts and breaks the circuit</b>. Domestic fuses are rated 1 A, 2 A, 3 A, 5 A, 10 A, etc.</li>
+</ul>
+<p><b>Choosing a fuse:</b> an iron of 1 kW at 220 V draws I = P/V = 1000/220 = 4.54 A, so a <b>5 A</b> fuse is used.</p>
+<p>Heating is sometimes unwanted: it wastes energy and can change the properties of circuit components.</p>
+
+<h2>Worked examples</h2>
+<p><b>NCERT Example 11.10.</b> An iron uses 840 W at maximum heating and 360 W at minimum, at 220 V. Find current and resistance in each case.<br>
+Max: I = P/V = 840/220 = <b>3.82 A</b>; R = V/I = 220/3.82 = <b>57.6 Ω</b>.<br>
+Min: I = 360/220 = <b>1.64 A</b>; R = 220/1.64 = <b>134.2 Ω</b>.</p>
+<p><b>NCERT Example 11.11.</b> 100 J of heat is produced each second in a 4 Ω resistance. Find the p.d. across it.<br>
+H = I²Rt → I = √(H/Rt) = √(100/(4 × 1)) = 5 A. V = IR = 5 × 4 = <b>20 V</b>.</p>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>H = VIt = I²Rt (Joule's law).</li>
+  <li>Heat ∝ I², ∝ R, ∝ t.</li>
+  <li>Bulb filament: tungsten; heating coils: alloys; fuse: low-melting wire in series.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Why does the cord of an electric heater not glow while the heating element does? <i>(NCERT)</i></summary>
+<div class="ans">The same current flows through both, but the cord (copper) has very low resistance while the element (nichrome) has high resistance. Heat produced ∝ R (H = I²Rt), so the element gets red-hot and the cord stays cool.</div></details>
+<details><summary><span class="q-num">Q2.</span>Compute the heat generated while transferring 96000 coulomb of charge in one hour through a potential difference of 50 V. <i>(NCERT)</i></summary>
+<div class="ans">H = V × Q = 50 × 96000 = <b>4.8 × 10<sup>6</sup> J</b>. (Equivalently, I = Q/t = 96000/3600 = 26.7 A and H = VIt.)</div></details>
+<details><summary><span class="q-num">Q3.</span>An electric iron of resistance 20 Ω takes a current of 5 A. Calculate the heat developed in 30 s. <i>(NCERT)</i></summary>
+<div class="ans">H = I²Rt = 5² × 20 × 30 = 25 × 600 = <b>1.5 × 10<sup>4</sup> J</b> (15 000 J).</div></details>
+<details><summary><span class="q-num">Q4.</span>Two identical wires are connected first in series and then in parallel across the same p.d. The ratio of heat produced in series and parallel is (a) 1:2 (b) 2:1 (c) 1:4 (d) 4:1. <i>(NCERT Exercise Q4)</i></summary>
+<div class="ans">Series: 2R; parallel: R/2. With the same V, H = V²t/R, so H<sub>s</sub>/H<sub>p</sub> = (R/2)/(2R) = 1/4. Answer <b>(c) 1:4</b>.</div></details>
+<details><summary><span class="q-num">Q5.</span>An electric heater of resistance 44 Ω draws 5 A from the mains for 2 hours. Calculate the rate at which heat is developed. <i>(NCERT Exercise Q17)</i></summary>
+<div class="ans">Rate of heating = power = I²R = 5² × 44 = <b>1100 W</b> (1100 J every second). (Total heat in 2 h = 1100 × 7200 = 7.92 × 10<sup>6</sup> J.)</div></details>
+<details><summary><span class="q-num">Q6.</span>Why are the conductors of heating devices like toasters and irons made of an alloy rather than a pure metal? <i>(NCERT Exercise Q18 b)</i></summary>
+<div class="ans">Alloys have higher resistivity (more heat) and do not oxidise or burn readily at high temperatures.</div></details>

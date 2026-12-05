@@ -1,0 +1,100 @@
+<!--META
+{"slug":"factors-affecting-resistance-resistivity","short":"Resistance factors and resistivity","minutes":12,
+"title":"Factors Affecting Resistance and Resistivity: R = ρl/A | Class 10 Science",
+"description":"On what factors does the resistance of a wire depend? Length, area of cross-section and material, with NCERT Activity 11.3 as a virtual experiment, the formula R = ρl/A, resistivity and its unit, NCERT Table 11.2, why alloys are used in heaters and solved NCERT examples. Class 10 Science Chapter 11.",
+"h1":"Factors Affecting Resistance and Resistivity",
+"teaches":["Resistance depends on length","Resistance depends on area of cross-section","Resistance depends on material","Resistivity R = ρl/A","Why alloys are used in heating devices"],
+"faqs":[
+["On what factors does the resistance of a conductor depend?","On its length (R ∝ l), its area of cross-section (R ∝ 1/A) and the nature of its material (resistivity ρ). Also on temperature."],
+["What is resistivity?","A characteristic property of a material, ρ, in R = ρl/A. Its SI unit is ohm metre (Ω m). It does not depend on the shape or size of the conductor."],
+["Why are coils of toasters and electric irons made of an alloy?","Alloys have higher resistivity than pure metals and do not oxidise (burn) readily at high temperatures."],
+["Will current flow more easily through a thick wire or a thin wire?","Through a thick wire, because resistance is inversely proportional to the area of cross-section."],
+["Why are copper and aluminium used for transmission lines?","They have very low resistivity, so they waste little energy as heat."]]}
+META-->
+<h2>Not all wires are equal</h2>
+<p>In Activity 11.2, different components let different currents through. What exactly controls a wire's resistance? Change one thing at a time and watch the ammeter.</p>
+
+<h2>Activity 11.3: virtual experiment</h2>
+<div class="tool" id="fr">
+  <div class="lab-tag">Virtual experiment · swap the wire in the gap</div>
+  <div class="pick" id="fr-w"><button data-w="0">(1) Nichrome, length l</button><button data-w="1">(2) Nichrome, length 2l</button><button data-w="2">(3) Thicker nichrome, length l</button><button data-w="3">(4) Copper, same size as (1)</button></div>
+  <div style="overflow-x:auto"><svg viewBox="0 0 640 210" style="min-width:480px;width:100%;font-family:Nunito,sans-serif" role="img" aria-label="Circuit with a cell, ammeter, key and the chosen wire" id="fr-s"></svg></div>
+  <p class="obs" id="fr-o" aria-live="polite"></p>
+</div>
+<table>
+  <thead><tr><th>Change</th><th>Current</th><th>So resistance…</th></tr></thead>
+  <tbody>
+    <tr><td>Double the length</td><td>Halves</td><td>doubles: R ∝ l</td></tr>
+    <tr><td>Thicker wire (larger area A)</td><td>Increases</td><td>decreases: R ∝ 1/A</td></tr>
+    <tr><td>Different material, same size</td><td>Changes</td><td>depends on the material</td></tr>
+  </tbody>
+</table>
+
+<h2>The formula: R = ρl/A</h2>
+<p>Combining R ∝ l and R ∝ 1/A:</p>
+<div class="big-eq">R = ρ l / A</div>
+<p>ρ (rho) is the <b>resistivity</b> of the material. It is a property of the material alone, not of the wire's size. Its SI unit is <b>ohm metre (Ω m)</b>: from ρ = RA/l, the unit is Ω × m² / m = Ω m.</p>
+<ul>
+  <li>Metals and alloys: very low resistivity, 10<sup>−8</sup> to 10<sup>−6</sup> Ω m (good conductors).</li>
+  <li>Insulators like rubber and glass: 10<sup>12</sup> to 10<sup>17</sup> Ω m.</li>
+  <li>Both resistance and resistivity change with <b>temperature</b>.</li>
+</ul>
+
+<div class="tool" id="rc">
+  <div class="lab-tag">Calculator · resistance of a wire</div>
+  <div class="inrow" style="align-items:flex-end"><label>Material<br><select id="rc-m" style="font:inherit;padding:8px;border:1px solid #c9ced8;border-radius:10px"></select></label>
+  <label>Length (m)<br><input id="rc-l" type="number" value="1" step="any" min="0"></label>
+  <label>Diameter (mm)<br><input id="rc-d" type="number" value="0.3" step="any" min="0"></label></div>
+  <div class="obs" id="rc-o" aria-live="polite"></div>
+</div>
+
+<h2>NCERT Table 11.2: resistivity at 20 °C</h2>
+<table>
+  <thead><tr><th></th><th>Material</th><th>Resistivity (Ω m)</th></tr></thead>
+  <tbody>
+    <tr><td rowspan="9">Conductors</td><td>Silver</td><td>1.60 × 10<sup>−8</sup></td></tr>
+    <tr><td>Copper</td><td>1.62 × 10<sup>−8</sup></td></tr>
+    <tr><td>Aluminium</td><td>2.63 × 10<sup>−8</sup></td></tr>
+    <tr><td>Tungsten</td><td>5.20 × 10<sup>−8</sup></td></tr>
+    <tr><td>Nickel</td><td>6.84 × 10<sup>−8</sup></td></tr>
+    <tr><td>Iron</td><td>10.0 × 10<sup>−8</sup></td></tr>
+    <tr><td>Chromium</td><td>12.9 × 10<sup>−8</sup></td></tr>
+    <tr><td>Mercury</td><td>94.0 × 10<sup>−8</sup></td></tr>
+    <tr><td>Manganese</td><td>1.84 × 10<sup>−6</sup></td></tr>
+    <tr><td rowspan="3">Alloys</td><td>Constantan (Cu + Ni)</td><td>49 × 10<sup>−6</sup></td></tr>
+    <tr><td>Manganin (Cu + Mn + Ni)</td><td>44 × 10<sup>−6</sup></td></tr>
+    <tr><td>Nichrome (Ni + Cr + Mn + Fe)</td><td>100 × 10<sup>−6</sup></td></tr>
+    <tr><td rowspan="5">Insulators</td><td>Glass</td><td>10<sup>10</sup> – 10<sup>14</sup></td></tr>
+    <tr><td>Hard rubber</td><td>10<sup>13</sup> – 10<sup>16</sup></td></tr>
+    <tr><td>Ebonite</td><td>10<sup>15</sup> – 10<sup>17</sup></td></tr>
+    <tr><td>Diamond</td><td>10<sup>12</sup> – 10<sup>13</sup></td></tr>
+    <tr><td>Paper (dry)</td><td>10<sup>12</sup></td></tr>
+  </tbody>
+</table>
+<p>You need not memorise these values. Notice: an <b>alloy</b> has higher resistivity than its metals, and alloys <b>don't oxidise (burn)</b> easily at high temperature. So alloys like nichrome are used in <b>heaters, irons and toasters</b>. <b>Tungsten</b> is used for bulb filaments; <b>copper and aluminium</b> for transmission lines.</p>
+
+<h2>Worked examples</h2>
+<p><b>NCERT Example 11.5.</b> A 1 m wire of diameter 0.3 mm has resistance 26 Ω. Find ρ and identify the metal.<br>
+A = πd²/4 = 3.14 × (3 × 10<sup>−4</sup>)² / 4 = 7.07 × 10<sup>−8</sup> m². ρ = RA/l = 26 × 7.07 × 10<sup>−8</sup> / 1 = <b>1.84 × 10<sup>−6</sup> Ω m</b> → <b>manganese</b>.</p>
+<p><b>NCERT Example 11.6.</b> A wire of length l and area A has R = 4 Ω. Another wire of the same material has length l/2 and area 2A. R₂ = ρ(l/2)/(2A) = ¼ ρl/A = ¼ × 4 = <b>1 Ω</b>.</p>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>R = ρl/A: longer → more R; thicker → less R; depends on material.</li>
+  <li>Resistivity ρ: property of the material; unit Ω m.</li>
+  <li>Alloys: high resistivity, don't burn → heating elements.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>On what factors does the resistance of a conductor depend? <i>(NCERT)</i></summary>
+<div class="ans">(i) Its <b>length</b> (R ∝ l), (ii) its <b>area of cross-section</b> (R ∝ 1/A), (iii) the <b>nature of its material</b> (resistivity). It also depends on temperature.</div></details>
+<details><summary><span class="q-num">Q2.</span>Will current flow more easily through a thick wire or a thin wire of the same material, connected to the same source? Why? <i>(NCERT)</i></summary>
+<div class="ans">Through the <b>thick</b> wire. Its larger area of cross-section gives it lower resistance (R ∝ 1/A), so more current flows.</div></details>
+<details><summary><span class="q-num">Q3.</span>Why are coils of electric toasters and electric irons made of an alloy rather than a pure metal? <i>(NCERT)</i></summary>
+<div class="ans">An alloy has a higher resistivity, so it produces more heat, and it does not oxidise (burn) readily at high temperatures.</div></details>
+<details><summary><span class="q-num">Q4.</span>Use Table 11.2: (a) Which among iron and mercury is a better conductor? (b) Which material is the best conductor? <i>(NCERT)</i></summary>
+<div class="ans">(a) <b>Iron</b> (10.0 × 10<sup>−8</sup> Ω m is lower than mercury's 94.0 × 10<sup>−8</sup> Ω m). (b) <b>Silver</b> (lowest resistivity, 1.60 × 10<sup>−8</sup> Ω m).</div></details>
+<details><summary><span class="q-num">Q5.</span>A copper wire has diameter 0.5 mm and resistivity 1.6 × 10<sup>−8</sup> Ω m. What length makes its resistance 10 Ω? How much does the resistance change if the diameter is doubled? <i>(NCERT Exercise Q6)</i></summary>
+<div class="ans">A = πd²/4 = 3.14 × (0.5 × 10<sup>−3</sup>)²/4 = 1.96 × 10<sup>−7</sup> m². l = RA/ρ = 10 × 1.96 × 10<sup>−7</sup> / 1.6 × 10<sup>−8</sup> ≈ <b>122.7 m</b>. If the diameter is doubled, A becomes 4 times, so R becomes ¼: <b>2.5 Ω</b> (it decreases by 7.5 Ω, to one-fourth).</div></details>
+<details><summary><span class="q-num">Q6.</span>Why is tungsten used almost exclusively for filaments of electric lamps? Why are copper and aluminium wires used for transmission? <i>(NCERT Exercise Q18 a, e)</i></summary>
+<div class="ans">Tungsten has a very high melting point (3380 °C), so it can glow white-hot without melting, and it has fairly high resistivity. Copper and aluminium have very low resistivity, so they lose very little energy as heat over long distances.</div></details>

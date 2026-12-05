@@ -1,0 +1,72 @@
+<!--META
+{"slug":"resistors-in-series","short":"Resistors in series","minutes":10,
+"title":"Resistors in Series: Rs = R1 + R2 + R3, Same Current | Class 10 Science",
+"description":"Resistors in series explained with a virtual circuit: the current is the same everywhere, the voltages add up (V = V1 + V2 + V3), and the equivalent resistance Rs = R1 + R2 + R3, derived step by step with NCERT Activities 11.4 and 11.5 and Example 11.7. Class 10 Science Chapter 11.",
+"h1":"Resistors in Series",
+"teaches":["Series connection","Same current through each resistor","Potential differences add up","Rs = R1 + R2 + R3","Disadvantages of series circuits"],
+"faqs":[
+["What is the equivalent resistance of resistors in series?","The sum of the individual resistances: Rs = R1 + R2 + R3. It is greater than any individual resistance."],
+["Is the current the same in all resistors in series?","Yes. In a series circuit the same current flows through every resistor and every part of the circuit."],
+["How is the voltage divided in a series circuit?","The total potential difference is the sum of the potential differences across each resistor: V = V1 + V2 + V3, with the bigger resistor getting the bigger share (V = IR)."],
+["Why is a series arrangement not used in homes?","If one appliance fails, the circuit breaks and all stop working; all appliances would also get the same current, though they need different currents."]]}
+META-->
+<h2>End to end</h2>
+<p>Join resistors <b>end to end</b>, so the current has only one path through all of them. They are then in <b>series</b>. Old festival "fairy lights" were wired like this.</p>
+
+<div class="tool" id="se">
+  <div class="lab-tag">Virtual circuit · change the resistors and the battery</div>
+  <div class="inrow" style="align-items:center;gap:14px">
+    <label>R₁ <input type="range" id="se-1" min="1" max="30" value="1" style="width:110px;border:0;padding:0"> <b id="se-1l"></b></label>
+    <label>R₂ <input type="range" id="se-2" min="1" max="30" value="2" style="width:110px;border:0;padding:0"> <b id="se-2l"></b></label>
+    <label>R₃ <input type="range" id="se-3" min="1" max="30" value="3" style="width:110px;border:0;padding:0"> <b id="se-3l"></b></label>
+    <label>Battery <input type="range" id="se-v" min="1" max="12" value="6" style="width:110px;border:0;padding:0"> <b id="se-vl"></b></label>
+  </div>
+  <div style="overflow-x:auto"><svg viewBox="0 0 640 260" style="min-width:500px;width:100%;font-family:Nunito,sans-serif" role="img" aria-label="Three resistors in series with a battery, key and ammeters" id="se-s"></svg></div>
+  <div class="obs" id="se-o" aria-live="polite"></div>
+</div>
+
+<h2>What the experiment shows</h2>
+<p><b>Activity 11.4:</b> Put the ammeter anywhere in the series circuit, before, between or after the resistors. The reading is the <b>same</b> everywhere. <b>In series, the same current flows through each resistor.</b></p>
+<p><b>Activity 11.5:</b> Measure the voltage across each resistor (V₁, V₂, V₃) and across the whole combination (V). You find:</p>
+<div class="big-eq">V = V₁ + V₂ + V₃</div>
+
+<h2>Deriving Rs = R₁ + R₂ + R₃</h2>
+<p>Replace the three resistors by one <b>equivalent resistor</b> Rs that takes the same current I from the same V.</p>
+<table><tbody>
+  <tr><td>Whole circuit (Ohm's law)</td><td>V = I Rs</td></tr>
+  <tr><td>Each resistor (same I)</td><td>V₁ = I R₁, V₂ = I R₂, V₃ = I R₃</td></tr>
+  <tr><td>Put into V = V₁ + V₂ + V₃</td><td>I Rs = I R₁ + I R₂ + I R₃</td></tr>
+  <tr><td>Divide by I</td><td><b>Rs = R₁ + R₂ + R₃</b></td></tr>
+</tbody></table>
+<p>So the equivalent resistance of resistors in series is their <b>sum</b>, and it is <b>greater than any single one</b> of them.</p>
+
+<h2>Worked example (NCERT Example 11.7)</h2>
+<p><b>A lamp of 20 Ω and a conductor of 4 Ω are connected in series to a 6 V battery. Find (a) total resistance (b) current (c) voltage across each.</b></p>
+<table><tbody>
+  <tr><td>(a)</td><td>Rs = 20 + 4 = <b>24 Ω</b></td></tr>
+  <tr><td>(b)</td><td>I = V/Rs = 6/24 = <b>0.25 A</b></td></tr>
+  <tr><td>(c)</td><td>V₁ = 20 × 0.25 = <b>5 V</b>; V₂ = 4 × 0.25 = <b>1 V</b>. Check: 5 + 1 = 6 V ✓</td></tr>
+</tbody></table>
+
+<h2>Disadvantages of series circuits</h2>
+<ul>
+  <li>The <b>same current</b> flows through everything, so you can't connect a bulb and a heater in series: they need very different currents.</li>
+  <li>If <b>one component fails</b>, the circuit breaks and <b>none</b> works. That's why an electrician has to test every bulb in old fairy lights to find the dead one.</li>
+</ul>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Series: one path; same current I through each resistor.</li>
+  <li>V = V₁ + V₂ + V₃; bigger resistor gets more voltage.</li>
+  <li>Rs = R₁ + R₂ + R₃ (bigger than any one).</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Draw a schematic diagram of a circuit with a battery of three 2 V cells, a 5 Ω, an 8 Ω and a 12 Ω resistor, and a plug key, all in series. <i>(NCERT)</i></summary>
+<div class="ans">Draw three cell symbols joined + to − (a 6 V battery), then a plug key and the three resistors (5 Ω, 8 Ω, 12 Ω) one after another in a single loop. (Set R₁ = 5, R₂ = 8, R₃ = 12 and the battery to 6 V in the virtual circuit to see it.)</div></details>
+<details><summary><span class="q-num">Q2.</span>Redraw the circuit of Q1 with an ammeter for the current through the resistors and a voltmeter across the 12 Ω resistor. What would the readings be? <i>(NCERT)</i></summary>
+<div class="ans">Ammeter in series anywhere in the loop; voltmeter in parallel across the 12 Ω resistor. Rs = 5 + 8 + 12 = 25 Ω. I = 6/25 = <b>0.24 A</b> (ammeter). V across 12 Ω = 0.24 × 12 = <b>2.88 V</b> (voltmeter).</div></details>
+<details><summary><span class="q-num">Q3.</span>A battery of 9 V is connected in series with resistors of 0.2 Ω, 0.3 Ω, 0.4 Ω, 0.5 Ω and 12 Ω. How much current flows through the 12 Ω resistor? <i>(NCERT Exercise Q9)</i></summary>
+<div class="ans">Rs = 0.2 + 0.3 + 0.4 + 0.5 + 12 = 13.4 Ω. In series the current is the same everywhere: I = 9/13.4 ≈ <b>0.67 A</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>Why is the series arrangement not used for domestic circuits? <i>(NCERT Exercise Q18 c)</i></summary>
+<div class="ans">In series, the voltage is shared, so no appliance gets the full 220 V; the same current flows through all, though appliances need different currents; and if one appliance fails or is switched off, all the others stop too.</div></details>

@@ -25,7 +25,7 @@ The site is currently private. Canonicals target the intended hundredmarks.com d
 Do not change audience, domain or syllabus-coverage claims as part of an ordinary rebuild.
 
 To add lessons, extend the catalog and authoring pipeline deliberately. Current content
-coverage is CBSE Class 10 Science chemistry Chapters 1–4, not the full Science syllabus.
+coverage is CBSE Class 10 Science: Chemistry Chapters 1–4 and Physics Chapters 9–12, not the full Science syllabus.
 ICSE, Maths, SST and other classes are planned rather than supplied lessons.
 
 Equations use pinned KaTeX with the mhchem chemistry extension. Static equations

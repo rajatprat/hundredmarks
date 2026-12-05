@@ -1,0 +1,86 @@
+<!--META
+{"slug":"laws-of-refraction-and-refractive-index","short":"Snell's law and refractive index","minutes":12,
+"title":"Laws of Refraction, Snell's Law and Refractive Index (n = c/v) | Class 10",
+"description":"The two laws of refraction, Snell's law sin i/sin r = constant, refractive index as a ratio of speeds (n = c/v), relative refractive index, optical density vs mass density, and NCERT Table 9.3, with an interactive refraction tool and solved NCERT questions. Class 10 Science Chapter 9.",
+"h1":"Laws of Refraction and Refractive Index",
+"teaches":["Laws of refraction","Snell's law","Refractive index n = c/v","Relative refractive index","Optical density"],
+"faqs":[
+["State Snell's law of refraction.","For light of a given colour and a given pair of media, the ratio of the sine of the angle of incidence to the sine of the angle of refraction is constant: sin i / sin r = constant (the refractive index of the second medium with respect to the first)."],
+["What is the absolute refractive index?","The ratio of the speed of light in vacuum (or air), c, to the speed of light in the medium, v: n = c/v."],
+["What does a refractive index of 2.42 for diamond mean?","The speed of light in air is 2.42 times the speed of light in diamond. Diamond is optically very dense, so light slows down a lot in it."],
+["Is an optically denser medium always denser in mass?","No. Kerosene has a higher refractive index than water (1.44 vs 1.33), so it is optically denser, but its mass density is lower."],
+["What is the speed of light in glass of refractive index 1.50?","v = c/n = (3 × 10<sup>8</sup>)/1.50 = 2 × 10<sup>8</sup> m/s."]]}
+META-->
+<h2>How much does light bend?</h2>
+<p>In the glass slab, a bigger angle of incidence gave a bigger angle of refraction, but not in simple proportion. Scientists found the exact rule. Refraction follows two laws.</p>
+
+<h2>The laws of refraction</h2>
+<ol>
+  <li>The incident ray, the refracted ray and the normal at the point of incidence all lie in the <b>same plane</b>.</li>
+  <li><b>Snell's law:</b> for light of a given colour and a given pair of media, the ratio of the sine of the angle of incidence to the sine of the angle of refraction is a <b>constant</b>. (True for 0° &lt; i &lt; 90°.)</li>
+</ol>
+<div class="big-eq">sin i / sin r = constant</div>
+<p>This constant is the <b>refractive index of the second medium with respect to the first</b>.</p>
+
+<div class="tool" id="sn">
+  <div class="lab-tag">Interactive · Snell's law between two media</div>
+  <div class="inrow" style="align-items:center"><span style="font-weight:700">Top medium:</span><select id="sn-1"></select><span style="font-weight:700">Bottom medium:</span><select id="sn-2"></select></div>
+  <div class="inrow" style="align-items:center"><span style="font-weight:700">Angle of incidence:</span><input type="range" id="sn-i" min="0" max="85" value="45" aria-label="Angle of incidence in degrees" style="flex:1;max-width:320px;border:0;padding:0"><b id="sn-il"></b></div>
+  <div style="overflow-x:auto"><svg viewBox="0 0 640 340" style="min-width:480px;width:100%;font-family:Nunito,sans-serif" role="img" aria-label="Light ray refracting at the boundary between two media"><g id="sn-g"></g></svg></div>
+  <div class="obs" id="sn-o" aria-live="polite"></div>
+</div>
+
+<h2>Refractive index and the speed of light</h2>
+<p>Light travels at <b>3 × 10<sup>8</sup> m/s</b> in vacuum, only slightly slower in air, and much slower in water or glass. The refractive index compares these speeds.</p>
+<p>For light going from medium 1 into medium 2:</p>
+<div class="big-eq">n₂₁ = (speed of light in medium 1) / (speed of light in medium 2) = v₁/v₂</div>
+<p>and the other way round, n₁₂ = v₂/v₁. So n₁₂ = 1/n₂₁.</p>
+<p>If medium 1 is vacuum or air, we get the <b>absolute refractive index</b>, usually just called the refractive index:</p>
+<div class="big-eq">n = c / v</div>
+<p>where c = speed of light in air (vacuum) and v = speed of light in the medium. Since light is fastest in vacuum, n is always more than 1 for materials. It has <b>no unit</b> (it's a ratio of two speeds).</p>
+
+<h2>NCERT Table 9.3: refractive indices</h2>
+<table>
+  <thead><tr><th>Medium</th><th>n</th><th>Medium</th><th>n</th></tr></thead>
+  <tbody>
+    <tr><td>Air</td><td>1.0003</td><td>Canada balsam</td><td>1.53</td></tr>
+    <tr><td>Ice</td><td>1.31</td><td>Rock salt</td><td>1.54</td></tr>
+    <tr><td>Water</td><td>1.33</td><td>Carbon disulphide</td><td>1.63</td></tr>
+    <tr><td>Alcohol</td><td>1.36</td><td>Dense flint glass</td><td>1.65</td></tr>
+    <tr><td>Kerosene</td><td>1.44</td><td>Ruby</td><td>1.71</td></tr>
+    <tr><td>Fused quartz</td><td>1.46</td><td>Sapphire</td><td>1.77</td></tr>
+    <tr><td>Turpentine oil</td><td>1.47</td><td>Diamond</td><td>2.42</td></tr>
+    <tr><td>Benzene</td><td>1.50</td><td></td><td></td></tr>
+    <tr><td>Crown glass</td><td>1.52</td><td></td><td></td></tr>
+  </tbody>
+</table>
+<p>You don't need to memorise these values.</p>
+
+<h2>Optical density is not mass density</h2>
+<p>The medium with the <b>larger</b> refractive index is <b>optically denser</b>; the other is <b>optically rarer</b>. "Rarer" and "denser" in this chapter always mean <i>optically</i>.</p>
+<ul>
+  <li>Rarer → denser: light <b>slows down</b> and bends <b>towards</b> the normal.</li>
+  <li>Denser → rarer: light <b>speeds up</b> and bends <b>away</b> from the normal.</li>
+</ul>
+<div class="box warn"><span class="label">Common confusion</span><p>Kerosene (n = 1.44) is optically <b>denser</b> than water (n = 1.33), even though kerosene <b>floats</b> on water (lower mass density). Optical density is about the speed of light, not about mass.</p></div>
+
+<h2>Worked example</h2>
+<p><b>Light enters glass of refractive index 1.50 from air. Find its speed in glass.</b> (c = 3 × 10<sup>8</sup> m/s)</p>
+<p>n = c/v → v = c/n = (3 × 10<sup>8</sup>)/1.50 = <b>2 × 10<sup>8</sup> m/s</b>.</p>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>sin i / sin r = constant (Snell's law) = refractive index of medium 2 w.r.t. medium 1.</li>
+  <li>n₂₁ = v₁/v₂; absolute n = c/v; no unit.</li>
+  <li>Higher n = optically denser = slower light. Diamond (2.42) is the densest in Table 9.3, air the rarest.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Light enters from air to glass having refractive index 1.50. What is the speed of light in the glass? The speed of light in vacuum is 3 × 10<sup>8</sup> m s<sup>−1</sup>. <i>(NCERT)</i></summary>
+<div class="ans">v = c/n = 3 × 10<sup>8</sup> / 1.50 = <b>2 × 10<sup>8</sup> m s<sup>−1</sup></b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Find out, from Table 9.3, the medium having highest optical density. Also find the medium with lowest optical density. <i>(NCERT)</i></summary>
+<div class="ans">Highest: <b>diamond</b> (n = 2.42). Lowest: <b>air</b> (n = 1.0003).</div></details>
+<details><summary><span class="q-num">Q3.</span>You are given kerosene, turpentine and water. In which of these does the light travel fastest? Use Table 9.3. <i>(NCERT)</i></summary>
+<div class="ans">Light is fastest in the medium with the lowest refractive index. Water (1.33) &lt; kerosene (1.44) &lt; turpentine (1.47), so light travels fastest in <b>water</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>The refractive index of diamond is 2.42. What is the meaning of this statement? <i>(NCERT)</i></summary>
+<div class="ans">The speed of light in air (vacuum) is <b>2.42 times</b> its speed in diamond. In other words, light slows down to 1/2.42 of its speed in air when it enters diamond (about 1.24 × 10<sup>8</sup> m/s).</div></details>
