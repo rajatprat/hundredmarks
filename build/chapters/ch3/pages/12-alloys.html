@@ -1,0 +1,74 @@
+<!--META
+{"slug":"alloys","short":"Alloys","minutes":9,
+"title":"Alloys Class 10: Steel, Stainless Steel, Brass, Bronze, Solder, Amalgam, 22 Carat Gold",
+"description":"What is an alloy and why do we make them? Learn steel, stainless steel, brass, bronze, solder, amalgam and 22 carat gold, and why alloys conduct electricity less and melt at lower temperatures than pure metals. Interactive alloy builder and carat calculator. Class 10 Science Chapter 3.",
+"h1":"Alloys: Mixing Metals to Make Them Better",
+"teaches":["Alloys","Steel and stainless steel","Brass, bronze and solder","Amalgam","Carat of gold"],
+"faqs":[
+["What is an alloy?","An alloy is a homogeneous mixture of two or more metals, or a metal and a non-metal. Example: steel (iron and carbon)."],
+["Why is pure iron not used?","Pure iron is very soft and stretches easily when hot. Adding a small amount of carbon (about 0.05%) makes it hard and strong."],
+["What is stainless steel made of?","Iron mixed with nickel and chromium. It is hard and does not rust."],
+["What is an amalgam?","An alloy in which one of the metals is mercury."],
+["What does 22 carat gold mean?","22 parts of pure gold alloyed with 2 parts of copper or silver (out of 24). Pure 24 carat gold is too soft for jewellery."],
+["Why is solder used for welding electrical wires?","Solder is an alloy of lead and tin with a low melting point, so it melts easily to join wires."]]}
+META-->
+<h2>The problem with pure metals</h2>
+<p>Iron is the most widely used metal. But it is <b>never used in its pure state</b>! Pure iron is very <b>soft</b> and stretches easily when hot. A bridge made of pure iron would sag. Similarly, pure gold (24 carat) is so soft that a ring made of it would bend and scratch easily.</p>
+<p>The solution: <b>mix</b> the metal with something else. The mixture often has much better properties. Such a mixture is called an <b>alloy</b>.</p>
+<div class="box def"><span class="label">Definition</span><p class="big">An alloy is a homogeneous mixture of two or more metals, or a metal and a non-metal.</p></div>
+<p>It is made by first <b>melting</b> the main metal, then <b>dissolving</b> the other elements in it in fixed proportions, and then cooling it to room temperature.</p>
+
+<h2>Common alloys</h2>
+<table>
+  <thead><tr><th>Alloy</th><th>Made of</th><th>Special property / use</th></tr></thead>
+  <tbody>
+    <tr><td><b>Steel</b></td><td>Iron + a little carbon (about 0.05%)</td><td>Hard and strong; buildings, bridges, machines</td></tr>
+    <tr><td><b>Stainless steel</b></td><td>Iron + nickel + chromium</td><td>Hard and does <b>not rust</b>; utensils, surgical tools</td></tr>
+    <tr><td><b>Brass</b></td><td>Copper + zinc</td><td>Decorative items, vessels, taps</td></tr>
+    <tr><td><b>Bronze</b></td><td>Copper + tin</td><td>Statues, medals, bells</td></tr>
+    <tr><td><b>Solder</b></td><td>Lead + tin</td><td><b>Low melting point</b>; welding electrical wires together</td></tr>
+    <tr><td><b>Amalgam</b></td><td>Any metal + <b>mercury</b></td><td>(Used, for example, in some dental fillings)</td></tr>
+  </tbody>
+</table>
+
+<div class="tool" id="ab">
+  <div class="lab-tag">Interactive · alloy builder</div>
+  <p style="margin:0 0 4px"><b>Base metal:</b></p><div class="pick" id="ab-base"></div>
+  <p style="margin:6px 0 4px"><b>Add:</b></p><div class="pick" id="ab-add"></div>
+  <p class="obs" id="ab-out" aria-live="polite">Choose a base metal and what to add.</p>
+</div>
+
+<h2>How alloys differ from pure metals</h2>
+<p>An alloy's <b>electrical conductivity and melting point are lower</b> than those of the pure metals in it.</p>
+<ul>
+  <li><b>Brass and bronze</b> are not good conductors of electricity, but pure <b>copper</b> is used for electrical circuits.</li>
+  <li><b>Solder</b> has a low melting point, so it is used for welding electrical wires.</li>
+</ul>
+
+<h2>Do you know? Carats of gold</h2>
+<p>Pure gold is called <b>24 carat</b>. It is too soft for jewellery, so it is alloyed with silver or copper to make it hard. In India, <b>22 carat</b> gold is generally used for ornaments: <b>22 parts of pure gold + 2 parts of copper or silver</b>.</p>
+<div class="tool" id="ct">
+  <div class="lab-tag">Interactive · carat calculator</div>
+  <div class="inrow" style="align-items:center"><input type="range" id="ct-r" min="10" max="24" step="1" value="22" aria-label="Carat" style="width:100%;max-width:420px;border:0;padding:0"><b id="ct-l">22 carat</b></div>
+  <svg viewBox="0 0 640 60" role="img" aria-label="Bar showing parts of gold and other metal out of 24"><g id="ct-bar"></g></svg>
+  <p class="obs" id="ct-out" aria-live="polite"></p>
+</div>
+<p>Working: purity = (carat ÷ 24) × 100%. So 22 carat = 22 ÷ 24 × 100 = <b>91.67%</b> gold.</p>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>An alloy is a homogeneous mixture of two or more metals, or a metal and a non-metal.</li>
+  <li>Steel = iron + carbon; stainless steel = iron + nickel + chromium; brass = Cu + Zn; bronze = Cu + Sn; solder = Pb + Sn; amalgam has mercury.</li>
+  <li>Alloys have lower electrical conductivity and lower melting point than pure metals.</li>
+  <li>22 carat gold = 22 parts gold + 2 parts copper or silver.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>What are alloys? <i>(NCERT)</i></summary>
+<div class="ans">An alloy is a homogeneous mixture of two or more metals, or a metal and a non-metal. It is made by melting the main metal and dissolving the other elements in it in definite proportions. Examples: steel, brass, bronze.</div></details>
+<details><summary><span class="q-num">Q2.</span>Why is copper, not brass, used for electrical wiring?</summary>
+<div class="ans">Alloys like brass have lower electrical conductivity than pure metals. Pure copper conducts electricity much better.</div></details>
+<details><summary><span class="q-num">Q3.</span>What percentage of 18 carat gold is pure gold?</summary>
+<div class="ans">18 ÷ 24 × 100 = <b>75%</b> gold; the remaining 25% is copper or silver.</div></details>
+<details><summary><span class="q-num">Q4.</span>Why is pure iron mixed with carbon before use?</summary>
+<div class="ans">Pure iron is very soft and stretches easily when hot. With a small amount of carbon (about 0.05%), it becomes hard and strong (steel).</div></details>

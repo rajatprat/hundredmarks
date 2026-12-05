@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Balance Chemical Equations Step by Step (Hit-and-Trial) | Class 10</title>
+<meta name="description" content="Learn how to balance a chemical equation step by step using the hit-and-trial method, with the NCERT example Fe + H2O → Fe3O4 + H2. Also learn state symbols (s), (l), (g), (aq) and reaction conditions. Includes an interactive balancing game for Class 10.">
+<link rel="canonical" href="https://hundredmarks.com/class-10-science/chemical-reactions-and-equations/balancing-chemical-equations">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Balance Chemical Equations Step by Step (Hit-and-Trial) | Class 10">
+<meta property="og:description" content="Learn how to balance a chemical equation step by step using the hit-and-trial method, with the NCERT example Fe + H2O → Fe3O4 + H2. Also learn state symbols (s), (l), (g), (aq) and reaction conditions. Includes an interactive balancing game for Class 10.">
+<meta property="og:url" content="https://hundredmarks.com/class-10-science/chemical-reactions-and-equations/balancing-chemical-equations">
+<meta property="og:site_name" content="Hundred Marks">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LearningResource",
+   "name": "How to Balance a Chemical Equation: Step-by-Step Method",
+   "description": "Learn how to balance a chemical equation step by step using the hit-and-trial method, with the NCERT example Fe + H2O → Fe3O4 + H2. Also learn state symbols (s), (l), (g), (aq) and reaction conditions. Includes an interactive balancing game for Class 10.",
+   "educationalLevel": "Class 10",
+   "learningResourceType": "Study notes",
+   "inLanguage": "en",
+   "teaches": [
+    "Balancing chemical equations",
+    "Hit-and-trial method",
+    "Coefficients",
+    "State symbols",
+    "Reaction conditions"
+   ],
+   "url": "https://hundredmarks.com/class-10-science/chemical-reactions-and-equations/balancing-chemical-equations",
+   "isPartOf": {
+    "@type": "Course",
+    "name": "Class 10 Science – Chemical Reactions and Equations"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Class 10 Science",
+     "item": "https://hundredmarks.com/class-10-science"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Chemical Reactions and Equations",
+     "item": "https://hundredmarks.com/class-10-science/chemical-reactions-and-equations"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to balance a chemical equation"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the hit-and-trial method of balancing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is a method in which we try putting small whole-number coefficients in front of formulae, one element at a time, and keep checking until the number of atoms of every element is equal on both sides."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we change the small numbers (subscripts) in a formula to balance an equation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Changing a subscript changes the substance itself. For example, H2O is water but H2O2 is hydrogen peroxide. We can only put coefficients (big numbers) in front of formulae."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do (s), (l), (g) and (aq) mean in a chemical equation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They are state symbols: (s) = solid, (l) = liquid, (g) = gas, (aq) = aqueous, which means dissolved in water."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the balanced equation for Fe + H2O → Fe3O4 + H2?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "3Fe + 4H2O → Fe3O4 + 4H2. With state symbols: 3Fe(s) + 4H2O(g) → Fe3O4(s) + 4H2(g)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you balance Mg + O2 → MgO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oxygen is 2 on the left and 1 on the right, so put 2 before MgO. Now Mg is 1 on the left and 2 on the right, so put 2 before Mg. The balanced equation is 2Mg + O2 → 2MgO."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+
+:root{--bg:#f7f9fd;--accent:#244dcc} .topbar{padding:16px 24px} .brand{letter-spacing:-.5px} aside h2{font-size:14px}.lab-tag,.box .label{font-size:14px} a:focus-visible,button:focus-visible{outline:3px solid #8061ee;outline-offset:3px}
+
+:root{--bg:#f7f9fd;--accent:#244dcc} .topbar{padding:16px 24px} .brand{letter-spacing:-.5px} aside h2{font-size:14px}.lab-tag,.box .label{font-size:14px} a:focus-visible,button:focus-visible{outline:3px solid #8061ee;outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="/index.html">Hundred <span>Marks</span></a> <a class="brand-sub" href="/class-10-science/index.html">Class 10 Science</a>
+</header>
+
+<div class="wrap">
+
+<aside>
+  <nav aria-label="Chapter sections">
+    <h2><a href="/class-10-science/chemical-reactions-and-equations/index.html" style="color:inherit;text-decoration:none">Chapter 1 · Chemical Reactions</a></h2>
+    <ol>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/what-is-a-chemical-reaction.html">What is a chemical reaction?</a></li>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/chemical-equations.html">Chemical equations</a></li>
+      <li><a class="here" aria-current="page" href="/class-10-science/chemical-reactions-and-equations/balancing-chemical-equations.html">How to balance a chemical equation</a></li>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/combination-reaction.html">Combination reaction</a></li>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions.html">Exothermic & endothermic reactions</a></li>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/decomposition-reaction.html">Decomposition reaction</a></li>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/displacement-reaction.html">Displacement reaction</a></li>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions.html">Double displacement & precipitation</a></li>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/oxidation-and-reduction.html">Oxidation and reduction (redox)</a></li>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/corrosion-and-rancidity.html">Corrosion and rancidity</a></li>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/ncert-solutions.html">NCERT solutions (all questions)</a></li>
+    </ol>
+    <h2 class="other-h">Other chapters</h2>
+    <ul class="other-ch"><li><a href="/class-10-science/acids-bases-and-salts/index.html">Ch 2: Acids, Bases and Salts</a></li><li><a href="/class-10-science/metals-and-non-metals/index.html">Ch 3: Metals and Non-metals</a></li><li><a href="/class-10-science/carbon-and-its-compounds/index.html">Ch 4: Carbon and its Compounds</a></li></ul>
+  </nav>
+</aside>
+
+<main>
+<article>
+
+<div class="crumbs"><a href="/class-10-science/index.html">Class 10 Science</a> › <a href="/class-10-science/chemical-reactions-and-equations/index.html">Chapter 1: Chemical Reactions and Equations</a> › How to balance a chemical equation</div>
+
+<h1>How to Balance a Chemical Equation: Step-by-Step Method</h1>
+<p class="sub">Class 10 Science · Chapter 1 · Section 3 of 11 · about 18 minutes to read</p>
+
+<h2>The problem we have to solve</h2>
+<p>In the last section we found that this equation is <b>unbalanced</b>:</p>
+<div class="big-eq">Mg + O<sub>2</sub> → MgO</div>
+<p>It has 2 oxygen atoms on the left but only 1 on the right. Atoms cannot disappear, so we must fix the equation. Fixing it so that every element has the same number of atoms on both sides is called <b>balancing</b>.</p>
+<p>In this section you will learn a simple method that works for every equation in Class 10. It is called the <b>hit-and-trial method</b>. "Hit and trial" means: <i>try a number, check, and adjust if needed.</i></p>
+
+<h2>The golden rule: change only the big numbers</h2>
+<p>There are two kinds of numbers in an equation:</p>
+<table>
+  <thead><tr><th></th><th>Coefficient (big number in front)</th><th>Subscript (small number inside)</th></tr></thead>
+  <tbody>
+    <tr><td>Example</td><td><b>4</b>H<sub>2</sub>O</td><td>H<sub><b>2</b></sub>O</td></tr>
+    <tr><td>Meaning</td><td>How many <b>molecules</b> we have</td><td>What the molecule is <b>made of</b></td></tr>
+    <tr><td>Can we change it while balancing?</td><td class="yes">YES</td><td class="no">NEVER</td></tr>
+  </tbody>
+</table>
+<div class="box warn">
+  <span class="label">Why we can never change the small number</span>
+  <p>H<sub>2</sub>O is water. If you change it to H<sub>2</sub>O<sub>2</sub>, it becomes <b>hydrogen peroxide</b>, a totally different chemical (it is used to bleach hair!). Changing a subscript changes the substance. To get more oxygen atoms from water, we take more water molecules: <b>4H<sub>2</sub>O</b>. We do not write H<sub>2</sub>O<sub>4</sub> or (H<sub>2</sub>O)<sub>4</sub>.</p>
+</div>
+<p>Think of it like buying samosas. If you need 8 samosas and one plate has 2, you buy <b>4 plates</b>. You don't change how many samosas are on a plate.</p>
+
+<h2>Worked example 1: Balancing Mg + O<sub>2</sub> → MgO</h2>
+<p>Let's start with an easy one.</p>
+<p><b>Step 1: Count the atoms on each side.</b></p>
+<table><thead><tr><th>Element</th><th>LHS</th><th>RHS</th></tr></thead>
+<tbody><tr><td>Mg</td><td>1</td><td>1</td></tr><tr><td>O</td><td>2</td><td>1</td></tr></tbody></table>
+<p><b>Step 2: Fix oxygen.</b> There are 2 O on the left and 1 O on the right. To make 2 on the right, take <b>2 MgO</b>:</p>
+<div class="eq">Mg + O₂ → 2MgO       (now O: 2 = 2 ✓, but Mg: 1 on LHS, 2 on RHS ✗)</div>
+<p><b>Step 3: Fix magnesium.</b> Now the right has 2 Mg, so take <b>2 Mg</b> on the left:</p>
+<div class="eq">2Mg + O₂ → 2MgO      (Mg: 2 = 2 ✓, O: 2 = 2 ✓)</div>
+<p><b>Step 4: Check everything.</b> Mg: 2 = 2, O: 2 = 2. <span class="ok">Balanced!</span></p>
+<div class="big-eq">2Mg + O<sub>2</sub> → 2MgO</div>
+<p>Notice that fixing one element (oxygen) disturbed another (magnesium). This is normal. That is why we always recheck at the end.</p>
+
+<h2>Worked example 2: The NCERT example, Fe + H<sub>2</sub>O → Fe<sub>3</sub>O<sub>4</sub> + H<sub>2</sub></h2>
+<p>This is the reaction of iron with steam. It is harder, so NCERT breaks it into steps. Let's follow them slowly.</p>
+
+<h3>Step I: Draw boxes around each formula</h3>
+<p>Imagine a box around each formula. Whatever is <b>inside</b> a box must not be changed. We will only write numbers <b>in front of</b> the boxes.</p>
+<div class="big-eq"><span style="border:2px solid #5b3fb5;padding:2px 8px;border-radius:6px">Fe</span> + <span style="border:2px solid #5b3fb5;padding:2px 8px;border-radius:6px">H<sub>2</sub>O</span> → <span style="border:2px solid #5b3fb5;padding:2px 8px;border-radius:6px">Fe<sub>3</sub>O<sub>4</sub></span> + <span style="border:2px solid #5b3fb5;padding:2px 8px;border-radius:6px">H<sub>2</sub></span></div>
+
+<h3>Step II: List the atoms of each element on both sides</h3>
+<table><thead><tr><th>Element</th><th>LHS</th><th>RHS</th><th>Balanced?</th></tr></thead>
+<tbody><tr><td>Fe</td><td>1</td><td>3</td><td class="no">No</td></tr><tr><td>H</td><td>2</td><td>2</td><td class="yes">Yes (for now)</td></tr><tr><td>O</td><td>1</td><td>4</td><td class="no">No</td></tr></tbody></table>
+
+<h3>Step III: Start with the biggest formula and its biggest number</h3>
+<p>The formula with the most atoms is Fe<sub>3</sub>O<sub>4</sub> (3 + 4 = 7 atoms). Inside it, oxygen has the biggest number (4). So we balance <b>oxygen first</b>.</p>
+<p>There are 4 O on the right and only 1 O on the left (in H<sub>2</sub>O). To get 4, we take 4 water molecules: 1 × <b>4</b> = 4.</p>
+<div class="eq">Fe + 4H₂O → Fe₃O₄ + H₂        (O: 4 = 4 ✓)</div>
+
+<h3>Step IV: Balance hydrogen</h3>
+<p>Now the left has 4 × 2 = <b>8 H</b> (in 4H<sub>2</sub>O). The right has only 2 H (in H<sub>2</sub>). To get 8 on the right: 2 × <b>4</b> = 8. So take 4H<sub>2</sub>.</p>
+<div class="eq">Fe + 4H₂O → Fe₃O₄ + 4H₂       (H: 8 = 8 ✓)</div>
+
+<h3>Step V: Balance the last element, iron</h3>
+<p>Only iron is left. The left has 1 Fe, the right has 3 Fe (in Fe<sub>3</sub>O<sub>4</sub>). So take <b>3</b>Fe on the left.</p>
+<div class="eq">3Fe + 4H₂O → Fe₃O₄ + 4H₂      (Fe: 3 = 3 ✓)</div>
+
+<h3>Step VI: Check the whole equation</h3>
+<table><thead><tr><th>Element</th><th>LHS</th><th>RHS</th><th>Balanced?</th></tr></thead>
+<tbody><tr><td>Fe</td><td>3</td><td>3</td><td class="yes">Yes</td></tr><tr><td>H</td><td>4 × 2 = 8</td><td>4 × 2 = 8</td><td class="yes">Yes</td></tr><tr><td>O</td><td>4 × 1 = 4</td><td>4</td><td class="yes">Yes</td></tr></tbody></table>
+<div class="big-eq">3Fe + 4H<sub>2</sub>O → Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub></div>
+<p>The equation is balanced. We used the <b>smallest whole numbers</b> possible. (6Fe + 8H<sub>2</sub>O → 2Fe<sub>3</sub>O<sub>4</sub> + 8H<sub>2</sub> is also "balanced", but we always reduce to the smallest numbers.)</p>
+
+<div class="box tip">
+  <span class="label">The method in short</span>
+  <ol style="margin:0;padding-left:22px">
+    <li>Never change what's inside a formula.</li>
+    <li>Count atoms on both sides.</li>
+    <li>Start with the formula that has the most atoms, and the element with the biggest number in it.</li>
+    <li>Fix one element at a time by putting a coefficient in front.</li>
+    <li>Leave elements that appear alone (like Fe, H<sub>2</sub>, O<sub>2</sub>) for the end. They are the easiest to adjust.</li>
+    <li>Recount everything at the end and use the smallest whole numbers.</li>
+  </ol>
+</div>
+
+<div class="tool" id="bal">
+  <div class="lab-tag">Interactive · balancing game</div>
+  <p style="margin:0 0 6px">Pick an equation. Use the <b>+</b> and <b>−</b> buttons to change the coefficients. The table updates live and turns green when the equation is balanced.</p>
+  <div class="pick" id="bal-pick"></div>
+  <div class="bal-eq" id="bal-eq"></div>
+  <table id="bal-table"></table>
+  <p class="obs" id="bal-msg" aria-live="polite"></p>
+  <div class="ctrl"><button data-a="hint" id="bal-hint">Give me a hint</button><button class="ghost" id="bal-reset">↺ Reset this equation</button></div>
+</div>
+
+<h2>Making equations more useful: state symbols</h2>
+<p>Look at 3Fe + 4H<sub>2</sub>O → Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub> again. Does it tell us whether the water is liquid water or steam? <b>No.</b> To give that extra information, we add <b>state symbols</b> after each formula.</p>
+<table>
+  <thead><tr><th>Symbol</th><th>Stands for</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td><b>(s)</b></td><td>solid</td><td>Fe(s), a piece of iron</td></tr>
+    <tr><td><b>(l)</b></td><td>liquid</td><td>H<sub>2</sub>O(l), liquid water</td></tr>
+    <tr><td><b>(g)</b></td><td>gas</td><td>H<sub>2</sub>(g), hydrogen gas, or H<sub>2</sub>O(g), steam</td></tr>
+    <tr><td><b>(aq)</b></td><td>aqueous = <b>dissolved in water</b></td><td>NaCl(aq), salt dissolved in water</td></tr>
+  </tbody>
+</table>
+<p>The iron and steam reaction with state symbols becomes:</p>
+<div class="big-eq">3Fe(s) + 4H<sub>2</sub>O(g) → Fe<sub>3</sub>O<sub>4</sub>(s) + 4H<sub>2</sub>(g)</div>
+<p>Here (g) after H<sub>2</sub>O tells us that the water is used in the form of <b>steam</b>.</p>
+<div class="box warn">
+  <span class="label">Common confusion: (l) vs (aq)</span>
+  <p>(l) is for a substance that is itself a liquid, like water or liquid alcohol. (aq) is for a substance that is <b>dissolved in water</b>, like sugar or salt solution. Salt is a solid, so salt solution is NaCl(aq), not NaCl(l).</p>
+</div>
+<p>Usually, state symbols are written only when needed. But when a question says "with state symbols", you must write them.</p>
+
+<h2>Writing reaction conditions on the arrow</h2>
+<p>Some reactions only happen under special conditions, such as high temperature, high pressure, sunlight or a <b>catalyst</b> (a substance that speeds up a reaction without being used up). These conditions are written <b>above or below the arrow</b>.</p>
+<p>Example 1: Carbon monoxide and hydrogen form methanol at a very high pressure of 340 atm (340 times normal air pressure):</p>
+<div class="big-eq">CO(g) + 2H<sub>2</sub>(g) <span class="arrow-cond"><small>340 atm</small>→</span> CH<sub>3</sub>OH(l)</div>
+<p>Example 2: Photosynthesis in green leaves needs sunlight and chlorophyll:</p>
+<div class="big-eq" style="font-size:20px">6CO<sub>2</sub>(aq) + 12H<sub>2</sub>O(l) <span class="arrow-cond"><small>Sunlight, Chlorophyll</small>→</span> C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>(aq) + 6O<sub>2</sub>(aq) + 6H<sub>2</sub>O(l)</div>
+<p>(C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> is glucose, the sugar that plants make.)</p>
+
+<h2>Common mistakes students make</h2>
+<div class="box warn"><span class="label">Mistake 1: Changing subscripts</span><p>Writing H<sub>2</sub>O<sub>2</sub> or MgO<sub>2</sub> to fix oxygen is wrong. Only add coefficients.</p></div>
+<div class="box warn"><span class="label">Mistake 2: Not rechecking</span><p>When you fix one element, another may get disturbed. Always recount every element at the end.</p></div>
+<div class="box warn"><span class="label">Mistake 3: Not using the smallest numbers</span><p>4Mg + 2O<sub>2</sub> → 4MgO is not the final answer. Divide everything by 2: 2Mg + O<sub>2</sub> → 2MgO.</p></div>
+<div class="box warn"><span class="label">Mistake 4: Writing a coefficient in the middle</span><p>Coefficients go only in <b>front</b> of a formula: 2H<sub>2</sub>O, not H<sub>2</sub>2O.</p></div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Balancing means making the number of atoms of each element equal on both sides.</li>
+  <li>Only coefficients (numbers in front) can be changed, <b>never subscripts</b>.</li>
+  <li>Hit-and-trial: start with the biggest formula, balance one element at a time, leave single elements for last, then recheck.</li>
+  <li>2Mg + O<sub>2</sub> → 2MgO and 3Fe + 4H<sub>2</sub>O → Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub> are the two must-know examples.</li>
+  <li>State symbols: (s) solid, (l) liquid, (g) gas, (aq) dissolved in water.</li>
+  <li>Conditions such as heat, pressure, sunlight or a catalyst are written on the arrow.</li>
+</ul>
+
+<h2>Try it yourself: NCERT in-text questions</h2>
+<details><summary><span class="q-num">Q1.</span>Write the balanced equation: Hydrogen + Chlorine → Hydrogen chloride <i>(NCERT)</i></summary>
+<div class="ans">Skeletal: H<sub>2</sub> + Cl<sub>2</sub> → HCl. LHS has 2 H and 2 Cl; RHS has 1 H and 1 Cl. Put 2 before HCl:<br><b>H<sub>2</sub> + Cl<sub>2</sub> → 2HCl</b>. Check: H 2 = 2, Cl 2 = 2.</div></details>
+<details><summary><span class="q-num">Q2.</span>Write the balanced equation: Barium chloride + Aluminium sulphate → Barium sulphate + Aluminium chloride <i>(NCERT)</i></summary>
+<div class="ans">Skeletal: BaCl<sub>2</sub> + Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> → BaSO<sub>4</sub> + AlCl<sub>3</sub><br>
+1. Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> is the biggest formula. It has 3 SO<sub>4</sub> groups, so put 3 before BaSO<sub>4</sub>.<br>
+2. Now there are 3 Ba on the right, so put 3 before BaCl<sub>2</sub>. That gives 3 × 2 = 6 Cl on the left.<br>
+3. There are 2 Al on the left, so put 2 before AlCl<sub>3</sub>. That gives 2 × 3 = 6 Cl on the right. ✓<br>
+<b>3BaCl<sub>2</sub> + Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> → 3BaSO<sub>4</sub> + 2AlCl<sub>3</sub></b><br>
+Check: Ba 3 = 3, Cl 6 = 6, Al 2 = 2, S 3 = 3, O 12 = 12.<br><i>Tip: when a group like SO<sub>4</sub> stays together on both sides, you can count it as one unit.</i></div></details>
+<details><summary><span class="q-num">Q3.</span>Write the balanced equation: Sodium + Water → Sodium hydroxide + Hydrogen <i>(NCERT)</i></summary>
+<div class="ans">Skeletal: Na + H<sub>2</sub>O → NaOH + H<sub>2</sub>. LHS has 2 H; RHS has 1 (in NaOH) + 2 (in H<sub>2</sub>) = 3 H. Odd numbers are tricky, so take 2NaOH: the RHS now has 2 + 2 = 4 H. Take 2H<sub>2</sub>O so the LHS also has 4 H, and O is 2 = 2. Then Na: 2 on the right, so take 2Na.<br><b>2Na + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub></b></div></details>
+<details><summary><span class="q-num">Q4.</span>Write a balanced equation with state symbols: solutions of barium chloride and sodium sulphate in water react to give insoluble barium sulphate and a solution of sodium chloride. <i>(NCERT)</i></summary>
+<div class="ans">"Solution in water" means (aq). "Insoluble" means it forms a solid, so (s).<br><b>BaCl<sub>2</sub>(aq) + Na<sub>2</sub>SO<sub>4</sub>(aq) → BaSO<sub>4</sub>(s) + 2NaCl(aq)</b><br>Check: Ba 1 = 1, Cl 2 = 2, Na 2 = 2, S 1 = 1, O 4 = 4.</div></details>
+<details><summary><span class="q-num">Q5.</span>Write a balanced equation with state symbols: sodium hydroxide solution reacts with hydrochloric acid solution to produce sodium chloride solution and water. <i>(NCERT)</i></summary>
+<div class="ans"><b>NaOH(aq) + HCl(aq) → NaCl(aq) + H<sub>2</sub>O(l)</b><br>It is already balanced: Na 1 = 1, O 1 = 1, H 2 = 2, Cl 1 = 1. Water is a liquid, so it gets (l).</div></details>
+<details><summary><span class="q-num">Q6.</span>Balance: CH<sub>4</sub> + O<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O (burning of natural gas)</summary>
+<div class="ans">C is 1 = 1. H: 4 on the left, so put 2 before H<sub>2</sub>O (2 × 2 = 4). O on the right is now 2 + 2 = 4, so put 2 before O<sub>2</sub>.<br><b>CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O</b></div></details>
+
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>What is the hit-and-trial method of balancing?</summary><div class="ans">It is a method in which we try putting small whole-number coefficients in front of formulae, one element at a time, and keep checking until the number of atoms of every element is equal on both sides.</div></details>
+<details><summary>Can we change the small numbers (subscripts) in a formula to balance an equation?</summary><div class="ans">No. Changing a subscript changes the substance itself. For example, H<sub>2</sub>O is water but H<sub>2</sub>O<sub>2</sub> is hydrogen peroxide. We can only put coefficients (big numbers) in front of formulae.</div></details>
+<details><summary>What do (s), (l), (g) and (aq) mean in a chemical equation?</summary><div class="ans">They are state symbols: (s) = solid, (l) = liquid, (g) = gas, (aq) = aqueous, which means dissolved in water.</div></details>
+<details><summary>What is the balanced equation for Fe + H2O → Fe3O4 + H2?</summary><div class="ans">3Fe + 4H<sub>2</sub>O → Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub>. With state symbols: 3Fe(s) + 4H<sub>2</sub>O(g) → Fe<sub>3</sub>O<sub>4</sub>(s) + 4H<sub>2</sub>(g).</div></details>
+<details><summary>How do you balance Mg + O2 → MgO?</summary><div class="ans">Oxygen is 2 on the left and 1 on the right, so put 2 before MgO. Now Mg is 1 on the left and 2 on the right, so put 2 before Mg. The balanced equation is 2Mg + O<sub>2</sub> → 2MgO.</div></details>
+</div>
+
+<nav class="next" aria-label="Section navigation">
+  <a href="/class-10-science/chemical-reactions-and-equations/chemical-equations.html"><small>Previous</small><b>← Chemical equations</b></a>
+  <a class="right" href="/class-10-science/chemical-reactions-and-equations/combination-reaction.html"><small>Next section</small><b>Combination reaction →</b></a>
+</nav>
+
+</article>
+</main>
+</div>
+<script>
+/* Shared virtual-lab engine */
+var NS='http://www.w3.org/2000/svg';
+function rand(a,b){return a+Math.random()*(b-a);}
+function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;}
+function mix(c1,c2,t){var a=parseInt(c1.slice(1),16),b=parseInt(c2.slice(1),16);
+  var r=Math.round(((a>>16)&255)*(1-t)+((b>>16)&255)*t),g=Math.round(((a>>8)&255)*(1-t)+((b>>8)&255)*t),bl=Math.round((a&255)*(1-t)+(b&255)*t);
+  return '#'+((1<<24)+(r<<16)+(g<<8)+bl).toString(16).slice(1);}
+function Lab(id,intro){
+  var L={root:document.getElementById(id),tok:0};
+  if(!L.root) return null;
+  L.svg=L.root.querySelector('svg'); L.tpl=L.svg?L.svg.innerHTML:'';
+  L.$=function(s){return L.svg.querySelector('#'+s);};
+  L.obs=L.root.querySelector('.obs');
+  L.say=function(h){if(L.obs)L.obs.innerHTML=h;};
+  L.sign=function(s){var c=L.root.querySelector('.chips [data-s="'+s+'"]'); if(c) c.classList.add('on');};
+  L.btn=function(a){return L.root.querySelector('[data-a="'+a+'"]');};
+  L.tw=function(ms,fn,my){return new Promise(function(res){
+    var t0=performance.now();
+    function f(n){ if(my!==L.tok) return res(false);
+      var t=Math.min(1,Math.max(0,(n-t0)/ms)); fn(t);
+      if(t<1) requestAnimationFrame(f); else res(true); }
+    requestAnimationFrame(f);});};
+  L.wait=function(ms,my){return new Promise(function(r){setTimeout(function(){r(my===L.tok);},ms);});};
+  L.el=function(parent,tag,attrs){var c=document.createElementNS(NS,tag);for(var k in attrs)c.setAttribute(k,attrs[k]);parent.appendChild(c);return c;};
+  L.dot=function(parent,attrs){return L.el(parent,'circle',attrs);};
+  L.reset=function(){L.tok++; if(L.svg) L.svg.innerHTML=L.tpl;
+    L.root.querySelectorAll('.chips span').forEach(function(c){c.classList.remove('on');});
+    L.root.querySelectorAll('.ctrl button').forEach(function(b){b.disabled=false;});
+    L.say(intro); if(L.onReset) L.onReset(); };
+  var rb=L.btn('reset'); if(rb) rb.addEventListener('click',L.reset);
+  L.say(intro);
+  return L;
+}
+/* Formula parser: "Ca(OH)2" -> {Ca:1,O:2,H:2} */
+function parseFormula(f){
+  var stack=[{}],i=0;
+  function num(){var m=f.slice(i).match(/^\d+/);if(m){i+=m[0].length;return parseInt(m[0]);}return 1;}
+  while(i<f.length){var ch=f[i];
+    if(ch==='('){stack.push({});i++;}
+    else if(ch===')'){i++;var n=num(),top=stack.pop(),cur=stack[stack.length-1];for(var k in top)cur[k]=(cur[k]||0)+top[k]*n;}
+    else{var m=f.slice(i).match(/^[A-Z][a-z]?/);i+=m[0].length;var n2=num(),c=stack[stack.length-1];c[m[0]]=(c[m[0]]||0)+n2;}
+  }
+  return stack[0];
+}
+/* "H2SO4" -> "H<sub>2</sub>SO<sub>4</sub>" */
+function fmt(f){return f.replace(/(\d+)/g,'<sub>$1</sub>');}
+/* ---------- Chemistry drawing helpers ---------- */
+var ATOMC={C:'#444441',H:'#9c9a92',O:'#e24b4a',N:'#378add',Cl:'#4f9e3a',Br:'#993c1d',S:'#d4a400',F:'#3fae9a'};
+/* Structural formula of a carbon chain.
+   o = {n, bonds:[order between C1-C2, C2-C3...], fg:'OH'|'Cl'|'Br'|'CHO'|'COOH'|'CO'(ketone on C2)|null}
+   returns {svg, formula, w, h} */
+function chainSVG(o){
+  var n=o.n,bonds=o.bonds||[],fg=o.fg||null,dx=64,x0=60,y=90,parts=[],lines=[];
+  var subs=[];for(var i=0;i<n;i++)subs.push([]);
+  var used=[];for(i=0;i<n;i++){used[i]=(i>0?bonds[i-1]||1:0)+(i<n-1?bonds[i]||1:0);}
+  var last=n-1,extraRight=[];
+  if(fg==='OH'||fg==='Cl'||fg==='Br'){used[last]+=1;extraRight=fg==='OH'?['O','H']:[fg];}
+  if(fg==='CHO'){used[last]+=3;subs[last].push(['up','O',2]);extraRight=['H'];}
+  if(fg==='COOH'){used[last]+=3;subs[last].push(['up','O',2]);extraRight=['O','H'];}
+  if(fg==='CO'){used[1]+=2;subs[1].push(['up','O',2]);}
+  var H=0,el=[];function T(x,yy,s,c){el.push('<text x="'+x+'" y="'+(yy+6)+'" text-anchor="middle" font-family="Nunito, sans-serif" font-size="18" font-weight="800" fill="'+(c||ATOMC[s]||'#1f2430')+'">'+s+'</text>');}
+  function Lb(x1,y1,x2,y2,ord){ord=ord||1;var ddx=x2-x1,ddy=y2-y1,L=Math.sqrt(ddx*ddx+ddy*ddy),px=-ddy/L*4,py=ddx/L*4;
+    for(var k=0;k<ord;k++){var off=(k-(ord-1)/2);lines.push('<line x1="'+(x1+px*off*2).toFixed(1)+'" y1="'+(y1+py*off*2).toFixed(1)+'" x2="'+(x2+px*off*2).toFixed(1)+'" y2="'+(y2+py*off*2).toFixed(1)+'" stroke="#5b6272" stroke-width="2"/>');}}
+  var leftPad=0;
+  for(i=0;i<n;i++){var cx=x0+i*dx;T(cx,y,'C');
+    if(i<n-1)Lb(cx+12,y,cx+dx-12,y,bonds[i]||1);
+    var free=4-used[i],slots=[];
+    var upTaken=subs[i].some(function(s){return s[0]==='up';});
+    subs[i].forEach(function(s){if(s[0]==='up'){Lb(cx,y-12,cx,y-38,s[2]);T(cx,y-50,s[1]);}});
+    var order;
+    if(n===1)order=['left','up','down','right'];
+    else if(i===0)order=free>=3?['left','up','down']:free===2?['ul','dl']:['left'];
+    else if(i===last&&!extraRight.length)order=free>=3?['right','up','down']:free===2?['ur','dr']:['right'];
+    else order=upTaken?['down']:['up','down'];
+    for(var k=0;k<free&&k<order.length;k++){var d=order[k];H++;
+      if(d==='up'){Lb(cx,y-12,cx,y-38);T(cx,y-50,'H');}if(d==='down'){Lb(cx,y+12,cx,y+38);T(cx,y+50,'H');}
+      if(d==='left'){Lb(cx-12,y,cx-38,y);T(cx-50,y,'H');}if(d==='right'){Lb(cx+12,y,cx+38,y);T(cx+50,y,'H');}
+      if(d==='ul'){Lb(cx-9,y-9,cx-28,y-28);T(cx-38,y-38,'H');}if(d==='dl'){Lb(cx-9,y+9,cx-28,y+28);T(cx-38,y+38,'H');}
+      if(d==='ur'){Lb(cx+9,y-9,cx+28,y-28);T(cx+38,y-38,'H');}if(d==='dr'){Lb(cx+9,y+9,cx+28,y+28);T(cx+38,y+38,'H');}}
+  }
+  var xr=x0+last*dx;extraRight.forEach(function(s,j){var px=xr+(j+1)*56;Lb(px-44,y,px-12,y);T(px,y,s);if(s==='H')H++;});
+  var w=xr+(extraRight.length?extraRight.length*56:0)+80;
+  var nO=(fg==='OH'||fg==='CO'||fg==='CHO')?1:fg==='COOH'?2:0;
+  var f='C'+(n>1?n:'')+'H'+(H>1?H:'')+(fg==='Cl'?'Cl':fg==='Br'?'Br':'')+(nO?'O'+(nO>1?nO:''):'');
+  return {svg:lines.join('')+el.join(''),w:w,h:180,formula:f,H:H};
+}
+/* Electron-dot structure. spec = {atoms:[[sym,x,y],...], bonds:[[a,b,order],...], lone:[[atom,angleDeg],...]}
+   each atom's own electrons share its colour */
+function dotSVG(spec){
+  var out=[],COL=['#1d6fd6','#d85a30','#2f7d32','#8e6ad8','#a15c00','#c2185b','#0f6e56','#5f5e5a','#b3261e'];
+  spec.atoms.forEach(function(a,i){out.push('<text x="'+a[1]+'" y="'+(a[2]+8)+'" text-anchor="middle" font-family="Nunito, sans-serif" font-size="24" font-weight="800" fill="#1f2430">'+a[0]+'</text>');});
+  function dot(x,y,c,cross){if(cross)out.push('<g stroke="'+c+'" stroke-width="2.2"><line x1="'+(x-4)+'" y1="'+(y-4)+'" x2="'+(x+4)+'" y2="'+(y+4)+'"/><line x1="'+(x-4)+'" y1="'+(y+4)+'" x2="'+(x+4)+'" y2="'+(y-4)+'"/></g>');else out.push('<circle cx="'+x+'" cy="'+y+'" r="4.5" fill="'+c+'"/>');}
+  spec.bonds.forEach(function(b){var A=spec.atoms[b[0]],B=spec.atoms[b[1]],mx=(A[1]+B[1])/2,my=(A[2]+B[2])/2,dx=B[1]-A[1],dy=B[2]-A[2],L=Math.sqrt(dx*dx+dy*dy),ux=dx/L,uy=dy/L,px=-uy,py=ux;
+    for(var k=0;k<b[2];k++){var off=(k-(b[2]-1)/2)*13;dot(mx-ux*6+px*off,my-uy*6+py*off,COL[b[0]%COL.length],b[0]%2===1);dot(mx+ux*6+px*off,my+uy*6+py*off,COL[b[1]%COL.length],b[1]%2===1);}});
+  spec.lone.forEach(function(l){var A=spec.atoms[l[0]],r=26,a=l[1]*Math.PI/180,cx=A[1]+Math.cos(a)*r,cy=A[2]+Math.sin(a)*r,px=-Math.sin(a)*6,py=Math.cos(a)*6;
+    dot(cx+px,cy+py,COL[l[0]%COL.length],l[0]%2===1);dot(cx-px,cy-py,COL[l[0]%COL.length],l[0]%2===1);});
+  return out.join('');
+}
+/* Line (structural) drawing from a spec {atoms:[[sym,x,y]],bonds:[[a,b,order]]}; autoH adds H to C atoms */
+function lineSVG(s,opt){opt=opt||{};var o=[];s.bonds.forEach(function(b){var A=s.atoms[b[0]],B=s.atoms[b[1]],dx=B[1]-A[1],dy=B[2]-A[2],L=Math.sqrt(dx*dx+dy*dy),ux=dx/L,uy=dy/L,px=-uy*5,py=ux*5,ra=A[0]==='•'?3:14,rb=B[0]==='•'?3:14;
+  for(var k=0;k<b[2];k++){var off=k-(b[2]-1)/2;o.push('<line x1="'+(A[1]+ux*ra+px*off*2).toFixed(1)+'" y1="'+(A[2]+uy*ra+py*off*2).toFixed(1)+'" x2="'+(B[1]-ux*rb+px*off*2).toFixed(1)+'" y2="'+(B[2]-uy*rb+py*off*2).toFixed(1)+'" stroke="#5b6272" stroke-width="2.2"/>');}});
+  var fs=opt.fs||20;s.atoms.forEach(function(a){if(a[0]==='•')return;o.push('<text x="'+a[1]+'" y="'+(a[2]+fs*0.35)+'" text-anchor="middle" font-family="Nunito, sans-serif" font-size="'+fs+'" font-weight="800" fill="'+(ATOMC[a[0]]||'#1f2430')+'">'+a[0]+'</text>');});return o.join('');}
+function autoH(s,dist){dist=dist||48;var atoms=s.atoms.slice(),bonds=s.bonds.slice(),n=s.atoms.length;
+  for(var i=0;i<n;i++){if(atoms[i][0]!=='C')continue;var used=0,dirs=[];
+    bonds.forEach(function(b){if(b[0]===i||b[1]===i){used+=b[2];var j=b[0]===i?b[1]:b[0];dirs.push(Math.atan2(atoms[j][2]-atoms[i][2],atoms[j][1]-atoms[i][1]));}});
+    var free=4-used,cands=[];for(var k=0;k<8;k++)cands.push(k*Math.PI/4);
+    for(var f=0;f<free;f++){var best=null,bs=-1;cands.forEach(function(c){var m=Math.PI;dirs.forEach(function(d){var df=Math.abs(Math.atan2(Math.sin(c-d),Math.cos(c-d)));if(df<m)m=df;});if(m>bs){bs=m;best=c;}});
+      dirs.push(best);var hx=atoms[i][1]+Math.cos(best)*dist,hy=atoms[i][2]+Math.sin(best)*dist;atoms.push(['H',hx,hy]);bonds.push([i,atoms.length-1,1]);}}
+  return {atoms:atoms,bonds:bonds};}
+function fitChain(svg,g,r,minW){var W=Math.max(minW||560,r.w);svg.setAttribute('viewBox','0 0 '+W+' 180');g.innerHTML='<g transform="translate('+((W-r.w)/2).toFixed(0)+' 0)">'+r.svg+'</g>';}
+
+(function(){
+var EQS=[
+ {n:'Mg + O₂',l:['Mg','O2'],r:['MgO'],a:[2,1,2]},
+ {n:'H₂ + Cl₂',l:['H2','Cl2'],r:['HCl'],a:[1,1,2]},
+ {n:'H₂ + N₂',l:['H2','N2'],r:['NH3'],a:[3,1,2]},
+ {n:'Na + H₂O',l:['Na','H2O'],r:['NaOH','H2'],a:[2,2,2,1]},
+ {n:'CH₄ + O₂',l:['CH4','O2'],r:['CO2','H2O'],a:[1,2,1,2]},
+ {n:'Fe + H₂O',l:['Fe','H2O'],r:['Fe3O4','H2'],a:[3,4,1,4]},
+ {n:'Al + CuCl₂',l:['Al','CuCl2'],r:['AlCl3','Cu'],a:[2,3,2,3]},
+ {n:'H₂S + O₂',l:['H2S','O2'],r:['H2O','SO2'],a:[2,3,2,2]},
+ {n:'BaCl₂ + Al₂(SO₄)₃',l:['BaCl2','Al2(SO4)3'],r:['BaSO4','AlCl3'],a:[3,1,3,2]},
+ {n:'Pb(NO₃)₂ (heat)',l:['Pb(NO3)2'],r:['PbO','NO2','O2'],a:[2,2,4,1]}
+];
+var pick=document.getElementById('bal-pick'),eqEl=document.getElementById('bal-eq'),tb=document.getElementById('bal-table'),msg=document.getElementById('bal-msg');
+var cur=0,co=[];
+function gcd(a,b){return b?gcd(b,a%b):a;}
+function render(){
+  var E=EQS[cur],all=E.l.concat(E.r),h='';
+  all.forEach(function(f,i){
+    if(i===E.l.length) h+='<span class="bal-op">→</span>';
+    else if(i>0) h+='<span class="bal-op">+</span>';
+    h+='<span class="bal-sp"><span class="bal-step"><button aria-label="Decrease" data-i="'+i+'" data-d="-1">−</button><b>'+co[i]+'</b><button aria-label="Increase" data-i="'+i+'" data-d="1">+</button></span><span class="bal-f">'+(co[i]>1?'<em>'+co[i]+'</em>':'')+fmt(f)+'</span></span>';
+  });
+  eqEl.innerHTML=h;
+  var L={},R={},order=[];
+  function add(side,f,c){var a=parseFormula(f);for(var e in a){if(order.indexOf(e)<0)order.push(e);side[e]=(side[e]||0)+a[e]*c;}}
+  E.l.forEach(function(f,i){add(L,f,co[i]);});E.r.forEach(function(f,i){add(R,f,co[i+E.l.length]);});
+  var t='<thead><tr><th>Element</th><th>LHS</th><th>RHS</th><th></th></tr></thead><tbody>',ok=true;
+  order.forEach(function(e){var eq=(L[e]||0)===(R[e]||0);if(!eq)ok=false;t+='<tr><td>'+e+'</td><td>'+(L[e]||0)+'</td><td>'+(R[e]||0)+'</td><td class="'+(eq?'yes':'no')+'">'+(eq?'✓ equal':'✗ not equal')+'</td></tr>';});
+  tb.innerHTML=t+'</tbody>';
+  var g=co.reduce(gcd);
+  tb.classList.toggle('done',ok);
+  if(ok&&g===1) msg.innerHTML='<span class="ok">Balanced!</span> Every element has the same number of atoms on both sides, and these are the smallest whole numbers. Try another equation.';
+  else if(ok) msg.innerHTML='Balanced, but <b>not with the smallest numbers</b>. All the coefficients can be divided by '+g+'. Make them smaller.';
+  else msg.innerHTML='Not balanced yet. Look at the red rows in the table and change the coefficients.';
+}
+function load(i){cur=i;co=EQS[i].a.map(function(){return 1;});
+  pick.querySelectorAll('button').forEach(function(b,j){b.classList.toggle('on',j===i);});render();}
+EQS.forEach(function(E,i){var b=document.createElement('button');b.textContent=E.n;b.onclick=function(){load(i);};pick.appendChild(b);});
+eqEl.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var i=+b.dataset.i;co[i]=Math.max(1,Math.min(12,co[i]+(+b.dataset.d)));render();});
+document.getElementById('bal-reset').onclick=function(){load(cur);};
+document.getElementById('bal-hint').onclick=function(){
+  var E=EQS[cur],all=E.l.concat(E.r),g=co.reduce(gcd);
+  for(var i=0;i<co.length;i++){ if(co[i]!==E.a[i]){
+    msg.innerHTML='<b>Hint:</b> try putting <b>'+E.a[i]+'</b> in front of '+fmt(all[i])+'.'+(g>1?' Also remember to use the smallest numbers.':'');return;}}
+  msg.innerHTML='You already have it. It is balanced!';
+};
+load(0);
+})();
+
+</script>
+</body>
+</html>

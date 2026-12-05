@@ -1,0 +1,73 @@
+<!--META
+{"slug":"nomenclature-of-carbon-compounds","short":"Naming carbon compounds","minutes":12,
+"title":"Nomenclature of Carbon Compounds: IUPAC Naming Made Simple | Class 10",
+"description":"Learn to name carbon compounds the IUPAC way in three steps: count the carbons, add the prefix or suffix for the functional group (chloro, bromo, -ol, -al, -one, -oic acid, -ene, -yne). NCERT Table 4.4 explained, with an interactive namer and a name-the-structure quiz. Class 10 Chapter 4.",
+"h1":"Naming Carbon Compounds (Nomenclature)",
+"teaches":["IUPAC nomenclature","Stem names meth, eth, prop, but, pent, hex","Prefixes and suffixes of functional groups","NCERT Table 4.4"],
+"faqs":[
+["How do you name a carbon compound?","1. Count the carbon atoms to get the stem (meth-, eth-, prop-, but-, pent-, hex-…). 2. Add a prefix (chloro, bromo) or a suffix (-ol, -al, -one, -oic acid, -ene, -yne) for the functional group. 3. If the suffix starts with a vowel, drop the final 'e' of the stem name (propane → propanol)."],
+["What is the IUPAC name of CH<sub>3</sub>COCH<sub>3</sub>?","Propanone (common name acetone). Three carbons, ketone group, so the suffix is -one."],
+["What is the suffix for an aldehyde and an alcohol?","Aldehyde: -al (e.g. propanal). Alcohol: -ol (e.g. propanol)."],
+["What is the name of HCHO?","Methanal (common name formaldehyde)."],
+["What is the name of CH<sub>3</sub>CH<sub>2</sub>Br?","Bromoethane."]]}
+META-->
+<h2>Why we need rules</h2>
+<p>With millions of carbon compounds, common names (acetone, formaldehyde, vinegar acid…) become impossible to remember. So chemists use one system, the <b>IUPAC</b> system, where the name tells you the structure. Three steps is all it takes.</p>
+
+<h2>The three steps</h2>
+<p><b>Step 1: Count the carbons</b> in the longest chain and pick the stem.</p>
+<table>
+  <thead><tr><th>Carbons</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead>
+  <tbody><tr><td><b>Stem</b></td><td>meth</td><td>eth</td><td>prop</td><td>but</td><td>pent</td><td>hex</td></tr></tbody>
+</table>
+<p><b>Step 2: Show the functional group</b> as a <b>prefix</b> (in front) or a <b>suffix</b> (at the end).</p>
+<p><b>Step 3: Join them.</b> If the suffix starts with a vowel (a, e, i, o, u), drop the final "e" of the alkane name: propan<s>e</s> + ol = propanol.</p>
+
+<h2>NCERT Table 4.4: everything with three carbons</h2>
+<table>
+  <thead><tr><th>Class</th><th>Prefix / suffix</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>Haloalkane</td><td>Prefix: chloro, bromo…</td><td>CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>Cl: <b>chloropropane</b><br>CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>Br: <b>bromopropane</b></td></tr>
+    <tr><td>Alcohol</td><td>Suffix: -ol</td><td>CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH: <b>propanol</b></td></tr>
+    <tr><td>Aldehyde</td><td>Suffix: -al</td><td>CH<sub>3</sub>CH<sub>2</sub>CHO: <b>propanal</b></td></tr>
+    <tr><td>Ketone</td><td>Suffix: -one</td><td>CH<sub>3</sub>COCH<sub>3</sub>: <b>propanone</b></td></tr>
+    <tr><td>Carboxylic acid</td><td>Suffix: -oic acid</td><td>CH<sub>3</sub>CH<sub>2</sub>COOH: <b>propanoic acid</b></td></tr>
+    <tr><td>Alkene</td><td>Suffix: -ene</td><td>CH<sub>3</sub>CH=CH<sub>2</sub>: <b>propene</b></td></tr>
+    <tr><td>Alkyne</td><td>Suffix: -yne</td><td>CH<sub>3</sub>C≡CH: <b>propyne</b></td></tr>
+  </tbody>
+</table>
+<div class="box warn"><span class="label">Mistake: forgetting the carbon in the group</span><p>In –CHO, –COOH and the ketone's C=O, the group's carbon <b>is counted</b> in the chain. CH<sub>3</sub>CH<sub>2</sub>CHO has <b>3</b> carbons → propanal, not ethanal. In –OH, –Cl and –Br there is no extra carbon.</p></div>
+
+<div class="tool" id="nm">
+  <div class="lab-tag">Interactive · build a name</div>
+  <div class="pick" id="nm-g"></div>
+  <div class="inrow" style="align-items:center"><span style="font-weight:700">Carbon atoms:</span><input type="range" id="nm-n" min="1" max="6" value="3" aria-label="Number of carbon atoms" style="flex:1;max-width:320px;border:0;padding:0"><b id="nm-nl">3</b></div>
+  <div style="overflow-x:auto"><svg id="nm-svg" viewBox="0 0 520 180" style="min-width:420px" role="img" aria-label="Structure of the named compound"><g id="nm-gr"></g></svg></div>
+  <p class="obs" id="nm-out" aria-live="polite"></p>
+</div>
+
+<div class="tool" id="qz">
+  <div class="lab-tag">Quiz · name this compound</div>
+  <div style="overflow-x:auto"><svg id="qz-svg" viewBox="0 0 520 180" style="min-width:420px" role="img" aria-label="Structure to name"><g id="qz-g"></g></svg></div>
+  <div class="pick" id="qz-opts"></div>
+  <p class="obs" id="qz-msg" aria-live="polite"></p>
+  <div class="ctrl"><button id="qz-next">Next compound</button></div>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Stem from number of carbons: meth, eth, prop, but, pent, hex.</li>
+  <li>Prefix: chloro, bromo. Suffix: -ol, -al, -one, -oic acid, -ene, -yne.</li>
+  <li>Drop the final "e" before a suffix that starts with a vowel.</li>
+  <li>Count the carbon of –CHO, –COOH and C=O in the chain.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Draw the structures of: (i) ethanoic acid (ii) bromopentane (iii) butanone (iv) hexanal. Are structural isomers possible for bromopentane? <i>(NCERT)</i></summary>
+<div class="ans">(i) CH<sub>3</sub>–COOH (ii) CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–Br (iii) CH<sub>3</sub>–CO–CH<sub>2</sub>–CH<sub>3</sub> (iv) CH<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–CHO. <b>Yes</b>, bromopentane has isomers: Br can sit on carbon 1, 2 or 3, and the chain can be branched. Build each one in the namer above.</div></details>
+<details><summary><span class="q-num">Q2.</span>How would you name: (i) CH<sub>3</sub>–CH<sub>2</sub>–Br (ii) H–CHO (iii) a six-carbon chain with a triple bond at the end? <i>(NCERT)</i></summary>
+<div class="ans">(i) <b>Bromoethane</b> (ii) <b>Methanal</b>: only one carbon, and it's the aldehyde carbon (iii) <b>Hexyne</b> (more exactly, 1-hexyne / hex-1-yne, as the triple bond is between carbons 1 and 2).</div></details>
+<details><summary><span class="q-num">Q3.</span>Butanone is a four-carbon compound with the functional group: (a) carboxylic acid (b) aldehyde (c) ketone (d) alcohol <i>(NCERT Exercise Q2)</i></summary>
+<div class="ans"><b>(c) ketone.</b> The suffix "-one" means a ketone: CH<sub>3</sub>COCH<sub>2</sub>CH<sub>3</sub>.</div></details>
+<details><summary><span class="q-num">Q4.</span>Give the IUPAC name of CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COOH.</summary>
+<div class="ans">Four carbons (including the COOH carbon) → <b>butanoic acid</b>.</div></details>

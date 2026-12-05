@@ -1,0 +1,5 @@
+import {chemistryTex} from '/assets/chemistry-tex.mjs';
+const selector='.eq,.big-eq,.bal-f,.bal-op';
+function render(el){if(!el.textContent.trim()||el.querySelector('.katex')||el.querySelector('button,input,svg'))return;const lines=chemistryTex(el.innerHTML,document);const fragments=lines.map(tex=>{const span=document.createElement('span');span.className='math-line';katex.render(tex,span,{throwOnError:true,strict:'ignore',trust:false,output:'htmlAndMathml'});return span});el.replaceChildren(...fragments)}
+const observer=new MutationObserver(records=>{const targets=new Set();for(const record of records){const parent=record.target.nodeType===1?record.target:record.target.parentElement;const nearest=parent?.closest(selector);if(nearest)targets.add(nearest);for(const node of record.addedNodes)if(node.nodeType===1){if(node.matches(selector))targets.add(node);node.querySelectorAll(selector).forEach(el=>targets.add(el))}}for(const el of targets)render(el)});
+document.querySelectorAll(selector).forEach(render);observer.observe(document.querySelector('article'),{subtree:true,childList:true,characterData:true});

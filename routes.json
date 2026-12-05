@@ -1,0 +1,623 @@
+{
+  "redirects": {
+    "/class-10-science/chemical-reactions-and-equations/ncert-solutions": "/cbse/class-10/science/chemical-reactions-and-equations/ncert-solutions",
+    "/class-10-science/chemical-reactions-and-equations/ncert-solutions/": "/cbse/class-10/science/chemical-reactions-and-equations/ncert-solutions",
+    "/class-10-science/chemical-reactions-and-equations/ncert-solutions.html": "/cbse/class-10/science/chemical-reactions-and-equations/ncert-solutions",
+    "/cbse/class-10/science/chemical-reactions-and-equations/ncert-solutions/": "/cbse/class-10/science/chemical-reactions-and-equations/ncert-solutions",
+    "/cbse/class-10/science/chemical-reactions-and-equations/ncert-solutions.html": "/cbse/class-10/science/chemical-reactions-and-equations/ncert-solutions",
+    "/class-10-science/chemical-reactions-and-equations": "/cbse/class-10/science/chemical-reactions-and-equations",
+    "/class-10-science/chemical-reactions-and-equations/": "/cbse/class-10/science/chemical-reactions-and-equations",
+    "/class-10-science/chemical-reactions-and-equations/index.html": "/cbse/class-10/science/chemical-reactions-and-equations",
+    "/cbse/class-10/science/chemical-reactions-and-equations/": "/cbse/class-10/science/chemical-reactions-and-equations",
+    "/cbse/class-10/science/chemical-reactions-and-equations/index.html": "/cbse/class-10/science/chemical-reactions-and-equations",
+    "/class-10-science/chemical-reactions-and-equations/chemical-equations": "/cbse/class-10/science/chemical-reactions-and-equations/chemical-equations",
+    "/class-10-science/chemical-reactions-and-equations/chemical-equations/": "/cbse/class-10/science/chemical-reactions-and-equations/chemical-equations",
+    "/class-10-science/chemical-reactions-and-equations/chemical-equations.html": "/cbse/class-10/science/chemical-reactions-and-equations/chemical-equations",
+    "/cbse/class-10/science/chemical-reactions-and-equations/chemical-equations/": "/cbse/class-10/science/chemical-reactions-and-equations/chemical-equations",
+    "/cbse/class-10/science/chemical-reactions-and-equations/chemical-equations.html": "/cbse/class-10/science/chemical-reactions-and-equations/chemical-equations",
+    "/class-10-science/chemical-reactions-and-equations/balancing-chemical-equations": "/cbse/class-10/science/chemical-reactions-and-equations/balancing-chemical-equations",
+    "/class-10-science/chemical-reactions-and-equations/balancing-chemical-equations/": "/cbse/class-10/science/chemical-reactions-and-equations/balancing-chemical-equations",
+    "/class-10-science/chemical-reactions-and-equations/balancing-chemical-equations.html": "/cbse/class-10/science/chemical-reactions-and-equations/balancing-chemical-equations",
+    "/cbse/class-10/science/chemical-reactions-and-equations/balancing-chemical-equations/": "/cbse/class-10/science/chemical-reactions-and-equations/balancing-chemical-equations",
+    "/cbse/class-10/science/chemical-reactions-and-equations/balancing-chemical-equations.html": "/cbse/class-10/science/chemical-reactions-and-equations/balancing-chemical-equations",
+    "/class-10-science/chemical-reactions-and-equations/oxidation-and-reduction": "/cbse/class-10/science/chemical-reactions-and-equations/oxidation-and-reduction",
+    "/class-10-science/chemical-reactions-and-equations/oxidation-and-reduction/": "/cbse/class-10/science/chemical-reactions-and-equations/oxidation-and-reduction",
+    "/class-10-science/chemical-reactions-and-equations/oxidation-and-reduction.html": "/cbse/class-10/science/chemical-reactions-and-equations/oxidation-and-reduction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/oxidation-and-reduction/": "/cbse/class-10/science/chemical-reactions-and-equations/oxidation-and-reduction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/oxidation-and-reduction.html": "/cbse/class-10/science/chemical-reactions-and-equations/oxidation-and-reduction",
+    "/class-10-science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions": "/cbse/class-10/science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions",
+    "/class-10-science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions/": "/cbse/class-10/science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions",
+    "/class-10-science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions.html": "/cbse/class-10/science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions",
+    "/cbse/class-10/science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions/": "/cbse/class-10/science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions",
+    "/cbse/class-10/science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions.html": "/cbse/class-10/science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions",
+    "/class-10-science/chemical-reactions-and-equations/combination-reaction": "/cbse/class-10/science/chemical-reactions-and-equations/combination-reaction",
+    "/class-10-science/chemical-reactions-and-equations/combination-reaction/": "/cbse/class-10/science/chemical-reactions-and-equations/combination-reaction",
+    "/class-10-science/chemical-reactions-and-equations/combination-reaction.html": "/cbse/class-10/science/chemical-reactions-and-equations/combination-reaction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/combination-reaction/": "/cbse/class-10/science/chemical-reactions-and-equations/combination-reaction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/combination-reaction.html": "/cbse/class-10/science/chemical-reactions-and-equations/combination-reaction",
+    "/class-10-science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions": "/cbse/class-10/science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions",
+    "/class-10-science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions/": "/cbse/class-10/science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions",
+    "/class-10-science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions.html": "/cbse/class-10/science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions",
+    "/cbse/class-10/science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions/": "/cbse/class-10/science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions",
+    "/cbse/class-10/science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions.html": "/cbse/class-10/science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions",
+    "/class-10-science/chemical-reactions-and-equations/decomposition-reaction": "/cbse/class-10/science/chemical-reactions-and-equations/decomposition-reaction",
+    "/class-10-science/chemical-reactions-and-equations/decomposition-reaction/": "/cbse/class-10/science/chemical-reactions-and-equations/decomposition-reaction",
+    "/class-10-science/chemical-reactions-and-equations/decomposition-reaction.html": "/cbse/class-10/science/chemical-reactions-and-equations/decomposition-reaction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/decomposition-reaction/": "/cbse/class-10/science/chemical-reactions-and-equations/decomposition-reaction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/decomposition-reaction.html": "/cbse/class-10/science/chemical-reactions-and-equations/decomposition-reaction",
+    "/class-10-science/chemical-reactions-and-equations/displacement-reaction": "/cbse/class-10/science/chemical-reactions-and-equations/displacement-reaction",
+    "/class-10-science/chemical-reactions-and-equations/displacement-reaction/": "/cbse/class-10/science/chemical-reactions-and-equations/displacement-reaction",
+    "/class-10-science/chemical-reactions-and-equations/displacement-reaction.html": "/cbse/class-10/science/chemical-reactions-and-equations/displacement-reaction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/displacement-reaction/": "/cbse/class-10/science/chemical-reactions-and-equations/displacement-reaction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/displacement-reaction.html": "/cbse/class-10/science/chemical-reactions-and-equations/displacement-reaction",
+    "/class-10-science/chemical-reactions-and-equations/corrosion-and-rancidity": "/cbse/class-10/science/chemical-reactions-and-equations/corrosion-and-rancidity",
+    "/class-10-science/chemical-reactions-and-equations/corrosion-and-rancidity/": "/cbse/class-10/science/chemical-reactions-and-equations/corrosion-and-rancidity",
+    "/class-10-science/chemical-reactions-and-equations/corrosion-and-rancidity.html": "/cbse/class-10/science/chemical-reactions-and-equations/corrosion-and-rancidity",
+    "/cbse/class-10/science/chemical-reactions-and-equations/corrosion-and-rancidity/": "/cbse/class-10/science/chemical-reactions-and-equations/corrosion-and-rancidity",
+    "/cbse/class-10/science/chemical-reactions-and-equations/corrosion-and-rancidity.html": "/cbse/class-10/science/chemical-reactions-and-equations/corrosion-and-rancidity",
+    "/class-10-science/chemical-reactions-and-equations/what-is-a-chemical-reaction": "/cbse/class-10/science/chemical-reactions-and-equations/what-is-a-chemical-reaction",
+    "/class-10-science/chemical-reactions-and-equations/what-is-a-chemical-reaction/": "/cbse/class-10/science/chemical-reactions-and-equations/what-is-a-chemical-reaction",
+    "/class-10-science/chemical-reactions-and-equations/what-is-a-chemical-reaction.html": "/cbse/class-10/science/chemical-reactions-and-equations/what-is-a-chemical-reaction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/what-is-a-chemical-reaction/": "/cbse/class-10/science/chemical-reactions-and-equations/what-is-a-chemical-reaction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/what-is-a-chemical-reaction.html": "/cbse/class-10/science/chemical-reactions-and-equations/what-is-a-chemical-reaction",
+    "/class-10-science/acids-bases-and-salts/ncert-solutions": "/cbse/class-10/science/acids-bases-and-salts/ncert-solutions",
+    "/class-10-science/acids-bases-and-salts/ncert-solutions/": "/cbse/class-10/science/acids-bases-and-salts/ncert-solutions",
+    "/class-10-science/acids-bases-and-salts/ncert-solutions.html": "/cbse/class-10/science/acids-bases-and-salts/ncert-solutions",
+    "/cbse/class-10/science/acids-bases-and-salts/ncert-solutions/": "/cbse/class-10/science/acids-bases-and-salts/ncert-solutions",
+    "/cbse/class-10/science/acids-bases-and-salts/ncert-solutions.html": "/cbse/class-10/science/acids-bases-and-salts/ncert-solutions",
+    "/class-10-science/acids-bases-and-salts/salts-and-ph-of-salts": "/cbse/class-10/science/acids-bases-and-salts/salts-and-ph-of-salts",
+    "/class-10-science/acids-bases-and-salts/salts-and-ph-of-salts/": "/cbse/class-10/science/acids-bases-and-salts/salts-and-ph-of-salts",
+    "/class-10-science/acids-bases-and-salts/salts-and-ph-of-salts.html": "/cbse/class-10/science/acids-bases-and-salts/salts-and-ph-of-salts",
+    "/cbse/class-10/science/acids-bases-and-salts/salts-and-ph-of-salts/": "/cbse/class-10/science/acids-bases-and-salts/salts-and-ph-of-salts",
+    "/cbse/class-10/science/acids-bases-and-salts/salts-and-ph-of-salts.html": "/cbse/class-10/science/acids-bases-and-salts/salts-and-ph-of-salts",
+    "/class-10-science/acids-bases-and-salts": "/cbse/class-10/science/acids-bases-and-salts",
+    "/class-10-science/acids-bases-and-salts/": "/cbse/class-10/science/acids-bases-and-salts",
+    "/class-10-science/acids-bases-and-salts/index.html": "/cbse/class-10/science/acids-bases-and-salts",
+    "/cbse/class-10/science/acids-bases-and-salts/": "/cbse/class-10/science/acids-bases-and-salts",
+    "/cbse/class-10/science/acids-bases-and-salts/index.html": "/cbse/class-10/science/acids-bases-and-salts",
+    "/class-10-science/acids-bases-and-salts/acids-bases-and-indicators": "/cbse/class-10/science/acids-bases-and-salts/acids-bases-and-indicators",
+    "/class-10-science/acids-bases-and-salts/acids-bases-and-indicators/": "/cbse/class-10/science/acids-bases-and-salts/acids-bases-and-indicators",
+    "/class-10-science/acids-bases-and-salts/acids-bases-and-indicators.html": "/cbse/class-10/science/acids-bases-and-salts/acids-bases-and-indicators",
+    "/cbse/class-10/science/acids-bases-and-salts/acids-bases-and-indicators/": "/cbse/class-10/science/acids-bases-and-salts/acids-bases-and-indicators",
+    "/cbse/class-10/science/acids-bases-and-salts/acids-bases-and-indicators.html": "/cbse/class-10/science/acids-bases-and-salts/acids-bases-and-indicators",
+    "/class-10-science/acids-bases-and-salts/baking-soda-and-washing-soda": "/cbse/class-10/science/acids-bases-and-salts/baking-soda-and-washing-soda",
+    "/class-10-science/acids-bases-and-salts/baking-soda-and-washing-soda/": "/cbse/class-10/science/acids-bases-and-salts/baking-soda-and-washing-soda",
+    "/class-10-science/acids-bases-and-salts/baking-soda-and-washing-soda.html": "/cbse/class-10/science/acids-bases-and-salts/baking-soda-and-washing-soda",
+    "/cbse/class-10/science/acids-bases-and-salts/baking-soda-and-washing-soda/": "/cbse/class-10/science/acids-bases-and-salts/baking-soda-and-washing-soda",
+    "/cbse/class-10/science/acids-bases-and-salts/baking-soda-and-washing-soda.html": "/cbse/class-10/science/acids-bases-and-salts/baking-soda-and-washing-soda",
+    "/class-10-science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals": "/cbse/class-10/science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals",
+    "/class-10-science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals/": "/cbse/class-10/science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals",
+    "/class-10-science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals.html": "/cbse/class-10/science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals",
+    "/cbse/class-10/science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals/": "/cbse/class-10/science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals",
+    "/cbse/class-10/science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals.html": "/cbse/class-10/science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals",
+    "/class-10-science/acids-bases-and-salts/neutralisation-reaction": "/cbse/class-10/science/acids-bases-and-salts/neutralisation-reaction",
+    "/class-10-science/acids-bases-and-salts/neutralisation-reaction/": "/cbse/class-10/science/acids-bases-and-salts/neutralisation-reaction",
+    "/class-10-science/acids-bases-and-salts/neutralisation-reaction.html": "/cbse/class-10/science/acids-bases-and-salts/neutralisation-reaction",
+    "/cbse/class-10/science/acids-bases-and-salts/neutralisation-reaction/": "/cbse/class-10/science/acids-bases-and-salts/neutralisation-reaction",
+    "/cbse/class-10/science/acids-bases-and-salts/neutralisation-reaction.html": "/cbse/class-10/science/acids-bases-and-salts/neutralisation-reaction",
+    "/class-10-science/acids-bases-and-salts/importance-of-ph-in-everyday-life": "/cbse/class-10/science/acids-bases-and-salts/importance-of-ph-in-everyday-life",
+    "/class-10-science/acids-bases-and-salts/importance-of-ph-in-everyday-life/": "/cbse/class-10/science/acids-bases-and-salts/importance-of-ph-in-everyday-life",
+    "/class-10-science/acids-bases-and-salts/importance-of-ph-in-everyday-life.html": "/cbse/class-10/science/acids-bases-and-salts/importance-of-ph-in-everyday-life",
+    "/cbse/class-10/science/acids-bases-and-salts/importance-of-ph-in-everyday-life/": "/cbse/class-10/science/acids-bases-and-salts/importance-of-ph-in-everyday-life",
+    "/cbse/class-10/science/acids-bases-and-salts/importance-of-ph-in-everyday-life.html": "/cbse/class-10/science/acids-bases-and-salts/importance-of-ph-in-everyday-life",
+    "/class-10-science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder": "/cbse/class-10/science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder",
+    "/class-10-science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder/": "/cbse/class-10/science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder",
+    "/class-10-science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder.html": "/cbse/class-10/science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder",
+    "/cbse/class-10/science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder/": "/cbse/class-10/science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder",
+    "/cbse/class-10/science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder.html": "/cbse/class-10/science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder",
+    "/class-10-science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions": "/cbse/class-10/science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions",
+    "/class-10-science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions/": "/cbse/class-10/science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions",
+    "/class-10-science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions.html": "/cbse/class-10/science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions",
+    "/cbse/class-10/science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions/": "/cbse/class-10/science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions",
+    "/cbse/class-10/science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions.html": "/cbse/class-10/science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions",
+    "/class-10-science/acids-bases-and-salts/ph-scale": "/cbse/class-10/science/acids-bases-and-salts/ph-scale",
+    "/class-10-science/acids-bases-and-salts/ph-scale/": "/cbse/class-10/science/acids-bases-and-salts/ph-scale",
+    "/class-10-science/acids-bases-and-salts/ph-scale.html": "/cbse/class-10/science/acids-bases-and-salts/ph-scale",
+    "/cbse/class-10/science/acids-bases-and-salts/ph-scale/": "/cbse/class-10/science/acids-bases-and-salts/ph-scale",
+    "/cbse/class-10/science/acids-bases-and-salts/ph-scale.html": "/cbse/class-10/science/acids-bases-and-salts/ph-scale",
+    "/class-10-science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates": "/cbse/class-10/science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates",
+    "/class-10-science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates/": "/cbse/class-10/science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates",
+    "/class-10-science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates.html": "/cbse/class-10/science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates",
+    "/cbse/class-10/science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates/": "/cbse/class-10/science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates",
+    "/cbse/class-10/science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates.html": "/cbse/class-10/science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates",
+    "/class-10-science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris": "/cbse/class-10/science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris",
+    "/class-10-science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris/": "/cbse/class-10/science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris",
+    "/class-10-science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris.html": "/cbse/class-10/science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris",
+    "/cbse/class-10/science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris/": "/cbse/class-10/science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris",
+    "/cbse/class-10/science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris.html": "/cbse/class-10/science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris",
+    "/class-10-science/metals-and-non-metals/ncert-solutions": "/cbse/class-10/science/metals-and-non-metals/ncert-solutions",
+    "/class-10-science/metals-and-non-metals/ncert-solutions/": "/cbse/class-10/science/metals-and-non-metals/ncert-solutions",
+    "/class-10-science/metals-and-non-metals/ncert-solutions.html": "/cbse/class-10/science/metals-and-non-metals/ncert-solutions",
+    "/cbse/class-10/science/metals-and-non-metals/ncert-solutions/": "/cbse/class-10/science/metals-and-non-metals/ncert-solutions",
+    "/cbse/class-10/science/metals-and-non-metals/ncert-solutions.html": "/cbse/class-10/science/metals-and-non-metals/ncert-solutions",
+    "/class-10-science/metals-and-non-metals/properties-of-ionic-compounds": "/cbse/class-10/science/metals-and-non-metals/properties-of-ionic-compounds",
+    "/class-10-science/metals-and-non-metals/properties-of-ionic-compounds/": "/cbse/class-10/science/metals-and-non-metals/properties-of-ionic-compounds",
+    "/class-10-science/metals-and-non-metals/properties-of-ionic-compounds.html": "/cbse/class-10/science/metals-and-non-metals/properties-of-ionic-compounds",
+    "/cbse/class-10/science/metals-and-non-metals/properties-of-ionic-compounds/": "/cbse/class-10/science/metals-and-non-metals/properties-of-ionic-compounds",
+    "/cbse/class-10/science/metals-and-non-metals/properties-of-ionic-compounds.html": "/cbse/class-10/science/metals-and-non-metals/properties-of-ionic-compounds",
+    "/class-10-science/metals-and-non-metals/reaction-of-metals-with-acids": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-acids",
+    "/class-10-science/metals-and-non-metals/reaction-of-metals-with-acids/": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-acids",
+    "/class-10-science/metals-and-non-metals/reaction-of-metals-with-acids.html": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-acids",
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-acids/": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-acids",
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-acids.html": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-acids",
+    "/class-10-science/metals-and-non-metals": "/cbse/class-10/science/metals-and-non-metals",
+    "/class-10-science/metals-and-non-metals/": "/cbse/class-10/science/metals-and-non-metals",
+    "/class-10-science/metals-and-non-metals/index.html": "/cbse/class-10/science/metals-and-non-metals",
+    "/cbse/class-10/science/metals-and-non-metals/": "/cbse/class-10/science/metals-and-non-metals",
+    "/cbse/class-10/science/metals-and-non-metals/index.html": "/cbse/class-10/science/metals-and-non-metals",
+    "/class-10-science/metals-and-non-metals/reaction-of-metals-with-oxygen": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-oxygen",
+    "/class-10-science/metals-and-non-metals/reaction-of-metals-with-oxygen/": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-oxygen",
+    "/class-10-science/metals-and-non-metals/reaction-of-metals-with-oxygen.html": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-oxygen",
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-oxygen/": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-oxygen",
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-oxygen.html": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-oxygen",
+    "/class-10-science/metals-and-non-metals/corrosion-and-its-prevention": "/cbse/class-10/science/metals-and-non-metals/corrosion-and-its-prevention",
+    "/class-10-science/metals-and-non-metals/corrosion-and-its-prevention/": "/cbse/class-10/science/metals-and-non-metals/corrosion-and-its-prevention",
+    "/class-10-science/metals-and-non-metals/corrosion-and-its-prevention.html": "/cbse/class-10/science/metals-and-non-metals/corrosion-and-its-prevention",
+    "/cbse/class-10/science/metals-and-non-metals/corrosion-and-its-prevention/": "/cbse/class-10/science/metals-and-non-metals/corrosion-and-its-prevention",
+    "/cbse/class-10/science/metals-and-non-metals/corrosion-and-its-prevention.html": "/cbse/class-10/science/metals-and-non-metals/corrosion-and-its-prevention",
+    "/class-10-science/metals-and-non-metals/occurrence-of-metals-and-ores": "/cbse/class-10/science/metals-and-non-metals/occurrence-of-metals-and-ores",
+    "/class-10-science/metals-and-non-metals/occurrence-of-metals-and-ores/": "/cbse/class-10/science/metals-and-non-metals/occurrence-of-metals-and-ores",
+    "/class-10-science/metals-and-non-metals/occurrence-of-metals-and-ores.html": "/cbse/class-10/science/metals-and-non-metals/occurrence-of-metals-and-ores",
+    "/cbse/class-10/science/metals-and-non-metals/occurrence-of-metals-and-ores/": "/cbse/class-10/science/metals-and-non-metals/occurrence-of-metals-and-ores",
+    "/cbse/class-10/science/metals-and-non-metals/occurrence-of-metals-and-ores.html": "/cbse/class-10/science/metals-and-non-metals/occurrence-of-metals-and-ores",
+    "/class-10-science/metals-and-non-metals/electrolytic-refining": "/cbse/class-10/science/metals-and-non-metals/electrolytic-refining",
+    "/class-10-science/metals-and-non-metals/electrolytic-refining/": "/cbse/class-10/science/metals-and-non-metals/electrolytic-refining",
+    "/class-10-science/metals-and-non-metals/electrolytic-refining.html": "/cbse/class-10/science/metals-and-non-metals/electrolytic-refining",
+    "/cbse/class-10/science/metals-and-non-metals/electrolytic-refining/": "/cbse/class-10/science/metals-and-non-metals/electrolytic-refining",
+    "/cbse/class-10/science/metals-and-non-metals/electrolytic-refining.html": "/cbse/class-10/science/metals-and-non-metals/electrolytic-refining",
+    "/class-10-science/metals-and-non-metals/formation-of-ionic-compounds": "/cbse/class-10/science/metals-and-non-metals/formation-of-ionic-compounds",
+    "/class-10-science/metals-and-non-metals/formation-of-ionic-compounds/": "/cbse/class-10/science/metals-and-non-metals/formation-of-ionic-compounds",
+    "/class-10-science/metals-and-non-metals/formation-of-ionic-compounds.html": "/cbse/class-10/science/metals-and-non-metals/formation-of-ionic-compounds",
+    "/cbse/class-10/science/metals-and-non-metals/formation-of-ionic-compounds/": "/cbse/class-10/science/metals-and-non-metals/formation-of-ionic-compounds",
+    "/cbse/class-10/science/metals-and-non-metals/formation-of-ionic-compounds.html": "/cbse/class-10/science/metals-and-non-metals/formation-of-ionic-compounds",
+    "/class-10-science/metals-and-non-metals/reaction-of-metals-with-water": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-water",
+    "/class-10-science/metals-and-non-metals/reaction-of-metals-with-water/": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-water",
+    "/class-10-science/metals-and-non-metals/reaction-of-metals-with-water.html": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-water",
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-water/": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-water",
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-water.html": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-water",
+    "/class-10-science/metals-and-non-metals/alloys": "/cbse/class-10/science/metals-and-non-metals/alloys",
+    "/class-10-science/metals-and-non-metals/alloys/": "/cbse/class-10/science/metals-and-non-metals/alloys",
+    "/class-10-science/metals-and-non-metals/alloys.html": "/cbse/class-10/science/metals-and-non-metals/alloys",
+    "/cbse/class-10/science/metals-and-non-metals/alloys/": "/cbse/class-10/science/metals-and-non-metals/alloys",
+    "/cbse/class-10/science/metals-and-non-metals/alloys.html": "/cbse/class-10/science/metals-and-non-metals/alloys",
+    "/class-10-science/metals-and-non-metals/extraction-of-metals": "/cbse/class-10/science/metals-and-non-metals/extraction-of-metals",
+    "/class-10-science/metals-and-non-metals/extraction-of-metals/": "/cbse/class-10/science/metals-and-non-metals/extraction-of-metals",
+    "/class-10-science/metals-and-non-metals/extraction-of-metals.html": "/cbse/class-10/science/metals-and-non-metals/extraction-of-metals",
+    "/cbse/class-10/science/metals-and-non-metals/extraction-of-metals/": "/cbse/class-10/science/metals-and-non-metals/extraction-of-metals",
+    "/cbse/class-10/science/metals-and-non-metals/extraction-of-metals.html": "/cbse/class-10/science/metals-and-non-metals/extraction-of-metals",
+    "/class-10-science/metals-and-non-metals/reactivity-series": "/cbse/class-10/science/metals-and-non-metals/reactivity-series",
+    "/class-10-science/metals-and-non-metals/reactivity-series/": "/cbse/class-10/science/metals-and-non-metals/reactivity-series",
+    "/class-10-science/metals-and-non-metals/reactivity-series.html": "/cbse/class-10/science/metals-and-non-metals/reactivity-series",
+    "/cbse/class-10/science/metals-and-non-metals/reactivity-series/": "/cbse/class-10/science/metals-and-non-metals/reactivity-series",
+    "/cbse/class-10/science/metals-and-non-metals/reactivity-series.html": "/cbse/class-10/science/metals-and-non-metals/reactivity-series",
+    "/class-10-science/metals-and-non-metals/physical-properties-of-metals-and-non-metals": "/cbse/class-10/science/metals-and-non-metals/physical-properties-of-metals-and-non-metals",
+    "/class-10-science/metals-and-non-metals/physical-properties-of-metals-and-non-metals/": "/cbse/class-10/science/metals-and-non-metals/physical-properties-of-metals-and-non-metals",
+    "/class-10-science/metals-and-non-metals/physical-properties-of-metals-and-non-metals.html": "/cbse/class-10/science/metals-and-non-metals/physical-properties-of-metals-and-non-metals",
+    "/cbse/class-10/science/metals-and-non-metals/physical-properties-of-metals-and-non-metals/": "/cbse/class-10/science/metals-and-non-metals/physical-properties-of-metals-and-non-metals",
+    "/cbse/class-10/science/metals-and-non-metals/physical-properties-of-metals-and-non-metals.html": "/cbse/class-10/science/metals-and-non-metals/physical-properties-of-metals-and-non-metals",
+    "/class-10-science/carbon-and-its-compounds/ncert-solutions": "/cbse/class-10/science/carbon-and-its-compounds/ncert-solutions",
+    "/class-10-science/carbon-and-its-compounds/ncert-solutions/": "/cbse/class-10/science/carbon-and-its-compounds/ncert-solutions",
+    "/class-10-science/carbon-and-its-compounds/ncert-solutions.html": "/cbse/class-10/science/carbon-and-its-compounds/ncert-solutions",
+    "/cbse/class-10/science/carbon-and-its-compounds/ncert-solutions/": "/cbse/class-10/science/carbon-and-its-compounds/ncert-solutions",
+    "/cbse/class-10/science/carbon-and-its-compounds/ncert-solutions.html": "/cbse/class-10/science/carbon-and-its-compounds/ncert-solutions",
+    "/class-10-science/carbon-and-its-compounds/soaps-and-detergents": "/cbse/class-10/science/carbon-and-its-compounds/soaps-and-detergents",
+    "/class-10-science/carbon-and-its-compounds/soaps-and-detergents/": "/cbse/class-10/science/carbon-and-its-compounds/soaps-and-detergents",
+    "/class-10-science/carbon-and-its-compounds/soaps-and-detergents.html": "/cbse/class-10/science/carbon-and-its-compounds/soaps-and-detergents",
+    "/cbse/class-10/science/carbon-and-its-compounds/soaps-and-detergents/": "/cbse/class-10/science/carbon-and-its-compounds/soaps-and-detergents",
+    "/cbse/class-10/science/carbon-and-its-compounds/soaps-and-detergents.html": "/cbse/class-10/science/carbon-and-its-compounds/soaps-and-detergents",
+    "/class-10-science/carbon-and-its-compounds/nomenclature-of-carbon-compounds": "/cbse/class-10/science/carbon-and-its-compounds/nomenclature-of-carbon-compounds",
+    "/class-10-science/carbon-and-its-compounds/nomenclature-of-carbon-compounds/": "/cbse/class-10/science/carbon-and-its-compounds/nomenclature-of-carbon-compounds",
+    "/class-10-science/carbon-and-its-compounds/nomenclature-of-carbon-compounds.html": "/cbse/class-10/science/carbon-and-its-compounds/nomenclature-of-carbon-compounds",
+    "/cbse/class-10/science/carbon-and-its-compounds/nomenclature-of-carbon-compounds/": "/cbse/class-10/science/carbon-and-its-compounds/nomenclature-of-carbon-compounds",
+    "/cbse/class-10/science/carbon-and-its-compounds/nomenclature-of-carbon-compounds.html": "/cbse/class-10/science/carbon-and-its-compounds/nomenclature-of-carbon-compounds",
+    "/class-10-science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions": "/cbse/class-10/science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions",
+    "/class-10-science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions/": "/cbse/class-10/science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions",
+    "/class-10-science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions.html": "/cbse/class-10/science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions",
+    "/cbse/class-10/science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions/": "/cbse/class-10/science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions",
+    "/cbse/class-10/science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions.html": "/cbse/class-10/science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions",
+    "/class-10-science/carbon-and-its-compounds": "/cbse/class-10/science/carbon-and-its-compounds",
+    "/class-10-science/carbon-and-its-compounds/": "/cbse/class-10/science/carbon-and-its-compounds",
+    "/class-10-science/carbon-and-its-compounds/index.html": "/cbse/class-10/science/carbon-and-its-compounds",
+    "/cbse/class-10/science/carbon-and-its-compounds/": "/cbse/class-10/science/carbon-and-its-compounds",
+    "/cbse/class-10/science/carbon-and-its-compounds/index.html": "/cbse/class-10/science/carbon-and-its-compounds",
+    "/class-10-science/carbon-and-its-compounds/ethanol-properties-and-reactions": "/cbse/class-10/science/carbon-and-its-compounds/ethanol-properties-and-reactions",
+    "/class-10-science/carbon-and-its-compounds/ethanol-properties-and-reactions/": "/cbse/class-10/science/carbon-and-its-compounds/ethanol-properties-and-reactions",
+    "/class-10-science/carbon-and-its-compounds/ethanol-properties-and-reactions.html": "/cbse/class-10/science/carbon-and-its-compounds/ethanol-properties-and-reactions",
+    "/cbse/class-10/science/carbon-and-its-compounds/ethanol-properties-and-reactions/": "/cbse/class-10/science/carbon-and-its-compounds/ethanol-properties-and-reactions",
+    "/cbse/class-10/science/carbon-and-its-compounds/ethanol-properties-and-reactions.html": "/cbse/class-10/science/carbon-and-its-compounds/ethanol-properties-and-reactions",
+    "/class-10-science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons": "/cbse/class-10/science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons",
+    "/class-10-science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons/": "/cbse/class-10/science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons",
+    "/class-10-science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons.html": "/cbse/class-10/science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons",
+    "/cbse/class-10/science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons/": "/cbse/class-10/science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons",
+    "/cbse/class-10/science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons.html": "/cbse/class-10/science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons",
+    "/class-10-science/carbon-and-its-compounds/allotropes-of-carbon": "/cbse/class-10/science/carbon-and-its-compounds/allotropes-of-carbon",
+    "/class-10-science/carbon-and-its-compounds/allotropes-of-carbon/": "/cbse/class-10/science/carbon-and-its-compounds/allotropes-of-carbon",
+    "/class-10-science/carbon-and-its-compounds/allotropes-of-carbon.html": "/cbse/class-10/science/carbon-and-its-compounds/allotropes-of-carbon",
+    "/cbse/class-10/science/carbon-and-its-compounds/allotropes-of-carbon/": "/cbse/class-10/science/carbon-and-its-compounds/allotropes-of-carbon",
+    "/cbse/class-10/science/carbon-and-its-compounds/allotropes-of-carbon.html": "/cbse/class-10/science/carbon-and-its-compounds/allotropes-of-carbon",
+    "/class-10-science/carbon-and-its-compounds/functional-groups-and-homologous-series": "/cbse/class-10/science/carbon-and-its-compounds/functional-groups-and-homologous-series",
+    "/class-10-science/carbon-and-its-compounds/functional-groups-and-homologous-series/": "/cbse/class-10/science/carbon-and-its-compounds/functional-groups-and-homologous-series",
+    "/class-10-science/carbon-and-its-compounds/functional-groups-and-homologous-series.html": "/cbse/class-10/science/carbon-and-its-compounds/functional-groups-and-homologous-series",
+    "/cbse/class-10/science/carbon-and-its-compounds/functional-groups-and-homologous-series/": "/cbse/class-10/science/carbon-and-its-compounds/functional-groups-and-homologous-series",
+    "/cbse/class-10/science/carbon-and-its-compounds/functional-groups-and-homologous-series.html": "/cbse/class-10/science/carbon-and-its-compounds/functional-groups-and-homologous-series",
+    "/class-10-science/carbon-and-its-compounds/covalent-bond": "/cbse/class-10/science/carbon-and-its-compounds/covalent-bond",
+    "/class-10-science/carbon-and-its-compounds/covalent-bond/": "/cbse/class-10/science/carbon-and-its-compounds/covalent-bond",
+    "/class-10-science/carbon-and-its-compounds/covalent-bond.html": "/cbse/class-10/science/carbon-and-its-compounds/covalent-bond",
+    "/cbse/class-10/science/carbon-and-its-compounds/covalent-bond/": "/cbse/class-10/science/carbon-and-its-compounds/covalent-bond",
+    "/cbse/class-10/science/carbon-and-its-compounds/covalent-bond.html": "/cbse/class-10/science/carbon-and-its-compounds/covalent-bond",
+    "/class-10-science/carbon-and-its-compounds/chains-branches-rings-and-isomers": "/cbse/class-10/science/carbon-and-its-compounds/chains-branches-rings-and-isomers",
+    "/class-10-science/carbon-and-its-compounds/chains-branches-rings-and-isomers/": "/cbse/class-10/science/carbon-and-its-compounds/chains-branches-rings-and-isomers",
+    "/class-10-science/carbon-and-its-compounds/chains-branches-rings-and-isomers.html": "/cbse/class-10/science/carbon-and-its-compounds/chains-branches-rings-and-isomers",
+    "/cbse/class-10/science/carbon-and-its-compounds/chains-branches-rings-and-isomers/": "/cbse/class-10/science/carbon-and-its-compounds/chains-branches-rings-and-isomers",
+    "/cbse/class-10/science/carbon-and-its-compounds/chains-branches-rings-and-isomers.html": "/cbse/class-10/science/carbon-and-its-compounds/chains-branches-rings-and-isomers",
+    "/class-10-science/carbon-and-its-compounds/combustion-of-carbon-compounds": "/cbse/class-10/science/carbon-and-its-compounds/combustion-of-carbon-compounds",
+    "/class-10-science/carbon-and-its-compounds/combustion-of-carbon-compounds/": "/cbse/class-10/science/carbon-and-its-compounds/combustion-of-carbon-compounds",
+    "/class-10-science/carbon-and-its-compounds/combustion-of-carbon-compounds.html": "/cbse/class-10/science/carbon-and-its-compounds/combustion-of-carbon-compounds",
+    "/cbse/class-10/science/carbon-and-its-compounds/combustion-of-carbon-compounds/": "/cbse/class-10/science/carbon-and-its-compounds/combustion-of-carbon-compounds",
+    "/cbse/class-10/science/carbon-and-its-compounds/combustion-of-carbon-compounds.html": "/cbse/class-10/science/carbon-and-its-compounds/combustion-of-carbon-compounds",
+    "/class-10-science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions": "/cbse/class-10/science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions",
+    "/class-10-science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions/": "/cbse/class-10/science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions",
+    "/class-10-science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions.html": "/cbse/class-10/science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions",
+    "/cbse/class-10/science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions/": "/cbse/class-10/science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions",
+    "/cbse/class-10/science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions.html": "/cbse/class-10/science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions",
+    "/class-10-science/carbon-and-its-compounds/versatile-nature-of-carbon": "/cbse/class-10/science/carbon-and-its-compounds/versatile-nature-of-carbon",
+    "/class-10-science/carbon-and-its-compounds/versatile-nature-of-carbon/": "/cbse/class-10/science/carbon-and-its-compounds/versatile-nature-of-carbon",
+    "/class-10-science/carbon-and-its-compounds/versatile-nature-of-carbon.html": "/cbse/class-10/science/carbon-and-its-compounds/versatile-nature-of-carbon",
+    "/cbse/class-10/science/carbon-and-its-compounds/versatile-nature-of-carbon/": "/cbse/class-10/science/carbon-and-its-compounds/versatile-nature-of-carbon",
+    "/cbse/class-10/science/carbon-and-its-compounds/versatile-nature-of-carbon.html": "/cbse/class-10/science/carbon-and-its-compounds/versatile-nature-of-carbon",
+    "/class-10-science": "/cbse/class-10/science",
+    "/class-10-science/": "/cbse/class-10/science",
+    "/class-10-science/index.html": "/cbse/class-10/science",
+    "/index.html": "/",
+    "/index": "/",
+    "/cbse/class-10/science/chemical-reactions-and-equations/ncert-solutions/index.html": "/cbse/class-10/science/chemical-reactions-and-equations/ncert-solutions",
+    "/cbse/class-10/science/chemical-reactions-and-equations/chemical-equations/index.html": "/cbse/class-10/science/chemical-reactions-and-equations/chemical-equations",
+    "/cbse/class-10/science/chemical-reactions-and-equations/balancing-chemical-equations/index.html": "/cbse/class-10/science/chemical-reactions-and-equations/balancing-chemical-equations",
+    "/cbse/class-10/science/chemical-reactions-and-equations/oxidation-and-reduction/index.html": "/cbse/class-10/science/chemical-reactions-and-equations/oxidation-and-reduction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions/index.html": "/cbse/class-10/science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions",
+    "/cbse/class-10/science/chemical-reactions-and-equations/combination-reaction/index.html": "/cbse/class-10/science/chemical-reactions-and-equations/combination-reaction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions/index.html": "/cbse/class-10/science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions",
+    "/cbse/class-10/science/chemical-reactions-and-equations/decomposition-reaction/index.html": "/cbse/class-10/science/chemical-reactions-and-equations/decomposition-reaction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/displacement-reaction/index.html": "/cbse/class-10/science/chemical-reactions-and-equations/displacement-reaction",
+    "/cbse/class-10/science/chemical-reactions-and-equations/corrosion-and-rancidity/index.html": "/cbse/class-10/science/chemical-reactions-and-equations/corrosion-and-rancidity",
+    "/cbse/class-10/science/chemical-reactions-and-equations/what-is-a-chemical-reaction/index.html": "/cbse/class-10/science/chemical-reactions-and-equations/what-is-a-chemical-reaction",
+    "/cbse/class-10/science/acids-bases-and-salts/ncert-solutions/index.html": "/cbse/class-10/science/acids-bases-and-salts/ncert-solutions",
+    "/cbse/class-10/science/acids-bases-and-salts/salts-and-ph-of-salts/index.html": "/cbse/class-10/science/acids-bases-and-salts/salts-and-ph-of-salts",
+    "/cbse/class-10/science/acids-bases-and-salts/acids-bases-and-indicators/index.html": "/cbse/class-10/science/acids-bases-and-salts/acids-bases-and-indicators",
+    "/cbse/class-10/science/acids-bases-and-salts/baking-soda-and-washing-soda/index.html": "/cbse/class-10/science/acids-bases-and-salts/baking-soda-and-washing-soda",
+    "/cbse/class-10/science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals/index.html": "/cbse/class-10/science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals",
+    "/cbse/class-10/science/acids-bases-and-salts/neutralisation-reaction/index.html": "/cbse/class-10/science/acids-bases-and-salts/neutralisation-reaction",
+    "/cbse/class-10/science/acids-bases-and-salts/importance-of-ph-in-everyday-life/index.html": "/cbse/class-10/science/acids-bases-and-salts/importance-of-ph-in-everyday-life",
+    "/cbse/class-10/science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder/index.html": "/cbse/class-10/science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder",
+    "/cbse/class-10/science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions/index.html": "/cbse/class-10/science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions",
+    "/cbse/class-10/science/acids-bases-and-salts/ph-scale/index.html": "/cbse/class-10/science/acids-bases-and-salts/ph-scale",
+    "/cbse/class-10/science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates/index.html": "/cbse/class-10/science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates",
+    "/cbse/class-10/science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris/index.html": "/cbse/class-10/science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris",
+    "/cbse/class-10/science/metals-and-non-metals/ncert-solutions/index.html": "/cbse/class-10/science/metals-and-non-metals/ncert-solutions",
+    "/cbse/class-10/science/metals-and-non-metals/properties-of-ionic-compounds/index.html": "/cbse/class-10/science/metals-and-non-metals/properties-of-ionic-compounds",
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-acids/index.html": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-acids",
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-oxygen/index.html": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-oxygen",
+    "/cbse/class-10/science/metals-and-non-metals/corrosion-and-its-prevention/index.html": "/cbse/class-10/science/metals-and-non-metals/corrosion-and-its-prevention",
+    "/cbse/class-10/science/metals-and-non-metals/occurrence-of-metals-and-ores/index.html": "/cbse/class-10/science/metals-and-non-metals/occurrence-of-metals-and-ores",
+    "/cbse/class-10/science/metals-and-non-metals/electrolytic-refining/index.html": "/cbse/class-10/science/metals-and-non-metals/electrolytic-refining",
+    "/cbse/class-10/science/metals-and-non-metals/formation-of-ionic-compounds/index.html": "/cbse/class-10/science/metals-and-non-metals/formation-of-ionic-compounds",
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-water/index.html": "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-water",
+    "/cbse/class-10/science/metals-and-non-metals/alloys/index.html": "/cbse/class-10/science/metals-and-non-metals/alloys",
+    "/cbse/class-10/science/metals-and-non-metals/extraction-of-metals/index.html": "/cbse/class-10/science/metals-and-non-metals/extraction-of-metals",
+    "/cbse/class-10/science/metals-and-non-metals/reactivity-series/index.html": "/cbse/class-10/science/metals-and-non-metals/reactivity-series",
+    "/cbse/class-10/science/metals-and-non-metals/physical-properties-of-metals-and-non-metals/index.html": "/cbse/class-10/science/metals-and-non-metals/physical-properties-of-metals-and-non-metals",
+    "/cbse/class-10/science/carbon-and-its-compounds/ncert-solutions/index.html": "/cbse/class-10/science/carbon-and-its-compounds/ncert-solutions",
+    "/cbse/class-10/science/carbon-and-its-compounds/soaps-and-detergents/index.html": "/cbse/class-10/science/carbon-and-its-compounds/soaps-and-detergents",
+    "/cbse/class-10/science/carbon-and-its-compounds/nomenclature-of-carbon-compounds/index.html": "/cbse/class-10/science/carbon-and-its-compounds/nomenclature-of-carbon-compounds",
+    "/cbse/class-10/science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions/index.html": "/cbse/class-10/science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions",
+    "/cbse/class-10/science/carbon-and-its-compounds/ethanol-properties-and-reactions/index.html": "/cbse/class-10/science/carbon-and-its-compounds/ethanol-properties-and-reactions",
+    "/cbse/class-10/science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons/index.html": "/cbse/class-10/science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons",
+    "/cbse/class-10/science/carbon-and-its-compounds/allotropes-of-carbon/index.html": "/cbse/class-10/science/carbon-and-its-compounds/allotropes-of-carbon",
+    "/cbse/class-10/science/carbon-and-its-compounds/functional-groups-and-homologous-series/index.html": "/cbse/class-10/science/carbon-and-its-compounds/functional-groups-and-homologous-series",
+    "/cbse/class-10/science/carbon-and-its-compounds/covalent-bond/index.html": "/cbse/class-10/science/carbon-and-its-compounds/covalent-bond",
+    "/cbse/class-10/science/carbon-and-its-compounds/chains-branches-rings-and-isomers/index.html": "/cbse/class-10/science/carbon-and-its-compounds/chains-branches-rings-and-isomers",
+    "/cbse/class-10/science/carbon-and-its-compounds/combustion-of-carbon-compounds/index.html": "/cbse/class-10/science/carbon-and-its-compounds/combustion-of-carbon-compounds",
+    "/cbse/class-10/science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions/index.html": "/cbse/class-10/science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions",
+    "/cbse/class-10/science/carbon-and-its-compounds/versatile-nature-of-carbon/index.html": "/cbse/class-10/science/carbon-and-its-compounds/versatile-nature-of-carbon",
+    "/cbse/": "/cbse",
+    "/cbse/index.html": "/cbse",
+    "/cbse/class-10/": "/cbse/class-10",
+    "/cbse/class-10/index.html": "/cbse/class-10",
+    "/cbse/class-10/science/": "/cbse/class-10/science",
+    "/cbse/class-10/science/index.html": "/cbse/class-10/science",
+    "/icse/": "/icse",
+    "/icse/index.html": "/icse"
+  },
+  "pages": {
+    "/cbse/class-10/science/chemical-reactions-and-equations/ncert-solutions": {
+      "title": "NCERT Solutions Class 10 Science Chapter 1: Chemical Reactions and Equations · CBSE | hundredmarks",
+      "description": "Step-by-step NCERT solutions for Class 10 Science Chapter 1, Chemical Reactions and Equations: all in-text questions and all 20 exercise questions, with balanced equations and simple explanations.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/chemical-reactions-and-equations": {
+      "title": "Chemical Reactions and Equations Class 10 Notes in Simple English (Chapter 1) · CBSE | hundredmarks",
+      "description": "Complete Class 10 Science Chapter 1, Chemical Reactions and Equations, explained in simple English: chemical equations, balancing, types of reactions, oxidation and reduction, corrosion and rancidity, with virtual labs, practice questions and full NCERT solutions.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/chemical-reactions-and-equations/chemical-equations": {
+      "title": "Chemical Equations Class 10: Word Equations, Formulae & Skeletal Equations · CBSE | hundredmarks",
+      "description": "What is a chemical equation? Learn word equations, how to write a chemical equation with formulae, how to count atoms in a formula, and what a skeletal (unbalanced) equation is. Class 10 Science Chapter 1 in simple English with an interactive atom counter.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/chemical-reactions-and-equations/balancing-chemical-equations": {
+      "title": "How to Balance Chemical Equations Step by Step (Hit-and-Trial) · CBSE | hundredmarks",
+      "description": "Learn how to balance a chemical equation step by step using the hit-and-trial method, with the NCERT example Fe + H2O → Fe3O4 + H2. Also learn state symbols (s), (l), (g), (aq) and reaction conditions. Includes an interactive balancing game for Class 10.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/chemical-reactions-and-equations/oxidation-and-reduction": {
+      "title": "Oxidation and Reduction (Redox Reactions) Class 10: Simple Explanation · CBSE | hundredmarks",
+      "description": "Understand oxidation and reduction in simple English: gain and loss of oxygen or hydrogen, redox reactions, Activity 1.11 (copper turning black), and how to find what is oxidised and reduced. Includes a virtual lab and a practice tool. Class 10 Science Chapter 1.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions": {
+      "title": "Double Displacement & Precipitation Reactions Explained | Class 10 Science · CBSE | hundredmarks",
+      "description": "Learn double displacement reactions as a simple 'swap partners' idea, what a precipitate and a precipitation reaction are, with Activity 1.10 (sodium sulphate + barium chloride) and lead nitrate + potassium iodide. Virtual lab included. Class 10 Science Chapter 1.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/chemical-reactions-and-equations/combination-reaction": {
+      "title": "Combination Reaction: Definition, Examples & Activity 1.4 | Class 10 Science · CBSE | hundredmarks",
+      "description": "What is a combination reaction? Learn with the quick lime and water experiment (Activity 1.4), examples like burning of coal and formation of water, and how whitewashing works. Class 10 Science Chapter 1 in simple English with a virtual lab.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/chemical-reactions-and-equations/exothermic-and-endothermic-reactions": {
+      "title": "Exothermic and Endothermic Reactions: Meaning & Examples | Class 10 Science · CBSE | hundredmarks",
+      "description": "Learn the difference between exothermic and endothermic reactions with easy examples: respiration, burning of natural gas, quick lime, decomposition and photosynthesis. Why is respiration exothermic? Includes a virtual version of the NCERT group activity. Class 10 Chapter 1.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/chemical-reactions-and-equations/decomposition-reaction": {
+      "title": "Decomposition Reaction: Thermal, Electrolytic & Photolytic | Class 10 Science · CBSE | hundredmarks",
+      "description": "Learn decomposition reactions in simple English: heating ferrous sulphate and lead nitrate, electrolysis of water, and silver chloride in sunlight. Why is the hydrogen gas double? Virtual labs for NCERT Activities 1.5 to 1.8. Class 10 Science Chapter 1.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/chemical-reactions-and-equations/displacement-reaction": {
+      "title": "Displacement Reaction: Iron Nail in Copper Sulphate & Examples · CBSE | hundredmarks",
+      "description": "What is a displacement reaction? See why an iron nail turns brown and copper sulphate solution loses its blue colour (Activity 1.9), learn which metals displace which, and try the interactive 'Will it react?' tool. Class 10 Science Chapter 1 in simple English.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/chemical-reactions-and-equations/corrosion-and-rancidity": {
+      "title": "Corrosion and Rancidity: Meaning, Examples & Prevention | Class 10 Science · CBSE | hundredmarks",
+      "description": "What are corrosion and rancidity? Learn why iron rusts, why silver turns black and copper turns green, why we paint iron, and why chips packets are filled with nitrogen. Simple English with interactive time sliders. Class 10 Science Chapter 1.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/chemical-reactions-and-equations/what-is-a-chemical-reaction": {
+      "title": "What is a Chemical Reaction? Meaning, 4 Signs & Examples | Class 10 Science Ch 1 · CBSE | hundredmarks",
+      "description": "Learn what a chemical reaction is in very simple English. Class 10 Science Chapter 1 explained with daily-life examples, the 4 signs of a chemical reaction, virtual labs for NCERT Activities 1.1 to 1.3, and practice questions with answers.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/ncert-solutions": {
+      "title": "NCERT Solutions Class 10 Science Chapter 2: Acids, Bases and Salts · CBSE | hundredmarks",
+      "description": "Step-by-step NCERT solutions for Class 10 Science Chapter 2, Acids, Bases and Salts: every in-text question and all 15 exercise questions, with balanced equations and simple explanations.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/salts-and-ph-of-salts": {
+      "title": "Salts: Families of Salts and pH of Salts (Acidic, Basic, Neutral) · CBSE | hundredmarks",
+      "description": "What is a salt in chemistry? Learn families of salts, which acid and base make each salt, and why some salts are acidic, basic or neutral (strong acid + weak base, etc.). Includes an interactive salt pH predictor, common salt, rock salt and the Dandi March. Class 10 Science Chapter 2.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts": {
+      "title": "Acids, Bases and Salts Class 10 Notes in Simple English (Chapter 2) · CBSE | hundredmarks",
+      "description": "Complete Class 10 Science Chapter 2, Acids, Bases and Salts, explained in simple English: indicators, reactions of acids and bases, neutralisation, pH scale, salts, bleaching powder, baking soda, washing soda and Plaster of Paris, with virtual labs and full NCERT solutions.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/acids-bases-and-indicators": {
+      "title": "Acids, Bases and Indicators: Litmus, Phenolphthalein, Methyl Orange · CBSE | hundredmarks",
+      "description": "What are acids and bases? Learn how indicators like litmus, turmeric, phenolphthalein and methyl orange tell them apart, plus olfactory indicators (onion, vanilla, clove). Fill NCERT Table 2.1 in a virtual lab. Class 10 Science Chapter 2 in simple English.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/baking-soda-and-washing-soda": {
+      "title": "Baking Soda and Washing Soda: Formula, Preparation and Uses | Class 10 Science · CBSE | hundredmarks",
+      "description": "Learn baking soda (sodium hydrogencarbonate, NaHCO3) and washing soda (Na2CO3·10H2O): how they are made, what happens on heating, how baking powder makes cakes soft, how a soda-acid fire extinguisher works, and their uses. Virtual fire extinguisher lab. Class 10 Science Chapter 2.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/reaction-of-acids-and-bases-with-metals": {
+      "title": "Reaction of Acids and Bases with Metals: Hydrogen Gas Test | Class 10 Science · CBSE | hundredmarks",
+      "description": "What happens when an acid reacts with a metal? Learn Acid + Metal → Salt + Hydrogen with the zinc and sulphuric acid experiment (Activity 2.3), the pop test for hydrogen, zinc with sodium hydroxide (Activity 2.4), and why curd is not kept in copper vessels. Virtual lab included.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/neutralisation-reaction": {
+      "title": "Neutralisation Reaction: Acid + Base, Metal Oxides & Non-metal Oxides · CBSE | hundredmarks",
+      "description": "What is a neutralisation reaction? See an acid cancel a base drop by drop with phenolphthalein (Activity 2.6), learn why metal oxides are basic and non-metal oxides are acidic (Activity 2.7), with virtual labs and solved NCERT questions. Class 10 Science Chapter 2.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/importance-of-ph-in-everyday-life": {
+      "title": "Importance of pH in Everyday Life: Digestion, Tooth Decay, Soil, Acid Rain · CBSE | hundredmarks",
+      "description": "Why does pH matter? Learn how pH affects our body, acid rain, soil and plants, digestion and antacids, tooth decay, and bee and nettle stings, with naturally occurring acids. Includes an interactive mouth-pH tool. Class 10 Science Chapter 2 in simple English.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/chlor-alkali-process-and-bleaching-powder": {
+      "title": "Chlor-Alkali Process and Bleaching Powder: Equations & Uses | Class 10 Science · CBSE | hundredmarks",
+      "description": "How is sodium hydroxide made from common salt? Learn the chlor-alkali process (electrolysis of brine), which gas forms at which electrode, the uses of NaOH, chlorine and hydrogen, and how bleaching powder is made and used. Virtual lab included. Class 10 Science Chapter 2.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/hydrogen-ions-and-hydroxide-ions": {
+      "title": "What Do All Acids and Bases Have in Common? H+ and OH- Ions · CBSE | hundredmarks",
+      "description": "Why do all acids behave alike? Learn about hydrogen ions (H+), hydronium ions (H3O+), hydroxide ions (OH-), alkalis, why acid solutions conduct electricity, why dry HCl gas is not acidic, and why we always add acid to water. Virtual labs for Activities 2.8 to 2.10.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/ph-scale": {
+      "title": "pH Scale Class 10: Meaning, Universal Indicator, Strong and Weak Acids · CBSE | hundredmarks",
+      "description": "Understand the pH scale from 0 to 14 in simple English: universal indicator colours, why lower pH means more acidic, pH of common substances (lemon juice, blood, milk of magnesia), and strong vs weak acids and bases. Interactive pH explorer included. Class 10 Science Chapter 2.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/acids-with-carbonates-and-hydrogencarbonates": {
+      "title": "Reaction of Acids with Metal Carbonates & Hydrogencarbonates | Lime Water Test · CBSE | hundredmarks",
+      "description": "Learn what happens when an acid reacts with sodium carbonate or sodium hydrogencarbonate (Activity 2.5): carbon dioxide gas, the lime water test, why lime water turns milky and then clear. Includes a virtual lab and NCERT in-text questions. Class 10 Science Chapter 2.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/acids-bases-and-salts/water-of-crystallisation-and-plaster-of-paris": {
+      "title": "Water of Crystallisation and Plaster of Paris (CaSO4·½H2O) | Class 10 Science · CBSE | hundredmarks",
+      "description": "Are salt crystals really dry? Learn water of crystallisation with the copper sulphate heating experiment (Activity 2.15), hydrated salts like CuSO4·5H2O and gypsum, and Plaster of Paris: how it is made, how it sets, the half water molecule, and its uses. Virtual labs included. Class 10 Chapter 2.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/ncert-solutions": {
+      "title": "NCERT Solutions Class 10 Science Chapter 3: Metals and Non-metals · CBSE | hundredmarks",
+      "description": "Step-by-step NCERT solutions for Class 10 Science Chapter 3, Metals and Non-metals: every in-text question and all 16 exercise questions, with balanced equations and simple explanations.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/properties-of-ionic-compounds": {
+      "title": "Properties of Ionic Compounds: Melting Point, Solubility, Conductivity · CBSE | hundredmarks",
+      "description": "Why do ionic compounds have high melting points? Why do they conduct electricity in water and when molten, but not as solids? Learn the properties of ionic compounds with Activity 3.13 in a virtual lab, plus NCERT Table 3.4. Class 10 Science Chapter 3 in simple English.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-acids": {
+      "title": "Reaction of Metals with Dilute Acids: Mg > Al > Zn > Fe, Nitric Acid, Aqua Regia · CBSE | hundredmarks",
+      "description": "Which metals react fastest with dilute hydrochloric acid? See magnesium, aluminium, zinc, iron and copper compared with bubbles and thermometers (Activity 3.11), why nitric acid does not give hydrogen, and what aqua regia is. Virtual lab included. Class 10 Science Chapter 3.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals": {
+      "title": "Metals and Non-metals Class 10 Notes in Simple English (Chapter 3) · CBSE | hundredmarks",
+      "description": "Complete Class 10 Science Chapter 3, Metals and Non-metals, explained in simple English: physical and chemical properties, reactivity series, ionic compounds, extraction and refining of metals, corrosion and alloys, with virtual labs and full NCERT solutions.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-oxygen": {
+      "title": "Reaction of Metals with Oxygen: Metal Oxides, Amphoteric Oxides | Class 10 Science · CBSE | hundredmarks",
+      "description": "What happens when metals are burnt in air? Learn metal oxides, why metal oxides are basic and non-metal oxides acidic (Activity 3.8), amphoteric oxides like Al2O3 and ZnO, why sodium is kept in kerosene, and anodising. Virtual lab for burning metals. Class 10 Science Chapter 3.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/corrosion-and-its-prevention": {
+      "title": "Corrosion of Metals and Its Prevention: Rusting, Galvanisation | Class 10 Science · CBSE | hundredmarks",
+      "description": "Under what conditions does iron rust? Try NCERT Activity 3.14 (three test tubes) in a virtual lab, and learn why silver turns black and copper turns green, and how painting, oiling, galvanisation, chrome plating and anodising prevent corrosion. Class 10 Science Chapter 3.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/occurrence-of-metals-and-ores": {
+      "title": "Occurrence of Metals: Minerals, Ores, Gangue and Extraction Steps · CBSE | hundredmarks",
+      "description": "Where do metals come from? Learn the difference between minerals and ores, what gangue is, which metals are found free in nature, how reactivity decides the extraction method, and how mercury and copper are extracted from their sulphide ores. Class 10 Science Chapter 3 in simple English.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/electrolytic-refining": {
+      "title": "Electrolytic Refining of Copper: Anode, Cathode, Anode Mud | Class 10 Science · CBSE | hundredmarks",
+      "description": "How are impure metals purified? Learn electrolytic refining of copper: impure copper anode, pure copper cathode, acidified copper sulphate electrolyte, and anode mud, with an animated virtual lab. Class 10 Science Chapter 3 in simple English.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/formation-of-ionic-compounds": {
+      "title": "How Do Metals and Non-metals React? Ionic Bond, Electron Dot Structure · CBSE | hundredmarks",
+      "description": "Why do metals and non-metals react? Learn electronic configuration, the octet, how sodium chloride and magnesium chloride form by transfer of electrons, cations and anions, electron dot structures of Na, O and Mg, and formation of Na2O and MgO, with an animated electron-transfer tool. Class 10 Chapter 3.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/reaction-of-metals-with-water": {
+      "title": "Reaction of Metals with Water and Steam: Sodium, Calcium, Magnesium, Iron · CBSE | hundredmarks",
+      "description": "Which metals react with cold water, hot water or steam? See sodium and potassium catch fire, calcium and magnesium float, and iron, aluminium and zinc react only with steam (Activity 3.10), with balanced equations. Virtual lab included. Class 10 Science Chapter 3.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/alloys": {
+      "title": "Alloys Class 10: Steel, Stainless Steel, Brass, Bronze, Solder, Amalgam, 22 Carat Gold · CBSE | hundredmarks",
+      "description": "What is an alloy and why do we make them? Learn steel, stainless steel, brass, bronze, solder, amalgam and 22 carat gold, and why alloys conduct electricity less and melt at lower temperatures than pure metals. Interactive alloy builder and carat calculator. Class 10 Science Chapter 3.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/extraction-of-metals": {
+      "title": "Extraction of Metals: Roasting, Calcination, Reduction, Thermit, Electrolysis · CBSE | hundredmarks",
+      "description": "How are zinc, iron, sodium and aluminium extracted? Learn roasting vs calcination, reduction with carbon, the thermit reaction used to join railway tracks, and electrolytic reduction of very reactive metals, with balanced equations and virtual labs. Class 10 Science Chapter 3.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/reactivity-series": {
+      "title": "Reactivity Series of Metals Class 10: Displacement Reactions Explained · CBSE | hundredmarks",
+      "description": "Learn the reactivity (activity) series of metals K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Hg, Ag, Au, how displacement reactions decide it (Activity 3.12), and solve the NCERT metals A, B, C, D puzzle interactively. Class 10 Science Chapter 3 in simple English.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/metals-and-non-metals/physical-properties-of-metals-and-non-metals": {
+      "title": "Physical Properties of Metals and Non-metals: Lustre, Malleability, Ductility · CBSE | hundredmarks",
+      "description": "Learn the physical properties of metals and non-metals in simple English: lustre, hardness, malleability, ductility, conduction of heat and electricity, sonority, and the important exceptions (mercury, sodium, iodine, graphite, diamond). Fill NCERT Table 3.1 in a virtual lab. Class 10 Science Chapter 3.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/ncert-solutions": {
+      "title": "NCERT Solutions Class 10 Science Chapter 4: Carbon and its Compounds · CBSE | hundredmarks",
+      "description": "Step-by-step NCERT solutions for Class 10 Science Chapter 4, Carbon and its Compounds: every in-text question and all 15 exercise questions, with electron dot structures, structures, names and balanced equations explained simply.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/soaps-and-detergents": {
+      "title": "Soaps and Detergents: Micelles, Cleaning Action, Hard Water and Scum · CBSE | hundredmarks",
+      "description": "How does soap actually clean? Learn the structure of soap (hydrophilic head, hydrophobic tail), micelle formation, the cleaning action of soap, why soap forms scum in hard water and why detergents work in hard water, with virtual labs for NCERT Activities 4.10, 4.11 and 4.12. Class 10 Science Chapter 4.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/nomenclature-of-carbon-compounds": {
+      "title": "Nomenclature of Carbon Compounds: IUPAC Naming Made Simple · CBSE | hundredmarks",
+      "description": "Learn to name carbon compounds the IUPAC way in three steps: count the carbons, add the prefix or suffix for the functional group (chloro, bromo, -ol, -al, -one, -oic acid, -ene, -yne). NCERT Table 4.4 explained, with an interactive namer and a name-the-structure quiz. Class 10 Chapter 4.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/ethanoic-acid-properties-and-reactions": {
+      "title": "Ethanoic Acid (Acetic Acid): Esterification, Saponification and Reactions · CBSE | hundredmarks",
+      "description": "Ethanoic acid in simple English: vinegar, glacial acetic acid, why it is a weak acid (Activity 4.7), esterification with ethanol to give a sweet-smelling ester (Activity 4.8), saponification, reaction with NaOH, carbonates and hydrogencarbonates (Activity 4.9), with virtual labs. Class 10 Science Chapter 4.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds": {
+      "title": "Carbon and its Compounds Class 10 Notes in Simple English (Chapter 4) · CBSE | hundredmarks",
+      "description": "Complete Class 10 Science Chapter 4, Carbon and its Compounds, explained in simple English: covalent bonds, allotropes, hydrocarbons, isomers, functional groups, naming, combustion, ethanol, ethanoic acid, soaps and detergents, with virtual labs, interactive structure builders and full NCERT solutions.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/ethanol-properties-and-reactions": {
+      "title": "Ethanol: Properties, Reaction with Sodium and Dehydration | Class 10 Science · CBSE | hundredmarks",
+      "description": "Ethanol (alcohol) explained simply: its properties and uses, reaction with sodium to give sodium ethoxide and hydrogen (Activity 4.6 virtual lab), dehydration with hot concentrated sulphuric acid at 443 K to give ethene, effects of alcohol and methanol on the body, denatured alcohol and alcohol as a fuel.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/saturated-and-unsaturated-hydrocarbons": {
+      "title": "Saturated and Unsaturated Hydrocarbons: Alkanes, Alkenes, Alkynes · CBSE | hundredmarks",
+      "description": "Learn saturated and unsaturated carbon compounds step by step: how to draw ethane, propane, ethene and ethyne, the alkane series methane to hexane, alkanes, alkenes and alkynes, and their general formulae. Interactive hydrocarbon builder included. Class 10 Science Chapter 4.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/allotropes-of-carbon": {
+      "title": "Allotropes of Carbon: Diamond, Graphite and Fullerene (C-60) | Class 10 Science · CBSE | hundredmarks",
+      "description": "Why is diamond the hardest substance while graphite is soft and conducts electricity, even though both are pure carbon? Learn the structures of diamond, graphite and fullerene C-60 in simple English with an interactive graphite-layer demo. Class 10 Science Chapter 4.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/functional-groups-and-homologous-series": {
+      "title": "Functional Groups and Homologous Series (Class 10 Science, Chapter 4) · CBSE | hundredmarks",
+      "description": "What are heteroatoms and functional groups (halo, alcohol, aldehyde, ketone, carboxylic acid)? What is a homologous series and why do successive members differ by CH2 and 14 u? Simple English notes with an interactive functional-group swapper, Activity 4.2 worked out and NCERT answers.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/covalent-bond": {
+      "title": "Covalent Bond Class 10: Electron Dot Structures of H2, O2, N2, CH4, CO2 & More · CBSE | hundredmarks",
+      "description": "Why can't carbon form ions? Learn the covalent bond by sharing of electrons, single, double and triple bonds, and electron dot structures of hydrogen, chlorine, oxygen, nitrogen, water, ammonia, methane, carbon dioxide, ethane, ethene and ethyne, with an interactive viewer. Class 10 Science Chapter 4.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/chains-branches-rings-and-isomers": {
+      "title": "Structural Isomers, Branched Chains and Rings: Butane, Pentane, Cyclohexane, Benzene · CBSE | hundredmarks",
+      "description": "Learn structural isomers with butane and pentane (how many isomers does pentane have?), branched chains, and ring compounds like cyclopentane, cyclohexane and benzene, with an interactive structure viewer showing skeletons, full structures and electron dots. Class 10 Science Chapter 4.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/combustion-of-carbon-compounds": {
+      "title": "Combustion of Carbon Compounds: Clean Blue vs Yellow Sooty Flame · CBSE | hundredmarks",
+      "description": "Why does a gas stove give a blue flame but a candle a yellow, smoky one? Learn combustion of carbon compounds, balanced equations for methane and ethanol, sooty flames, flames vs glowing coal and fossil fuels, with virtual labs for NCERT Activities 4.3 and 4.4. Class 10 Science Chapter 4.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/oxidation-addition-and-substitution-reactions": {
+      "title": "Oxidation, Addition (Hydrogenation) and Substitution Reactions | Class 10 Chapter 4 · CBSE | hundredmarks",
+      "description": "Learn three chemical properties of carbon compounds in simple English: oxidation of ethanol to ethanoic acid with alkaline KMnO4 (Activity 4.5), oxidising agents, hydrogenation of vegetable oils with a nickel catalyst, and substitution of methane with chlorine in sunlight. Virtual labs and NCERT answers.",
+      "noindex": false
+    },
+    "/cbse/class-10/science/carbon-and-its-compounds/versatile-nature-of-carbon": {
+      "title": "Versatile Nature of Carbon: Catenation and Tetravalency | Class 10 Science · CBSE | hundredmarks",
+      "description": "Why does carbon form millions of compounds? Learn catenation and tetravalency, why carbon-carbon bonds are strong, chains, branches and rings, and the history of organic compounds (Wöhler, 1828). Class 10 Science Chapter 4 in simple English.",
+      "noindex": false
+    },
+    "/cbse": {
+      "title": "CBSE Study Resources | hundredmarks",
+      "description": "Explore CBSE study resources on hundredmarks. Begin with Class 10 Science; more classes and subjects are planned.",
+      "noindex": false
+    },
+    "/cbse/class-10": {
+      "title": "CBSE Class 10 Subjects | hundredmarks",
+      "description": "Choose your CBSE Class 10 subject on hundredmarks. Science chemistry Chapters 1–4 are available; Maths, Social Science and more are planned.",
+      "noindex": false
+    },
+    "/cbse/class-10/science": {
+      "title": "CBSE Class 10 Science: Chemistry Chapters 1–4 | hundredmarks",
+      "description": "Study CBSE Class 10 Science chemistry Chapters 1–4 with notes, virtual labs, practice questions and NCERT solutions on hundredmarks.",
+      "noindex": false
+    },
+    "/icse": {
+      "title": "ICSE Study Resources — Coming Soon | hundredmarks",
+      "description": "ICSE resources are planned for hundredmarks. The current library contains CBSE Class 10 Science chemistry Chapters 1–4.",
+      "noindex": true
+    },
+    "/": {
+      "title": "School Learning for CBSE and ICSE | hundredmarks",
+      "description": "hundredmarks brings clear school learning together by board, class and subject. Start with CBSE Class 10 Science chemistry Chapters 1–4.",
+      "noindex": false
+    }
+  }
+}

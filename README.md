@@ -1,0 +1,22 @@
+# hundredmarks
+
+School learning organised by board, class, subject, chapter and topic.
+
+Current library: CBSE Class 10 Science chemistry Chapters 1–4. Maths, SST, ICSE and other classes are planned.
+
+## Run locally
+
+Requires Node.js and Python 3.
+
+```sh
+npm ci
+npm run build
+npm run check
+npm run preview
+```
+
+Open http://localhost:8873. The generated Cloudflare Worker is `dist/server/index.js`.
+Equations use KaTeX and mhchem, including accessible HTML/MathML and locally hosted fonts.
+See `README.txt` for source organisation and `SEO-AND-BRAND-PLAN.txt` for launch notes.
+
+The brand is **hundredmarks**, always spelled out as one word.

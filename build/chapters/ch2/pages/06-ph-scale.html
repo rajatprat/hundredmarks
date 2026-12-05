@@ -1,0 +1,133 @@
+<!--META
+{"slug":"ph-scale","short":"The pH scale","minutes":15,
+"title":"pH Scale Class 10: Meaning, Universal Indicator, Strong and Weak Acids",
+"description":"Understand the pH scale from 0 to 14 in simple English: universal indicator colours, why lower pH means more acidic, pH of common substances (lemon juice, blood, milk of magnesia), and strong vs weak acids and bases. Interactive pH explorer included. Class 10 Science Chapter 2.",
+"h1":"The pH Scale: How Strong Is an Acid or a Base?",
+"teaches":["pH scale","Universal indicator","Hydrogen ion concentration","Strong and weak acids","Strong and weak bases"],
+"faqs":[
+["What is the pH scale?","The pH scale is a scale from 0 to 14 that measures the hydrogen ion concentration of a solution. pH 7 is neutral, below 7 is acidic and above 7 is basic."],
+["What does a lower pH mean?","A lower pH means a higher concentration of hydrogen ions (H<sup>+</sup>), so the solution is more acidic."],
+["What is a universal indicator?","A universal indicator is a mixture of several indicators. It shows different colours at different pH values, so it can tell how acidic or basic a solution is."],
+["What is the difference between a strong acid and a weak acid?","At the same concentration, a strong acid (like HCl) gives more H<sup>+</sup> ions, while a weak acid (like acetic acid) gives fewer H<sup>+</sup> ions."],
+["Do basic solutions also have H+ ions?","Yes. Every water solution has some H<sup>+</sup> ions. A solution is basic because it has more OH<sup>−</sup> ions than H<sup>+</sup> ions."],
+["What does p in pH stand for?","The p stands for 'potenz', a German word meaning power."]]}
+META-->
+<h2>The problem: "acidic" is not enough</h2>
+<p>Lemon juice is an acid. The acid inside a car battery is also an acid. You put lemon juice on your food, but battery acid would burn a hole in your skin. Both turn blue litmus red, so <b>litmus cannot tell them apart</b>.</p>
+<p>We need a way to say <b>how strongly</b> acidic or basic a solution is, using a number. That number is called <b>pH</b>.</p>
+
+<h2>The universal indicator</h2>
+<p>Litmus has just two colours: red and blue. A <b>universal indicator</b> is a <b>mixture of several indicators</b>, so it shows a whole <b>rainbow of colours</b>, a different one for each level of acidity. Usually it is soaked into paper, called <b>pH paper</b>. You dip the paper and match its colour with a chart.</p>
+
+<h2>The pH scale</h2>
+<p>The pH scale usually runs from <b>0 to 14</b>:</p>
+<figure>
+<svg viewBox="0 0 640 150" role="img" aria-labelledby="ph-t ph-d">
+<title id="ph-t">The pH scale from 0 to 14</title>
+<desc id="ph-d">A coloured bar from red at pH 0 through green at pH 7 to purple at pH 14. Below 7 is acidic, 7 is neutral, above 7 is basic.</desc>
+<g id="ph-bar"></g>
+<g font-family="Nunito, sans-serif" font-size="14" font-weight="800" text-anchor="middle">
+<text x="150" y="110" fill="#c0392b">ACIDIC (pH less than 7)</text><text x="320" y="110" fill="#2f7d32">NEUTRAL</text><text x="495" y="110" fill="#5b3fb5">BASIC (pH more than 7)</text>
+<text x="150" y="132" font-size="13" font-weight="600" fill="#5b6272">← more acidic</text><text x="495" y="132" font-size="13" font-weight="600" fill="#5b6272">more basic →</text>
+</g>
+</svg>
+<figcaption>The pH scale with universal indicator colours (colours are only a rough guide).</figcaption>
+</figure>
+<ul>
+  <li><b>pH = 7</b>: neutral (like pure water).</li>
+  <li><b>pH less than 7</b>: acidic. The lower the number, the stronger the acid.</li>
+  <li><b>pH more than 7</b>: basic (alkaline). The higher the number, the stronger the alkali.</li>
+</ul>
+<p>The "p" in pH comes from the German word <i>potenz</i>, meaning "power". You don't need to know more about it: think of pH simply as a number that tells how acidic or basic something is.</p>
+
+<div class="box warn"><span class="label">The confusing part: lower pH = MORE hydrogen ions</span>
+<p>pH goes <b>down</b> when hydrogen ions go <b>up</b>. Think of pH like the rank in an exam: rank 1 is better than rank 10. Similarly, pH 1 is <b>much more</b> acidic than pH 6.</p>
+<p><b>Higher the hydronium ion concentration, lower is the pH value.</b> As pH increases from 7 to 14, the OH<sup>−</sup> ion concentration increases, so the alkali gets stronger.</p></div>
+
+<div class="tool" id="phx">
+  <div class="lab-tag">Interactive · pH explorer</div>
+  <p style="margin:0 0 6px">Drag the slider to change the pH. Watch the pH paper colour, the H<sup>+</sup> and OH<sup>−</sup> ions, and an everyday example.</p>
+  <svg viewBox="0 0 640 200" role="img" aria-label="pH paper colour and amounts of hydrogen and hydroxide ions at the chosen pH">
+    <rect id="phx-paper" x="40" y="30" width="90" height="140" rx="6" stroke="#c9ced8"/>
+    <text id="phx-num" x="85" y="110" text-anchor="middle" font-family="Nunito, sans-serif" font-size="40" font-weight="800" fill="#1f2430">7</text>
+    <g font-family="Nunito, sans-serif" font-size="15" font-weight="800">
+      <text x="170" y="50" fill="#b3261e">H⁺ ions</text><rect x="170" y="60" width="420" height="22" rx="6" fill="#f3f4f7"/><rect id="phx-h" x="170" y="60" width="210" height="22" rx="6" fill="#e05a4f"/>
+      <text x="170" y="112" fill="#1d6fd6">OH⁻ ions</text><rect x="170" y="122" width="420" height="22" rx="6" fill="#f3f4f7"/><rect id="phx-oh" x="170" y="122" width="210" height="22" rx="6" fill="#4a7fd4"/>
+    </g>
+    <text id="phx-kind" x="170" y="180" font-family="Nunito, sans-serif" font-size="17" font-weight="800" fill="#2f7d32">Neutral</text>
+  </svg>
+  <div class="inrow" style="align-items:center"><input type="range" id="phx-r" min="0" max="14" step="1" value="7" aria-label="pH value" style="width:100%;border:0;padding:0"></div>
+  <p class="obs" id="phx-msg" aria-live="polite"></p>
+</div>
+
+<h2>pH of some common substances</h2>
+<table>
+  <thead><tr><th>Substance</th><th>Approximate pH</th><th>Nature</th></tr></thead>
+  <tbody>
+    <tr><td>Gastric juice (in the stomach)</td><td>about 1.2</td><td>Strongly acidic</td></tr>
+    <tr><td>Lemon juice</td><td>about 2.2</td><td>Acidic</td></tr>
+    <tr><td>Pure water</td><td>7</td><td>Neutral</td></tr>
+    <tr><td>Blood</td><td>about 7.4</td><td>Slightly basic</td></tr>
+    <tr><td>Milk of magnesia</td><td>about 10</td><td>Basic</td></tr>
+    <tr><td>Sodium hydroxide solution</td><td>about 14</td><td>Strongly basic</td></tr>
+  </tbody>
+</table>
+
+<h2>Activity 2.11: Test the pH of everyday solutions</h2>
+<p>NCERT asks you to test the solutions in Table 2.2 with pH paper. Click each one to "dip" the pH paper.</p>
+<div class="tool" id="t22">
+  <div class="lab-tag">Virtual lab · fill NCERT Table 2.2</div>
+  <div style="overflow-x:auto"><table id="t22-table"></table></div>
+  <div class="ctrl"><button id="t22-all">Test all</button><button class="ghost" id="t22-clr">↺ Clear</button></div>
+  <p style="font-size:14px;color:var(--muted);margin:6px 0 0">These are typical values. Your readings may differ a little.</p>
+</div>
+<p>Notice: saliva becomes <b>more acidic after a meal</b>. You will see why that matters for your teeth in the <a href="importance-of-ph-in-everyday-life">next section</a>.</p>
+
+<h2>Strong and weak acids and bases</h2>
+<p>Take hydrochloric acid and acetic acid (vinegar's acid) of the <b>same concentration</b>. They produce <b>different amounts</b> of hydrogen ions:</p>
+<ul>
+  <li>HCl gives <b>a lot</b> of H<sup>+</sup> ions, so it is a <b>strong acid</b>.</li>
+  <li>Acetic acid gives <b>only a few</b> H<sup>+</sup> ions, so it is a <b>weak acid</b>.</li>
+</ul>
+<div class="box def"><span class="label">Definition</span><p>Acids that give more H<sup>+</sup> ions are <b>strong acids</b>; acids that give fewer H<sup>+</sup> ions are <b>weak acids</b>. In the same way, bases that give more OH<sup>−</sup> ions are <b>strong bases</b>, and those giving fewer OH<sup>−</sup> ions are <b>weak bases</b>.</p></div>
+<table>
+  <thead><tr><th></th><th>Strong</th><th>Weak</th></tr></thead>
+  <tbody>
+    <tr><td>Acids</td><td>HCl, H<sub>2</sub>SO<sub>4</sub>, HNO<sub>3</sub></td><td>Acetic acid, citric acid, carbonic acid</td></tr>
+    <tr><td>Bases</td><td>NaOH, KOH</td><td>NH<sub>4</sub>OH (ammonium hydroxide)</td></tr>
+  </tbody>
+</table>
+
+<div class="tool" id="mgr">
+  <div class="lab-tag">Virtual lab · strong vs weak acid (NCERT Exercise Q10)</div>
+  <p style="margin:0 0 6px">Equal magnesium ribbons go into test tube A (hydrochloric acid) and test tube B (acetic acid), same amount and concentration. Which fizzes more?</p>
+  <svg viewBox="0 0 640 240" role="img" aria-label="Magnesium in hydrochloric acid fizzes strongly; in acetic acid it fizzes slowly">
+    <g id="mgr-tubes"></g>
+  </svg>
+  <div class="ctrl"><button id="mgr-go">Drop the magnesium in</button></div>
+  <p class="obs" id="mgr-msg" aria-live="polite"></p>
+</div>
+
+<div class="box warn"><span class="label">Common confusion: "strong" is not the same as "concentrated"</span><p>"Concentrated" means a lot of acid in a little water. "Strong" means the acid breaks into many ions. A dilute solution of a strong acid can still be very acidic.</p></div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>pH scale: 0 to 14. pH 7 = neutral, below 7 = acidic, above 7 = basic.</li>
+  <li>More H<sup>+</sup> ions → lower pH → more acidic.</li>
+  <li>Universal indicator is a mixture of indicators that shows different colours at different pH.</li>
+  <li>Strong acids give more H<sup>+</sup> ions (HCl); weak acids give fewer (acetic acid).</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Solution A has pH 6 and solution B has pH 8. Which has more hydrogen ion concentration? Which is acidic and which is basic? <i>(NCERT)</i></summary>
+<div class="ans">Solution <b>A (pH 6)</b> has more hydrogen ions, because lower pH means more H<sup>+</sup>. A is <b>acidic</b> (pH below 7) and B is <b>basic</b> (pH above 7).</div></details>
+<details><summary><span class="q-num">Q2.</span>What effect does the concentration of H<sup>+</sup>(aq) ions have on the nature of the solution? <i>(NCERT)</i></summary>
+<div class="ans">The higher the H<sup>+</sup>(aq) concentration, the more acidic the solution and the lower its pH. Lower H<sup>+</sup> concentration makes it less acidic (more basic), with a higher pH.</div></details>
+<details><summary><span class="q-num">Q3.</span>Do basic solutions also have H<sup>+</sup>(aq) ions? If yes, then why are these basic? <i>(NCERT)</i></summary>
+<div class="ans">Yes. All water solutions contain some H<sup>+</sup> ions. A basic solution has <b>more OH<sup>−</sup> ions than H<sup>+</sup> ions</b>, so it is basic.</div></details>
+<details><summary><span class="q-num">Q4.</span>Five solutions A, B, C, D and E showed pH 4, 1, 11, 7 and 9. Which is (a) neutral (b) strongly alkaline (c) strongly acidic (d) weakly acidic (e) weakly alkaline? Arrange the pH in increasing order of hydrogen-ion concentration. <i>(NCERT Exercise Q9)</i></summary>
+<div class="ans">(a) Neutral: <b>D</b> (pH 7)<br>(b) Strongly alkaline: <b>C</b> (pH 11)<br>(c) Strongly acidic: <b>B</b> (pH 1)<br>(d) Weakly acidic: <b>A</b> (pH 4)<br>(e) Weakly alkaline: <b>E</b> (pH 9)<br>Increasing H<sup>+</sup> concentration means decreasing pH: <b>11 &lt; 9 &lt; 7 &lt; 4 &lt; 1</b>, i.e. C &lt; E &lt; D &lt; A &lt; B.</div></details>
+<details><summary><span class="q-num">Q5.</span>Equal lengths of magnesium ribbon are put in test tubes A (HCl) and B (acetic acid) of the same amount and concentration. In which will fizzing be more vigorous, and why? <i>(NCERT Exercise Q10)</i></summary>
+<div class="ans">In <b>test tube A</b>. HCl is a strong acid and gives many more H<sup>+</sup> ions than acetic acid (a weak acid). More H<sup>+</sup> ions means a faster reaction with magnesium, so more hydrogen gas bubbles out.</div></details>
+<details><summary><span class="q-num">Q6.</span>A solution turns red litmus blue. Its pH is likely to be (a) 1 (b) 4 (c) 5 (d) 10 <i>(NCERT Exercise Q1)</i></summary>
+<div class="ans"><b>(d) 10</b>. It is basic, so its pH must be more than 7.</div></details>

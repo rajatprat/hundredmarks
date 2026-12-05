@@ -1,0 +1,65 @@
+hundredmarks — structure, search and brand plan
+Prepared 5 December 2026
+
+BRAND
+Always write hundredmarks as one lowercase word. Spell out “hundred” in the logo, site name, metadata, app title and social profiles. Use the full wordmark during launch; the favicon can use the initial h. Never replace the brand name with digits. Pronunciation: “hundred marks”; written form: hundredmarks. No promise of particular marks or grades.
+
+The final logo uses navy for hundred, royal blue for marks and a small teal check accent. Transparent PNG supplied in brand/hundredmarks-logo.png. Generated with the built-in image generation tool. A vector master is not included.
+
+URL SYSTEM
+https://hundredmarks.com/{board}/class-{class}/{subject}/{chapter}/{topic}
+Example: /cbse/class-10/science/chemical-reactions-and-equations/balancing-chemical-equations
+
+The board segment prevents CBSE and ICSE pages from sharing ambiguous URLs. Class, subject, chapter and topic hubs form a crawlable hierarchy. Use descriptive lowercase slugs and hyphens. Do not put chemistry into the subject path for these CBSE lessons: the subject is Science. Chemistry is a visible chapter grouping. Keep chapter numbers in display labels and catalog data rather than the URL, so a numbering change does not force another URL migration.
+
+Future subjects: mathematics and social-science. Social Science can display discipline labels while keeping chapter/topic paths stable. Future ICSE content gets its own board and subject taxonomy; do not mechanically clone CBSE lessons and relabel them.
+
+IMPLEMENTED SEO
+- Clean server-served URLs; lesson text is present in the initial HTML.
+- Permanent HTTP 301 redirects from old /class-10-science URLs and .html aliases to their matching new pages; query parameters preserved.
+- Unique page titles, canonical URLs, descriptions and Open Graph text.
+- Board/class/subject breadcrumbs and LearningResource structured data on lessons.
+- WebSite and Organization structured data on hubs with the name hundredmarks.
+- Sitemap includes available hubs and lessons. ICSE coming-soon page is noindex,follow and omitted from the sitemap. Empty planned subjects/classes do not generate thin indexable pages.
+- Missing pages return actual HTTP 404 responses. Mobile layouts and visible links tested.
+
+Content coverage is explicitly CBSE Class 10 Science chemistry Chapters 1–4. 49 topics are provided, including NCERT-solution pages. This is not advertised as the complete Science syllabus. Supplied academic content has been preserved; a full curriculum/answer accuracy review has not been performed.
+
+EDITORIAL SEO — NEXT
+1. Verify every chapter against the intended board's current syllabus before claiming syllabus completeness. Record academic year and syllabus source in content data; change dates only after a real review.
+2. Add real author/reviewer identities, qualifications and an editorial corrections process when those details are supplied. Do not invent them.
+3. Give every topic one clear search intent: definition/explanation, worked examples, common mistakes, practice, and direct links to related topics. Use actual student questions naturally.
+4. Build genuine subject/class hub descriptions as coverage grows. Publish ICSE and new class pages only with useful board-specific content.
+5. Measure index coverage, impressions, clicks and real mobile performance in Search Console after public launch. No ranking or traffic guarantee is implied.
+
+AI / ANSWER SEARCH
+Clear definitions, worked steps, visible question-and-answer sections and crawlable text help readers and make the content interpretable. Keep structured data aligned with visible page content. The existing lesson FAQs are retained; special search presentation is not guaranteed. No special AI markup or artificial keyword repetition is needed.
+
+ASO — FUTURE APP, NOT IMPLEMENTED AS AN APP
+ASO means app-store optimization; AEO means answer-engine optimization. This work includes website and AI-search foundations. There is no native app or store listing yet.
+
+Candidate Google Play title: hundredmarks: School Learning
+Candidate short description: Understand CBSE Class 10 Science with notes, virtual labs and practice.
+Candidate iOS name: hundredmarks: School Learning
+Candidate iOS subtitle: CBSE Class 10 Science
+
+Use the same spelled-out wordmark and real product screenshots. At launch describe only features and subjects actually available. Expand listings when new content ships. Plan a square app icon derived from the brand, native accessibility checks, real support/privacy pages, localized screenshots, and app/universal links to the website topic paths after the app identifiers and platform requirements are known. Do not add smart app banners or store badges until a real app listing exists.
+
+PUBLIC LAUNCH
+The current deployment is a private review site. hundredmarks.com is the intended canonical domain; DNS and public access have not been changed.
+1. Connect and verify hundredmarks.com; choose one canonical hostname and HTTPS.
+2. Confirm public access only when ready for students and indexing.
+3. Verify real-host HTTP 200/301/404 responses and canonical URLs.
+4. Verify Search Console ownership and submit https://hundredmarks.com/sitemap.xml.
+5. Validate structured data and measure Core Web Vitals on the live domain.
+6. Retain legacy URL redirects long term; monitor old links and indexing.
+
+PRIMARY REFERENCES
+Google — URL migrations: https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes
+Google — canonical URLs: https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls
+Google — AI features and websites: https://developers.google.com/search/docs/appearance/ai-features
+Google Play — listing setup and field limits: https://support.google.com/googleplay/android-developer/answer/9859152
+Apple — product page: https://developer.apple.com/app-store/product-page/
+
+FINAL LOGO GENERATION BRIEF
+Create one horizontal wordmark with exact text “hundredmarks”, all lowercase and one continuous word. Spell out hundred; no numerals or separate monogram. Bold friendly geometric sans-serif; hundred in navy #15233d, marks in royal blue #254dd9, small teal check above final s. Preserve every letter. Transparent background, flat crisp edges, no gradient, slogan or mockup.

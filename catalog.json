@@ -1,0 +1,41 @@
+{
+  "brand": "hundredmarks",
+  "baseUrl": "https://hundredmarks.com",
+  "urlPattern": "/{board}/class-{class}/{subject}/{chapter}/{topic}",
+  "boards": [
+    {
+      "slug": "cbse",
+      "status": "available",
+      "classes": [
+        {
+          "number": 10,
+          "subjects": [
+            {
+              "slug": "science",
+              "status": "partial",
+              "availableChapters": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "slug": "mathematics",
+              "status": "planned"
+            },
+            {
+              "slug": "social-science",
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "icse",
+      "status": "planned",
+      "classes": []
+    }
+  ]
+}
