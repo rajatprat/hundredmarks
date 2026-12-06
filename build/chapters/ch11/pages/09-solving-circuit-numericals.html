@@ -1,0 +1,110 @@
+<!--META
+{
+ "slug": "solving-circuit-numericals",
+ "short": "Solving circuit numericals",
+ "minutes": 18,
+ "title": "How to Solve Electricity Numericals Step by Step | Class 10",
+ "description": "Unit conversions, a step-by-step method from the whole circuit to each component, worked mixed circuits and find-the-mistake practice for Class 10 Electricity.",
+ "h1": "Solving Electricity Numericals: From the Whole Circuit to Each Part",
+ "teaches": [
+  "Unit conversions (mA, kΩ, mm, kW, kWh, minutes)",
+  "Whole-circuit quantities vs component quantities",
+  "Mixed series–parallel circuits",
+  "Same current vs same voltage comparisons",
+  "Common mistakes in electricity numericals"
+ ],
+ "faqs": [
+  [
+   "How do you solve a circuit with resistors in series and parallel?",
+   "Find the equivalent resistance of each parallel group, add the series parts to get the total resistance, find the total current I = V/R, then work back to each component: series parts share the same current, parallel parts share the same voltage."
+  ],
+  [
+   "How many joules are there in 1 kWh?",
+   "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J."
+  ]
+ ]
+}
+META-->
+<p>Electricity numericals usually go wrong in one of two places: the <b>units</b> are not converted, or a quantity for the <b>whole circuit</b> is used for <b>one component</b> (or the other way round). This page fixes both, slowly.</p>
+
+<h2>Step 0: convert the units first</h2>
+<table>
+  <thead><tr><th>Given</th><th>Convert to</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>milliampere (mA)</td><td>ampere: ÷ 1000</td><td>500 mA = 0.5 A</td></tr>
+    <tr><td>kilo-ohm (kΩ)</td><td>ohm: × 1000</td><td>2.2 kΩ = 2200 Ω</td></tr>
+    <tr><td>kilowatt (kW)</td><td>watt: × 1000</td><td>1.5 kW = 1500 W</td></tr>
+    <tr><td>minutes, hours</td><td>seconds (for joules)</td><td>2 min = 120 s</td></tr>
+    <tr><td>diameter in mm</td><td>radius in m, then A = πr²</td><td>d = 0.4 mm → r = 0.2 mm = 0.2 × 10<sup>−3</sup> m</td></tr>
+    <tr><td>kWh</td><td>joules: × 3.6 × 10<sup>6</sup></td><td>2 kWh = 7.2 × 10<sup>6</sup> J</td></tr>
+  </tbody>
+</table>
+<div class="box tip"><span class="label">kWh or joules?</span><p>For an electricity bill, keep power in <b>kW</b> and time in <b>hours</b>: energy comes out in kWh ("units"). For heat in a lab question, use <b>W</b> and <b>seconds</b>: energy comes out in joules.</p></div>
+
+<h2>The method: whole circuit first, then each part</h2>
+<ol>
+  <li><b>Draw</b> the circuit and label every resistor.</li>
+  <li><b>Combine</b>: replace each parallel group by its equivalent resistance, then add the series parts. This gives the <b>total resistance</b>.</li>
+  <li><b>Total current</b> from the battery: I = V/R<sub>total</sub>.</li>
+  <li><b>Work back to each part</b>:
+    <ul>
+      <li>Parts in <b>series</b> carry the <b>same current</b>; the voltage <b>divides</b> (V = IR for each).</li>
+      <li>Parts in <b>parallel</b> have the <b>same voltage</b>; the current <b>divides</b> (I = V/R for each).</li>
+    </ul></li>
+  <li><b>Check</b>: the voltages round the circuit add up to the battery voltage; the branch currents add up to the total current.</li>
+</ol>
+
+<h2>Worked example: a mixed circuit</h2>
+<p><b>A 12 V battery is connected to a 2 Ω resistor in series with a parallel pair of 3 Ω and 6 Ω. Find (a) the total resistance, (b) the current from the battery, (c) the current in the 3 Ω and 6 Ω resistors, (d) the power used in the 3 Ω resistor.</b></p>
+<div class="reveal">
+  <div class="st"><b>Combine the parallel pair:</b> 1/R<sub>p</sub> = 1/3 + 1/6 = (2 + 1)/6 = 3/6, so R<sub>p</sub> = 6/3 = <b>2 Ω</b>. (Don't forget to flip!)</div>
+  <div class="st"><b>(a) Total:</b> 2 Ω (series) + 2 Ω (parallel pair) = <b>4 Ω</b>.</div>
+  <div class="st"><b>(b) Total current:</b> I = V/R = 12/4 = <b>3 A</b>. This is a <b>whole-circuit</b> quantity: it flows through the battery and the 2 Ω resistor.</div>
+  <div class="st"><b>Voltage split:</b> across the 2 Ω: V = 3 × 2 = 6 V. Across the parallel pair: 3 × 2 = 6 V. Check: 6 + 6 = 12 V ✓</div>
+  <div class="st"><b>(c) Branch currents:</b> both branches have <b>6 V</b> across them. 3 Ω: I = 6/3 = <b>2 A</b>. 6 Ω: I = 6/6 = <b>1 A</b>. Check: 2 + 1 = 3 A ✓</div>
+  <div class="st"><b>(d) Power in the 3 Ω:</b> P = V²/R = 6²/3 = <b>12 W</b> (or I²R = 2² × 3 = 12 W ✓). Use the <b>component's</b> V or I, not the battery's 12 V.</div>
+</div>
+
+<h2>Same current or same voltage?</h2>
+<p>A 4 Ω and an 8 Ω resistor: which one heats more?</p>
+<table>
+  <thead><tr><th></th><th>In series, 2 A through both</th><th>Each connected alone to 8 V</th></tr></thead>
+  <tbody>
+    <tr><td>Use</td><td>P = I²R (I is the same)</td><td>P = V²/R (V is the same)</td></tr>
+    <tr><td>4 Ω</td><td>2² × 4 = 16 W</td><td>8²/4 = 16 W</td></tr>
+    <tr><td>8 Ω</td><td>2² × 8 = <b>32 W</b> (hotter)</td><td>8²/8 = 8 W</td></tr>
+    <tr><td>Hotter one</td><td>the <b>bigger</b> resistance</td><td>the <b>smaller</b> resistance</td></tr>
+  </tbody>
+</table>
+<p>Same two resistors, opposite answers. Always ask first: what is the same here, the current or the voltage?</p>
+
+<h2>Find the mistake</h2>
+<details><summary><span class="q-num">M1.</span>"3 Ω and 6 Ω in parallel: 1/R<sub>p</sub> = 1/3 + 1/6 = 1/2, so R<sub>p</sub> = 0.5 Ω."</summary>
+<div class="ans">1/2 is the value of 1/R<sub>p</sub>. Flip it: <b>R<sub>p</sub> = 2 Ω</b>. Quick check: R<sub>p</sub> must be <b>smaller than the smallest</b> resistor (3 Ω) but not absurdly small.</div></details>
+<details><summary><span class="q-num">M2.</span>In the worked circuit, a student finds the current in the 3 Ω resistor as 12/3 = 4 A.</summary>
+<div class="ans">They used the <b>battery's</b> 12 V, but only <b>6 V</b> is across the parallel pair (the other 6 V is across the 2 Ω). Correct: 6/3 = 2 A.</div></details>
+<details><summary><span class="q-num">M3.</span>"A 2 kW heater runs for 3 hours: energy = 2 × 3 = 6 J."</summary>
+<div class="ans">kW × hours gives <b>kWh</b>, not J: 6 kWh = 6 × 3.6 × 10<sup>6</sup> = 2.16 × 10<sup>7</sup> J.</div></details>
+<details><summary><span class="q-num">M4.</span>"Wire of diameter 0.4 mm: A = π × 0.4² = 0.503 m²."</summary>
+<div class="ans">Two mistakes: use the <b>radius</b> (0.2 mm), and convert to <b>metres</b>: r = 0.2 × 10<sup>−3</sup> m, so A = π × (0.2 × 10<sup>−3</sup>)² ≈ 1.26 × 10<sup>−7</sup> m².</div></details>
+
+<h2>Your turn</h2>
+<details><summary><span class="q-num">P1.</span>A wire 2 m long has a diameter of 0.4 mm and resistivity 1.6 × 10<sup>−8</sup> Ω m. Find its resistance.</summary>
+<div class="ans">A = π(0.2 × 10<sup>−3</sup>)² ≈ 1.26 × 10<sup>−7</sup> m². R = ρl/A = (1.6 × 10<sup>−8</sup> × 2)/(1.26 × 10<sup>−7</sup>) ≈ <b>0.25 Ω</b>.</div></details>
+<details><summary><span class="q-num">P2.</span>A current of 500 mA flows through a 20 Ω resistor for 2 minutes. How much heat is produced?</summary>
+<div class="ans">I = 0.5 A, t = 120 s. H = I²Rt = 0.25 × 20 × 120 = <b>600 J</b>.</div></details>
+<details><summary><span class="q-num">P3.</span>A 2 kW heater is used for 30 minutes every day for 30 days. Find the energy in kWh and the cost at ₹8 per unit.</summary>
+<div class="ans">Energy = 2 kW × 0.5 h × 30 = <b>30 kWh</b> (30 units). Cost = 30 × 8 = <b>₹240</b>.</div></details>
+<details><summary><span class="q-num">P4.</span>A 60 W bulb and a 100 W bulb (both 220 V) are connected in parallel to 220 V. Find the current in each and the total current.</summary>
+<div class="ans">In parallel each gets 220 V, so each gives its rated power. I = P/V: 60/220 ≈ <b>0.27 A</b>; 100/220 ≈ <b>0.45 A</b>; total ≈ <b>0.73 A</b>.</div></details>
+<details><summary><span class="q-num">P5.</span>The same two bulbs are now connected in <b>series</b> to 220 V. Assuming their resistances stay the same, which glows brighter?</summary>
+<div class="ans">R = V²/P: 60 W bulb: 220²/60 ≈ 807 Ω; 100 W bulb: 220²/100 = 484 Ω. Total ≈ 1291 Ω, so I = 220/1291 ≈ 0.17 A, the same in both. P = I²R: 60 W bulb ≈ <b>23 W</b>, 100 W bulb ≈ <b>14 W</b>. In series, the <b>60 W bulb glows brighter</b>: same current, bigger resistance, more power. (A surprise that the "same current" rule explains.)</div></details>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Convert units first: mA → A, kΩ → Ω, kW → W, minutes → s, mm → m.</li>
+  <li>Whole circuit first (total R, total I), then each part.</li>
+  <li>Series: same current, voltages add. Parallel: same voltage, currents add.</li>
+  <li>For a component, use that component's own V or I.</li>
+  <li>Same current → bigger R heats more. Same voltage → smaller R heats more.</li>
+</ul>

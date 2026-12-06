@@ -1,0 +1,103 @@
+<!--META
+{
+ "slug": "direct-current-and-alternating-current",
+ "short": "Direct current and alternating current",
+ "minutes": 11,
+ "title": "Direct Current vs Alternating Current, 50 Hz | Class 10 Science",
+ "description": "What direct current (DC) and alternating current (AC) are, what 50 Hz means, and why AC is used to send power over long distances. Interactive graph and calculator.",
+ "h1": "Direct Current and Alternating Current",
+ "teaches": [
+  "Direct current (DC)",
+  "Alternating current (AC)",
+  "Frequency of AC: 50 Hz in India",
+  "Advantage of AC over DC",
+  "Sources of DC and AC"
+ ],
+ "faqs": [
+  [
+   "What is the difference between direct current and alternating current?",
+   "Direct current (DC) always flows in one direction. Alternating current (AC) keeps reversing its direction at regular intervals."
+  ],
+  [
+   "What is the frequency of AC in India?",
+   "50 Hz. The current completes 50 full cycles every second, so it changes direction 100 times every second. One cycle takes 1/50 s = 0.02 s."
+  ],
+  [
+   "What is the advantage of AC over DC?",
+   "AC voltage can be raised or lowered easily using transformers, so electric power can be sent over long distances at very high voltage and low current. This keeps the heating loss in the wires (I²R) small, so power can be transmitted over long distances without much loss of energy."
+  ],
+  [
+   "Give two sources of direct current.",
+   "A dry cell (battery) and a solar cell. A phone charger also gives DC, by converting the AC from the socket."
+  ]
+ ]
+}
+META-->
+<p>A torch runs on a battery. A fan runs from the wall socket. Both use electric current, but the current is of two different kinds. This page explains the difference, and why the electricity board sends <b>alternating current</b> to our homes.</p>
+<div class="box tip"><span class="label">Syllabus note</span><p>The 2026-27 NCERT book does not have a section on this, but the CBSE syllabus for 2026-27 lists "direct current, alternating current, frequency of AC, advantage of AC over DC". So learn it from this page.</p></div>
+
+<h2>1. Direct current (DC): one way only</h2>
+<p>In the circuits of Chapter 11, the current leaves the + terminal of the battery, goes round the circuit, and comes back to the − terminal. It always flows in the <b>same direction</b>. This is <b>direct current</b>.</p>
+<div class="box def"><span class="label">Direct current (DC)</span><p>A current that flows in <b>one direction only</b>.</p></div>
+<p>Sources of DC: dry cells and batteries (torch, remote, watch), solar cells, and the car battery. Your phone and laptop also need DC: the charger converts the AC from the socket into DC.</p>
+
+<h2>2. Alternating current (AC): back and forth</h2>
+<p>The current from the wall socket is different. It flows one way, slows down to zero, then flows the <b>other</b> way, slows to zero, and turns round again, over and over. This is <b>alternating current</b>. Power stations produce AC.</p>
+<div class="box def"><span class="label">Alternating current (AC)</span><p>A current that <b>reverses its direction</b> after equal intervals of time.</p></div>
+
+<div class="tool" id="ac">
+  <div class="lab-tag">Current graph · move the time slider and watch the direction</div>
+  <div class="inrow" style="align-items:center;gap:14px">
+    <label>Time <input type="range" id="ac-t" min="0" max="40" step="0.5" value="2.5" style="width:220px;border:0;padding:0"> <b id="ac-tl"></b></label>
+  </div>
+  <div style="overflow-x:auto"><svg viewBox="0 0 640 330" style="min-width:520px;width:100%;font-family:Nunito,sans-serif" role="img" aria-label="Graphs of direct and alternating current against time, with arrows showing current direction in a wire" id="ac-s"></svg></div>
+  <div class="obs" id="ac-o" aria-live="polite"></div>
+</div>
+
+<h2>3. Frequency: what "50 Hz" means</h2>
+<p>One complete back-and-forth (forward, back to zero, backward, back to zero) is called one <b>cycle</b>. The number of cycles in one second is the <b>frequency</b>, measured in <b>hertz (Hz)</b>.</p>
+<table><tbody>
+  <tr><td>Frequency of AC in India</td><td><b>50 Hz</b>: 50 cycles every second</td></tr>
+  <tr><td>Time for one cycle</td><td>1/50 s = <b>0.02 s</b> (20 milliseconds)</td></tr>
+  <tr><td>Changes of direction</td><td>Two in every cycle, so <b>100 times every second</b></td></tr>
+</tbody></table>
+<p>Move the slider above from 0 to 20 ms: you will see one full cycle and two changes of direction.</p>
+<div class="box mist"><span class="label">Common mistake</span><p>"50 Hz means the current changes direction 50 times a second." No: it completes 50 <b>cycles</b>, and each cycle has <b>two</b> reversals, so the direction changes <b>100</b> times a second.</p></div>
+
+<h2>4. What about the live and neutral wires?</h2>
+<p>NCERT calls the live wire "positive" and the neutral wire "negative". Those names come from DC circuits, and for AC mains they are only labels. The neutral wire is kept at nearly the same potential as the earth (about 0 V). The live wire's potential keeps swinging <b>above and below</b> it, 50 times a second. So the live wire is sometimes positive and sometimes negative compared with neutral, and the current in the appliance keeps reversing. What stays the same is that the live wire is the <b>dangerous</b> one: it is at a high potential relative to the earth, and touching it can give a shock.</p>
+<p>The "220 V" of our mains is a kind of average (called the effective value). The voltage actually swings between about +311 V and −311 V.</p>
+
+<h2>5. Advantage of AC over DC</h2>
+<p>Power stations are often hundreds of kilometres from cities. The long wires have resistance, and from Chapter 11 you know that a current I in a wire of resistance R wastes heat at the rate <b>I²R</b>. To waste less, we must send the power with a <b>small current</b>.</p>
+<p>Since P = VI, the same power can be sent as a small current if the <b>voltage is high</b>. For example, sending 100 kW through lines of total resistance 5 Ω:</p>
+<div class="tool" id="tr">
+  <div class="lab-tag">Transmission calculator · 100 kW through lines of 5 Ω · choose the voltage</div>
+  <div class="pick" id="tr-p"></div>
+  <div class="obs" id="tr-o" aria-live="polite"></div>
+</div>
+<p>Raising the voltage 11 times cuts the current 11 times, and the heating loss 121 times (11²). So power is sent at very high voltages, like 132 kV or 400 kV, and lowered again near our homes to 220 V.</p>
+<p>Here is where AC wins: the voltage of <b>AC can be stepped up and stepped down easily</b> using a device called a <b>transformer</b> (it has no moving parts). Ordinary DC cannot be changed this way. So:</p>
+<div class="box def"><span class="label">Advantage of AC over DC (the exam answer)</span><p>AC can be transmitted over <b>long distances without much loss of energy</b>, because its voltage can easily be raised (and later lowered) using transformers. High voltage means low current, and low current means little I²R heating loss in the wires.</p></div>
+<p style="color:var(--muted);font-size:15px">(For the curious: today some very long lines use high-voltage DC, using special electronic converters at each end. But the reason our homes get AC is the one above.)</p>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>DC flows in one direction only (cells, batteries, solar cells).</li>
+  <li>AC reverses direction at equal intervals (power stations, wall socket).</li>
+  <li>India: 220 V, 50 Hz. One cycle = 0.02 s; direction changes 100 times a second.</li>
+  <li>Advantage of AC: its voltage is easily changed by transformers, so it can be sent over long distances with little loss.</li>
+  <li>Live/neutral "positive/negative" are only labels for AC; the live wire alternates relative to neutral.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>What is the difference between direct current and alternating current? Name one source of each.</summary>
+<div class="ans">DC flows in one direction only; source: a dry cell or a solar cell. AC reverses its direction after equal intervals of time; source: a power station (the mains supply).</div></details>
+<details><summary><span class="q-num">Q2.</span>The frequency of AC in India is 50 Hz. (a) How long does one cycle take? (b) How many times does the current change direction in one second?</summary>
+<div class="ans">(a) 1/50 s = <b>0.02 s</b>. (b) Each cycle has two reversals, so 2 × 50 = <b>100 times</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>State one important advantage of AC over DC. Explain it.</summary>
+<div class="ans">AC can be transmitted over long distances without much loss of energy. Its voltage can be raised easily with a transformer; for the same power (P = VI), a higher voltage means a smaller current, and the heat wasted in the wires (I²R) becomes much smaller.</div></details>
+<details><summary><span class="q-num">Q4.</span>A power line sends the same power first at 10,000 V and then at 20,000 V. By what factor does the heating loss in the line change?</summary>
+<div class="ans">Doubling V halves the current (P = VI, P fixed). Loss = I²R, so it becomes (1/2)² = <b>one quarter</b> of the earlier loss.</div></details>
+<details><summary><span class="q-num">Q5.</span>A phone charger is plugged into a 220 V, 50 Hz socket. What kind of current goes into the charger, and what kind comes out to the phone?</summary>
+<div class="ans">AC goes in from the socket; the charger lowers the voltage and converts it to <b>DC</b> (about 5 V), because the phone's battery needs current in one direction.</div></details>

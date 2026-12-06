@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factors, Multiples, Prime and Composite Numbers | Class 10 Maths · CBSE | hundredmarks</title>
+<meta name="description" content="Factors, multiples, prime numbers, composite numbers, why 1 is not prime, coprime numbers and how to test if a number is prime, with a prime checker tool.">
+<link rel="canonical" href="https://hundredmarks.com/cbse/class-10/maths/real-numbers/factors-multiples-prime-and-composite-numbers">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Factors, Multiples, Prime and Composite Numbers | Class 10 Maths · CBSE | hundredmarks">
+<meta property="og:description" content="Factors, multiples, prime numbers, composite numbers, why 1 is not prime, coprime numbers and how to test if a number is prime, with a prime checker tool.">
+<meta property="og:url" content="https://hundredmarks.com/cbse/class-10/maths/real-numbers/factors-multiples-prime-and-composite-numbers">
+<meta property="og:site_name" content="hundredmarks">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Factors, Multiples, Prime and Composite Numbers", "description": "Factors, multiples, prime numbers, composite numbers, why 1 is not prime, coprime numbers and how to test if a number is prime, with a prime checker tool.", "educationalLevel": "CBSE Class 10", "learningResourceType": "Study notes", "inLanguage": "en-IN", "teaches": ["Factors and multiples", "Prime numbers", "Composite numbers", "Why 1 is neither prime nor composite", "Testing whether a number is prime", "Coprime numbers", "Divisibility rules"], "url": "https://hundredmarks.com/cbse/class-10/maths/real-numbers/factors-multiples-prime-and-composite-numbers", "isPartOf": {"@type": "Course", "name": "Class 10 Maths – Real Numbers"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hundredmarks.com/"}, {"@type": "ListItem", "position": 2, "name": "CBSE", "item": "https://hundredmarks.com/cbse"}, {"@type": "ListItem", "position": 3, "name": "Class 10", "item": "https://hundredmarks.com/cbse/class-10"}, {"@type": "ListItem", "position": 4, "name": "Maths", "item": "https://hundredmarks.com/cbse/class-10/maths"}, {"@type": "ListItem", "position": 5, "name": "Real Numbers", "item": "https://hundredmarks.com/cbse/class-10/maths/real-numbers"}, {"@type": "ListItem", "position": 6, "name": "Factors, Multiples, Prime and Composite Numbers", "item": "https://hundredmarks.com/cbse/class-10/maths/real-numbers/factors-multiples-prime-and-composite-numbers"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a prime number?", "acceptedAnswer": {"@type": "Answer", "text": "A natural number with exactly two factors: 1 and itself. Examples: 2, 3, 5, 7, 11, 13."}}, {"@type": "Question", "name": "Is 1 a prime number?", "acceptedAnswer": {"@type": "Answer", "text": "No. 1 has only one factor (itself), but a prime must have exactly two factors. 1 is neither prime nor composite."}}, {"@type": "Question", "name": "What are coprime numbers?", "acceptedAnswer": {"@type": "Answer", "text": "Two numbers are coprime if their only common factor is 1, that is, their HCF is 1. Example: 8 and 9. The numbers themselves need not be prime."}}, {"@type": "Question", "name": "How do you check whether a number is prime?", "acceptedAnswer": {"@type": "Answer", "text": "Divide it by every prime up to its square root. If none of them divides it exactly, the number is prime. For 97, √97 ≈ 9.8, so test 2, 3, 5, 7: none divides 97, so 97 is prime."}}]}]}</script>
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=fdf7e66c6c01"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=e3547c8ec1ef"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=591338e66c0e"></script></head>
+<body>
+
+<header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/cbse/class-10/maths">Maths</a><a href="/icse">ICSE <small>Coming soon</small></a><a class="nav-cta" href="/cbse/class-10">Class 10</a></nav></header>
+
+<div class="wrap">
+
+<aside>
+  <nav aria-label="Chapter sections">
+    <h2><a href="/cbse/class-10/maths/real-numbers" style="color:inherit;text-decoration:none">Chapter 1 · Real Numbers</a></h2>
+    <ol>
+      <li><a href="/cbse/class-10/maths/real-numbers/types-of-numbers-real-numbers">Types of numbers</a></li>
+      <li><a class="here" aria-current="page" href="/cbse/class-10/maths/real-numbers/factors-multiples-prime-and-composite-numbers">Factors and prime numbers</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/prime-factorisation-factor-tree">Prime factorisation</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/fundamental-theorem-of-arithmetic">Fundamental Theorem of Arithmetic</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/hcf-and-lcm-by-prime-factorisation">HCF and LCM by prime factorisation</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/hcf-lcm-relation-and-word-problems">HCF × LCM rule and word problems</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/proof-by-contradiction-and-theorem-1-2">Proof by contradiction, Theorem 1.2</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/prove-root-2-root-3-root-5-irrational">Proving √2, √3, √5 irrational</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/irrationality-of-5-minus-root-3-and-3-root-2">Proving 5 − √3, 3√2 irrational</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/ncert-solutions">NCERT solutions</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/chapter-test">Chapter test (with marking scheme)</a></li>
+    </ol>
+  </nav>
+</aside>
+
+<main>
+<article data-equation-kind="maths"><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-10">Class 10</a> / <a href="/cbse/class-10/maths">Maths</a> · Chapter 1</div>
+
+<div class="crumbs"><a href="/cbse/class-10/maths">Class 10 Maths</a> › <a href="/cbse/class-10/maths/real-numbers">Chapter 1: Real Numbers</a> › Factors and prime numbers</div>
+
+<h1>Factors, Multiples, Prime and Composite Numbers</h1>
+<p class="sub">Class 10 Maths · Chapter 1 · Section 2 of 11 · about 14 minutes to read</p>
+
+<p>The whole chapter is built on prime numbers. So we start with the simplest idea of all: how one number fits exactly into another.</p>
+
+<h2>1. Factors: arranging chocolates</h2>
+<p>You have <b>12 chocolates</b> and want to put them in a box in neat rows, every row the same length, with none left over. How many ways can you do it?</p>
+<div class="tscroll"><table>
+  <thead><tr><th>Number of rows</th><th>Chocolates in each row</th><th>Check</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>12</td><td>1 × 12 = 12</td></tr>
+    <tr><td>2</td><td>6</td><td>2 × 6 = 12</td></tr>
+    <tr><td>3</td><td>4</td><td>3 × 4 = 12</td></tr>
+    <tr><td>4</td><td>3</td><td>4 × 3 = 12</td></tr>
+    <tr><td>6</td><td>2</td><td>6 × 2 = 12</td></tr>
+    <tr><td>12</td><td>1</td><td>12 × 1 = 12</td></tr>
+  </tbody>
+</table></div>
+<p>5 rows does not work: 12 ÷ 5 = 2, remainder 2. Two chocolates would be left over.</p>
+<p>The numbers that worked, 1, 2, 3, 4, 6 and 12, are the <b>factors</b> of 12.</p>
+<div class="box def"><span class="label">Factor</span><p>A number b is a <b>factor</b> of a if b divides a exactly, that is, with <b>remainder 0</b>. We also say "b <b>divides</b> a".</p></div>
+<p>So "3 divides 12" means 12 ÷ 3 leaves no remainder. "5 divides 12" is false, because the remainder is 2.</p>
+<p>Notice that factors come in <b>pairs</b> that multiply to 12: (1, 12), (2, 6), (3, 4). We will use this pairing soon.</p>
+
+<h2>2. Multiples: the times table</h2>
+<p>Going the other way: the <b>multiples</b> of 4 are the numbers in the 4 times table: 4, 8, 12, 16, 20, … They never end.</p>
+<p>The two words describe the same fact from two sides:</p>
+<div class="big-eq typeset-equation"><span class="math-line"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">3 \times  4 = 12</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">12</span></span></span></span></span></div>
+<p style="text-align:center">3 and 4 are <b>factors</b> of 12. &#160;·&#160; 12 is a <b>multiple</b> of 3 and of 4.</p>
+
+<h2>3. Prime numbers: numbers that can't be arranged</h2>
+<p>Now take <b>7 chocolates</b>. Try to make neat rows: 2 rows? 7 ÷ 2 leaves 1. 3 rows? Leaves 1. 4, 5, 6 rows? All leave something over. The only ways are 1 row of 7, or 7 rows of 1.</p>
+<p>So 7 has only <b>two</b> factors: 1 and 7. A number like this is called a <b>prime number</b>.</p>
+<div class="box def"><span class="label">Prime number</span><p>A natural number that has <b>exactly two</b> factors: 1 and the number itself.</p></div>
+<p>The primes up to 50 are:</p>
+<p class="big" style="text-align:center">2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47</p>
+<p>2 is the <b>only even prime</b>. Every other even number can be divided by 2, so it has at least three factors (1, 2 and itself).</p>
+
+<h2>4. Composite numbers and the special number 1</h2>
+<p>12 has six factors. A number with <b>more than two</b> factors is called <b>composite</b>.</p>
+<div class="box def"><span class="label">Composite number</span><p>A natural number that has <b>more than two</b> factors. Examples: 4, 6, 8, 9, 10, 12, 15.</p></div>
+<p>What about <b>1</b>? Its only factor is 1. That is <b>one</b> factor, not two. So:</p>
+<div class="box warn"><span class="label">Remember</span><p><b>1 is neither prime nor composite.</b> On the page about the Fundamental Theorem of Arithmetic you will see the real reason mathematicians keep 1 out of the primes.</p></div>
+
+<h2>5. How to test whether a number is prime</h2>
+<p>Is 91 prime? It looks prime, but let us check properly. We could divide 91 by every number from 2 to 90, but there is a big shortcut.</p>
+<p>Remember that factors come in <b>pairs</b>. If 91 = a × b, then one of a and b must be <b>small</b>: at most <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>91</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{91}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">91</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span>. Why? If both were bigger than <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>91</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{91}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">91</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span>, their product would be bigger than <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>91</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{91}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">91</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span> × <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>91</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{91}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">91</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span> = 91. That is impossible.</p>
+<p><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>91</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{91}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">91</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span> is about 9.5. So we only need to test the <b>primes up to 9</b>: 2, 3, 5, 7. (We don't need to test 4, 6, 8 or 9: if 4 divided 91, then 2 would too.)</p>
+<div class="tscroll"><table>
+  <thead><tr><th>Divide 91 by</th><th>Result</th></tr></thead>
+  <tbody>
+    <tr><td>2</td><td>91 is odd: no</td></tr>
+    <tr><td>3</td><td>Digit sum 9 + 1 = 10, not divisible by 3: no</td></tr>
+    <tr><td>5</td><td>Last digit is not 0 or 5: no</td></tr>
+    <tr><td>7</td><td>91 ÷ 7 = <b>13</b> exactly. Yes!</td></tr>
+  </tbody>
+</table></div>
+<p>So 91 = 7 × 13 is <b>composite</b>. It only looked prime.</p>
+<div class="box tip"><span class="label">The rule</span><p>To check if n is prime, divide it by each prime up to <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{n}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.2397em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8003em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal">n</span></span></span><span style="top:-2.7603em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2397em;"><span></span></span></span></span></span></span></span></span></span>. If <b>none</b> divides it, n is prime. If <b>one</b> does, n is composite.</p></div>
+
+<div class="tool" id="pc">
+  <div class="lab-tag">Prime checker · type any number and press Check</div>
+  <div class="inrow"><input id="pc-n" inputmode="numeric" value="91" aria-label="Number to check"><button class="tbtn" id="pc-b" style="font-size:16px;padding:8px 16px">Check</button><div class="err" id="pc-e"></div></div>
+  <div class="pick" id="pc-q"></div>
+  <div class="obs" id="pc-o" aria-live="polite"></div>
+</div>
+
+<h2>6. Divisibility rules (to factorise quickly)</h2>
+<p>These rules let you spot small factors without long division. You will use them all the time in this chapter.</p>
+<div class="tscroll"><table>
+  <thead><tr><th>A number is divisible by</th><th>if</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>2</td><td>its last digit is 0, 2, 4, 6 or 8</td><td>3,826</td></tr>
+    <tr><td>3</td><td>the sum of its digits is divisible by 3</td><td>3825: 3+8+2+5 = 18 ✓</td></tr>
+    <tr><td>4</td><td>the number formed by its last two digits is divisible by 4</td><td>5,316: 16 ✓</td></tr>
+    <tr><td>5</td><td>its last digit is 0 or 5</td><td>3,825</td></tr>
+    <tr><td>9</td><td>the sum of its digits is divisible by 9</td><td>3825: 18 ✓</td></tr>
+    <tr><td>10</td><td>its last digit is 0</td><td>140</td></tr>
+    <tr><td>11</td><td>(sum of digits in odd places) − (sum in even places) is 0 or a multiple of 11</td><td>5005: (5+0) − (0+5) = 0 ✓</td></tr>
+  </tbody>
+</table></div>
+
+<h2>7. Coprime numbers</h2>
+<p>Look at 8 and 9. Factors of 8: 1, 2, 4, 8. Factors of 9: 1, 3, 9. The only factor they share is <b>1</b>.</p>
+<div class="box def"><span class="label">Coprime (co-prime) numbers</span><p>Two numbers are <b>coprime</b> if their only common factor is 1.</p></div>
+<div class="box mist"><span class="label">Common confusion</span><p>Coprime numbers do <b>not</b> have to be prime. 8 and 9 are both composite, yet they are coprime. And two different primes, like 5 and 7, are always coprime.</p></div>
+<p>Coprime numbers are very important later. When we write a fraction in its <b>lowest terms</b> (like <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>6</mn><mn>8</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{6}{8}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">8</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span> = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{3}{4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>), the top and bottom become coprime. The proof that <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">2</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span> is irrational starts exactly there.</p>
+
+<h2>8. How many primes are there?</h2>
+<p>Primes get rarer as numbers grow (there are 25 primes below 100, but only 21 between 100 and 200). Do they ever stop? No: <b>there are infinitely many primes</b>. This was known to Euclid, over 2,000 years ago.</p>
+<div class="box tip"><span class="label">Did you know? (Euclid's idea, not for the exam)</span><p>Take some primes, say 2, 3 and 5. Multiply them and add 1: 2 × 3 × 5 + 1 = 31. Dividing 31 by 2, 3 or 5 leaves remainder 1, so none of them is a factor. So 31 is either a new prime, or it is made of primes that were not in our list. Either way, our list was not complete. This works for any list, so no list of primes can ever be complete.</p></div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>b is a factor of a (b divides a) if a ÷ b leaves remainder 0.</li>
+  <li>Prime: exactly two factors (1 and itself). 2 is the only even prime.</li>
+  <li>Composite: more than two factors. 1 is neither prime nor composite.</li>
+  <li>To test n for primality, try only the primes up to <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{n}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.2397em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8003em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal">n</span></span></span><span style="top:-2.7603em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2397em;"><span></span></span></span></span></span></span></span></span></span>.</li>
+  <li>Coprime: only common factor is 1 (e.g. 8 and 9). They need not be prime.</li>
+  <li>There are infinitely many primes.</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="d" data-why="51 = 3 × 17 (digit sum 5 + 1 = 6 is divisible by 3). 87 = 3 × 29, and 1 is not prime. 53 has no prime factor up to √53 ≈ 7.3 (2, 3, 5, 7 all fail), so it is prime.">
+  <p>1. Which one is a prime number?</p>
+  <button data-k="a">(a) 1</button>
+  <button data-k="b">(b) 51</button>
+  <button data-k="c">(c) 87</button>
+  <button data-k="d">(d) 53</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="Factors of 15: 1, 3, 5, 15. Factors of 28: 1, 2, 4, 7, 14, 28. Only 1 is common, so they are coprime, even though neither is prime.">
+  <p>2. Which pair is coprime?</p>
+  <button data-k="a">(a) 15 and 28</button>
+  <button data-k="b">(b) 12 and 18</button>
+  <button data-k="c">(c) 21 and 35</button>
+  <button data-k="d">(d) 6 and 9</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Write all the factors of 36 in pairs.</summary>
+<div class="ans">(1, 36), (2, 18), (3, 12), (4, 9), (6, 6). So the factors are 1, 2, 3, 4, 6, 9, 12, 18, 36. (36 is a perfect square, so 6 pairs with itself and the number of factors is odd: 9.)</div></details>
+<details><summary><span class="q-num">Q2.</span>Is 221 prime? Show your test.</summary>
+<div class="ans"><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>221</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{221}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">221</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span> ≈ 14.9, so test the primes 2, 3, 5, 7, 11, 13. 221 is odd (not 2); digit sum 5 (not 3); doesn't end in 0 or 5; 221 ÷ 7 = 31 r 4; 221 ÷ 11 = 20 r 1; 221 ÷ 13 = <b>17</b> exactly. So 221 = 13 × 17 is <b>composite</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Is 157 prime?</summary>
+<div class="ans"><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>157</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{157}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">157</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span> ≈ 12.5. Test 2, 3, 5, 7, 11: 157 is odd; digit sum 13 (not 3); last digit 7 (not 5); 157 ÷ 7 = 22 r 3; 157 ÷ 11 = 14 r 3. None divides it, so 157 is <b>prime</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>"The product of two prime numbers is always odd." True or false?</summary>
+<div class="ans"><b>False.</b> 2 is a prime, and 2 × 3 = 6 is even. The statement is only true when both primes are odd.</div></details>
+<details><summary><span class="q-num">Q5.</span>Give two composite numbers that are coprime.</summary>
+<div class="ans">For example <b>4 and 9</b> (factors 1, 2, 4 and 1, 3, 9: only 1 is common). Others: 8 and 15, 25 and 27.</div></details>
+
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>What is a prime number?</summary><div class="ans">A natural number with exactly two factors: 1 and itself. Examples: 2, 3, 5, 7, 11, 13.</div></details>
+<details><summary>Is 1 a prime number?</summary><div class="ans">No. 1 has only one factor (itself), but a prime must have exactly two factors. 1 is neither prime nor composite.</div></details>
+<details><summary>What are coprime numbers?</summary><div class="ans">Two numbers are coprime if their only common factor is 1, that is, their HCF is 1. Example: 8 and 9. The numbers themselves need not be prime.</div></details>
+<details><summary>How do you check whether a number is prime?</summary><div class="ans">Divide it by every prime up to its square root. If none of them divides it exactly, the number is prime. For 97, <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>97</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{97}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">97</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span> ≈ 9.8, so test 2, 3, 5, 7: none divides 97, so 97 is prime.</div></details>
+</div>
+
+<nav class="next" aria-label="Section navigation">
+  <a href="/cbse/class-10/maths/real-numbers/types-of-numbers-real-numbers"><small>Previous</small><b>← Types of numbers</b></a>
+  <a class="right" href="/cbse/class-10/maths/real-numbers/prime-factorisation-factor-tree"><small>Next section</small><b>Prime factorisation →</b></a>
+</nav>
+
+</article>
+</main>
+</div>
+<script>
+/* hundredmarks – maths helpers. Everything responds to the student; nothing moves on its own. */
+function $(id){return document.getElementById(id);}
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t;}return a;}
+function lcm(a,b){return a/gcd(a,b)*b;}
+function isPrime(n){if(n<2||n%1)return false;for(var d=2;d*d<=n;d++)if(n%d===0)return false;return true;}
+/* {2:3,3:2,5:1} for 360 */
+function factorize(n){var f={},d=2;while(n>1&&d*d<=n){while(n%d===0){f[d]=(f[d]||0)+1;n/=d;}d++;}if(n>1)f[n]=(f[n]||0)+1;return f;}
+function primeList(n){var f=factorize(n),o=[];Object.keys(f).map(Number).sort(function(a,b){return a-b;}).forEach(function(p){for(var i=0;i<f[p];i++)o.push(p);});return o;}
+var SUP='⁰¹²³⁴⁵⁶⁷⁸⁹';
+function sup(k){return String(k).split('').map(function(c){return SUP[+c];}).join('');}
+/* "2³ × 3² × 5" */
+function powStr(f){var ks=Object.keys(f).map(Number).sort(function(a,b){return a-b;});if(!ks.length)return '1';return ks.map(function(p){return f[p]>1?p+sup(f[p]):String(p);}).join(' × ');}
+function fmtN(n){return n.toLocaleString('en-IN');}
+function readInt(id,lo,hi){var v=($(id).value||'').replace(/[, ]/g,'');if(!/^\d+$/.test(v))return null;v=+v;return(v>=lo&&v<=hi)?v:null;}
+
+/* Step-by-step reveal: <div class="reveal"><div class="st">…</div>…</div> */
+(function(){
+  document.querySelectorAll('.reveal').forEach(function(box){
+    var st=[].slice.call(box.querySelectorAll(':scope > .st'));if(!st.length)return;
+    var shown=1;
+    var bar=document.createElement('div');bar.className='rv-bar';
+    var b1=document.createElement('button');b1.className='tbtn';b1.type='button';
+    var b2=document.createElement('button');b2.className='tbtn';b2.type='button';b2.textContent='Show all steps';
+    var b3=document.createElement('button');b3.className='tbtn';b3.type='button';b3.textContent='Start again';
+    bar.appendChild(b1);bar.appendChild(b2);bar.appendChild(b3);box.appendChild(bar);
+    function upd(){st.forEach(function(e,i){e.hidden=i>=shown;});var left=st.length-shown;
+      b1.textContent=left?'Show next step ('+left+' left)':'All steps shown';b1.disabled=!left;b2.hidden=!left;b3.hidden=shown<2;}
+    b1.onclick=function(){if(shown<st.length){shown++;upd();}};
+    b2.onclick=function(){shown=st.length;upd();};
+    b3.onclick=function(){shown=1;upd();};
+    upd();
+  });
+})();
+
+/* Quick-check multiple choice: <div class="mcq" data-ans="b"><p>Q</p><button data-k="a">…</button>…<div class="fb"></div></div> */
+(function(){
+  document.querySelectorAll('.mcq').forEach(function(q){
+    var fb=q.querySelector('.fb'),ans=q.getAttribute('data-ans');
+    q.querySelectorAll('button[data-k]').forEach(function(b){
+      b.type='button';
+      b.onclick=function(){
+        q.querySelectorAll('button[data-k]').forEach(function(x){x.classList.remove('right','wrong');});
+        var ok=b.getAttribute('data-k')===ans;b.classList.add(ok?'right':'wrong');
+        if(ok)q.querySelector('button[data-k="'+ans+'"]').classList.add('right');
+        fb.innerHTML=(ok?'<span class="ok">Correct.</span> ':'<span class="bad">Not quite. Try again.</span> ')+(ok?(q.getAttribute('data-why')||''):'');
+      };
+    });
+  });
+})();
+
+/* Factor tree SVG. Splits by the smallest prime each time (left leaf = prime). */
+function factorTreeSVG(n,maxDepth){
+  var nodes=[],x0=40,dx=56,dy=58,depth=0,cur=n,y=28;
+  var s='',x=x0+40;
+  var steps=[];while(cur>1&&!isPrime(cur)&&steps.length<(maxDepth||99)){var p=primeList(cur)[0];steps.push([cur,p,cur/p]);cur=cur/p;}
+  var W=Math.max(260,x0+80+dx*(steps.length+1)),H=y+dy*(steps.length)+40;
+  var cx=x0+20;
+  function circ(cx,cy,v,prime){var w=Math.max(30,String(v).length*10+14);
+    return '<rect x="'+(cx-w/2)+'" y="'+(cy-15)+'" width="'+w+'" height="30" rx="15" fill="'+(prime?'#e8f5e9':'#fff')+'" stroke="'+(prime?'#2e7d32':'#9aa0ad')+'" stroke-width="1.6"/><text x="'+cx+'" y="'+(cy+5)+'" text-anchor="middle" font-size="15" font-weight="800" fill="'+(prime?'#2e7d32':'#1f2430')+'">'+fmtN(v)+'</text>';}
+  var px=cx+60,py=y;
+  s+=circ(px,py,n,isPrime(n));
+  steps.forEach(function(t,i){var ly=py+dy,lx=px-50,rx=px+50;
+    s+='<line x1="'+px+'" y1="'+(py+15)+'" x2="'+lx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/><line x1="'+px+'" y1="'+(py+15)+'" x2="'+rx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/>';
+    s+=circ(lx,ly,t[1],true)+circ(rx,ly,t[2],isPrime(t[2])||t[2]===1);
+    px=rx;py=ly;});
+  W=Math.max(W,px+60);
+  return {svg:'<svg viewBox="0 0 '+W+' '+(py+30)+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif" role="img" aria-label="Factor tree of '+n+'">'+s+'</svg>',steps:steps};
+}
+
+(function(){
+var Q=$('pc-q');
+[91,97,1,2,51,221,2027,1001,7429].forEach(function(n){var b=document.createElement('button');b.type='button';b.textContent=n;b.onclick=function(){$('pc-n').value=n;run();};Q.appendChild(b);});
+function run(){
+  var n=readInt('pc-n',1,1e10),O=$('pc-o');$('pc-e').textContent='';
+  if(n===null){$('pc-e').textContent='Type a whole number from 1 to 10,000,000,000.';O.innerHTML='';return;}
+  if(n===2||n===3){O.innerHTML='<b>'+n+'</b> is <span class="ok">prime</span>: its only factors are 1 and '+n+'. (There is no smaller prime to test.)';return;}
+  if(n===1){O.innerHTML='<b>1</b> has only one factor (itself). It is <b>neither prime nor composite</b>.';return;}
+  var r=Math.sqrt(n),ps=[];for(var d=2;d<=r;d++)if(isPrime(d))ps.push(d);
+  var hit=null,rows=[];
+  for(var i=0;i<ps.length;i++){var p=ps[i];if(n%p===0){hit=p;rows.push('÷ '+p+' = '+fmtN(n/p)+' exactly <span class="bad">← a factor!</span>');break;}
+    if(rows.length<12)rows.push('÷ '+p+' leaves remainder '+(n%p));else if(rows.length===12)rows.push('… (and so on)');}
+  var s='√'+fmtN(n)+' ≈ '+(Math.round(r*100)/100)+', so we test the primes up to '+Math.floor(r)+(ps.length?': '+(ps.length>15?ps.slice(0,15).join(', ')+', … ('+ps.length+' primes)':ps.join(', ')):' (there are none)')+'.<div class="work">'+(rows.length?fmtN(n)+' '+rows.join('<br>'+fmtN(n)+' '):'nothing to test')+'</div>';
+  if(hit)s+='<b>'+fmtN(n)+' = '+hit+' × '+fmtN(n/hit)+'</b>, so it is <span class="bad">composite</span>.';
+  else s+='No prime up to √'+fmtN(n)+' divides it, so <b>'+fmtN(n)+'</b> is <span class="ok">prime</span>.';
+  O.innerHTML=s;}
+$('pc-b').onclick=run;$('pc-n').addEventListener('keydown',function(e){if(e.key==='Enter')run();});run();
+})();
+
+</script>
+</body>
+</html>

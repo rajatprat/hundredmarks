@@ -1,0 +1,151 @@
+<!--META
+{
+ "slug": "proof-by-contradiction-and-theorem-1-2",
+ "short": "Proof by contradiction, Theorem 1.2",
+ "minutes": 14,
+ "title": "Proof by Contradiction and Theorem 1.2 (p divides a²) | Class 10",
+ "description": "What a proof is, how proof by contradiction works, and Theorem 1.2: if a prime p divides a², then p divides a. Explained with examples, before proving √2 irrational.",
+ "h1": "Proof by Contradiction and Theorem 1.2",
+ "teaches": [
+  "Why checking examples is not a proof",
+  "Proof by contradiction",
+  "Lowest terms and coprime numerator and denominator",
+  "Theorem 1.2: if a prime p divides a², then p divides a",
+  "Why p must be prime in Theorem 1.2"
+ ],
+ "faqs": [
+  [
+   "What is proof by contradiction?",
+   "You assume the opposite of what you want to prove, then reason correctly until you reach something impossible. Since correct reasoning cannot lead to an impossible result, the assumption must be false, so the original statement is true."
+  ],
+  [
+   "What does Theorem 1.2 in Class 10 Real Numbers say?",
+   "Let p be a prime number. If p divides a², then p divides a, where a is a positive integer."
+  ],
+  [
+   "Why must p be prime in Theorem 1.2?",
+   "Because it fails for composite numbers. 4 divides 36 = 6², but 4 does not divide 6."
+  ]
+ ]
+}
+META-->
+<p>The big goal of the rest of this chapter is to <b>prove</b> that √2 is irrational. Before that, we need two tools: a way of proving things called <b>proof by contradiction</b>, and a small fact about primes called <b>Theorem 1.2</b>. This page builds both, slowly.</p>
+
+<h2>1. Why examples are not enough</h2>
+<p>Look at the formula n² + n + 41. Put in n = 0, 1, 2, 3, …</p>
+<table>
+  <thead><tr><th>n</th><th>n² + n + 41</th><th>Prime?</th></tr></thead>
+  <tbody>
+    <tr><td>0</td><td>41</td><td class="yes">prime</td></tr>
+    <tr><td>1</td><td>43</td><td class="yes">prime</td></tr>
+    <tr><td>2</td><td>47</td><td class="yes">prime</td></tr>
+    <tr><td>3</td><td>53</td><td class="yes">prime</td></tr>
+    <tr><td>…</td><td>…</td><td class="yes">prime every time, up to n = 39</td></tr>
+    <tr><td>40</td><td>1681 = 41 × 41</td><td class="no">not prime!</td></tr>
+  </tbody>
+</table>
+<p>Forty examples in a row worked, and then it failed. So in maths, "it worked for every example I tried" is <b>not</b> a proof. A <b>proof</b> is an argument that shows a statement is true in <b>every</b> case, with each step following from facts we already know.</p>
+
+<h2>2. Proof by contradiction: the detective's method</h2>
+<p>A detective wants to show that Mohan did <b>not</b> take the cake from the kitchen. She says:</p>
+<ol>
+  <li>"Suppose Mohan <b>did</b> take it." (assume the opposite)</li>
+  <li>"Then he was in the kitchen at 4 p.m."</li>
+  <li>"But at 4 p.m. he was on the cricket field, and 30 people saw him." (something impossible)</li>
+  <li>"So my supposition must be wrong. Mohan did not take the cake."</li>
+</ol>
+<p>That is proof by contradiction. In maths:</p>
+<div class="box def"><span class="label">Proof by contradiction</span>
+<ol style="margin:6px 0 0">
+  <li><b>Assume the opposite</b> of what you want to prove.</li>
+  <li><b>Reason correctly</b>, step by step, from that assumption.</li>
+  <li>Reach a <b>contradiction</b>: something that clashes with a known fact or with the assumption itself.</li>
+  <li><b>Conclude</b> that the assumption was false, so the original statement is true.</li>
+</ol></div>
+
+<h3>A first maths example</h3>
+<p><b>Prove that there is no largest even number.</b></p>
+<div class="reveal">
+  <div class="st"><b>Assume the opposite:</b> suppose there is a largest even number. Call it N.</div>
+  <div class="st"><b>Reason:</b> N + 2 is also even (even + even = even), and N + 2 is bigger than N.</div>
+  <div class="st"><b>Contradiction:</b> we found an even number bigger than the "largest" even number. Impossible.</div>
+  <div class="st"><b>Conclude:</b> our assumption was false. There is no largest even number.</div>
+</div>
+
+<h2>3. A fact about fractions: lowest terms</h2>
+<p>Any fraction can be simplified by cancelling common factors until the top and bottom have <b>no common factor except 1</b>:</p>
+<div class="big-eq">24/36 → (÷ 2) 12/18 → (÷ 2) 6/9 → (÷ 3) 2/3</div>
+<p>Now 2 and 3 are <b>coprime</b>. This is called writing the fraction in <b>lowest terms</b>.</p>
+<div class="box tip"><span class="label">We will use this</span><p>So if a number is rational, we can always write it as <span class="fr"><span>a</span><span>b</span></span> where <b>a and b are coprime</b> (b ≠ 0). The √2 proof starts exactly here.</p></div>
+
+<h2>4. Theorem 1.2: if a prime divides a², it divides a</h2>
+<p>First, some experiments. Take a number a, square it, and see which primes divide a².</p>
+<table>
+  <thead><tr><th>a</th><th>a = (primes)</th><th>a²</th><th>a² = (primes)</th><th>Primes that divide a²</th><th>Do they divide a?</th></tr></thead>
+  <tbody>
+    <tr><td>6</td><td>2 × 3</td><td>36</td><td>2 × 2 × 3 × 3</td><td>2, 3</td><td class="yes">yes, both</td></tr>
+    <tr><td>10</td><td>2 × 5</td><td>100</td><td>2 × 2 × 5 × 5</td><td>2, 5</td><td class="yes">yes, both</td></tr>
+    <tr><td>21</td><td>3 × 7</td><td>441</td><td>3 × 3 × 7 × 7</td><td>3, 7</td><td class="yes">yes, both</td></tr>
+    <tr><td>12</td><td>2² × 3</td><td>144</td><td>2⁴ × 3²</td><td>2, 3</td><td class="yes">yes, both</td></tr>
+  </tbody>
+</table>
+<p>Squaring a number just <b>doubles each prime</b> in it. It never brings in a new prime. So the primes in a² are exactly the primes in a.</p>
+<div class="box def"><span class="label">Theorem 1.2</span><p>Let p be a prime number. If p divides a², then p divides a, where a is a positive integer.</p></div>
+
+<h3>Proof (step by step)</h3>
+<div class="reveal">
+  <div class="st">Write the prime factorisation of a: a = p₁ × p₂ × … × pₙ, where p₁, p₂, …, pₙ are primes (some may repeat).</div>
+  <div class="st">Square it: a² = (p₁ × p₂ × … × pₙ) × (p₁ × p₂ × … × pₙ). So the primes in a² are p₁, p₂, …, pₙ again, each twice.</div>
+  <div class="st">We are told the prime p divides a². So p is one of the prime factors of a².</div>
+  <div class="st">By the <b>uniqueness</b> part of the Fundamental Theorem of Arithmetic, the only prime factors of a² are p₁, p₂, …, pₙ. So p must be one of p₁, p₂, …, pₙ.</div>
+  <div class="st">Since p is one of the primes that make up a, <b>p divides a</b>. ∎</div>
+</div>
+<p>(NCERT marks this proof "not from the examination point of view". You must know and <b>use</b> the theorem; you will not be asked to prove it.)</p>
+
+<h3>Why p must be a prime</h3>
+<p>Try the statement with a composite number, 4. Take a = 6: a² = 36, and <b>4 divides 36</b> (36 = 4 × 9). But <b>4 does not divide 6</b>. So the statement is false for 4.</p>
+<p>What went wrong? 4 = 2 × 2 needs two 2s. 36 has two 2s (one from each 6), but 6 itself has only one. A prime is a single brick, so it cannot be "split between the two copies" like this.</p>
+
+<div class="tool" id="t12">
+  <div class="lab-tag">Theorem tester · choose a and a divisor d</div>
+  <div class="inrow" style="align-items:center;gap:14px">
+    <label>a <input type="range" id="t12-a" min="2" max="60" value="6" style="width:140px;border:0;padding:0"> <b id="t12-al"></b></label>
+    <label>d <input type="range" id="t12-d" min="2" max="30" value="4" style="width:140px;border:0;padding:0"> <b id="t12-dl"></b></label>
+  </div>
+  <div class="obs" id="t12-o" aria-live="polite"></div>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Checking examples is not a proof (n² + n + 41 fails at n = 40).</li>
+  <li>Proof by contradiction: assume the opposite → reason → reach something impossible → the assumption is false.</li>
+  <li>Every rational number can be written as a/b with a, b coprime (lowest terms).</li>
+  <li>Theorem 1.2: if a prime p divides a², then p divides a.</li>
+  <li>It works only for primes: 4 divides 6² but not 6.</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="In proof by contradiction you always begin by assuming the opposite of what you want to prove.">
+  <p>1. To prove "√3 is irrational" by contradiction, the first line is:</p>
+  <button data-k="a">(a) Assume √3 is irrational.</button>
+  <button data-k="b">(b) Assume √3 is rational.</button>
+  <button data-k="c">(c) Assume 3 is prime.</button>
+  <button data-k="d">(d) Assume √3 = 1.732.</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="By Theorem 1.2, since 7 is prime and 7 divides a², 7 must divide a.">
+  <p>2. If 7 divides a², where a is a positive integer, then</p>
+  <button data-k="a">(a) 49 divides a</button>
+  <button data-k="b">(b) a is prime</button>
+  <button data-k="c">(c) 7 divides a</button>
+  <button data-k="d">(d) a = 7</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Use proof by contradiction to show that there is no smallest positive fraction.</summary>
+<div class="ans">Assume there is a smallest positive fraction, x. Then x/2 is also a positive fraction, and x/2 &lt; x. This contradicts x being the smallest. So the assumption is false: there is no smallest positive fraction.</div></details>
+<details><summary><span class="q-num">Q2.</span>If 5 divides a², does 25 divide a²? Explain.</summary>
+<div class="ans">Yes. 5 is prime and divides a², so by Theorem 1.2, 5 divides a. Write a = 5c. Then a² = 25c², so 25 divides a². (This is exactly the step used in the proof that √5 is irrational.)</div></details>
+<details><summary><span class="q-num">Q3.</span>Is the statement "if 9 divides a², then 9 divides a" true? Give a reason.</summary>
+<div class="ans"><b>No.</b> Take a = 3: a² = 9, which 9 divides, but 9 does not divide 3. Theorem 1.2 only works when the divisor is a <b>prime</b>, and 9 = 3 × 3 is not prime.</div></details>

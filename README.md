@@ -2,7 +2,7 @@
 
 School learning organised by board, class, subject, chapter and topic.
 
-Current library: CBSE Class 10 Science: Chemistry Chapters 1–4 and Physics Chapters 9–12. Maths, SST, ICSE and other classes are planned.
+Current library: CBSE Class 10 Science: Chemistry Chapters 1–4 and Physics Chapters 9–12. Maths Chapter 1: Real Numbers is also available. Further Maths chapters, SST, ICSE and other classes are planned.
 
 ## Run locally
 

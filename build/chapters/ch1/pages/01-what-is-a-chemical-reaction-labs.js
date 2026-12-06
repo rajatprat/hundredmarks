@@ -47,7 +47,6 @@
       flash.setAttribute('opacity',(0.3+0.12*Math.sin(t*60)).toFixed(2));
       heap.setAttribute('transform','translate(270 318) scale('+ease(t).toFixed(3)+') translate(-270 -318)');
       if(t>0.3) L.sign('colour');
-      if(t>0.6) L.sign('state');
       if(t-lastAsh>0.03){ lastAsh=t;
         const c=L.dot(ash,{cx:(x+rand(-4,4)).toFixed(1),cy:y+8,r:rand(1.5,2.8).toFixed(1)});
         const y0=y+8, x0=parseFloat(c.getAttribute('cx')), drift=rand(-14,14);
@@ -57,7 +56,7 @@
     if(!ok) return;
     fire.setAttribute('opacity',0); flash.setAttribute('opacity',0);
     L.$('mg-heaplbl').setAttribute('opacity',1);
-    L.say('<b>Finished.</b> The grey metal ribbon has turned into a <b>white powder: magnesium oxide</b>. A new substance has formed, so this is a chemical reaction. Three signs lit up below!');
+    L.say('<b>Finished.</b> The grey metal ribbon has turned into a <b>white powder: magnesium oxide</b>. A new substance has formed, so this is a chemical reaction. Two signs lit up below (colour and temperature). The ribbon and the powder are both solids, so this is <b>not</b> a change in state.');
   });
 })();
 

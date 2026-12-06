@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HCF and LCM by Prime Factorisation Method | Class 10 Maths</title>
+<meta name="description" content="What HCF and LCM really mean, and how to find them with prime factorisation: smallest power for HCF, greatest power for LCM. Calculator, NCERT examples, practice.">
+<link rel="canonical" href="https://hundredmarks.com/class-10-maths/real-numbers/hcf-and-lcm-by-prime-factorisation">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HCF and LCM by Prime Factorisation Method | Class 10 Maths">
+<meta property="og:description" content="What HCF and LCM really mean, and how to find them with prime factorisation: smallest power for HCF, greatest power for LCM. Calculator, NCERT examples, practice.">
+<meta property="og:url" content="https://hundredmarks.com/class-10-maths/real-numbers/hcf-and-lcm-by-prime-factorisation">
+<meta property="og:site_name" content="Hundred Marks">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LearningResource",
+   "name": "HCF and LCM by the Prime Factorisation Method",
+   "description": "What HCF and LCM really mean, and how to find them with prime factorisation: smallest power for HCF, greatest power for LCM. Calculator, NCERT examples, practice.",
+   "educationalLevel": "Class 10",
+   "learningResourceType": "Study notes",
+   "inLanguage": "en",
+   "teaches": [
+    "Meaning of HCF and LCM",
+    "Listing method",
+    "Prime factorisation method",
+    "HCF = product of smallest powers of common primes",
+    "LCM = product of greatest powers of all primes",
+    "HCF and LCM of three numbers"
+   ],
+   "url": "https://hundredmarks.com/class-10-maths/real-numbers/hcf-and-lcm-by-prime-factorisation",
+   "isPartOf": {
+    "@type": "Course",
+    "name": "Class 10 Maths – Real Numbers"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Class 10 Maths",
+     "item": "https://hundredmarks.com/class-10-maths"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Real Numbers",
+     "item": "https://hundredmarks.com/class-10-maths/real-numbers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "HCF and LCM by prime factorisation"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do you find HCF by prime factorisation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Factorise each number into powers of primes. Take only the primes common to all the numbers, each with its smallest power, and multiply them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you find LCM by prime factorisation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Factorise each number into powers of primes. Take every prime that appears in any of the numbers, each with its greatest power, and multiply them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the HCF of two coprime numbers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "1. Coprime numbers share no prime factor, so the only common factor is 1. Their LCM is their product."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the HCF and LCM of 6, 72 and 120?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "6 = 2 × 3, 72 = 2³ × 3², 120 = 2³ × 3 × 5. HCF = 2 × 3 = 6 and LCM = 2³ × 3² × 5 = 360."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="/">Hundred <span>Marks</span></a> <a class="brand-sub" href="/class-10-maths">Class 10 Maths</a>
+</header>
+
+<div class="wrap">
+
+<aside>
+  <nav aria-label="Chapter sections">
+    <h2><a href="/class-10-maths/real-numbers" style="color:inherit;text-decoration:none">Chapter 1 · Real Numbers</a></h2>
+    <ol>
+      <li><a href="/class-10-maths/real-numbers/types-of-numbers-real-numbers">Types of numbers</a></li>
+      <li><a href="/class-10-maths/real-numbers/factors-multiples-prime-and-composite-numbers">Factors and prime numbers</a></li>
+      <li><a href="/class-10-maths/real-numbers/prime-factorisation-factor-tree">Prime factorisation</a></li>
+      <li><a href="/class-10-maths/real-numbers/fundamental-theorem-of-arithmetic">Fundamental Theorem of Arithmetic</a></li>
+      <li><a class="here" aria-current="page" href="/class-10-maths/real-numbers/hcf-and-lcm-by-prime-factorisation">HCF and LCM by prime factorisation</a></li>
+      <li><a href="/class-10-maths/real-numbers/hcf-lcm-relation-and-word-problems">HCF × LCM rule and word problems</a></li>
+      <li><a href="/class-10-maths/real-numbers/proof-by-contradiction-and-theorem-1-2">Proof by contradiction, Theorem 1.2</a></li>
+      <li><a href="/class-10-maths/real-numbers/prove-root-2-root-3-root-5-irrational">Proving √2, √3, √5 irrational</a></li>
+      <li><a href="/class-10-maths/real-numbers/irrationality-of-5-minus-root-3-and-3-root-2">Proving 5 − √3, 3√2 irrational</a></li>
+      <li><a href="/class-10-maths/real-numbers/ncert-solutions">NCERT solutions</a></li>
+      <li><a href="/class-10-maths/real-numbers/chapter-test">Chapter test (with marking scheme)</a></li>
+    </ol>
+  </nav>
+</aside>
+
+<main>
+<article>
+
+<div class="crumbs"><a href="/class-10-maths">Class 10 Maths</a> › <a href="/class-10-maths/real-numbers">Chapter 1: Real Numbers</a> › HCF and LCM by prime factorisation</div>
+
+<h1>HCF and LCM by the Prime Factorisation Method</h1>
+<p class="sub">Class 10 Maths · Chapter 1 · Section 5 of 11 · about 15 minutes to read</p>
+
+<p>You have found HCF and LCM in earlier classes. Here we see <b>why</b> the prime factorisation method works, so that you never mix up "smallest power" and "greatest power" again.</p>
+
+<h2>1. What HCF means: cutting ribbons</h2>
+<p>You have two ribbons, <b>12 cm</b> and <b>18 cm</b> long. You want to cut both into pieces that are all the <b>same length</b>, as <b>long as possible</b>, with nothing wasted.</p>
+<p>The piece length must divide 12 exactly <i>and</i> divide 18 exactly. So it must be a <b>common factor</b>:</p>
+<div class="tscroll"><table><tbody>
+  <tr><td>Factors of 12</td><td>1, 2, 3, 4, <b>6</b>, 12</td></tr>
+  <tr><td>Factors of 18</td><td>1, 2, 3, <b>6</b>, 9, 18</td></tr>
+  <tr><td>Common factors</td><td>1, 2, 3, 6</td></tr>
+</tbody></table></div>
+<p>The longest possible piece is <b>6 cm</b> (12 cm gives 2 pieces, 18 cm gives 3 pieces). 6 is the <b>Highest Common Factor</b>.</p>
+<div class="box def"><span class="label">HCF (Highest Common Factor)</span><p>The <b>largest</b> number that divides each of the given numbers exactly. Also called the GCD (greatest common divisor).</p></div>
+
+<h2>2. What LCM means: two bells</h2>
+<p>A school bell rings every <b>4 minutes</b> and a temple bell every <b>6 minutes</b>. They ring together right now. When do they next ring together?</p>
+<div class="tscroll"><table><tbody>
+  <tr><td>School bell rings at</td><td>4, 8, <b>12</b>, 16, 20, <b>24</b>, … minutes</td></tr>
+  <tr><td>Temple bell rings at</td><td>6, <b>12</b>, 18, <b>24</b>, … minutes</td></tr>
+</tbody></table></div>
+<p>The common times are 12, 24, 36, … The <b>first</b> one is <b>12 minutes</b>. 12 is the <b>Lowest Common Multiple</b> of 4 and 6.</p>
+<div class="box def"><span class="label">LCM (Lowest Common Multiple)</span><p>The <b>smallest</b> number that is a multiple of each of the given numbers (each number divides it exactly).</p></div>
+<p>Listing works for small numbers. For numbers like 96 and 404 it would take forever. Prime factorisation gives a quick, sure method.</p>
+
+<h2>3. Why prime factorisation works</h2>
+<p>Take 12 = 2² × 3 and 18 = 2 × 3². Think of each number as a bag of prime "bricks":</p>
+<div class="tscroll"><table>
+  <thead><tr><th>Prime</th><th>Power in 12</th><th>Power in 18</th><th>For HCF take</th><th>For LCM take</th></tr></thead>
+  <tbody>
+    <tr><td>2</td><td>2 (that is, 2 × 2)</td><td>1</td><td><span class="pw min">smaller: 2¹</span></td><td><span class="pw max">bigger: 2²</span></td></tr>
+    <tr><td>3</td><td>1</td><td>2 (that is, 3 × 3)</td><td><span class="pw min">smaller: 3¹</span></td><td><span class="pw max">bigger: 3²</span></td></tr>
+  </tbody>
+</table></div>
+<p><b>HCF:</b> a common factor must fit inside <i>both</i> bags. 12 has two 2s but 18 has only one 2, so the common factor can use at most <b>one</b> 2. Similarly at most <b>one</b> 3. So:</p>
+<div class="big-eq">HCF = 2¹ × 3¹ = 6 ✓</div>
+<p><b>LCM:</b> a common multiple must <i>contain</i> both bags. To contain 12 it needs two 2s; to contain 18 it needs two 3s. Taking any fewer would fail, and taking more is not "lowest". So:</p>
+<div class="big-eq">LCM = 2² × 3² = 36</div>
+<p>Check: 36 ÷ 12 = 3 ✓ and 36 ÷ 18 = 2 ✓.</p>
+
+<div class="box def"><span class="label">The method</span>
+<p><b>HCF</b> = product of the <span class="pw min">smallest power</span> of each <b>common</b> prime factor.</p>
+<p><b>LCM</b> = product of the <span class="pw max">greatest power</span> of <b>each</b> prime factor involved in the numbers.</p></div>
+<p>If a prime appears in one number but not the other (like 5 in 20 but not in 6), its smallest power is 0, so it is <b>left out of the HCF</b>. But it must be <b>included in the LCM</b>.</p>
+
+<h2>4. NCERT Example 2: HCF and LCM of 6 and 20</h2>
+<div class="reveal">
+  <div class="st">Factorise: 6 = 2¹ × 3¹ &nbsp;and&nbsp; 20 = 2² × 5¹.</div>
+  <div class="st">Common prime: only 2. Smallest power of 2 is 2¹. <b>HCF(6, 20) = 2</b>.</div>
+  <div class="st">All primes involved: 2, 3, 5. Greatest powers: 2², 3¹, 5¹. <b>LCM(6, 20) = 2² × 3 × 5 = 60</b>.</div>
+  <div class="st">Check: 60 ÷ 6 = 10 ✓, 60 ÷ 20 = 3 ✓, and 2 divides both 6 and 20 ✓.</div>
+</div>
+
+<h2>5. NCERT Example 4: three numbers 6, 72 and 120</h2>
+<p>The method works for any number of numbers. Make a table:</p>
+<div class="tscroll"><table>
+  <thead><tr><th>Number</th><th>Power of 2</th><th>Power of 3</th><th>Power of 5</th></tr></thead>
+  <tbody>
+    <tr><td>6 = 2 × 3</td><td><span class="pw min">1</span></td><td><span class="pw min">1</span></td><td>0</td></tr>
+    <tr><td>72 = 2³ × 3²</td><td><span class="pw max">3</span></td><td><span class="pw max">2</span></td><td>0</td></tr>
+    <tr><td>120 = 2³ × 3 × 5</td><td><span class="pw max">3</span></td><td><span class="pw min">1</span></td><td><span class="pw max">1</span></td></tr>
+    <tr><td><b>Smallest</b> (for HCF)</td><td>1</td><td>1</td><td>0</td></tr>
+    <tr><td><b>Greatest</b> (for LCM)</td><td>3</td><td>2</td><td>1</td></tr>
+  </tbody>
+</table></div>
+<p><b>HCF(6, 72, 120)</b> = 2¹ × 3¹ = <b>6</b> &nbsp;(5 is not common: its smallest power is 0)</p>
+<p><b>LCM(6, 72, 120)</b> = 2³ × 3² × 5¹ = 8 × 9 × 5 = <b>360</b></p>
+
+<div class="tool" id="hl">
+  <div class="lab-tag">HCF and LCM calculator · type two or three numbers</div>
+  <div class="inrow">
+    <input id="hl-a" inputmode="numeric" value="6" style="width:110px" aria-label="First number">
+    <input id="hl-b" inputmode="numeric" value="72" style="width:110px" aria-label="Second number">
+    <input id="hl-c" inputmode="numeric" value="120" style="width:110px" placeholder="(optional)" aria-label="Third number, optional">
+    <button class="tbtn" id="hl-go" style="font-size:16px;padding:8px 16px">Find HCF and LCM</button>
+    <div class="err" id="hl-e"></div>
+  </div>
+  <div id="hl-t" style="overflow-x:auto"></div>
+  <div class="obs" id="hl-o" aria-live="polite"></div>
+</div>
+
+<h2>6. More worked examples</h2>
+<p><b>HCF and LCM of 26 and 91</b> (NCERT Ex 1.1, Q2 i)</p>
+<div class="reveal">
+  <div class="st">26 = 2 × 13 and 91 = 7 × 13.</div>
+  <div class="st">Common prime: 13 (power 1 in both). <b>HCF = 13</b>.</div>
+  <div class="st">All primes: 2, 7, 13, each with greatest power 1. <b>LCM = 2 × 7 × 13 = 182</b>.</div>
+</div>
+<p><b>HCF and LCM of 17, 23 and 29</b> (NCERT Ex 1.1, Q3 ii)</p>
+<div class="reveal">
+  <div class="st">All three are primes. They share no prime factor, so the only common factor is 1. <b>HCF = 1</b>.</div>
+  <div class="st">LCM must contain each of them: <b>LCM = 17 × 23 × 29 = 11339</b>.</div>
+</div>
+<p><b>HCF and LCM of 8, 9 and 25</b> (NCERT Ex 1.1, Q3 iii)</p>
+<div class="reveal">
+  <div class="st">8 = 2³, 9 = 3², 25 = 5². No prime is common to all three. <b>HCF = 1</b>.</div>
+  <div class="st"><b>LCM = 2³ × 3² × 5² = 8 × 9 × 25 = 1800</b>.</div>
+  <div class="st">Note: 8, 9 and 25 are all composite, yet their HCF is 1. Composite numbers can be coprime.</div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Swapping the rules.</b> HCF uses the <b>smallest</b> powers of the <b>common</b> primes. LCM uses the <b>greatest</b> powers of <b>all</b> primes. Memory aid: the HCF is a <i>factor</i>, so it is small (never bigger than the smallest number); the LCM is a <i>multiple</i>, so it is big (never smaller than the biggest number).</p>
+<p><b>Forgetting a prime in the LCM.</b> In LCM(6, 20), the 3 comes only from 6 and the 5 only from 20, but both must be included.</p>
+<p><b>Saying HCF = 0</b> when nothing is common. The HCF is then <b>1</b>, because 1 divides every number.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>HCF: largest number dividing all the given numbers. LCM: smallest number all of them divide.</li>
+  <li>HCF = product of smallest powers of the common primes.</li>
+  <li>LCM = product of greatest powers of all the primes involved.</li>
+  <li>If no prime is common, HCF = 1.</li>
+  <li>HCF ≤ smallest number; LCM ≥ largest number.</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="a" data-why="Common primes are 2 and 3. Smallest powers: 2² (from a) and 3¹ (from a). So HCF = 2² × 3 = 12. The 5 appears only in b, so it is left out.">
+  <p>1. If a = 2³ × 3 and b = 2² × 3² × 5, then HCF(a, b) is</p>
+  <button data-k="a">(a) 12</button>
+  <button data-k="b">(b) 36</button>
+  <button data-k="c">(c) 60</button>
+  <button data-k="d">(d) 360</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="Greatest powers: 2³, 3², 5¹. LCM = 8 × 9 × 5 = 360.">
+  <p>2. For the same a and b, LCM(a, b) is</p>
+  <button data-k="a">(a) 12</button>
+  <button data-k="b">(b) 120</button>
+  <button data-k="c">(c) 180</button>
+  <button data-k="d">(d) 360</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the LCM and HCF of 12, 15 and 21 by prime factorisation. <i>(NCERT Ex 1.1, Q3 i)</i></summary>
+<div class="ans">12 = 2² × 3, 15 = 3 × 5, 21 = 3 × 7. Common prime: 3 (smallest power 1), so <b>HCF = 3</b>. All primes with greatest powers: 2², 3, 5, 7, so <b>LCM = 4 × 3 × 5 × 7 = 420</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Find the HCF and LCM of 336 and 54.</summary>
+<div class="ans">336 = 2⁴ × 3 × 7, 54 = 2 × 3³. HCF = 2¹ × 3¹ = <b>6</b>. LCM = 2⁴ × 3³ × 7 = 16 × 27 × 7 = <b>3024</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Find the HCF of 2⁵ × 3² × 7 and 2³ × 3⁴ × 11.</summary>
+<div class="ans">Common primes: 2 and 3. Smallest powers: 2³ and 3². HCF = 8 × 9 = <b>72</b>. (7 and 11 are not common, so they are left out.)</div></details>
+<details><summary><span class="q-num">Q4.</span>The HCF of two numbers is 1. Neither number is prime. Give an example.</summary>
+<div class="ans">For example, <b>14 and 15</b>: 14 = 2 × 7, 15 = 3 × 5, no common prime, so HCF = 1. They are coprime but both composite.</div></details>
+
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>How do you find HCF by prime factorisation?</summary><div class="ans">Factorise each number into powers of primes. Take only the primes common to all the numbers, each with its smallest power, and multiply them.</div></details>
+<details><summary>How do you find LCM by prime factorisation?</summary><div class="ans">Factorise each number into powers of primes. Take every prime that appears in any of the numbers, each with its greatest power, and multiply them.</div></details>
+<details><summary>What is the HCF of two coprime numbers?</summary><div class="ans">1. Coprime numbers share no prime factor, so the only common factor is 1. Their LCM is their product.</div></details>
+<details><summary>What are the HCF and LCM of 6, 72 and 120?</summary><div class="ans">6 = 2 × 3, 72 = 2³ × 3², 120 = 2³ × 3 × 5. HCF = 2 × 3 = 6 and LCM = 2³ × 3² × 5 = 360.</div></details>
+</div>
+
+<nav class="next" aria-label="Section navigation">
+  <a href="/class-10-maths/real-numbers/fundamental-theorem-of-arithmetic"><small>Previous</small><b>← Fundamental Theorem of Arithmetic</b></a>
+  <a class="right" href="/class-10-maths/real-numbers/hcf-lcm-relation-and-word-problems"><small>Next section</small><b>HCF × LCM rule and word problems →</b></a>
+</nav>
+
+</article>
+</main>
+</div>
+<script>
+/* Hundred Marks – maths helpers. Everything responds to the student; nothing moves on its own. */
+function $(id){return document.getElementById(id);}
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t;}return a;}
+function lcm(a,b){return a/gcd(a,b)*b;}
+function isPrime(n){if(n<2||n%1)return false;for(var d=2;d*d<=n;d++)if(n%d===0)return false;return true;}
+/* {2:3,3:2,5:1} for 360 */
+function factorize(n){var f={},d=2;while(n>1&&d*d<=n){while(n%d===0){f[d]=(f[d]||0)+1;n/=d;}d++;}if(n>1)f[n]=(f[n]||0)+1;return f;}
+function primeList(n){var f=factorize(n),o=[];Object.keys(f).map(Number).sort(function(a,b){return a-b;}).forEach(function(p){for(var i=0;i<f[p];i++)o.push(p);});return o;}
+var SUP='⁰¹²³⁴⁵⁶⁷⁸⁹';
+function sup(k){return String(k).split('').map(function(c){return SUP[+c];}).join('');}
+/* "2³ × 3² × 5" */
+function powStr(f){var ks=Object.keys(f).map(Number).sort(function(a,b){return a-b;});if(!ks.length)return '1';return ks.map(function(p){return f[p]>1?p+sup(f[p]):String(p);}).join(' × ');}
+function fmtN(n){return n.toLocaleString('en-IN');}
+function readInt(id,lo,hi){var v=($(id).value||'').replace(/[, ]/g,'');if(!/^\d+$/.test(v))return null;v=+v;return(v>=lo&&v<=hi)?v:null;}
+
+/* Step-by-step reveal: <div class="reveal"><div class="st">…</div>…</div> */
+(function(){
+  document.querySelectorAll('.reveal').forEach(function(box){
+    var st=[].slice.call(box.querySelectorAll(':scope > .st'));if(!st.length)return;
+    var shown=1;
+    var bar=document.createElement('div');bar.className='rv-bar';
+    var b1=document.createElement('button');b1.className='tbtn';b1.type='button';
+    var b2=document.createElement('button');b2.className='tbtn';b2.type='button';b2.textContent='Show all steps';
+    var b3=document.createElement('button');b3.className='tbtn';b3.type='button';b3.textContent='Start again';
+    bar.appendChild(b1);bar.appendChild(b2);bar.appendChild(b3);box.appendChild(bar);
+    function upd(){st.forEach(function(e,i){e.hidden=i>=shown;});var left=st.length-shown;
+      b1.textContent=left?'Show next step ('+left+' left)':'All steps shown';b1.disabled=!left;b2.hidden=!left;b3.hidden=shown<2;}
+    b1.onclick=function(){if(shown<st.length){shown++;upd();}};
+    b2.onclick=function(){shown=st.length;upd();};
+    b3.onclick=function(){shown=1;upd();};
+    upd();
+  });
+})();
+
+/* Quick-check multiple choice: <div class="mcq" data-ans="b"><p>Q</p><button data-k="a">…</button>…<div class="fb"></div></div> */
+(function(){
+  document.querySelectorAll('.mcq').forEach(function(q){
+    var fb=q.querySelector('.fb'),ans=q.getAttribute('data-ans');
+    q.querySelectorAll('button[data-k]').forEach(function(b){
+      b.type='button';
+      b.onclick=function(){
+        q.querySelectorAll('button[data-k]').forEach(function(x){x.classList.remove('right','wrong');});
+        var ok=b.getAttribute('data-k')===ans;b.classList.add(ok?'right':'wrong');
+        if(ok)q.querySelector('button[data-k="'+ans+'"]').classList.add('right');
+        fb.innerHTML=(ok?'<span class="ok">Correct.</span> ':'<span class="bad">Not quite. Try again.</span> ')+(ok?(q.getAttribute('data-why')||''):'');
+      };
+    });
+  });
+})();
+
+/* Factor tree SVG. Splits by the smallest prime each time (left leaf = prime). */
+function factorTreeSVG(n,maxDepth){
+  var nodes=[],x0=40,dx=56,dy=58,depth=0,cur=n,y=28;
+  var s='',x=x0+40;
+  var steps=[];while(cur>1&&!isPrime(cur)&&steps.length<(maxDepth||99)){var p=primeList(cur)[0];steps.push([cur,p,cur/p]);cur=cur/p;}
+  var W=Math.max(260,x0+80+dx*(steps.length+1)),H=y+dy*(steps.length)+40;
+  var cx=x0+20;
+  function circ(cx,cy,v,prime){var w=Math.max(30,String(v).length*10+14);
+    return '<rect x="'+(cx-w/2)+'" y="'+(cy-15)+'" width="'+w+'" height="30" rx="15" fill="'+(prime?'#e8f5e9':'#fff')+'" stroke="'+(prime?'#2e7d32':'#9aa0ad')+'" stroke-width="1.6"/><text x="'+cx+'" y="'+(cy+5)+'" text-anchor="middle" font-size="15" font-weight="800" fill="'+(prime?'#2e7d32':'#1f2430')+'">'+fmtN(v)+'</text>';}
+  var px=cx+60,py=y;
+  s+=circ(px,py,n,isPrime(n));
+  steps.forEach(function(t,i){var ly=py+dy,lx=px-50,rx=px+50;
+    s+='<line x1="'+px+'" y1="'+(py+15)+'" x2="'+lx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/><line x1="'+px+'" y1="'+(py+15)+'" x2="'+rx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/>';
+    s+=circ(lx,ly,t[1],true)+circ(rx,ly,t[2],isPrime(t[2])||t[2]===1);
+    px=rx;py=ly;});
+  W=Math.max(W,px+60);
+  return {svg:'<svg viewBox="0 0 '+W+' '+(py+30)+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif" role="img" aria-label="Factor tree of '+n+'">'+s+'</svg>',steps:steps};
+}
+
+(function(){
+function run(){
+  $('hl-e').textContent='';
+  var raw=['hl-a','hl-b','hl-c'].map(function(id){return($(id).value||'').trim();});
+  var ns=[];for(var i=0;i<3;i++){if(i===2&&raw[2]==='')continue;var v=readInt(['hl-a','hl-b','hl-c'][i],2,1e9);if(v===null){$('hl-e').textContent='Use whole numbers from 2 to 1,000,000,000 (the third box can be left empty).';$('hl-t').innerHTML='';$('hl-o').innerHTML='';return;}ns.push(v);}
+  var fs=ns.map(factorize),ps={};fs.forEach(function(f){Object.keys(f).forEach(function(p){ps[p]=1;});});
+  ps=Object.keys(ps).map(Number).sort(function(a,b){return a-b;});
+  var mins={},maxs={};ps.forEach(function(p){var e=fs.map(function(f){return f[p]||0;});mins[p]=Math.min.apply(null,e);maxs[p]=Math.max.apply(null,e);});
+  var h='<table style="margin:12px 0 4px"><thead><tr><th>Number</th>'+ps.map(function(p){return '<th>Power of '+p+'</th>';}).join('')+'</tr></thead><tbody>';
+  ns.forEach(function(n,i){h+='<tr><td>'+fmtN(n)+' = '+powStr(fs[i])+'</td>'+ps.map(function(p){var e=fs[i][p]||0,c=e===mins[p]&&mins[p]>0?'min':(e===maxs[p]?'max':'');return '<td>'+(c?'<span class="pw '+c+'">'+e+'</span>':e)+'</td>';}).join('')+'</tr>';});
+  h+='<tr><td><b>Smallest → HCF</b></td>'+ps.map(function(p){return '<td>'+mins[p]+'</td>';}).join('')+'</tr>';
+  h+='<tr><td><b>Greatest → LCM</b></td>'+ps.map(function(p){return '<td>'+maxs[p]+'</td>';}).join('')+'</tr></tbody></table>';
+  $('hl-t').innerHTML=h;
+  var hf={},lf={};ps.forEach(function(p){if(mins[p])hf[p]=mins[p];lf[p]=maxs[p];});
+  var H=ns.reduce(gcd),Lc=Object.keys(lf).reduce(function(a,p){return a*BigInt(p)**BigInt(lf[p]);},1n);function fb(x){return x.toLocaleString('en-IN');}
+  var list=ns.map(fmtN).join(', ');
+  var hs=Object.keys(hf).length?(powStr(hf)!==String(H)?powStr(hf)+' = ':''):'',ls=powStr(lf)!==Lc.toString()?powStr(lf)+' = ':'';
+  $('hl-o').innerHTML='HCF('+list+') = '+hs+'<b>'+fmtN(H)+'</b>'+(Object.keys(hf).length?'':' (no prime is common to all of them)')+'<br>LCM('+list+') = '+ls+'<b>'+fb(Lc)+'</b>'+
+   (H===1?(ns.length===2?'<br>The HCF is 1, so these two numbers are <b>coprime</b>.':'<br>The HCF is 1: no number except 1 divides all three. (That does not mean every pair is coprime: 6, 10 and 15 have HCF 1, but 6 and 10 share 2.)'):'')+
+   (ns.length===2?'<br>Check: HCF × LCM = '+fmtN(H)+' × '+fb(Lc)+' = '+fb(BigInt(H)*Lc)+', and '+fmtN(ns[0])+' × '+fmtN(ns[1])+' = '+fb(BigInt(ns[0])*BigInt(ns[1]))+' (equal, see the next page).':'');
+}
+$('hl-go').onclick=run;['hl-a','hl-b','hl-c'].forEach(function(id){$(id).addEventListener('keydown',function(e){if(e.key==='Enter')run();});});run();
+})();
+
+</script>
+</body>
+</html>

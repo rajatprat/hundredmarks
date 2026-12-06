@@ -1,0 +1,176 @@
+<!--META
+{
+ "slug": "hcf-and-lcm-by-prime-factorisation",
+ "short": "HCF and LCM by prime factorisation",
+ "minutes": 15,
+ "title": "HCF and LCM by Prime Factorisation Method | Class 10 Maths",
+ "description": "What HCF and LCM really mean, and how to find them with prime factorisation: smallest power for HCF, greatest power for LCM. Calculator, NCERT examples, practice.",
+ "h1": "HCF and LCM by the Prime Factorisation Method",
+ "teaches": [
+  "Meaning of HCF and LCM",
+  "Listing method",
+  "Prime factorisation method",
+  "HCF = product of smallest powers of common primes",
+  "LCM = product of greatest powers of all primes",
+  "HCF and LCM of three numbers"
+ ],
+ "faqs": [
+  [
+   "How do you find HCF by prime factorisation?",
+   "Factorise each number into powers of primes. Take only the primes common to all the numbers, each with its smallest power, and multiply them."
+  ],
+  [
+   "How do you find LCM by prime factorisation?",
+   "Factorise each number into powers of primes. Take every prime that appears in any of the numbers, each with its greatest power, and multiply them."
+  ],
+  [
+   "What is the HCF of two coprime numbers?",
+   "1. Coprime numbers share no prime factor, so the only common factor is 1. Their LCM is their product."
+  ],
+  [
+   "What are the HCF and LCM of 6, 72 and 120?",
+   "6 = 2 × 3, 72 = 2³ × 3², 120 = 2³ × 3 × 5. HCF = 2 × 3 = 6 and LCM = 2³ × 3² × 5 = 360."
+  ]
+ ]
+}
+META-->
+<p>You have found HCF and LCM in earlier classes. Here we see <b>why</b> the prime factorisation method works, so that you never mix up "smallest power" and "greatest power" again.</p>
+
+<h2>1. What HCF means: cutting ribbons</h2>
+<p>You have two ribbons, <b>12 cm</b> and <b>18 cm</b> long. You want to cut both into pieces that are all the <b>same length</b>, as <b>long as possible</b>, with nothing wasted.</p>
+<p>The piece length must divide 12 exactly <i>and</i> divide 18 exactly. So it must be a <b>common factor</b>:</p>
+<table><tbody>
+  <tr><td>Factors of 12</td><td>1, 2, 3, 4, <b>6</b>, 12</td></tr>
+  <tr><td>Factors of 18</td><td>1, 2, 3, <b>6</b>, 9, 18</td></tr>
+  <tr><td>Common factors</td><td>1, 2, 3, 6</td></tr>
+</tbody></table>
+<p>The longest possible piece is <b>6 cm</b> (12 cm gives 2 pieces, 18 cm gives 3 pieces). 6 is the <b>Highest Common Factor</b>.</p>
+<div class="box def"><span class="label">HCF (Highest Common Factor)</span><p>The <b>largest</b> number that divides each of the given numbers exactly. Also called the GCD (greatest common divisor).</p></div>
+
+<h2>2. What LCM means: two bells</h2>
+<p>A school bell rings every <b>4 minutes</b> and a temple bell every <b>6 minutes</b>. They ring together right now. When do they next ring together?</p>
+<table><tbody>
+  <tr><td>School bell rings at</td><td>4, 8, <b>12</b>, 16, 20, <b>24</b>, … minutes</td></tr>
+  <tr><td>Temple bell rings at</td><td>6, <b>12</b>, 18, <b>24</b>, … minutes</td></tr>
+</tbody></table>
+<p>The common times are 12, 24, 36, … The <b>first</b> one is <b>12 minutes</b>. 12 is the <b>Lowest Common Multiple</b> of 4 and 6.</p>
+<div class="box def"><span class="label">LCM (Lowest Common Multiple)</span><p>The <b>smallest</b> number that is a multiple of each of the given numbers (each number divides it exactly).</p></div>
+<p>Listing works for small numbers. For numbers like 96 and 404 it would take forever. Prime factorisation gives a quick, sure method.</p>
+
+<h2>3. Why prime factorisation works</h2>
+<p>Take 12 = 2² × 3 and 18 = 2 × 3². Think of each number as a bag of prime "bricks":</p>
+<table>
+  <thead><tr><th>Prime</th><th>Power in 12</th><th>Power in 18</th><th>For HCF take</th><th>For LCM take</th></tr></thead>
+  <tbody>
+    <tr><td>2</td><td>2 (that is, 2 × 2)</td><td>1</td><td><span class="pw min">smaller: 2¹</span></td><td><span class="pw max">bigger: 2²</span></td></tr>
+    <tr><td>3</td><td>1</td><td>2 (that is, 3 × 3)</td><td><span class="pw min">smaller: 3¹</span></td><td><span class="pw max">bigger: 3²</span></td></tr>
+  </tbody>
+</table>
+<p><b>HCF:</b> a common factor must fit inside <i>both</i> bags. 12 has two 2s but 18 has only one 2, so the common factor can use at most <b>one</b> 2. Similarly at most <b>one</b> 3. So:</p>
+<div class="big-eq">HCF = 2¹ × 3¹ = 6 ✓</div>
+<p><b>LCM:</b> a common multiple must <i>contain</i> both bags. To contain 12 it needs two 2s; to contain 18 it needs two 3s. Taking any fewer would fail, and taking more is not "lowest". So:</p>
+<div class="big-eq">LCM = 2² × 3² = 36</div>
+<p>Check: 36 ÷ 12 = 3 ✓ and 36 ÷ 18 = 2 ✓.</p>
+
+<div class="box def"><span class="label">The method</span>
+<p><b>HCF</b> = product of the <span class="pw min">smallest power</span> of each <b>common</b> prime factor.</p>
+<p><b>LCM</b> = product of the <span class="pw max">greatest power</span> of <b>each</b> prime factor involved in the numbers.</p></div>
+<p>If a prime appears in one number but not the other (like 5 in 20 but not in 6), its smallest power is 0, so it is <b>left out of the HCF</b>. But it must be <b>included in the LCM</b>.</p>
+
+<h2>4. NCERT Example 2: HCF and LCM of 6 and 20</h2>
+<div class="reveal">
+  <div class="st">Factorise: 6 = 2¹ × 3¹ &nbsp;and&nbsp; 20 = 2² × 5¹.</div>
+  <div class="st">Common prime: only 2. Smallest power of 2 is 2¹. <b>HCF(6, 20) = 2</b>.</div>
+  <div class="st">All primes involved: 2, 3, 5. Greatest powers: 2², 3¹, 5¹. <b>LCM(6, 20) = 2² × 3 × 5 = 60</b>.</div>
+  <div class="st">Check: 60 ÷ 6 = 10 ✓, 60 ÷ 20 = 3 ✓, and 2 divides both 6 and 20 ✓.</div>
+</div>
+
+<h2>5. NCERT Example 4: three numbers 6, 72 and 120</h2>
+<p>The method works for any number of numbers. Make a table:</p>
+<table>
+  <thead><tr><th>Number</th><th>Power of 2</th><th>Power of 3</th><th>Power of 5</th></tr></thead>
+  <tbody>
+    <tr><td>6 = 2 × 3</td><td><span class="pw min">1</span></td><td><span class="pw min">1</span></td><td>0</td></tr>
+    <tr><td>72 = 2³ × 3²</td><td><span class="pw max">3</span></td><td><span class="pw max">2</span></td><td>0</td></tr>
+    <tr><td>120 = 2³ × 3 × 5</td><td><span class="pw max">3</span></td><td><span class="pw min">1</span></td><td><span class="pw max">1</span></td></tr>
+    <tr><td><b>Smallest</b> (for HCF)</td><td>1</td><td>1</td><td>0</td></tr>
+    <tr><td><b>Greatest</b> (for LCM)</td><td>3</td><td>2</td><td>1</td></tr>
+  </tbody>
+</table>
+<p><b>HCF(6, 72, 120)</b> = 2¹ × 3¹ = <b>6</b> &nbsp;(5 is not common: its smallest power is 0)</p>
+<p><b>LCM(6, 72, 120)</b> = 2³ × 3² × 5¹ = 8 × 9 × 5 = <b>360</b></p>
+
+<div class="tool" id="hl">
+  <div class="lab-tag">HCF and LCM calculator · type two or three numbers</div>
+  <div class="inrow">
+    <input id="hl-a" inputmode="numeric" value="6" style="width:110px" aria-label="First number">
+    <input id="hl-b" inputmode="numeric" value="72" style="width:110px" aria-label="Second number">
+    <input id="hl-c" inputmode="numeric" value="120" style="width:110px" placeholder="(optional)" aria-label="Third number, optional">
+    <button class="tbtn" id="hl-go" style="font-size:16px;padding:8px 16px">Find HCF and LCM</button>
+    <div class="err" id="hl-e"></div>
+  </div>
+  <div id="hl-t" style="overflow-x:auto"></div>
+  <div class="obs" id="hl-o" aria-live="polite"></div>
+</div>
+
+<h2>6. More worked examples</h2>
+<p><b>HCF and LCM of 26 and 91</b> (NCERT Ex 1.1, Q2 i)</p>
+<div class="reveal">
+  <div class="st">26 = 2 × 13 and 91 = 7 × 13.</div>
+  <div class="st">Common prime: 13 (power 1 in both). <b>HCF = 13</b>.</div>
+  <div class="st">All primes: 2, 7, 13, each with greatest power 1. <b>LCM = 2 × 7 × 13 = 182</b>.</div>
+</div>
+<p><b>HCF and LCM of 17, 23 and 29</b> (NCERT Ex 1.1, Q3 ii)</p>
+<div class="reveal">
+  <div class="st">All three are primes. They share no prime factor, so the only common factor is 1. <b>HCF = 1</b>.</div>
+  <div class="st">LCM must contain each of them: <b>LCM = 17 × 23 × 29 = 11339</b>.</div>
+</div>
+<p><b>HCF and LCM of 8, 9 and 25</b> (NCERT Ex 1.1, Q3 iii)</p>
+<div class="reveal">
+  <div class="st">8 = 2³, 9 = 3², 25 = 5². No prime is common to all three. <b>HCF = 1</b>.</div>
+  <div class="st"><b>LCM = 2³ × 3² × 5² = 8 × 9 × 25 = 1800</b>.</div>
+  <div class="st">Note: 8, 9 and 25 are all composite, yet their HCF is 1. Composite numbers can be coprime.</div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Swapping the rules.</b> HCF uses the <b>smallest</b> powers of the <b>common</b> primes. LCM uses the <b>greatest</b> powers of <b>all</b> primes. Memory aid: the HCF is a <i>factor</i>, so it is small (never bigger than the smallest number); the LCM is a <i>multiple</i>, so it is big (never smaller than the biggest number).</p>
+<p><b>Forgetting a prime in the LCM.</b> In LCM(6, 20), the 3 comes only from 6 and the 5 only from 20, but both must be included.</p>
+<p><b>Saying HCF = 0</b> when nothing is common. The HCF is then <b>1</b>, because 1 divides every number.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>HCF: largest number dividing all the given numbers. LCM: smallest number all of them divide.</li>
+  <li>HCF = product of smallest powers of the common primes.</li>
+  <li>LCM = product of greatest powers of all the primes involved.</li>
+  <li>If no prime is common, HCF = 1.</li>
+  <li>HCF ≤ smallest number; LCM ≥ largest number.</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="a" data-why="Common primes are 2 and 3. Smallest powers: 2² (from a) and 3¹ (from a). So HCF = 2² × 3 = 12. The 5 appears only in b, so it is left out.">
+  <p>1. If a = 2³ × 3 and b = 2² × 3² × 5, then HCF(a, b) is</p>
+  <button data-k="a">(a) 12</button>
+  <button data-k="b">(b) 36</button>
+  <button data-k="c">(c) 60</button>
+  <button data-k="d">(d) 360</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="Greatest powers: 2³, 3², 5¹. LCM = 8 × 9 × 5 = 360.">
+  <p>2. For the same a and b, LCM(a, b) is</p>
+  <button data-k="a">(a) 12</button>
+  <button data-k="b">(b) 120</button>
+  <button data-k="c">(c) 180</button>
+  <button data-k="d">(d) 360</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the LCM and HCF of 12, 15 and 21 by prime factorisation. <i>(NCERT Ex 1.1, Q3 i)</i></summary>
+<div class="ans">12 = 2² × 3, 15 = 3 × 5, 21 = 3 × 7. Common prime: 3 (smallest power 1), so <b>HCF = 3</b>. All primes with greatest powers: 2², 3, 5, 7, so <b>LCM = 4 × 3 × 5 × 7 = 420</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Find the HCF and LCM of 336 and 54.</summary>
+<div class="ans">336 = 2⁴ × 3 × 7, 54 = 2 × 3³. HCF = 2¹ × 3¹ = <b>6</b>. LCM = 2⁴ × 3³ × 7 = 16 × 27 × 7 = <b>3024</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Find the HCF of 2⁵ × 3² × 7 and 2³ × 3⁴ × 11.</summary>
+<div class="ans">Common primes: 2 and 3. Smallest powers: 2³ and 3². HCF = 8 × 9 = <b>72</b>. (7 and 11 are not common, so they are left out.)</div></details>
+<details><summary><span class="q-num">Q4.</span>The HCF of two numbers is 1. Neither number is prime. Give an example.</summary>
+<div class="ans">For example, <b>14 and 15</b>: 14 = 2 × 7, 15 = 3 × 5, no common prime, so HCF = 1. They are coprime but both composite.</div></details>

@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prove 5 − √3, 3√2, 3 + 2√5 Are Irrational | Class 10 Maths</title>
+<meta name="description" content="How to prove numbers like 5 − √3, 3√2, 3 + 2√5, 1/√2 and 6 + √2 are irrational, the rules for rational and irrational sums and products, and the traps.">
+<link rel="canonical" href="https://hundredmarks.com/class-10-maths/real-numbers/irrationality-of-5-minus-root-3-and-3-root-2">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Prove 5 − √3, 3√2, 3 + 2√5 Are Irrational | Class 10 Maths">
+<meta property="og:description" content="How to prove numbers like 5 − √3, 3√2, 3 + 2√5, 1/√2 and 6 + √2 are irrational, the rules for rational and irrational sums and products, and the traps.">
+<meta property="og:url" content="https://hundredmarks.com/class-10-maths/real-numbers/irrationality-of-5-minus-root-3-and-3-root-2">
+<meta property="og:site_name" content="Hundred Marks">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LearningResource",
+   "name": "Proving Numbers like 5 − √3 and 3√2 Are Irrational",
+   "description": "How to prove numbers like 5 − √3, 3√2, 3 + 2√5, 1/√2 and 6 + √2 are irrational, the rules for rational and irrational sums and products, and the traps.",
+   "educationalLevel": "Class 10",
+   "learningResourceType": "Study notes",
+   "inLanguage": "en",
+   "teaches": [
+    "Rational + irrational is irrational",
+    "Non-zero rational × irrational is irrational",
+    "Proof that 5 − √3 is irrational (NCERT Example 6)",
+    "Proof that 3√2 is irrational (NCERT Example 7)",
+    "Proofs for 3 + 2√5, 1/√2, 7√5, 6 + √2 (NCERT Exercise 1.2)",
+    "Irrational + irrational can be rational"
+   ],
+   "url": "https://hundredmarks.com/class-10-maths/real-numbers/irrationality-of-5-minus-root-3-and-3-root-2",
+   "isPartOf": {
+    "@type": "Course",
+    "name": "Class 10 Maths – Real Numbers"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Class 10 Maths",
+     "item": "https://hundredmarks.com/class-10-maths"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Real Numbers",
+     "item": "https://hundredmarks.com/class-10-maths/real-numbers"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Proving 5 − √3, 3√2 irrational"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the sum of a rational and an irrational number always irrational?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. If r is rational and x is irrational and r + x were rational, then x = (r + x) − r would be a difference of two rationals, which is rational. That is a contradiction."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you prove 3 + 2√5 is irrational?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Assume 3 + 2√5 = a/b with a, b coprime, b ≠ 0. Then √5 = (a − 3b)/(2b), which is rational because a, b are integers. This contradicts that √5 is irrational. So 3 + 2√5 is irrational."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the sum of two irrational numbers always irrational?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. √2 and −√2 are both irrational, but √2 + (−√2) = 0, which is rational. Similarly (2 + √3) + (2 − √3) = 4."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is 1/√2 irrational?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. If 1/√2 = a/b, then √2 = b/a, which would be rational. That contradicts √2 being irrational."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="/">Hundred <span>Marks</span></a> <a class="brand-sub" href="/class-10-maths">Class 10 Maths</a>
+</header>
+
+<div class="wrap">
+
+<aside>
+  <nav aria-label="Chapter sections">
+    <h2><a href="/class-10-maths/real-numbers" style="color:inherit;text-decoration:none">Chapter 1 · Real Numbers</a></h2>
+    <ol>
+      <li><a href="/class-10-maths/real-numbers/types-of-numbers-real-numbers">Types of numbers</a></li>
+      <li><a href="/class-10-maths/real-numbers/factors-multiples-prime-and-composite-numbers">Factors and prime numbers</a></li>
+      <li><a href="/class-10-maths/real-numbers/prime-factorisation-factor-tree">Prime factorisation</a></li>
+      <li><a href="/class-10-maths/real-numbers/fundamental-theorem-of-arithmetic">Fundamental Theorem of Arithmetic</a></li>
+      <li><a href="/class-10-maths/real-numbers/hcf-and-lcm-by-prime-factorisation">HCF and LCM by prime factorisation</a></li>
+      <li><a href="/class-10-maths/real-numbers/hcf-lcm-relation-and-word-problems">HCF × LCM rule and word problems</a></li>
+      <li><a href="/class-10-maths/real-numbers/proof-by-contradiction-and-theorem-1-2">Proof by contradiction, Theorem 1.2</a></li>
+      <li><a href="/class-10-maths/real-numbers/prove-root-2-root-3-root-5-irrational">Proving √2, √3, √5 irrational</a></li>
+      <li><a class="here" aria-current="page" href="/class-10-maths/real-numbers/irrationality-of-5-minus-root-3-and-3-root-2">Proving 5 − √3, 3√2 irrational</a></li>
+      <li><a href="/class-10-maths/real-numbers/ncert-solutions">NCERT solutions</a></li>
+      <li><a href="/class-10-maths/real-numbers/chapter-test">Chapter test (with marking scheme)</a></li>
+    </ol>
+  </nav>
+</aside>
+
+<main>
+<article>
+
+<div class="crumbs"><a href="/class-10-maths">Class 10 Maths</a> › <a href="/class-10-maths/real-numbers">Chapter 1: Real Numbers</a> › Proving 5 − √3, 3√2 irrational</div>
+
+<h1>Proving Numbers like 5 − √3 and 3√2 Are Irrational</h1>
+<p class="sub">Class 10 Maths · Chapter 1 · Section 9 of 11 · about 15 minutes to read</p>
+
+<p>We now know that √2, √3 and √5 are irrational. What about numbers built from them, like 5 − √3 or 3√2? Good news: we do <b>not</b> need to repeat the long proof. We use the fact we already proved.</p>
+
+<h2>1. The key fact: rationals stay rational</h2>
+<p>If you add, subtract, multiply or divide two <b>rational</b> numbers, the answer is always <b>rational</b> (as long as you don't divide by 0). For example:</p>
+<div class="tscroll"><table><tbody>
+  <tr><td><span class="fr"><span>1</span><span>2</span></span> + <span class="fr"><span>1</span><span>3</span></span> = <span class="fr"><span>5</span><span>6</span></span></td><td><span class="fr"><span>3</span><span>4</span></span> × <span class="fr"><span>2</span><span>5</span></span> = <span class="fr"><span>6</span><span>20</span></span></td><td>5 − <span class="fr"><span>a</span><span>b</span></span> = <span class="fr"><span>5b − a</span><span>b</span></span></td></tr>
+</tbody></table></div>
+<p>The last one matters most: if a and b are integers, then 5b − a is an integer too, so <span class="fr"><span>5b − a</span><span>b</span></span> is a fraction: rational.</p>
+
+<h2>2. The method</h2>
+<p>To prove that a number like 5 − √3 is irrational:</p>
+<div class="box def"><span class="label">The 4-step method</span>
+<ol style="margin:6px 0 0">
+  <li>Assume it is rational: 5 − √3 = <span class="fr"><span>a</span><span>b</span></span> (a, b coprime integers, b ≠ 0).</li>
+  <li>Rearrange so that the <b>irrational part is alone</b> on one side: √3 = (stuff made of a, b and integers).</li>
+  <li>The right side is rational, so √3 would be rational.</li>
+  <li>But √3 is irrational (already proved). Contradiction. So the number is irrational.</li>
+</ol></div>
+
+<h2>3. NCERT Example 6: 5 − √3 is irrational</h2>
+<div class="reveal">
+  <div class="st">Assume, to the contrary, that 5 − √3 is rational. So 5 − √3 = <span class="fr"><span>a</span><span>b</span></span>, with a, b coprime integers and b ≠ 0.</div>
+  <div class="st">Get √3 alone. Move √3 to the right and <span class="fr"><span>a</span><span>b</span></span> to the left: 5 − <span class="fr"><span>a</span><span>b</span></span> = √3.</div>
+  <div class="st">So √3 = 5 − <span class="fr"><span>a</span><span>b</span></span> = <span class="fr"><span>5b − a</span><span>b</span></span>.</div>
+  <div class="st">Since a and b are integers, 5b − a and b are integers (b ≠ 0). So <span class="fr"><span>5b − a</span><span>b</span></span> is rational, and therefore <b>√3 is rational</b>.</div>
+  <div class="st">But this contradicts the fact that √3 is irrational. So our assumption is wrong: <b>5 − √3 is irrational</b>. ∎</div>
+</div>
+
+<h2>4. NCERT Example 7: 3√2 is irrational</h2>
+<div class="reveal">
+  <div class="st">Assume, to the contrary, that 3√2 is rational. So 3√2 = <span class="fr"><span>a</span><span>b</span></span>, a and b coprime, b ≠ 0.</div>
+  <div class="st">Divide both sides by 3: √2 = <span class="fr"><span>a</span><span>3b</span></span>.</div>
+  <div class="st">a and 3b are integers (3b ≠ 0), so <span class="fr"><span>a</span><span>3b</span></span> is rational, and so √2 would be rational.</div>
+  <div class="st">This contradicts that √2 is irrational. So <b>3√2 is irrational</b>. ∎</div>
+</div>
+
+<h2>5. The general rules</h2>
+<p>The two examples show two general facts (r is rational, x is irrational):</p>
+<div class="tscroll"><table>
+  <thead><tr><th>Rule</th><th>Example</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td><b>r + x and r − x are irrational</b></td><td>5 − √3, 6 + √2</td><td>If r + x = s were rational, then x = s − r would be rational.</td></tr>
+    <tr><td><b>r × x and x ÷ r are irrational</b>, if r ≠ 0</td><td>3√2, √5/4</td><td>If r × x = s were rational, then x = s ÷ r would be rational.</td></tr>
+  </tbody>
+</table></div>
+<div class="box warn"><span class="label">Why "r ≠ 0"?</span><p>0 is rational, and 0 × √2 = 0, which is rational. So the product rule needs a <b>non-zero</b> rational.</p></div>
+
+<h2>6. NCERT Exercise 1.2, Q2: 3 + 2√5 is irrational</h2>
+<p>This one has both a "+" and a "×". Peel them off one at a time.</p>
+<div class="reveal">
+  <div class="st">Assume, to the contrary, that 3 + 2√5 is rational: 3 + 2√5 = <span class="fr"><span>a</span><span>b</span></span>, a and b coprime, b ≠ 0.</div>
+  <div class="st">Subtract 3: 2√5 = <span class="fr"><span>a</span><span>b</span></span> − 3 = <span class="fr"><span>a − 3b</span><span>b</span></span>.</div>
+  <div class="st">Divide by 2: √5 = <span class="fr"><span>a − 3b</span><span>2b</span></span>.</div>
+  <div class="st">a − 3b and 2b are integers and 2b ≠ 0, so the right side is rational. So √5 would be rational.</div>
+  <div class="st">This contradicts that √5 is irrational (proved on the previous page). So <b>3 + 2√5 is irrational</b>. ∎</div>
+</div>
+
+<h2>7. NCERT Exercise 1.2, Q3</h2>
+<p><b>(i) <span class="fr"><span>1</span><span>√2</span></span> is irrational</b></p>
+<div class="reveal">
+  <div class="st">Assume <span class="fr"><span>1</span><span>√2</span></span> = <span class="fr"><span>a</span><span>b</span></span>, a and b coprime integers, b ≠ 0. (a ≠ 0 too, since 1/√2 is not 0.)</div>
+  <div class="st">Flip both sides: √2 = <span class="fr"><span>b</span><span>a</span></span>.</div>
+  <div class="st">b/a is rational (integers, a ≠ 0), so √2 would be rational: a contradiction. So <b>1/√2 is irrational</b>. ∎</div>
+</div>
+<p><b>(ii) 7√5 is irrational</b></p>
+<div class="reveal">
+  <div class="st">Assume 7√5 = <span class="fr"><span>a</span><span>b</span></span>, a and b coprime, b ≠ 0.</div>
+  <div class="st">Then √5 = <span class="fr"><span>a</span><span>7b</span></span>, which is rational because a and 7b are integers and 7b ≠ 0.</div>
+  <div class="st">This contradicts that √5 is irrational. So <b>7√5 is irrational</b>. ∎</div>
+</div>
+<p><b>(iii) 6 + √2 is irrational</b></p>
+<div class="reveal">
+  <div class="st">Assume 6 + √2 = <span class="fr"><span>a</span><span>b</span></span>, a and b coprime, b ≠ 0.</div>
+  <div class="st">Then √2 = <span class="fr"><span>a</span><span>b</span></span> − 6 = <span class="fr"><span>a − 6b</span><span>b</span></span>, which is rational.</div>
+  <div class="st">This contradicts that √2 is irrational. So <b>6 + √2 is irrational</b>. ∎</div>
+</div>
+
+<div class="tool" id="ir">
+  <div class="lab-tag">Rearranging helper · build a number r + k√p and see how to isolate √p</div>
+  <div class="inrow" style="align-items:center;gap:14px">
+    <label>r <input type="range" id="ir-r" min="-9" max="9" value="3" style="width:110px;border:0;padding:0"> <b id="ir-rl"></b></label>
+    <label>k <input type="range" id="ir-k" min="-9" max="9" value="2" style="width:110px;border:0;padding:0"> <b id="ir-kl"></b></label>
+    <label>p <select id="ir-p" style="font:inherit;font-size:16px;padding:4px 8px;border-radius:8px"><option>2</option><option>3</option><option selected>5</option><option>7</option></select></label>
+  </div>
+  <div class="obs" id="ir-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>8. Traps: when the answer is rational</h2>
+<p>The rules above are about <b>one rational and one irrational</b>. Two irrationals can combine to give a rational:</p>
+<div class="tscroll"><table>
+  <thead><tr><th>Expression</th><th>Value</th><th>Rational?</th></tr></thead>
+  <tbody>
+    <tr><td>√2 + (−√2)</td><td>0</td><td class="yes">rational</td></tr>
+    <tr><td>(2 + √3) + (2 − √3)</td><td>4</td><td class="yes">rational</td></tr>
+    <tr><td>√2 × √2</td><td>2</td><td class="yes">rational</td></tr>
+    <tr><td>√2 × √8 = √16</td><td>4</td><td class="yes">rational</td></tr>
+    <tr><td>√12 ÷ √3 = √4</td><td>2</td><td class="yes">rational</td></tr>
+    <tr><td>(3 + √5) − √5</td><td>3</td><td class="yes">rational</td></tr>
+    <tr><td>√2 + √3</td><td>3.146…</td><td class="no">irrational</td></tr>
+  </tbody>
+</table></div>
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>"Irrational + irrational is irrational."</b> Not always: see the table.</p>
+<p><b>Not simplifying first.</b> √18 = √(9 × 2) = 3√2, which is irrational. But √(18/2) = √9 = 3 is rational. Always simplify before deciding.</p>
+<p><b>Forgetting to name the contradiction.</b> In the exam, write "This contradicts the fact that √3 is irrational." That sentence carries a mark.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Rational ± irrational = irrational. Non-zero rational × or ÷ irrational = irrational.</li>
+  <li>Method: assume rational = a/b, isolate √p, show √p would be rational, contradiction.</li>
+  <li>For 3 + 2√5: subtract 3 first, then divide by 2.</li>
+  <li>Irrational + irrational (or ×) can be rational: √2 × √2 = 2.</li>
+  <li>Simplify first: √8 = 2√2 (irrational), √(4/9) = 2/3 (rational).</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="(√3 + 2) − √3 = 2, which is rational. The others are a rational plus or times an irrational, so they are irrational.">
+  <p>1. Which of these is rational?</p>
+  <button data-k="a">(a) 4 + √3</button>
+  <button data-k="b">(b) 5√2</button>
+  <button data-k="c">(c) (√3 + 2) − √3</button>
+  <button data-k="d">(d) √2/7</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="2 − 3√5 = a/b gives 3√5 = 2 − a/b = (2b − a)/b, so √5 = (2b − a)/(3b).">
+  <p>2. To prove 2 − 3√5 is irrational, we assume 2 − 3√5 = a/b. Then √5 equals</p>
+  <button data-k="a">(a) (a − 2b)/(3b)</button>
+  <button data-k="b">(b) (2b − a)/(3b)</button>
+  <button data-k="c">(c) (2b − a)/b</button>
+  <button data-k="d">(d) 3b/(2b − a)</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Prove that 2 − 3√5 is irrational, given that √5 is irrational.</summary>
+<div class="ans">Assume 2 − 3√5 = a/b, a and b coprime, b ≠ 0. Then 3√5 = 2 − a/b = (2b − a)/b, so √5 = (2b − a)/(3b). As a, b are integers and 3b ≠ 0, this is rational, so √5 would be rational. This contradicts that √5 is irrational. So 2 − 3√5 is irrational.</div></details>
+<details><summary><span class="q-num">Q2.</span>Prove that <span class="fr"><span>2√3</span><span>5</span></span> is irrational.</summary>
+<div class="ans">Assume 2√3/5 = a/b (a, b coprime, b ≠ 0). Multiply by 5/2: √3 = 5a/(2b), which is rational since 5a and 2b are integers and 2b ≠ 0. This contradicts that √3 is irrational. So 2√3/5 is irrational.</div></details>
+<details><summary><span class="q-num">Q3.</span>Is √2 + √3 rational or irrational? Is (√2 + √3)² rational?</summary>
+<div class="ans">√2 + √3 is irrational (≈ 3.146…). (√2 + √3)² = 2 + 2√6 + 3 = 5 + 2√6. Since √6 is irrational, 2√6 is irrational and 5 + 2√6 is irrational. So neither is rational.</div></details>
+<details><summary><span class="q-num">Q4.</span>Give two irrational numbers whose product is rational, and two whose sum is rational.</summary>
+<div class="ans">Product: √3 × √12 = √36 = <b>6</b>. Sum: (5 + √2) + (5 − √2) = <b>10</b>. (Many other answers are possible.)</div></details>
+<details><summary><span class="q-num">Q5.</span>Assertion (A): 5 + √7 is irrational. Reason (R): The sum of a rational and an irrational number is irrational. Choose: (a) both true and R explains A; (b) both true but R does not explain A; (c) A true, R false; (d) A false, R true.</summary>
+<div class="ans"><b>(a)</b>. 5 is rational and √7 is irrational, so by R, 5 + √7 is irrational. Both are true and R is exactly the reason for A.</div></details>
+
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>Is the sum of a rational and an irrational number always irrational?</summary><div class="ans">Yes. If r is rational and x is irrational and r + x were rational, then x = (r + x) − r would be a difference of two rationals, which is rational. That is a contradiction.</div></details>
+<details><summary>How do you prove 3 + 2√5 is irrational?</summary><div class="ans">Assume 3 + 2√5 = a/b with a, b coprime, b ≠ 0. Then √5 = (a − 3b)/(2b), which is rational because a, b are integers. This contradicts that √5 is irrational. So 3 + 2√5 is irrational.</div></details>
+<details><summary>Is the sum of two irrational numbers always irrational?</summary><div class="ans">No. √2 and −√2 are both irrational, but √2 + (−√2) = 0, which is rational. Similarly (2 + √3) + (2 − √3) = 4.</div></details>
+<details><summary>Is 1/√2 irrational?</summary><div class="ans">Yes. If 1/√2 = a/b, then √2 = b/a, which would be rational. That contradicts √2 being irrational.</div></details>
+</div>
+
+<nav class="next" aria-label="Section navigation">
+  <a href="/class-10-maths/real-numbers/prove-root-2-root-3-root-5-irrational"><small>Previous</small><b>← Proving √2, √3, √5 irrational</b></a>
+  <a class="right" href="/class-10-maths/real-numbers/ncert-solutions"><small>Next section</small><b>NCERT solutions →</b></a>
+</nav>
+
+</article>
+</main>
+</div>
+<script>
+/* Hundred Marks – maths helpers. Everything responds to the student; nothing moves on its own. */
+function $(id){return document.getElementById(id);}
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t;}return a;}
+function lcm(a,b){return a/gcd(a,b)*b;}
+function isPrime(n){if(n<2||n%1)return false;for(var d=2;d*d<=n;d++)if(n%d===0)return false;return true;}
+/* {2:3,3:2,5:1} for 360 */
+function factorize(n){var f={},d=2;while(n>1&&d*d<=n){while(n%d===0){f[d]=(f[d]||0)+1;n/=d;}d++;}if(n>1)f[n]=(f[n]||0)+1;return f;}
+function primeList(n){var f=factorize(n),o=[];Object.keys(f).map(Number).sort(function(a,b){return a-b;}).forEach(function(p){for(var i=0;i<f[p];i++)o.push(p);});return o;}
+var SUP='⁰¹²³⁴⁵⁶⁷⁸⁹';
+function sup(k){return String(k).split('').map(function(c){return SUP[+c];}).join('');}
+/* "2³ × 3² × 5" */
+function powStr(f){var ks=Object.keys(f).map(Number).sort(function(a,b){return a-b;});if(!ks.length)return '1';return ks.map(function(p){return f[p]>1?p+sup(f[p]):String(p);}).join(' × ');}
+function fmtN(n){return n.toLocaleString('en-IN');}
+function readInt(id,lo,hi){var v=($(id).value||'').replace(/[, ]/g,'');if(!/^\d+$/.test(v))return null;v=+v;return(v>=lo&&v<=hi)?v:null;}
+
+/* Step-by-step reveal: <div class="reveal"><div class="st">…</div>…</div> */
+(function(){
+  document.querySelectorAll('.reveal').forEach(function(box){
+    var st=[].slice.call(box.querySelectorAll(':scope > .st'));if(!st.length)return;
+    var shown=1;
+    var bar=document.createElement('div');bar.className='rv-bar';
+    var b1=document.createElement('button');b1.className='tbtn';b1.type='button';
+    var b2=document.createElement('button');b2.className='tbtn';b2.type='button';b2.textContent='Show all steps';
+    var b3=document.createElement('button');b3.className='tbtn';b3.type='button';b3.textContent='Start again';
+    bar.appendChild(b1);bar.appendChild(b2);bar.appendChild(b3);box.appendChild(bar);
+    function upd(){st.forEach(function(e,i){e.hidden=i>=shown;});var left=st.length-shown;
+      b1.textContent=left?'Show next step ('+left+' left)':'All steps shown';b1.disabled=!left;b2.hidden=!left;b3.hidden=shown<2;}
+    b1.onclick=function(){if(shown<st.length){shown++;upd();}};
+    b2.onclick=function(){shown=st.length;upd();};
+    b3.onclick=function(){shown=1;upd();};
+    upd();
+  });
+})();
+
+/* Quick-check multiple choice: <div class="mcq" data-ans="b"><p>Q</p><button data-k="a">…</button>…<div class="fb"></div></div> */
+(function(){
+  document.querySelectorAll('.mcq').forEach(function(q){
+    var fb=q.querySelector('.fb'),ans=q.getAttribute('data-ans');
+    q.querySelectorAll('button[data-k]').forEach(function(b){
+      b.type='button';
+      b.onclick=function(){
+        q.querySelectorAll('button[data-k]').forEach(function(x){x.classList.remove('right','wrong');});
+        var ok=b.getAttribute('data-k')===ans;b.classList.add(ok?'right':'wrong');
+        if(ok)q.querySelector('button[data-k="'+ans+'"]').classList.add('right');
+        fb.innerHTML=(ok?'<span class="ok">Correct.</span> ':'<span class="bad">Not quite. Try again.</span> ')+(ok?(q.getAttribute('data-why')||''):'');
+      };
+    });
+  });
+})();
+
+/* Factor tree SVG. Splits by the smallest prime each time (left leaf = prime). */
+function factorTreeSVG(n,maxDepth){
+  var nodes=[],x0=40,dx=56,dy=58,depth=0,cur=n,y=28;
+  var s='',x=x0+40;
+  var steps=[];while(cur>1&&!isPrime(cur)&&steps.length<(maxDepth||99)){var p=primeList(cur)[0];steps.push([cur,p,cur/p]);cur=cur/p;}
+  var W=Math.max(260,x0+80+dx*(steps.length+1)),H=y+dy*(steps.length)+40;
+  var cx=x0+20;
+  function circ(cx,cy,v,prime){var w=Math.max(30,String(v).length*10+14);
+    return '<rect x="'+(cx-w/2)+'" y="'+(cy-15)+'" width="'+w+'" height="30" rx="15" fill="'+(prime?'#e8f5e9':'#fff')+'" stroke="'+(prime?'#2e7d32':'#9aa0ad')+'" stroke-width="1.6"/><text x="'+cx+'" y="'+(cy+5)+'" text-anchor="middle" font-size="15" font-weight="800" fill="'+(prime?'#2e7d32':'#1f2430')+'">'+fmtN(v)+'</text>';}
+  var px=cx+60,py=y;
+  s+=circ(px,py,n,isPrime(n));
+  steps.forEach(function(t,i){var ly=py+dy,lx=px-50,rx=px+50;
+    s+='<line x1="'+px+'" y1="'+(py+15)+'" x2="'+lx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/><line x1="'+px+'" y1="'+(py+15)+'" x2="'+rx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/>';
+    s+=circ(lx,ly,t[1],true)+circ(rx,ly,t[2],isPrime(t[2])||t[2]===1);
+    px=rx;py=ly;});
+  W=Math.max(W,px+60);
+  return {svg:'<svg viewBox="0 0 '+W+' '+(py+30)+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif" role="img" aria-label="Factor tree of '+n+'">'+s+'</svg>',steps:steps};
+}
+
+(function(){
+function term(k,p){return (k===1?'':k===-1?'−':String(k).replace('-','−'))+'√'+p;}
+function draw(){
+  var r=+$('ir-r').value,k=+$('ir-k').value,p=$('ir-p').value;
+  $('ir-rl').textContent=String(r).replace('-','−');$('ir-kl').textContent=String(k).replace('-','−');
+  var O=$('ir-o');
+  if(k===0){O.innerHTML='With k = 0 the number is just '+String(r).replace('-','−')+', which is <b>rational</b>. This is why the rule needs a <b>non-zero</b> multiplier of √'+p+'.';return;}
+  if(k===1&&r===0){O.innerHTML='This is just √'+p+' itself. Its irrationality needs the full proof from the previous page (assume √'+p+' = a/b, square, …). Change r or k.';return;}
+  var num=(r===0?'':String(r).replace('-','−')+(k>0?' + ':' − '))+(r===0?term(k,p):term(Math.abs(k),p));
+  var L=[];
+  L.push('Number: <b>'+num+'</b>');
+  L.push('Assume '+num+' = a/b (a, b coprime integers, b ≠ 0).');
+  var rhs=r===0?'a/b':(r>0?'a/b − '+r+' = (a − '+r+'b)/b':'a/b + '+(-r)+' = (a + '+(-r)+'b)/b');
+  if(r!==0)L.push((r>0?'Subtract ':'Add ')+Math.abs(r)+': '+term(k,p)+' = '+rhs);
+  var top=r===0?'a':(r>0?'a − '+r+'b':'a + '+(-r)+'b');
+  var bot=k===1?'b':(k===-1?'(−b)':(k<0?'('+String(k).replace('-','−')+'b)':k+'b'));
+  if(k!==1)L.push('Divide by '+String(k).replace('-','−')+': √'+p+' = '+(top.indexOf(' ')>0?'('+top+')':top)+' / '+(bot.charAt(0)==='('?bot:'('+bot+')'));
+  else if(r===0)L.push('√'+p+' = a/b');
+  L.push('Top and bottom are integers and the bottom is not 0, so the right side is <b>rational</b>. That would make √'+p+' rational: a <b>contradiction</b>. So '+num+' is <span class="ok">irrational</span>.');
+  O.innerHTML=L.join('<br>');
+}
+['ir-r','ir-k','ir-p'].forEach(function(id){$(id).addEventListener('input',draw);});draw();
+})();
+
+</script>
+</body>
+</html>

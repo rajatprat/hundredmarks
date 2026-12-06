@@ -1,0 +1,156 @@
+<!--META
+{
+ "slug": "fundamental-theorem-of-arithmetic",
+ "short": "Fundamental Theorem of Arithmetic",
+ "minutes": 15,
+ "title": "Fundamental Theorem of Arithmetic with Examples | Class 10",
+ "description": "The Fundamental Theorem of Arithmetic in simple words: every composite number has exactly one prime factorisation. Uses: why 4ⁿ never ends in 0, composite proofs.",
+ "h1": "The Fundamental Theorem of Arithmetic",
+ "teaches": [
+  "Statement of the Fundamental Theorem of Arithmetic",
+  "Existence and uniqueness of prime factorisation",
+  "Why 1 is not a prime",
+  "When does a number end in the digit 0",
+  "Checking whether 4ⁿ or 6ⁿ can end in 0",
+  "Showing a number is composite by taking out a common factor"
+ ],
+ "faqs": [
+  [
+   "What is the Fundamental Theorem of Arithmetic?",
+   "Every composite number can be expressed as a product of primes, and this factorisation is unique, apart from the order in which the prime factors occur."
+  ],
+  [
+   "Can 4ⁿ end with the digit 0?",
+   "No. A number ending in 0 is divisible by 10 = 2 × 5, so 5 must be one of its prime factors. But 4ⁿ = 2²ⁿ has only the prime 2, and by the uniqueness of prime factorisation it cannot also contain 5."
+  ],
+  [
+   "Why is 7 × 11 × 13 + 13 a composite number?",
+   "Take 13 common: 7 × 11 × 13 + 13 = 13 × (7 × 11 + 1) = 13 × 78. It has factors 13 and 78 other than 1 and itself, so it is composite."
+  ],
+  [
+   "Who first proved the Fundamental Theorem of Arithmetic?",
+   "A version appears in Euclid's Elements (Book IX, Proposition 14), but the first correct proof was given by Carl Friedrich Gauss in his book Disquisitiones Arithmeticae."
+  ]
+ ]
+}
+META-->
+<p>On the last page two students drew different factor trees for 60 and still got the same primes. Was that luck? Let us test more numbers.</p>
+
+<h2>1. An experiment</h2>
+<table>
+  <thead><tr><th>Number</th><th>One way to start</th><th>Another way to start</th><th>Primes you end with</th></tr></thead>
+  <tbody>
+    <tr><td>36</td><td>4 × 9</td><td>6 × 6</td><td>2, 2, 3, 3 both times</td></tr>
+    <tr><td>72</td><td>8 × 9</td><td>6 × 12</td><td>2, 2, 2, 3, 3 both times</td></tr>
+    <tr><td>100</td><td>10 × 10</td><td>4 × 25</td><td>2, 2, 5, 5 both times</td></tr>
+    <tr><td>210</td><td>14 × 15</td><td>10 × 21</td><td>2, 3, 5, 7 both times</td></tr>
+  </tbody>
+</table>
+<p>Every time, two things happen:</p>
+<ol>
+  <li>We <b>always manage</b> to break the number down into primes.</li>
+  <li>However we start, we end with <b>exactly the same primes</b>, the same number of times each.</li>
+</ol>
+<p>This is no accident. It is true for <b>every</b> composite number, and it is so basic to the study of whole numbers that it is called the <b>Fundamental Theorem of Arithmetic</b> ("fundamental" means "at the very base").</p>
+
+<h2>2. The theorem</h2>
+<div class="box def"><span class="label">Theorem 1.1 (Fundamental Theorem of Arithmetic)</span><p>Every composite number can be expressed (factorised) as a product of primes, and this factorisation is <b>unique</b>, apart from the order in which the prime factors occur.</p></div>
+<p>In simple words, the theorem makes <b>two promises</b>:</p>
+<div class="see">
+  <div><b>Promise 1: it can be done</b>Every composite number can be broken into primes. You will never get stuck with a composite piece that refuses to split.</div>
+  <div><b>Promise 2: only one answer</b>There is only one set of primes for each number. 2 × 3 × 5 × 7 and 7 × 5 × 3 × 2 count as the same, because only the order is different.</div>
+</div>
+<p>NCERT also says it like this: <b>the prime factorisation of a natural number is unique, except for the order of its factors.</b> If we agree to always write the primes in increasing order, then there is exactly one way to write each number. For example, 32760 = 2³ × 3² × 5 × 7 × 13, and no other product of primes equals 32760.</p>
+<p>Why does the theorem talk only about <b>composite</b> numbers? A prime is already a single "brick". Its factorisation is just itself (7 = 7).</p>
+
+<h2>3. Why 1 is not called a prime</h2>
+<p>Here is the real reason. Suppose we allowed 1 to be a prime. Then 6 could be written as</p>
+<div class="big-eq">2 × 3 &nbsp; or &nbsp; 1 × 2 × 3 &nbsp; or &nbsp; 1 × 1 × 2 × 3 &nbsp; or …</div>
+<p>That is infinitely many "prime factorisations", and Promise 2 (only one answer) would break. Keeping 1 out of the primes keeps the theorem true.</p>
+
+<div class="box tip"><span class="label">A bit of history</span><p>A version of this theorem appears in <b>Euclid's <i>Elements</i></b> (Book IX, Proposition 14), written about 2,300 years ago. The first fully correct proof was given by <b>Carl Friedrich Gauss</b> (1777–1855) in his book <i>Disquisitiones Arithmeticae</i>. Gauss is called the "Prince of Mathematicians" and is counted, with Archimedes and Newton, among the three greatest mathematicians of all time.</p></div>
+
+<h2>4. Using "only one answer": when does a number end in 0?</h2>
+<p>A number ends in the digit <b>0</b> exactly when it is divisible by <b>10</b>. Think of 30, 450, 1000: all are 10 × something.</p>
+<p>And 10 = <b>2 × 5</b>. So:</p>
+<div class="box def"><span class="label">Rule</span><p>A number ends in 0 if and only if <b>both 2 and 5</b> appear in its prime factorisation.</p></div>
+<p>Check: 450 = 2 × 3² × 5² has both 2 and 5, and it ends in 0 ✓. 75 = 3 × 5² has 5 but no 2, and it ends in 5, not 0 ✓.</p>
+
+<h3>NCERT Example 1: can 4ⁿ end with the digit 0?</h3>
+<p>Here n is any natural number. Let us first look at a few values:</p>
+<table>
+  <thead><tr><th>n</th><th>4ⁿ</th><th>Last digit</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>4</td><td>4</td></tr><tr><td>2</td><td>16</td><td>6</td></tr><tr><td>3</td><td>64</td><td>4</td></tr><tr><td>4</td><td>256</td><td>6</td></tr><tr><td>5</td><td>1024</td><td>4</td></tr>
+  </tbody>
+</table>
+<p>It looks like it never ends in 0. But checking five cases is not a proof: there are infinitely many values of n. Here is a proof that covers every n at once:</p>
+<div class="reveal">
+  <div class="st">Suppose 4ⁿ ended in 0 for some n. Then 4ⁿ would be divisible by 10, so <b>5</b> would be one of its prime factors.</div>
+  <div class="st">But 4 = 2², so 4ⁿ = (2²)ⁿ = <b>2²ⁿ</b> = 2 × 2 × … × 2. Its prime factorisation contains <b>only the prime 2</b>.</div>
+  <div class="st">By the Fundamental Theorem, this is the <b>only</b> prime factorisation of 4ⁿ. So no 5 can ever appear in it.</div>
+  <div class="st"><b>Conclusion:</b> there is no natural number n for which 4ⁿ ends with the digit 0.</div>
+</div>
+<p>Notice which promise we used. Without "only one answer", someone could say: "Maybe 4ⁿ has another factorisation that does contain 5." Uniqueness rules that out.</p>
+
+<div class="tool" id="pw">
+  <div class="lab-tag">Powers explorer · choose a base and a power</div>
+  <div class="inrow" style="align-items:center;gap:14px">
+    <label>Base a <input type="range" id="pw-a" min="2" max="30" value="4" style="width:150px;border:0;padding:0"> <b id="pw-al"></b></label>
+    <label>Power n <input type="range" id="pw-n" min="1" max="20" value="5" style="width:150px;border:0;padding:0"> <b id="pw-nl"></b></label>
+  </div>
+  <div class="obs" id="pw-o" aria-live="polite"></div>
+</div>
+
+<h2>5. Using "it can be done": proving a number is composite</h2>
+<p>NCERT asks questions like: <b>explain why 7 × 11 × 13 + 13 is a composite number.</b> You do not need to work out the answer and search for factors. Just notice that <b>13 is in both parts</b>, and take it out as a common factor:</p>
+<div class="reveal">
+  <div class="st">7 × 11 × 13 + 13 = 13 × (7 × 11) + 13 × 1</div>
+  <div class="st">= 13 × (7 × 11 + 1) <b class="r">take 13 common</b></div>
+  <div class="st">= 13 × (77 + 1) = 13 × 78</div>
+  <div class="st">So the number (which is 1014) has the factors 13 and 78, besides 1 and itself. A number with more than two factors is <b>composite</b>.</div>
+</div>
+<p>The second one: <b>7 × 6 × 5 × 4 × 3 × 2 × 1 + 5</b>. This time 5 is in both parts:</p>
+<div class="reveal">
+  <div class="st">7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 = 5 × (7 × 6 × 4 × 3 × 2 × 1) + 5 × 1</div>
+  <div class="st">= 5 × (1008 + 1) = 5 × 1009 <b class="r">7 × 6 × 4 × 3 × 2 × 1 = 1008</b></div>
+  <div class="st">The number (5045) has the factor 5, besides 1 and itself, so it is <b>composite</b>.</div>
+</div>
+<div class="box tip"><span class="label">The trick</span><p>If a number is written as (something × k) + k, take k common: it equals k × (something + 1). Since both brackets are bigger than 1, the number is composite.</p></div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Fundamental Theorem: every composite number is a product of primes in exactly one way (order ignored).</li>
+  <li>1 is not prime; otherwise factorisations would not be unique.</li>
+  <li>A number ends in 0 only if its prime factors include both 2 and 5.</li>
+  <li>4ⁿ = 2²ⁿ and 6ⁿ = 2ⁿ × 3ⁿ have no 5, so they never end in 0.</li>
+  <li>To show "k × something + k" is composite, take k common.</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="15ⁿ = 3ⁿ × 5ⁿ has a 5 but no 2. 12ⁿ = 2²ⁿ × 3ⁿ and 8ⁿ = 2³ⁿ have a 2 but no 5. 20ⁿ = 2²ⁿ × 5ⁿ has both, so 20ⁿ ends in 0 for every n (20, 400, 8000, …).">
+  <p>1. For every natural number n, which of these always ends with the digit 0?</p>
+  <button data-k="a">(a) 12ⁿ</button>
+  <button data-k="b">(b) 15ⁿ</button>
+  <button data-k="c">(c) 20ⁿ</button>
+  <button data-k="d">(d) 8ⁿ</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="5 × 7 × 11 + 7 = 7 × (5 × 11 + 1) = 7 × 56 = 392. Take out the common factor 7.">
+  <p>2. 5 × 7 × 11 + 7 is composite because it equals</p>
+  <button data-k="a">(a) 5 × 78</button>
+  <button data-k="b">(b) 7 × 56</button>
+  <button data-k="c">(c) 11 × 36</button>
+  <button data-k="d">(d) 7 × 55</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Check whether 6ⁿ can end with the digit 0 for any natural number n. <i>(NCERT Ex 1.1, Q5)</i></summary>
+<div class="ans">If 6ⁿ ended in 0, it would be divisible by 10, so 5 would be in its prime factorisation. But 6ⁿ = (2 × 3)ⁿ = 2ⁿ × 3ⁿ, whose only primes are 2 and 3. By the uniqueness of prime factorisation (Fundamental Theorem of Arithmetic), 5 can never appear. So <b>6ⁿ can never end with 0</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Can 12ⁿ end with the digit 5? Explain.</summary>
+<div class="ans">A number ending in 5 is divisible by 5 (and is odd). 12ⁿ = 2²ⁿ × 3ⁿ has no 5 in its prime factorisation, and by uniqueness it can't have one. So <b>no</b>. (It is also always even, so it can't end in 5 for that reason too.)</div></details>
+<details><summary><span class="q-num">Q3.</span>Show that 3 × 5 × 7 × 11 + 11 × 2 is composite.</summary>
+<div class="ans">Take 11 common: 11 × (3 × 5 × 7 + 2) = 11 × (105 + 2) = 11 × 107. It has factors 11 and 107 besides 1 and itself, so it is composite.</div></details>
+<details><summary><span class="q-num">Q4.</span>A student writes 90 = 2 × 5 × 9 and calls it the prime factorisation. Another writes 90 = 3 × 30. Are these prime factorisations? What is the correct one?</summary>
+<div class="ans">Neither is: 9 and 30 are not prime. Keep splitting: 9 = 3 × 3, 30 = 2 × 3 × 5. Both lead to the one correct answer, <b>90 = 2 × 3² × 5</b>, just as the theorem promises.</div></details>

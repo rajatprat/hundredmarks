@@ -1,0 +1,181 @@
+<!--META
+{
+ "slug": "irrationality-of-5-minus-root-3-and-3-root-2",
+ "short": "Proving 5 − √3, 3√2 irrational",
+ "minutes": 15,
+ "title": "Prove 5 − √3, 3√2, 3 + 2√5 Are Irrational | Class 10 Maths",
+ "description": "How to prove numbers like 5 − √3, 3√2, 3 + 2√5, 1/√2 and 6 + √2 are irrational, the rules for rational and irrational sums and products, and the traps.",
+ "h1": "Proving Numbers like 5 − √3 and 3√2 Are Irrational",
+ "teaches": [
+  "Rational + irrational is irrational",
+  "Non-zero rational × irrational is irrational",
+  "Proof that 5 − √3 is irrational (NCERT Example 6)",
+  "Proof that 3√2 is irrational (NCERT Example 7)",
+  "Proofs for 3 + 2√5, 1/√2, 7√5, 6 + √2 (NCERT Exercise 1.2)",
+  "Irrational + irrational can be rational"
+ ],
+ "faqs": [
+  [
+   "Is the sum of a rational and an irrational number always irrational?",
+   "Yes. If r is rational and x is irrational and r + x were rational, then x = (r + x) − r would be a difference of two rationals, which is rational. That is a contradiction."
+  ],
+  [
+   "How do you prove 3 + 2√5 is irrational?",
+   "Assume 3 + 2√5 = a/b with a, b coprime, b ≠ 0. Then √5 = (a − 3b)/(2b), which is rational because a, b are integers. This contradicts that √5 is irrational. So 3 + 2√5 is irrational."
+  ],
+  [
+   "Is the sum of two irrational numbers always irrational?",
+   "No. √2 and −√2 are both irrational, but √2 + (−√2) = 0, which is rational. Similarly (2 + √3) + (2 − √3) = 4."
+  ],
+  [
+   "Is 1/√2 irrational?",
+   "Yes. If 1/√2 = a/b, then √2 = b/a, which would be rational. That contradicts √2 being irrational."
+  ]
+ ]
+}
+META-->
+<p>We now know that √2, √3 and √5 are irrational. What about numbers built from them, like 5 − √3 or 3√2? Good news: we do <b>not</b> need to repeat the long proof. We use the fact we already proved.</p>
+
+<h2>1. The key fact: rationals stay rational</h2>
+<p>If you add, subtract, multiply or divide two <b>rational</b> numbers, the answer is always <b>rational</b> (as long as you don't divide by 0). For example:</p>
+<table><tbody>
+  <tr><td><span class="fr"><span>1</span><span>2</span></span> + <span class="fr"><span>1</span><span>3</span></span> = <span class="fr"><span>5</span><span>6</span></span></td><td><span class="fr"><span>3</span><span>4</span></span> × <span class="fr"><span>2</span><span>5</span></span> = <span class="fr"><span>6</span><span>20</span></span></td><td>5 − <span class="fr"><span>a</span><span>b</span></span> = <span class="fr"><span>5b − a</span><span>b</span></span></td></tr>
+</tbody></table>
+<p>The last one matters most: if a and b are integers, then 5b − a is an integer too, so <span class="fr"><span>5b − a</span><span>b</span></span> is a fraction: rational.</p>
+
+<h2>2. The method</h2>
+<p>To prove that a number like 5 − √3 is irrational:</p>
+<div class="box def"><span class="label">The 4-step method</span>
+<ol style="margin:6px 0 0">
+  <li>Assume it is rational: 5 − √3 = <span class="fr"><span>a</span><span>b</span></span> (a, b coprime integers, b ≠ 0).</li>
+  <li>Rearrange so that the <b>irrational part is alone</b> on one side: √3 = (stuff made of a, b and integers).</li>
+  <li>The right side is rational, so √3 would be rational.</li>
+  <li>But √3 is irrational (already proved). Contradiction. So the number is irrational.</li>
+</ol></div>
+
+<h2>3. NCERT Example 6: 5 − √3 is irrational</h2>
+<div class="reveal">
+  <div class="st">Assume, to the contrary, that 5 − √3 is rational. So 5 − √3 = <span class="fr"><span>a</span><span>b</span></span>, with a, b coprime integers and b ≠ 0.</div>
+  <div class="st">Get √3 alone. Move √3 to the right and <span class="fr"><span>a</span><span>b</span></span> to the left: 5 − <span class="fr"><span>a</span><span>b</span></span> = √3.</div>
+  <div class="st">So √3 = 5 − <span class="fr"><span>a</span><span>b</span></span> = <span class="fr"><span>5b − a</span><span>b</span></span>.</div>
+  <div class="st">Since a and b are integers, 5b − a and b are integers (b ≠ 0). So <span class="fr"><span>5b − a</span><span>b</span></span> is rational, and therefore <b>√3 is rational</b>.</div>
+  <div class="st">But this contradicts the fact that √3 is irrational. So our assumption is wrong: <b>5 − √3 is irrational</b>. ∎</div>
+</div>
+
+<h2>4. NCERT Example 7: 3√2 is irrational</h2>
+<div class="reveal">
+  <div class="st">Assume, to the contrary, that 3√2 is rational. So 3√2 = <span class="fr"><span>a</span><span>b</span></span>, a and b coprime, b ≠ 0.</div>
+  <div class="st">Divide both sides by 3: √2 = <span class="fr"><span>a</span><span>3b</span></span>.</div>
+  <div class="st">a and 3b are integers (3b ≠ 0), so <span class="fr"><span>a</span><span>3b</span></span> is rational, and so √2 would be rational.</div>
+  <div class="st">This contradicts that √2 is irrational. So <b>3√2 is irrational</b>. ∎</div>
+</div>
+
+<h2>5. The general rules</h2>
+<p>The two examples show two general facts (r is rational, x is irrational):</p>
+<table>
+  <thead><tr><th>Rule</th><th>Example</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td><b>r + x and r − x are irrational</b></td><td>5 − √3, 6 + √2</td><td>If r + x = s were rational, then x = s − r would be rational.</td></tr>
+    <tr><td><b>r × x and x ÷ r are irrational</b>, if r ≠ 0</td><td>3√2, √5/4</td><td>If r × x = s were rational, then x = s ÷ r would be rational.</td></tr>
+  </tbody>
+</table>
+<div class="box warn"><span class="label">Why "r ≠ 0"?</span><p>0 is rational, and 0 × √2 = 0, which is rational. So the product rule needs a <b>non-zero</b> rational.</p></div>
+
+<h2>6. NCERT Exercise 1.2, Q2: 3 + 2√5 is irrational</h2>
+<p>This one has both a "+" and a "×". Peel them off one at a time.</p>
+<div class="reveal">
+  <div class="st">Assume, to the contrary, that 3 + 2√5 is rational: 3 + 2√5 = <span class="fr"><span>a</span><span>b</span></span>, a and b coprime, b ≠ 0.</div>
+  <div class="st">Subtract 3: 2√5 = <span class="fr"><span>a</span><span>b</span></span> − 3 = <span class="fr"><span>a − 3b</span><span>b</span></span>.</div>
+  <div class="st">Divide by 2: √5 = <span class="fr"><span>a − 3b</span><span>2b</span></span>.</div>
+  <div class="st">a − 3b and 2b are integers and 2b ≠ 0, so the right side is rational. So √5 would be rational.</div>
+  <div class="st">This contradicts that √5 is irrational (proved on the previous page). So <b>3 + 2√5 is irrational</b>. ∎</div>
+</div>
+
+<h2>7. NCERT Exercise 1.2, Q3</h2>
+<p><b>(i) <span class="fr"><span>1</span><span>√2</span></span> is irrational</b></p>
+<div class="reveal">
+  <div class="st">Assume <span class="fr"><span>1</span><span>√2</span></span> = <span class="fr"><span>a</span><span>b</span></span>, a and b coprime integers, b ≠ 0. (a ≠ 0 too, since 1/√2 is not 0.)</div>
+  <div class="st">Flip both sides: √2 = <span class="fr"><span>b</span><span>a</span></span>.</div>
+  <div class="st">b/a is rational (integers, a ≠ 0), so √2 would be rational: a contradiction. So <b>1/√2 is irrational</b>. ∎</div>
+</div>
+<p><b>(ii) 7√5 is irrational</b></p>
+<div class="reveal">
+  <div class="st">Assume 7√5 = <span class="fr"><span>a</span><span>b</span></span>, a and b coprime, b ≠ 0.</div>
+  <div class="st">Then √5 = <span class="fr"><span>a</span><span>7b</span></span>, which is rational because a and 7b are integers and 7b ≠ 0.</div>
+  <div class="st">This contradicts that √5 is irrational. So <b>7√5 is irrational</b>. ∎</div>
+</div>
+<p><b>(iii) 6 + √2 is irrational</b></p>
+<div class="reveal">
+  <div class="st">Assume 6 + √2 = <span class="fr"><span>a</span><span>b</span></span>, a and b coprime, b ≠ 0.</div>
+  <div class="st">Then √2 = <span class="fr"><span>a</span><span>b</span></span> − 6 = <span class="fr"><span>a − 6b</span><span>b</span></span>, which is rational.</div>
+  <div class="st">This contradicts that √2 is irrational. So <b>6 + √2 is irrational</b>. ∎</div>
+</div>
+
+<div class="tool" id="ir">
+  <div class="lab-tag">Rearranging helper · build a number r + k√p and see how to isolate √p</div>
+  <div class="inrow" style="align-items:center;gap:14px">
+    <label>r <input type="range" id="ir-r" min="-9" max="9" value="3" style="width:110px;border:0;padding:0"> <b id="ir-rl"></b></label>
+    <label>k <input type="range" id="ir-k" min="-9" max="9" value="2" style="width:110px;border:0;padding:0"> <b id="ir-kl"></b></label>
+    <label>p <select id="ir-p" style="font:inherit;font-size:16px;padding:4px 8px;border-radius:8px"><option>2</option><option>3</option><option selected>5</option><option>7</option></select></label>
+  </div>
+  <div class="obs" id="ir-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>8. Traps: when the answer is rational</h2>
+<p>The rules above are about <b>one rational and one irrational</b>. Two irrationals can combine to give a rational:</p>
+<table>
+  <thead><tr><th>Expression</th><th>Value</th><th>Rational?</th></tr></thead>
+  <tbody>
+    <tr><td>√2 + (−√2)</td><td>0</td><td class="yes">rational</td></tr>
+    <tr><td>(2 + √3) + (2 − √3)</td><td>4</td><td class="yes">rational</td></tr>
+    <tr><td>√2 × √2</td><td>2</td><td class="yes">rational</td></tr>
+    <tr><td>√2 × √8 = √16</td><td>4</td><td class="yes">rational</td></tr>
+    <tr><td>√12 ÷ √3 = √4</td><td>2</td><td class="yes">rational</td></tr>
+    <tr><td>(3 + √5) − √5</td><td>3</td><td class="yes">rational</td></tr>
+    <tr><td>√2 + √3</td><td>3.146…</td><td class="no">irrational</td></tr>
+  </tbody>
+</table>
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>"Irrational + irrational is irrational."</b> Not always: see the table.</p>
+<p><b>Not simplifying first.</b> √18 = √(9 × 2) = 3√2, which is irrational. But √(18/2) = √9 = 3 is rational. Always simplify before deciding.</p>
+<p><b>Forgetting to name the contradiction.</b> In the exam, write "This contradicts the fact that √3 is irrational." That sentence carries a mark.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Rational ± irrational = irrational. Non-zero rational × or ÷ irrational = irrational.</li>
+  <li>Method: assume rational = a/b, isolate √p, show √p would be rational, contradiction.</li>
+  <li>For 3 + 2√5: subtract 3 first, then divide by 2.</li>
+  <li>Irrational + irrational (or ×) can be rational: √2 × √2 = 2.</li>
+  <li>Simplify first: √8 = 2√2 (irrational), √(4/9) = 2/3 (rational).</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="(√3 + 2) − √3 = 2, which is rational. The others are a rational plus or times an irrational, so they are irrational.">
+  <p>1. Which of these is rational?</p>
+  <button data-k="a">(a) 4 + √3</button>
+  <button data-k="b">(b) 5√2</button>
+  <button data-k="c">(c) (√3 + 2) − √3</button>
+  <button data-k="d">(d) √2/7</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="2 − 3√5 = a/b gives 3√5 = 2 − a/b = (2b − a)/b, so √5 = (2b − a)/(3b).">
+  <p>2. To prove 2 − 3√5 is irrational, we assume 2 − 3√5 = a/b. Then √5 equals</p>
+  <button data-k="a">(a) (a − 2b)/(3b)</button>
+  <button data-k="b">(b) (2b − a)/(3b)</button>
+  <button data-k="c">(c) (2b − a)/b</button>
+  <button data-k="d">(d) 3b/(2b − a)</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Prove that 2 − 3√5 is irrational, given that √5 is irrational.</summary>
+<div class="ans">Assume 2 − 3√5 = a/b, a and b coprime, b ≠ 0. Then 3√5 = 2 − a/b = (2b − a)/b, so √5 = (2b − a)/(3b). As a, b are integers and 3b ≠ 0, this is rational, so √5 would be rational. This contradicts that √5 is irrational. So 2 − 3√5 is irrational.</div></details>
+<details><summary><span class="q-num">Q2.</span>Prove that <span class="fr"><span>2√3</span><span>5</span></span> is irrational.</summary>
+<div class="ans">Assume 2√3/5 = a/b (a, b coprime, b ≠ 0). Multiply by 5/2: √3 = 5a/(2b), which is rational since 5a and 2b are integers and 2b ≠ 0. This contradicts that √3 is irrational. So 2√3/5 is irrational.</div></details>
+<details><summary><span class="q-num">Q3.</span>Is √2 + √3 rational or irrational? Is (√2 + √3)² rational?</summary>
+<div class="ans">√2 + √3 is irrational (≈ 3.146…). (√2 + √3)² = 2 + 2√6 + 3 = 5 + 2√6. Since √6 is irrational, 2√6 is irrational and 5 + 2√6 is irrational. So neither is rational.</div></details>
+<details><summary><span class="q-num">Q4.</span>Give two irrational numbers whose product is rational, and two whose sum is rational.</summary>
+<div class="ans">Product: √3 × √12 = √36 = <b>6</b>. Sum: (5 + √2) + (5 − √2) = <b>10</b>. (Many other answers are possible.)</div></details>
+<details><summary><span class="q-num">Q5.</span>Assertion (A): 5 + √7 is irrational. Reason (R): The sum of a rational and an irrational number is irrational. Choose: (a) both true and R explains A; (b) both true but R does not explain A; (c) A true, R false; (d) A false, R true.</summary>
+<div class="ans"><b>(a)</b>. 5 is rational and √7 is irrational, so by R, 5 + √7 is irrational. Both are true and R is exactly the reason for A.</div></details>

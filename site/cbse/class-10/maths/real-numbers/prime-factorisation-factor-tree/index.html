@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prime Factorisation: Factor Tree and Division Method · CBSE | hundredmarks</title>
+<meta name="description" content="How to break any number into prime factors using a factor tree or repeated division, and how to write the answer with powers. Interactive factoriser and examples.">
+<link rel="canonical" href="https://hundredmarks.com/cbse/class-10/maths/real-numbers/prime-factorisation-factor-tree">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Prime Factorisation: Factor Tree and Division Method · CBSE | hundredmarks">
+<meta property="og:description" content="How to break any number into prime factors using a factor tree or repeated division, and how to write the answer with powers. Interactive factoriser and examples.">
+<meta property="og:url" content="https://hundredmarks.com/cbse/class-10/maths/real-numbers/prime-factorisation-factor-tree">
+<meta property="og:site_name" content="hundredmarks">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Prime Factorisation: Factor Tree and Division Method", "description": "How to break any number into prime factors using a factor tree or repeated division, and how to write the answer with powers. Interactive factoriser and examples.", "educationalLevel": "CBSE Class 10", "learningResourceType": "Study notes", "inLanguage": "en-IN", "teaches": ["Prime factorisation", "Factor tree method", "Repeated division method", "Writing factors as powers of primes", "NCERT Exercise 1.1 Question 1"], "url": "https://hundredmarks.com/cbse/class-10/maths/real-numbers/prime-factorisation-factor-tree", "isPartOf": {"@type": "Course", "name": "Class 10 Maths – Real Numbers"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hundredmarks.com/"}, {"@type": "ListItem", "position": 2, "name": "CBSE", "item": "https://hundredmarks.com/cbse"}, {"@type": "ListItem", "position": 3, "name": "Class 10", "item": "https://hundredmarks.com/cbse/class-10"}, {"@type": "ListItem", "position": 4, "name": "Maths", "item": "https://hundredmarks.com/cbse/class-10/maths"}, {"@type": "ListItem", "position": 5, "name": "Real Numbers", "item": "https://hundredmarks.com/cbse/class-10/maths/real-numbers"}, {"@type": "ListItem", "position": 6, "name": "Prime Factorisation: Factor Tree and Division Method", "item": "https://hundredmarks.com/cbse/class-10/maths/real-numbers/prime-factorisation-factor-tree"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is prime factorisation?", "acceptedAnswer": {"@type": "Answer", "text": "Writing a number as a product of prime numbers only. For example, 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5."}}, {"@type": "Question", "name": "Does it matter how I split the number in a factor tree?", "acceptedAnswer": {"@type": "Answer", "text": "No. Whichever split you start with, you always end with the same primes. 60 = 6 × 10 and 60 = 4 × 15 both lead to 2, 2, 3, 5."}}, {"@type": "Question", "name": "What is the prime factorisation of 7429?", "acceptedAnswer": {"@type": "Answer", "text": "7429 = 17 × 19 × 23."}}]}]}</script>
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=fdf7e66c6c01"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=e3547c8ec1ef"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=591338e66c0e"></script></head>
+<body>
+
+<header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/cbse/class-10/maths">Maths</a><a href="/icse">ICSE <small>Coming soon</small></a><a class="nav-cta" href="/cbse/class-10">Class 10</a></nav></header>
+
+<div class="wrap">
+
+<aside>
+  <nav aria-label="Chapter sections">
+    <h2><a href="/cbse/class-10/maths/real-numbers" style="color:inherit;text-decoration:none">Chapter 1 · Real Numbers</a></h2>
+    <ol>
+      <li><a href="/cbse/class-10/maths/real-numbers/types-of-numbers-real-numbers">Types of numbers</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/factors-multiples-prime-and-composite-numbers">Factors and prime numbers</a></li>
+      <li><a class="here" aria-current="page" href="/cbse/class-10/maths/real-numbers/prime-factorisation-factor-tree">Prime factorisation</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/fundamental-theorem-of-arithmetic">Fundamental Theorem of Arithmetic</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/hcf-and-lcm-by-prime-factorisation">HCF and LCM by prime factorisation</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/hcf-lcm-relation-and-word-problems">HCF × LCM rule and word problems</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/proof-by-contradiction-and-theorem-1-2">Proof by contradiction, Theorem 1.2</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/prove-root-2-root-3-root-5-irrational">Proving √2, √3, √5 irrational</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/irrationality-of-5-minus-root-3-and-3-root-2">Proving 5 − √3, 3√2 irrational</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/ncert-solutions">NCERT solutions</a></li>
+      <li><a href="/cbse/class-10/maths/real-numbers/chapter-test">Chapter test (with marking scheme)</a></li>
+    </ol>
+  </nav>
+</aside>
+
+<main>
+<article data-equation-kind="maths"><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-10">Class 10</a> / <a href="/cbse/class-10/maths">Maths</a> · Chapter 1</div>
+
+<div class="crumbs"><a href="/cbse/class-10/maths">Class 10 Maths</a> › <a href="/cbse/class-10/maths/real-numbers">Chapter 1: Real Numbers</a> › Prime factorisation</div>
+
+<h1>Prime Factorisation: Factor Tree and Division Method</h1>
+<p class="sub">Class 10 Maths · Chapter 1 · Section 3 of 11 · about 13 minutes to read</p>
+
+<p>On the last page you saw that composite numbers can be split into smaller factors. If we keep splitting until <b>every</b> piece is prime, we reach the number's basic building blocks. This is called <b>prime factorisation</b>.</p>
+
+<h2>1. The idea: building blocks</h2>
+<p>Think of a LEGO model. You can take it apart into smaller sections, then take those apart, until you have only single bricks that cannot be broken any further. Prime numbers are the single bricks of multiplication: you cannot split 7 into smaller whole-number factors (other than 1 × 7, which does not split anything).</p>
+<div class="box def"><span class="label">Prime factorisation</span><p>Writing a number as a <b>product of prime numbers only</b>. Example: 60 = 2 × 2 × 3 × 5.</p></div>
+
+<h2>2. Method 1: the factor tree</h2>
+<p>Write the number at the top. Split it into <b>any</b> two factors. Keep splitting every composite number. Stop when all the ends ("leaves") are prime. Circle the primes.</p>
+<p>Here are <b>two different trees for 60</b>. Two students started differently:</p>
+<div style="overflow-x:auto"><svg viewBox="0 0 640 220" style="min-width:520px;width:100%;font-family:Nunito,sans-serif" role="img" aria-label="Two factor trees of 60: 6 times 10 and 4 times 15, both ending in 2, 2, 3, 5">
+  <g stroke="#9aa0ad" stroke-width="1.5">
+    <line x1="160" y1="44" x2="100" y2="86" /><line x1="160" y1="44" x2="220" y2="86" />
+    <line x1="100" y1="116" x2="65" y2="156" /><line x1="100" y1="116" x2="135" y2="156" />
+    <line x1="220" y1="116" x2="185" y2="156" /><line x1="220" y1="116" x2="255" y2="156" />
+    <line x1="480" y1="44" x2="420" y2="86" /><line x1="480" y1="44" x2="540" y2="86" />
+    <line x1="420" y1="116" x2="385" y2="156" /><line x1="420" y1="116" x2="455" y2="156" />
+    <line x1="540" y1="116" x2="505" y2="156" /><line x1="540" y1="116" x2="575" y2="156" />
+  </g>
+  <g font-size="16" font-weight="800" text-anchor="middle">
+    <rect x="140" y="14" width="40" height="30" rx="15" fill="#fff" stroke="#9aa0ad" stroke-width="1.6" /><text x="160" y="35">60</text>
+    <rect x="82" y="86" width="36" height="30" rx="15" fill="#fff" stroke="#9aa0ad" stroke-width="1.6" /><text x="100" y="107">6</text>
+    <rect x="200" y="86" width="40" height="30" rx="15" fill="#fff" stroke="#9aa0ad" stroke-width="1.6" /><text x="220" y="107">10</text>
+    <rect x="460" y="14" width="40" height="30" rx="15" fill="#fff" stroke="#9aa0ad" stroke-width="1.6" /><text x="480" y="35">60</text>
+    <rect x="402" y="86" width="36" height="30" rx="15" fill="#fff" stroke="#9aa0ad" stroke-width="1.6" /><text x="420" y="107">4</text>
+    <rect x="520" y="86" width="40" height="30" rx="15" fill="#fff" stroke="#9aa0ad" stroke-width="1.6" /><text x="540" y="107">15</text>
+    <g fill="#2e7d32">
+      <rect x="49" y="156" width="32" height="30" rx="15" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" /><text x="65" y="177">2</text>
+      <rect x="119" y="156" width="32" height="30" rx="15" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" /><text x="135" y="177">3</text>
+      <rect x="169" y="156" width="32" height="30" rx="15" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" /><text x="185" y="177">2</text>
+      <rect x="239" y="156" width="32" height="30" rx="15" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" /><text x="255" y="177">5</text>
+      <rect x="369" y="156" width="32" height="30" rx="15" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" /><text x="385" y="177">2</text>
+      <rect x="439" y="156" width="32" height="30" rx="15" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" /><text x="455" y="177">2</text>
+      <rect x="489" y="156" width="32" height="30" rx="15" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" /><text x="505" y="177">3</text>
+      <rect x="559" y="156" width="32" height="30" rx="15" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6" /><text x="575" y="177">5</text>
+    </g>
+  </g>
+  <text x="160" y="210" font-size="14" text-anchor="middle" fill="#5b6272">Student A: 60 = 6 × 10</text>
+  <text x="480" y="210" font-size="14" text-anchor="middle" fill="#5b6272">Student B: 60 = 4 × 15</text>
+</svg></div>
+<p>Student A gets 2, 3, 2, 5. Student B gets 2, 2, 3, 5. <b>The same four primes</b>, just in a different order. Keep this in mind: on the next page it becomes the most important fact of the chapter.</p>
+
+<h2>3. Method 2: repeated division (the ladder)</h2>
+<p>For big numbers a tree gets messy. Instead, divide by the <b>smallest prime</b> that goes in exactly, again and again, until you reach 1. Here is NCERT's example, 32760:</p>
+<div class="tscroll"><table>
+  <thead><tr><th>Divide by</th><th>Number</th><th>Why this prime?</th></tr></thead>
+  <tbody>
+    <tr><td>2</td><td>32760</td><td>ends in 0, so even</td></tr>
+    <tr><td>2</td><td>16380</td><td>ends in 0, even</td></tr>
+    <tr><td>2</td><td>8190</td><td>ends in 0, even</td></tr>
+    <tr><td>3</td><td>4095</td><td>odd; digit sum 4+0+9+5 = 18, divisible by 3</td></tr>
+    <tr><td>3</td><td>1365</td><td>digit sum 1+3+6+5 = 15, divisible by 3</td></tr>
+    <tr><td>5</td><td>455</td><td>digit sum 14 (not 3); ends in 5</td></tr>
+    <tr><td>7</td><td>91</td><td>91 = 7 × 13</td></tr>
+    <tr><td>13</td><td>13</td><td>13 is prime</td></tr>
+    <tr><td></td><td>1</td><td>stop</td></tr>
+  </tbody>
+</table></div>
+<p>The primes we divided by, read down the left column, give the factorisation:</p>
+<div class="big-eq typeset-equation"><span class="math-line"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>32760</mn><mo>=</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>5</mn><mo>×</mo><mn>7</mn><mo>×</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">32760 = 2 \times  2 \times  2 \times  3 \times  3 \times  5 \times  7 \times  13</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">32760</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">7</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">13</span></span></span></span></span></div>
+
+<h2>4. Writing it neatly with powers</h2>
+<p>Repeated primes are written as powers. 2 × 2 × 2 = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">2^{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></span> and 3 × 3 = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">3</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span>. So:</p>
+<div class="big-eq typeset-equation"><span class="math-line"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>32760</mn><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn><mo>×</mo><mn>7</mn><mo>×</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">32760 = 2^{3} \times  3^{2} \times  5 \times  7 \times  13</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">32760</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord">3</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">7</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">13</span></span></span></span></span></div>
+<p>We usually write the primes in <b>increasing order</b> (2, then 3, then 5, …). This is called the product of <b>powers of primes</b>. (A prime that appears once, like 5, has power 1: 5 = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>5</mn><mn>1</mn></msup></mrow><annotation encoding="application/x-tex">5^{1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">5</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span></span></span></span></span></span></span></span></span>. We just don't write the 1.)</p>
+<p>Numbers can have very large prime factors. NCERT's other example: 123456789 = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">3</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> × 3607 × 3803 (3607 and 3803 are both prime). Try it in the factoriser below.</p>
+
+<div class="tool" id="pf">
+  <div class="lab-tag">Factoriser · type a number and press Factorise</div>
+  <div class="inrow"><input id="pf-n" inputmode="numeric" value="32760" aria-label="Number to factorise"><button class="tbtn" id="pf-b" style="font-size:16px;padding:8px 16px">Factorise</button><div class="err" id="pf-e"></div></div>
+  <div class="pick" id="pf-q"></div>
+  <div class="obs" id="pf-o" aria-live="polite"></div>
+  <div id="pf-t" style="overflow-x:auto;margin-top:8px"></div>
+</div>
+
+<h2>5. Worked examples (NCERT Exercise 1.1, Q1)</h2>
+<p><b>Express each number as a product of its prime factors.</b> Try each one first, then reveal the steps.</p>
+<p><b>(i) 140</b></p>
+<div class="reveal">
+  <div class="st">140 ends in 0, so divide by 2: 140 ÷ 2 = 70.</div>
+  <div class="st">70 is even: 70 ÷ 2 = 35.</div>
+  <div class="st">35 is odd and its digit sum 8 is not divisible by 3. It ends in 5: 35 ÷ 5 = 7.</div>
+  <div class="st">7 is prime. Stop. <b>140 = 2 × 2 × 5 × 7 = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> × 5 × 7</b></div>
+</div>
+<p><b>(ii) 156</b></p>
+<div class="reveal">
+  <div class="st">156 ÷ 2 = 78, and 78 ÷ 2 = 39.</div>
+  <div class="st">39: digit sum 12, divisible by 3. 39 ÷ 3 = 13.</div>
+  <div class="st">13 is prime. <b>156 = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> × 3 × 13</b></div>
+</div>
+<p><b>(iii) 3825</b></p>
+<div class="reveal">
+  <div class="st">3825 is odd. Digit sum 3 + 8 + 2 + 5 = 18, divisible by 3: 3825 ÷ 3 = 1275.</div>
+  <div class="st">1275: digit sum 15, divisible by 3: 1275 ÷ 3 = 425.</div>
+  <div class="st">425: digit sum 11, not divisible by 3. Ends in 5: 425 ÷ 5 = 85, and 85 ÷ 5 = 17.</div>
+  <div class="st">17 is prime. <b>3825 = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">3</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> × <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">5^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">5</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> × 17</b></div>
+</div>
+<p><b>(iv) 5005</b></p>
+<div class="reveal">
+  <div class="st">Odd; digit sum 10, so not 3. Ends in 5: 5005 ÷ 5 = 1001.</div>
+  <div class="st">1001 ÷ 7 = 143.</div>
+  <div class="st">143 ÷ 11 = 13. (Check with the 11 rule: (1 + 3) − 4 = 0.)</div>
+  <div class="st">13 is prime. <b>5005 = 5 × 7 × 11 × 13</b></div>
+</div>
+<p><b>(v) 7429</b></p>
+<div class="reveal">
+  <div class="st">7429 is odd, digit sum 22 (not 3), does not end in 0 or 5. Try 7, 11, 13: all leave remainders.</div>
+  <div class="st">Try 17: 7429 ÷ 17 = 437.</div>
+  <div class="st">437: try 17 again (437 ÷ 17 leaves 12), then 19: 437 ÷ 19 = 23.</div>
+  <div class="st">23 is prime. <b>7429 = 17 × 19 × 23</b></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Stopping too early.</b> 140 = 2 × 2 × 35 is not finished: 35 is not prime.</p>
+<p><b>Writing 1 as a factor.</b> 1 is not prime, so it never appears in a prime factorisation.</p>
+<p><b>Mixing up the power.</b> 2 × 2 × 2 is <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">2^{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></span> (three 2s multiplied), not 2 × 3 = 6.</p>
+<p><b>Not checking the answer.</b> Always multiply back: <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> × 5 × 7 = 4 × 35 = 140 ✓.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Prime factorisation writes a number as a product of primes only.</li>
+  <li>Factor tree: split any way; ladder: divide by the smallest prime each time.</li>
+  <li>Write repeated primes as powers, in increasing order: 32760 = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">2^{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></span> × <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">3</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> × 5 × 7 × 13.</li>
+  <li>Different trees for the same number end with the same primes.</li>
+  <li>Multiply back to check your answer.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the prime factorisation of 1080.</summary>
+<div class="ans">1080 ÷ 2 = 540 ÷ 2 = 270 ÷ 2 = 135; 135 ÷ 3 = 45 ÷ 3 = 15 ÷ 3 = 5; 5 is prime. <b>1080 = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">2^{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></span> × <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>3</mn><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">3^{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">3</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></span> × 5</b>. Check: 8 × 27 × 5 = 1080 ✓</div></details>
+<details><summary><span class="q-num">Q2.</span>Find the prime factorisation of 2431.</summary>
+<div class="ans">Odd, digit sum 10, not ending in <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>0</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{0}{5}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">5</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">0</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>. 2431 ÷ 7 leaves 2. 2431 ÷ 11 = 221 (11 rule: (2 + 3) − (4 + 1) = 0). 221 = 13 × 17. <b>2431 = 11 × 13 × 17</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>A number's prime factorisation is <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">2^{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span></span></span> × 3 × <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">5^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">5</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span>. What is the number?</summary>
+<div class="ans">8 × 3 × 25 = <b>600</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>In a factor tree, the top number splits into 2 and x; x splits into 3 and y; y splits into 5 and 7. Find the top number.</summary>
+<div class="ans">Work from the bottom: y = 5 × 7 = 35. x = 3 × 35 = 105. Top = 2 × 105 = <b>210</b> = 2 × 3 × 5 × 7.</div></details>
+
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>What is prime factorisation?</summary><div class="ans">Writing a number as a product of prime numbers only. For example, 60 = 2 × 2 × 3 × 5 = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> × 3 × 5.</div></details>
+<details><summary>Does it matter how I split the number in a factor tree?</summary><div class="ans">No. Whichever split you start with, you always end with the same primes. 60 = 6 × 10 and 60 = 4 × 15 both lead to 2, 2, 3, 5.</div></details>
+<details><summary>What is the prime factorisation of 7429?</summary><div class="ans">7429 = 17 × 19 × 23.</div></details>
+</div>
+
+<nav class="next" aria-label="Section navigation">
+  <a href="/cbse/class-10/maths/real-numbers/factors-multiples-prime-and-composite-numbers"><small>Previous</small><b>← Factors and prime numbers</b></a>
+  <a class="right" href="/cbse/class-10/maths/real-numbers/fundamental-theorem-of-arithmetic"><small>Next section</small><b>Fundamental Theorem of Arithmetic →</b></a>
+</nav>
+
+</article>
+</main>
+</div>
+<script>
+/* hundredmarks – maths helpers. Everything responds to the student; nothing moves on its own. */
+function $(id){return document.getElementById(id);}
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t;}return a;}
+function lcm(a,b){return a/gcd(a,b)*b;}
+function isPrime(n){if(n<2||n%1)return false;for(var d=2;d*d<=n;d++)if(n%d===0)return false;return true;}
+/* {2:3,3:2,5:1} for 360 */
+function factorize(n){var f={},d=2;while(n>1&&d*d<=n){while(n%d===0){f[d]=(f[d]||0)+1;n/=d;}d++;}if(n>1)f[n]=(f[n]||0)+1;return f;}
+function primeList(n){var f=factorize(n),o=[];Object.keys(f).map(Number).sort(function(a,b){return a-b;}).forEach(function(p){for(var i=0;i<f[p];i++)o.push(p);});return o;}
+var SUP='⁰¹²³⁴⁵⁶⁷⁸⁹';
+function sup(k){return String(k).split('').map(function(c){return SUP[+c];}).join('');}
+/* "2³ × 3² × 5" */
+function powStr(f){var ks=Object.keys(f).map(Number).sort(function(a,b){return a-b;});if(!ks.length)return '1';return ks.map(function(p){return f[p]>1?p+sup(f[p]):String(p);}).join(' × ');}
+function fmtN(n){return n.toLocaleString('en-IN');}
+function readInt(id,lo,hi){var v=($(id).value||'').replace(/[, ]/g,'');if(!/^\d+$/.test(v))return null;v=+v;return(v>=lo&&v<=hi)?v:null;}
+
+/* Step-by-step reveal: <div class="reveal"><div class="st">…</div>…</div> */
+(function(){
+  document.querySelectorAll('.reveal').forEach(function(box){
+    var st=[].slice.call(box.querySelectorAll(':scope > .st'));if(!st.length)return;
+    var shown=1;
+    var bar=document.createElement('div');bar.className='rv-bar';
+    var b1=document.createElement('button');b1.className='tbtn';b1.type='button';
+    var b2=document.createElement('button');b2.className='tbtn';b2.type='button';b2.textContent='Show all steps';
+    var b3=document.createElement('button');b3.className='tbtn';b3.type='button';b3.textContent='Start again';
+    bar.appendChild(b1);bar.appendChild(b2);bar.appendChild(b3);box.appendChild(bar);
+    function upd(){st.forEach(function(e,i){e.hidden=i>=shown;});var left=st.length-shown;
+      b1.textContent=left?'Show next step ('+left+' left)':'All steps shown';b1.disabled=!left;b2.hidden=!left;b3.hidden=shown<2;}
+    b1.onclick=function(){if(shown<st.length){shown++;upd();}};
+    b2.onclick=function(){shown=st.length;upd();};
+    b3.onclick=function(){shown=1;upd();};
+    upd();
+  });
+})();
+
+/* Quick-check multiple choice: <div class="mcq" data-ans="b"><p>Q</p><button data-k="a">…</button>…<div class="fb"></div></div> */
+(function(){
+  document.querySelectorAll('.mcq').forEach(function(q){
+    var fb=q.querySelector('.fb'),ans=q.getAttribute('data-ans');
+    q.querySelectorAll('button[data-k]').forEach(function(b){
+      b.type='button';
+      b.onclick=function(){
+        q.querySelectorAll('button[data-k]').forEach(function(x){x.classList.remove('right','wrong');});
+        var ok=b.getAttribute('data-k')===ans;b.classList.add(ok?'right':'wrong');
+        if(ok)q.querySelector('button[data-k="'+ans+'"]').classList.add('right');
+        fb.innerHTML=(ok?'<span class="ok">Correct.</span> ':'<span class="bad">Not quite. Try again.</span> ')+(ok?(q.getAttribute('data-why')||''):'');
+      };
+    });
+  });
+})();
+
+/* Factor tree SVG. Splits by the smallest prime each time (left leaf = prime). */
+function factorTreeSVG(n,maxDepth){
+  var nodes=[],x0=40,dx=56,dy=58,depth=0,cur=n,y=28;
+  var s='',x=x0+40;
+  var steps=[];while(cur>1&&!isPrime(cur)&&steps.length<(maxDepth||99)){var p=primeList(cur)[0];steps.push([cur,p,cur/p]);cur=cur/p;}
+  var W=Math.max(260,x0+80+dx*(steps.length+1)),H=y+dy*(steps.length)+40;
+  var cx=x0+20;
+  function circ(cx,cy,v,prime){var w=Math.max(30,String(v).length*10+14);
+    return '<rect x="'+(cx-w/2)+'" y="'+(cy-15)+'" width="'+w+'" height="30" rx="15" fill="'+(prime?'#e8f5e9':'#fff')+'" stroke="'+(prime?'#2e7d32':'#9aa0ad')+'" stroke-width="1.6"/><text x="'+cx+'" y="'+(cy+5)+'" text-anchor="middle" font-size="15" font-weight="800" fill="'+(prime?'#2e7d32':'#1f2430')+'">'+fmtN(v)+'</text>';}
+  var px=cx+60,py=y;
+  s+=circ(px,py,n,isPrime(n));
+  steps.forEach(function(t,i){var ly=py+dy,lx=px-50,rx=px+50;
+    s+='<line x1="'+px+'" y1="'+(py+15)+'" x2="'+lx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/><line x1="'+px+'" y1="'+(py+15)+'" x2="'+rx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/>';
+    s+=circ(lx,ly,t[1],true)+circ(rx,ly,t[2],isPrime(t[2])||t[2]===1);
+    px=rx;py=ly;});
+  W=Math.max(W,px+60);
+  return {svg:'<svg viewBox="0 0 '+W+' '+(py+30)+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif" role="img" aria-label="Factor tree of '+n+'">'+s+'</svg>',steps:steps};
+}
+
+(function(){
+var Q=$('pf-q');
+[60,140,3825,5005,7429,32760,123456789,1024].forEach(function(n){var b=document.createElement('button');b.type='button';b.textContent=fmtN(n);b.onclick=function(){$('pf-n').value=n;run();};Q.appendChild(b);});
+function run(){
+  var n=readInt('pf-n',2,1e10),O=$('pf-o'),T=$('pf-t');$('pf-e').textContent='';
+  if(n===null){$('pf-e').textContent='Type a whole number from 2 to 10,000,000,000.';O.innerHTML='';T.innerHTML='';return;}
+  var ps=primeList(n),cur=n,rows='';
+  ps.forEach(function(p){rows+='<tr><td>'+p+'</td><td>'+fmtN(cur)+'</td></tr>';cur/=p;});
+  rows+='<tr><td></td><td>1</td></tr>';
+  var f=factorize(n);
+  if(ps.length===1){O.innerHTML='<b>'+fmtN(n)+'</b> is <span class="ok">prime</span>. Its prime factorisation is just '+fmtN(n)+' itself.';T.innerHTML='';return;}
+  O.innerHTML='<b>'+fmtN(n)+' = '+ps.join(' × ')+'</b><br>With powers: <b>'+fmtN(n)+' = '+powStr(f)+'</b><br>Check: multiplying these primes back gives '+fmtN(ps.reduce(function(a,b){return a*b;},1))+' ✓';
+  var tree=ps.length<=14?factorTreeSVG(n).svg:'<p style="color:#5b6272">(The tree is too tall to draw here; the ladder shows the same primes.)</p>';
+  T.innerHTML='<div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start"><table style="width:auto;margin:0"><thead><tr><th>÷</th><th>Ladder</th></tr></thead><tbody>'+rows+'</tbody></table><div style="flex:1 1 280px">'+tree+'</div></div>';
+}
+$('pf-b').onclick=run;$('pf-n').addEventListener('keydown',function(e){if(e.key==='Enter')run();});run();
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!--META
+{
+ "slug": "hcf-lcm-relation-and-word-problems",
+ "short": "HCF × LCM rule and word problems",
+ "minutes": 16,
+ "title": "HCF × LCM = Product of Two Numbers, Word Problems | Class 10",
+ "description": "Why HCF × LCM = a × b for two numbers (but not three), how to use it, and how to tell HCF word problems from LCM ones. Solved examples and a meeting-time tool.",
+ "h1": "HCF × LCM = Product of the Numbers, and Word Problems",
+ "teaches": [
+  "HCF(a, b) × LCM(a, b) = a × b",
+  "Why the rule is true",
+  "Why the rule fails for three numbers",
+  "HCF always divides LCM",
+  "Deciding between HCF and LCM in word problems",
+  "NCERT Exercise 1.1 Questions 4 and 7"
+ ],
+ "faqs": [
+  [
+   "What is the relation between HCF and LCM of two numbers?",
+   "For any two positive integers a and b, HCF(a, b) × LCM(a, b) = a × b."
+  ],
+  [
+   "Does HCF × LCM = product work for three numbers?",
+   "No. For 6, 72 and 120, HCF × LCM = 6 × 360 = 2160, but 6 × 72 × 120 = 51840. The rule is only for two numbers."
+  ],
+  [
+   "How do I know whether a word problem needs HCF or LCM?",
+   "If you are cutting, dividing or grouping things into the largest equal parts, use HCF. If you are waiting for events that repeat to happen together again, or need the smallest quantity that several numbers divide, use LCM."
+  ],
+  [
+   "Given HCF(306, 657) = 9, what is LCM(306, 657)?",
+   "LCM = 306 × 657 ÷ 9 = 22338."
+  ]
+ ]
+}
+META-->
+<p>On the last page the calculator kept printing the same check: HCF × LCM equals the two numbers multiplied together. Is that always true? And why?</p>
+
+<h2>1. Spot the pattern</h2>
+<table>
+  <thead><tr><th>a, b</th><th>HCF</th><th>LCM</th><th>HCF × LCM</th><th>a × b</th></tr></thead>
+  <tbody>
+    <tr><td>6, 20</td><td>2</td><td>60</td><td>120</td><td>120</td></tr>
+    <tr><td>12, 18</td><td>6</td><td>36</td><td>216</td><td>216</td></tr>
+    <tr><td>4, 6</td><td>2</td><td>12</td><td>24</td><td>24</td></tr>
+    <tr><td>26, 91</td><td>13</td><td>182</td><td>2366</td><td>2366</td></tr>
+  </tbody>
+</table>
+<div class="box def"><span class="label">The rule (for two numbers)</span><p>For any two positive integers a and b,</p><p class="big" style="text-align:center">HCF(a, b) × LCM(a, b) = a × b</p></div>
+
+<h2>2. Why it is true</h2>
+<p>Look at one prime at a time. Take 12 = 2² × 3¹ and 18 = 2¹ × 3².</p>
+<table>
+  <thead><tr><th>Prime</th><th>Powers in 12 and 18</th><th>HCF takes (smaller)</th><th>LCM takes (bigger)</th><th>Together</th></tr></thead>
+  <tbody>
+    <tr><td>2</td><td>2 and 1</td><td>1</td><td>2</td><td>1 + 2 = 3</td></tr>
+    <tr><td>3</td><td>1 and 2</td><td>1</td><td>2</td><td>1 + 2 = 3</td></tr>
+  </tbody>
+</table>
+<p>For each prime, the HCF gets the smaller power and the LCM gets the bigger one. <b>Smaller + bigger = both powers added together</b>. So HCF × LCM contains each prime exactly as many times as 12 × 18 does:</p>
+<div class="big-eq">HCF × LCM = 2³ × 3³ = 216 = 12 × 18</div>
+<p>The same thing happens for any two numbers, so the rule always holds for two numbers.</p>
+
+<h2>3. Using the rule: NCERT Example 3</h2>
+<p><b>Find the HCF of 96 and 404 by the prime factorisation method. Hence, find their LCM.</b></p>
+<div class="reveal">
+  <div class="st">96 = 2⁵ × 3 and 404 = 2² × 101.</div>
+  <div class="st">Common prime: 2, smallest power 2². <b>HCF = 4</b>.</div>
+  <div class="st">Use the rule: LCM = <span class="fr"><span>96 × 404</span><span>HCF</span></span> = <span class="fr"><span>96 × 404</span><span>4</span></span> = 24 × 404 = <b>9696</b>.</div>
+  <div class="st">Check by the power method: LCM = 2⁵ × 3 × 101 = 32 × 303 = 9696 ✓</div>
+</div>
+<p><b>NCERT Ex 1.1, Q4: Given HCF(306, 657) = 9, find LCM(306, 657).</b></p>
+<div class="reveal">
+  <div class="st">LCM = <span class="fr"><span>306 × 657</span><span>9</span></span></div>
+  <div class="st">Divide first to keep numbers small: 657 ÷ 9 = 73. So LCM = 306 × 73.</div>
+  <div class="st">306 × 73 = 306 × 70 + 306 × 3 = 21420 + 918 = <b>22338</b>.</div>
+</div>
+
+<h2>4. Warning: it fails for three numbers</h2>
+<p>From the last page, for 6, 72 and 120: HCF = 6 and LCM = 360.</p>
+<table><tbody>
+  <tr><td>HCF × LCM</td><td>6 × 360 = <b>2160</b></td></tr>
+  <tr><td>6 × 72 × 120</td><td><b>51840</b></td></tr>
+</tbody></table>
+<p>They are not equal. Why? With three numbers, each prime has <b>three</b> powers. The HCF takes the smallest, the LCM takes the biggest, and the <b>middle one is lost</b>. So:</p>
+<div class="box warn"><span class="label">Remember</span><p>HCF × LCM = product works <b>only for two numbers</b>. Never use it for three.</p></div>
+<div class="box tip"><span class="label">For the curious (NCERT's "Note to the reader")</span><p>For three numbers p, q, r there are longer formulas that do work:</p>
+<p>LCM(p, q, r) = <span class="fr"><span>p × q × r × HCF(p, q, r)</span><span>HCF(p, q) × HCF(q, r) × HCF(p, r)</span></span></p>
+<p>HCF(p, q, r) = <span class="fr"><span>p × q × r × LCM(p, q, r)</span><span>LCM(p, q) × LCM(q, r) × LCM(p, r)</span></span></p>
+<p>Check the first with 6, 72, 120: HCF(6, 72) = 6, HCF(72, 120) = 24, HCF(6, 120) = 6. LCM = 51840 × 6 ÷ (6 × 24 × 6) = 311040 ÷ 864 = 360 ✓</p></div>
+
+<h2>5. Useful facts that follow</h2>
+<ul>
+  <li><b>The HCF always divides the LCM.</b> Every prime power in the HCF is also in the LCM (smaller ≤ bigger). So a question like "Can two numbers have HCF 16 and LCM 380?" has the answer <b>no</b>: 380 ÷ 16 = 23.75 is not a whole number.</li>
+  <li>If a divides b, then HCF(a, b) = a and LCM(a, b) = b. Example: HCF(7, 21) = 7, LCM(7, 21) = 21.</li>
+  <li>If a and b are coprime (HCF = 1), then LCM(a, b) = a × b. Example: LCM(8, 9) = 72.</li>
+  <li>If a and b are two different primes, HCF = 1 and LCM = a × b.</li>
+</ul>
+
+<h2>6. Word problems: HCF or LCM?</h2>
+<p>This is where most students lose marks. Ask yourself one question: <b>am I splitting things up, or waiting for things to line up?</b></p>
+<div class="see">
+  <div><b>Use HCF when…</b>you <b>split, cut or group</b> into the <b>largest</b> equal parts.<br>Words: greatest, largest, maximum, longest; "same number in each", "cut into equal pieces".</div>
+  <div><b>Use LCM when…</b>things <b>repeat</b> and you wait for them to <b>coincide</b>, or you need the <b>smallest</b> amount that several numbers divide.<br>Words: least, smallest, minimum, "again together", "at the same time".</div>
+</div>
+
+<h3>NCERT Ex 1.1, Q7: Sonia and Ravi</h3>
+<p><b>Sonia takes 18 minutes to drive one round of a field; Ravi takes 12 minutes. They start at the same point and time, in the same direction. After how many minutes will they meet again at the starting point?</b></p>
+<div class="reveal">
+  <div class="st">Sonia is at the start at 18, 36, 54, … minutes (multiples of 18). Ravi at 12, 24, 36, … (multiples of 12). Things repeat and we wait for them to coincide: <b>LCM</b>.</div>
+  <div class="st">18 = 2 × 3² and 12 = 2² × 3.</div>
+  <div class="st">LCM = 2² × 3² = <b>36</b>. They meet again at the start after <b>36 minutes</b>. (Sonia has done 2 rounds, Ravi 3.)</div>
+</div>
+
+<div class="tool" id="mt">
+  <div class="lab-tag">Meeting time · set each person's time for one round</div>
+  <div class="inrow" style="align-items:center;gap:14px">
+    <label>Sonia <input type="range" id="mt-a" min="2" max="30" value="18" style="width:130px;border:0;padding:0"> <b id="mt-al"></b></label>
+    <label>Ravi <input type="range" id="mt-b" min="2" max="30" value="12" style="width:130px;border:0;padding:0"> <b id="mt-bl"></b></label>
+  </div>
+  <div style="overflow-x:auto"><svg viewBox="0 0 640 162" style="min-width:520px;width:100%;font-family:Nunito,sans-serif" role="img" aria-label="Timeline showing when each person is back at the start" id="mt-s"></svg></div>
+  <div class="obs" id="mt-o" aria-live="polite"></div>
+</div>
+
+<h3>An LCM problem with three numbers: bells</h3>
+<p><b>Three bells ring at intervals of 9, 12 and 15 minutes. They ring together at 8:00 a.m. When will they next ring together?</b></p>
+<div class="reveal">
+  <div class="st">Repeating events, waiting to coincide: <b>LCM</b>.</div>
+  <div class="st">9 = 3², 12 = 2² × 3, 15 = 3 × 5. LCM = 2² × 3² × 5 = <b>180 minutes</b> = 3 hours.</div>
+  <div class="st">They ring together again at <b>11:00 a.m.</b></div>
+</div>
+
+<h3>An HCF problem: the parade</h3>
+<p><b>An army group of 616 members is to march behind a band of 32 members. Both groups must march in the same number of columns. What is the maximum number of columns?</b></p>
+<div class="reveal">
+  <div class="st">The number of columns must divide 616 <i>and</i> 32 (each column has equal people), and we want the <b>maximum</b>: <b>HCF</b>.</div>
+  <div class="st">616 = 2³ × 7 × 11 and 32 = 2⁵. Common prime 2, smallest power 2³.</div>
+  <div class="st">HCF = <b>8 columns</b> (616 ÷ 8 = 77 rows, 32 ÷ 8 = 4 rows).</div>
+</div>
+
+<h3>An HCF problem: the sweet seller</h3>
+<p><b>A sweet seller has 420 kaju barfis and 130 badam barfis. She stacks them so that each stack has the same number of barfis and holds only one kind. What is the largest number of barfis per stack (so that the fewest trays are used)?</b></p>
+<div class="reveal">
+  <div class="st">Grouping into the largest equal stacks: <b>HCF</b>.</div>
+  <div class="st">420 = 2² × 3 × 5 × 7 and 130 = 2 × 5 × 13. Common primes 2 and 5, smallest powers 2¹ and 5¹.</div>
+  <div class="st">HCF = <b>10 barfis per stack</b> (42 stacks of kaju and 13 of badam).</div>
+</div>
+
+<h3>A twist: remainders</h3>
+<p><b>Find the smallest number which, when divided by 6, 15 and 18, leaves remainder 5 each time.</b></p>
+<div class="reveal">
+  <div class="st">A number that leaves remainder 0 with all three is a common multiple. The smallest is LCM(6, 15, 18).</div>
+  <div class="st">6 = 2 × 3, 15 = 3 × 5, 18 = 2 × 3². LCM = 2 × 3² × 5 = 90.</div>
+  <div class="st">We want remainder 5, so add 5: <b>95</b>. Check: 95 = 6 × 15 + 5 ✓, 15 × 6 + 5 ✓, 18 × 5 + 5 ✓.</div>
+</div>
+<p><b>Find the largest number that divides 245 and 1029, leaving remainder 5 in each case.</b></p>
+<div class="reveal">
+  <div class="st">If dividing leaves 5, then the number divides exactly into 245 − 5 = 240 and 1029 − 5 = 1024.</div>
+  <div class="st">Largest such number = HCF(240, 1024). 240 = 2⁴ × 3 × 5, 1024 = 2¹⁰.</div>
+  <div class="st">HCF = 2⁴ = <b>16</b>. (16 is bigger than the remainder 5, as it must be.)</div>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Two numbers: HCF × LCM = a × b. So LCM = a × b ÷ HCF.</li>
+  <li>Three numbers: the rule does <b>not</b> work.</li>
+  <li>HCF always divides LCM.</li>
+  <li>Coprime numbers: LCM = product.</li>
+  <li>Splitting into largest equal parts → HCF. Waiting to coincide / smallest common amount → LCM.</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="HCF × LCM = a × b, so LCM = 1800 ÷ 15 = 120. (For example, the numbers could be 15 and 120.)">
+  <p>1. The product of two numbers is 1800 and their HCF is 15. Their LCM is</p>
+  <button data-k="a">(a) 27000</button>
+  <button data-k="b">(b) 120</button>
+  <button data-k="c">(c) 1785</button>
+  <button data-k="d">(d) 90</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="The HCF must divide the LCM. 120 ÷ 12 = 10 ✓ works; 175 ÷ 15, 154 ÷ 8 and 125 ÷ 10 are not whole numbers.">
+  <p>2. Which pair can be the HCF and LCM of two numbers?</p>
+  <button data-k="a">(a) HCF 15, LCM 175</button>
+  <button data-k="b">(b) HCF 8, LCM 154</button>
+  <button data-k="c">(c) HCF 12, LCM 120</button>
+  <button data-k="d">(d) HCF 10, LCM 125</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the LCM and HCF of 510 and 92 and verify that LCM × HCF = product of the numbers. <i>(NCERT Ex 1.1, Q2 ii)</i></summary>
+<div class="ans">510 = 2 × 3 × 5 × 17, 92 = 2² × 23. HCF = <b>2</b>. LCM = 2² × 3 × 5 × 17 × 23 = <b>23460</b>. Verify: 2 × 23460 = 46920 and 510 × 92 = 46920 ✓</div></details>
+<details><summary><span class="q-num">Q2.</span>The HCF of two numbers is 23 and their LCM is 1449. One number is 161. Find the other.</summary>
+<div class="ans">Other = HCF × LCM ÷ 161 = 23 × 1449 ÷ 161. Since 161 = 7 × 23, this is 1449 ÷ 7 = <b>207</b>. Check: 161 = 7 × 23, 207 = 3² × 23: HCF 23 ✓, LCM 3² × 7 × 23 = 1449 ✓.</div></details>
+<details><summary><span class="q-num">Q3.</span>Two tankers hold 850 litres and 680 litres of oil. Find the largest container that can measure the oil of both tankers an exact number of times.</summary>
+<div class="ans">Largest measure that divides both: HCF. 850 = 2 × 5² × 17, 680 = 2³ × 5 × 17. HCF = 2 × 5 × 17 = <b>170 litres</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>Traffic lights at three crossings change after every 48, 72 and 108 seconds. If they change together at 7:00:00 a.m., when will they next change together?</summary>
+<div class="ans">LCM. 48 = 2⁴ × 3, 72 = 2³ × 3², 108 = 2² × 3³. LCM = 2⁴ × 3³ = 432 seconds = 7 min 12 s. Next together at <b>7:07:12 a.m.</b></div></details>
+<details><summary><span class="q-num">Q5.</span>Can two numbers have 18 as their HCF and 380 as their LCM? Give a reason.</summary>
+<div class="ans"><b>No.</b> The HCF always divides the LCM, but 380 ÷ 18 is not a whole number (18 × 21 = 378).</div></details>

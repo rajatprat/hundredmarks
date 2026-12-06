@@ -248,6 +248,29 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
 .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
 .tscroll>table{margin:0;min-width:100%}
 .tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
 </style>
 </head>
 <body>
@@ -274,7 +297,9 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
       <li><a href="/class-10-science/metals-and-non-metals/electrolytic-refining">Refining of metals</a></li>
       <li><a href="/class-10-science/metals-and-non-metals/corrosion-and-its-prevention">Corrosion and its prevention</a></li>
       <li><a href="/class-10-science/metals-and-non-metals/alloys">Alloys</a></li>
+      <li><a href="/class-10-science/metals-and-non-metals/choosing-the-extraction-route">Choosing the extraction route</a></li>
       <li><a href="/class-10-science/metals-and-non-metals/ncert-solutions">NCERT solutions (all questions)</a></li>
+      <li><a href="/class-10-science/metals-and-non-metals/chapter-test">Chapter test (with marking scheme)</a></li>
     </ol>
     <h2 class="other-h">Other chapters</h2>
     <ul class="other-ch"><li><a href="/class-10-science/chemical-reactions-and-equations">Ch 1: Chemical Reactions and Equations</a></li><li><a href="/class-10-science/acids-bases-and-salts">Ch 2: Acids, Bases and Salts</a></li><li><a href="/class-10-science/carbon-and-its-compounds">Ch 4: Carbon and its Compounds</a></li><li><a href="/class-10-science/light-reflection-and-refraction">Ch 9: Light – Reflection and Refraction</a></li><li><a href="/class-10-science/human-eye-and-colourful-world">Ch 10: The Human Eye and the Colourful World</a></li><li><a href="/class-10-science/electricity">Ch 11: Electricity</a></li><li><a href="/class-10-science/magnetic-effects-of-electric-current">Ch 12: Magnetic Effects of Electric Current</a></li></ul>
@@ -294,19 +319,21 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
 
 <h2>Sections in this chapter</h2>
 <div class="cards">
-  <a class="card" href="physical-properties-of-metals-and-non-metals"><small>Section 1</small><b>Physical properties</b><span>Lustre, malleability, ductility, conductivity, exceptions.</span></a>
-  <a class="card" href="reaction-of-metals-with-oxygen"><small>Section 2</small><b>Metals with oxygen</b><span>Metal oxides, amphoteric oxides, kerosene storage.</span></a>
-  <a class="card" href="reaction-of-metals-with-water"><small>Section 3</small><b>Metals with water</b><span>Cold water, hot water and steam.</span></a>
-  <a class="card" href="reaction-of-metals-with-acids"><small>Section 4</small><b>Metals with acids</b><span>Mg &gt; Al &gt; Zn &gt; Fe, nitric acid, aqua regia.</span></a>
-  <a class="card" href="reactivity-series"><small>Section 5</small><b>The reactivity series</b><span>Displacement, and the A, B, C, D puzzle.</span></a>
-  <a class="card" href="formation-of-ionic-compounds"><small>Section 6</small><b>Ionic compounds</b><span>Electron transfer, cations, anions, dot structures.</span></a>
-  <a class="card" href="properties-of-ionic-compounds"><small>Section 7</small><b>Properties of ionic compounds</b><span>Melting point, solubility, conductivity.</span></a>
-  <a class="card" href="occurrence-of-metals-and-ores"><small>Section 8</small><b>Minerals and ores</b><span>Gangue, native metals, extraction routes.</span></a>
-  <a class="card" href="extraction-of-metals"><small>Section 9</small><b>Extraction of metals</b><span>Roasting, calcination, reduction, thermit, electrolysis.</span></a>
-  <a class="card" href="electrolytic-refining"><small>Section 10</small><b>Refining of metals</b><span>Electrolytic refining and anode mud.</span></a>
-  <a class="card" href="corrosion-and-its-prevention"><small>Section 11</small><b>Corrosion and prevention</b><span>What iron needs to rust; galvanising.</span></a>
-  <a class="card" href="alloys"><small>Section 12</small><b>Alloys</b><span>Steel, brass, bronze, solder, carats of gold.</span></a>
-  <a class="card" href="ncert-solutions"><small>Section 13</small><b>NCERT solutions</b><span>Every in-text and exercise question.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/physical-properties-of-metals-and-non-metals"><small>Section 1</small><b>Physical properties</b><span>Lustre, malleability, ductility, conductivity, exceptions.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/reaction-of-metals-with-oxygen"><small>Section 2</small><b>Metals with oxygen</b><span>Metal oxides, amphoteric oxides, kerosene storage.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/reaction-of-metals-with-water"><small>Section 3</small><b>Metals with water</b><span>Cold water, hot water and steam.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/reaction-of-metals-with-acids"><small>Section 4</small><b>Metals with acids</b><span>Mg &gt; Al &gt; Zn &gt; Fe, nitric acid, aqua regia.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/reactivity-series"><small>Section 5</small><b>The reactivity series</b><span>Displacement, and the A, B, C, D puzzle.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/formation-of-ionic-compounds"><small>Section 6</small><b>Ionic compounds</b><span>Electron transfer, cations, anions, dot structures.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/properties-of-ionic-compounds"><small>Section 7</small><b>Properties of ionic compounds</b><span>Melting point, solubility, conductivity.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/occurrence-of-metals-and-ores"><small>Section 8</small><b>Minerals and ores</b><span>Gangue, native metals, extraction routes.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/extraction-of-metals"><small>Section 9</small><b>Extraction of metals</b><span>Roasting, calcination, reduction, thermit, electrolysis.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/electrolytic-refining"><small>Section 10</small><b>Refining of metals</b><span>Electrolytic refining and anode mud.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/corrosion-and-its-prevention"><small>Section 11</small><b>Corrosion and prevention</b><span>What iron needs to rust; galvanising.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/alloys"><small>Section 12</small><b>Alloys</b><span>Steel, brass, bronze, solder, carats of gold.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/choosing-the-extraction-route"><small>Section 13</small><b>Choosing the extraction route</b><span>Which method for which ore, with worked routes.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/ncert-solutions"><small>Section 14</small><b>NCERT solutions</b><span>Every in-text and exercise question.</span></a>
+  <a class="card" href="/class-10-science/metals-and-non-metals/chapter-test"><small>Section 15</small><b>Chapter test</b><span>30 marks, new questions, marking scheme.</span></a>
 </div>
 
 <h2>Important equations for revision</h2>

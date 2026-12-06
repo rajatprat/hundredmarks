@@ -276,6 +276,29 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
 .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
 .tscroll>table{margin:0;min-width:100%}
 .tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
 </style>
 </head>
 <body>
@@ -300,7 +323,9 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
       <li><a href="/class-10-science/chemical-reactions-and-equations/double-displacement-and-precipitation-reactions">Double displacement & precipitation</a></li>
       <li><a href="/class-10-science/chemical-reactions-and-equations/oxidation-and-reduction">Oxidation and reduction (redox)</a></li>
       <li><a href="/class-10-science/chemical-reactions-and-equations/corrosion-and-rancidity">Corrosion and rancidity</a></li>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/classifying-reactions-practice">Classifying reactions: practice</a></li>
       <li><a href="/class-10-science/chemical-reactions-and-equations/ncert-solutions">NCERT solutions (all questions)</a></li>
+      <li><a href="/class-10-science/chemical-reactions-and-equations/chapter-test">Chapter test (with marking scheme)</a></li>
     </ol>
     <h2 class="other-h">Other chapters</h2>
     <ul class="other-ch"><li><a href="/class-10-science/acids-bases-and-salts">Ch 2: Acids, Bases and Salts</a></li><li><a href="/class-10-science/metals-and-non-metals">Ch 3: Metals and Non-metals</a></li><li><a href="/class-10-science/carbon-and-its-compounds">Ch 4: Carbon and its Compounds</a></li><li><a href="/class-10-science/light-reflection-and-refraction">Ch 9: Light – Reflection and Refraction</a></li><li><a href="/class-10-science/human-eye-and-colourful-world">Ch 10: The Human Eye and the Colourful World</a></li><li><a href="/class-10-science/electricity">Ch 11: Electricity</a></li><li><a href="/class-10-science/magnetic-effects-of-electric-current">Ch 12: Magnetic Effects of Electric Current</a></li></ul>
@@ -313,7 +338,7 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
 <div class="crumbs"><a href="/class-10-science">Class 10 Science</a> › <a href="/class-10-science/chemical-reactions-and-equations">Chapter 1: Chemical Reactions and Equations</a> › Displacement reaction</div>
 
 <h1>Displacement Reaction: Meaning, Examples and Activity 1.9</h1>
-<p class="sub">Class 10 Science · Chapter 1 · Section 7 of 11 · about 13 minutes to read</p>
+<p class="sub">Class 10 Science · Chapter 1 · Section 7 of 13 · about 13 minutes to read</p>
 
 <h2>Think of a team selection</h2>
 <p>Imagine a school cricket team. A weaker player is in the team. Then a much stronger player arrives. The coach takes the weaker player <b>out</b> and puts the stronger one <b>in</b> his place.</p>
@@ -701,6 +726,26 @@ function fieldLines(poles,starts,W,H,stopR){var out='';starts.forEach(function(s
   var d='M'+pts.map(function(p){return p[0].toFixed(1)+' '+p[1].toFixed(1);}).join(' L');out+='<path d="'+d+'" fill="none" stroke="#5f5e5a" stroke-width="1.6"/>';
   var mid=pts[Math.floor(pts.length/2)],nx=pts[Math.min(pts.length-1,Math.floor(pts.length/2)+2)];if(mid&&nx){var a=Math.atan2(nx[1]-mid[1],nx[0]-mid[0])*180/Math.PI;out+='<path d="M-6 -5 L4 0 L-6 5" fill="none" stroke="#d7261e" stroke-width="2.2" transform="translate('+mid[0].toFixed(1)+' '+mid[1].toFixed(1)+') rotate('+a.toFixed(1)+')"/>';}});return out;}
 function compass(x,y,ang,r){r=r||16;return '<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+')"><circle r="'+r+'" fill="#fff" stroke="#1f2430" stroke-width="2"/><g transform="rotate('+ang.toFixed(1)+')"><path d="M'+(r-3)+' 0 L0 -4 L0 4 Z" fill="#d7261e"/><path d="M-'+(r-3)+' 0 L0 -4 L0 4 Z" fill="#1d6fd6"/></g><circle r="2" fill="#1f2430"/></g>';}
+
+/* Step-by-step reveal: <div class="reveal"><div class="st">…</div>…</div> */
+(function(){
+  document.querySelectorAll('.reveal').forEach(function(box){
+    var st=[].slice.call(box.querySelectorAll(':scope > .st'));if(!st.length)return;
+    var shown=1;
+    var bar=document.createElement('div');bar.className='rv-bar';
+    var b1=document.createElement('button');b1.className='tbtn';b1.type='button';
+    var b2=document.createElement('button');b2.className='tbtn';b2.type='button';b2.textContent='Show all steps';
+    var b3=document.createElement('button');b3.className='tbtn';b3.type='button';b3.textContent='Start again';
+    bar.appendChild(b1);bar.appendChild(b2);bar.appendChild(b3);box.appendChild(bar);
+    function upd(){st.forEach(function(e,i){e.hidden=i>=shown;});var left=st.length-shown;
+      b1.textContent=left?'Show next step ('+left+' left)':'All steps shown';b1.disabled=!left;b2.hidden=!left;b3.hidden=shown<2;}
+    b1.onclick=function(){if(shown<st.length){shown++;upd();}};
+    b2.onclick=function(){shown=st.length;upd();};
+    b3.onclick=function(){shown=1;upd();};
+    upd();
+  });
+})();
+
 
 (function(){
 var L=Lab('lab-nail','<b>Your turn:</b> both tubes have blue copper sulphate solution. Dip the two clean iron nails into tube B.');

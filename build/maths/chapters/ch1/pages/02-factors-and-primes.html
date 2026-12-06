@@ -1,0 +1,165 @@
+<!--META
+{
+ "slug": "factors-multiples-prime-and-composite-numbers",
+ "short": "Factors and prime numbers",
+ "minutes": 14,
+ "title": "Factors, Multiples, Prime and Composite Numbers | Class 10 Maths",
+ "description": "Factors, multiples, prime numbers, composite numbers, why 1 is not prime, coprime numbers and how to test if a number is prime, with a prime checker tool.",
+ "h1": "Factors, Multiples, Prime and Composite Numbers",
+ "teaches": [
+  "Factors and multiples",
+  "Prime numbers",
+  "Composite numbers",
+  "Why 1 is neither prime nor composite",
+  "Testing whether a number is prime",
+  "Coprime numbers",
+  "Divisibility rules"
+ ],
+ "faqs": [
+  [
+   "What is a prime number?",
+   "A natural number with exactly two factors: 1 and itself. Examples: 2, 3, 5, 7, 11, 13."
+  ],
+  [
+   "Is 1 a prime number?",
+   "No. 1 has only one factor (itself), but a prime must have exactly two factors. 1 is neither prime nor composite."
+  ],
+  [
+   "What are coprime numbers?",
+   "Two numbers are coprime if their only common factor is 1, that is, their HCF is 1. Example: 8 and 9. The numbers themselves need not be prime."
+  ],
+  [
+   "How do you check whether a number is prime?",
+   "Divide it by every prime up to its square root. If none of them divides it exactly, the number is prime. For 97, √97 ≈ 9.8, so test 2, 3, 5, 7: none divides 97, so 97 is prime."
+  ]
+ ]
+}
+META-->
+<p>The whole chapter is built on prime numbers. So we start with the simplest idea of all: how one number fits exactly into another.</p>
+
+<h2>1. Factors: arranging chocolates</h2>
+<p>You have <b>12 chocolates</b> and want to put them in a box in neat rows, every row the same length, with none left over. How many ways can you do it?</p>
+<table>
+  <thead><tr><th>Number of rows</th><th>Chocolates in each row</th><th>Check</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>12</td><td>1 × 12 = 12</td></tr>
+    <tr><td>2</td><td>6</td><td>2 × 6 = 12</td></tr>
+    <tr><td>3</td><td>4</td><td>3 × 4 = 12</td></tr>
+    <tr><td>4</td><td>3</td><td>4 × 3 = 12</td></tr>
+    <tr><td>6</td><td>2</td><td>6 × 2 = 12</td></tr>
+    <tr><td>12</td><td>1</td><td>12 × 1 = 12</td></tr>
+  </tbody>
+</table>
+<p>5 rows does not work: 12 ÷ 5 = 2, remainder 2. Two chocolates would be left over.</p>
+<p>The numbers that worked, 1, 2, 3, 4, 6 and 12, are the <b>factors</b> of 12.</p>
+<div class="box def"><span class="label">Factor</span><p>A number b is a <b>factor</b> of a if b divides a exactly, that is, with <b>remainder 0</b>. We also say "b <b>divides</b> a".</p></div>
+<p>So "3 divides 12" means 12 ÷ 3 leaves no remainder. "5 divides 12" is false, because the remainder is 2.</p>
+<p>Notice that factors come in <b>pairs</b> that multiply to 12: (1, 12), (2, 6), (3, 4). We will use this pairing soon.</p>
+
+<h2>2. Multiples: the times table</h2>
+<p>Going the other way: the <b>multiples</b> of 4 are the numbers in the 4 times table: 4, 8, 12, 16, 20, … They never end.</p>
+<p>The two words describe the same fact from two sides:</p>
+<div class="big-eq">3 × 4 = 12</div>
+<p style="text-align:center">3 and 4 are <b>factors</b> of 12. &nbsp;·&nbsp; 12 is a <b>multiple</b> of 3 and of 4.</p>
+
+<h2>3. Prime numbers: numbers that can't be arranged</h2>
+<p>Now take <b>7 chocolates</b>. Try to make neat rows: 2 rows? 7 ÷ 2 leaves 1. 3 rows? Leaves 1. 4, 5, 6 rows? All leave something over. The only ways are 1 row of 7, or 7 rows of 1.</p>
+<p>So 7 has only <b>two</b> factors: 1 and 7. A number like this is called a <b>prime number</b>.</p>
+<div class="box def"><span class="label">Prime number</span><p>A natural number that has <b>exactly two</b> factors: 1 and the number itself.</p></div>
+<p>The primes up to 50 are:</p>
+<p class="big" style="text-align:center">2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47</p>
+<p>2 is the <b>only even prime</b>. Every other even number can be divided by 2, so it has at least three factors (1, 2 and itself).</p>
+
+<h2>4. Composite numbers and the special number 1</h2>
+<p>12 has six factors. A number with <b>more than two</b> factors is called <b>composite</b>.</p>
+<div class="box def"><span class="label">Composite number</span><p>A natural number that has <b>more than two</b> factors. Examples: 4, 6, 8, 9, 10, 12, 15.</p></div>
+<p>What about <b>1</b>? Its only factor is 1. That is <b>one</b> factor, not two. So:</p>
+<div class="box warn"><span class="label">Remember</span><p><b>1 is neither prime nor composite.</b> On the page about the Fundamental Theorem of Arithmetic you will see the real reason mathematicians keep 1 out of the primes.</p></div>
+
+<h2>5. How to test whether a number is prime</h2>
+<p>Is 91 prime? It looks prime, but let us check properly. We could divide 91 by every number from 2 to 90, but there is a big shortcut.</p>
+<p>Remember that factors come in <b>pairs</b>. If 91 = a × b, then one of a and b must be <b>small</b>: at most √91. Why? If both were bigger than √91, their product would be bigger than √91 × √91 = 91. That is impossible.</p>
+<p>√91 is about 9.5. So we only need to test the <b>primes up to 9</b>: 2, 3, 5, 7. (We don't need to test 4, 6, 8 or 9: if 4 divided 91, then 2 would too.)</p>
+<table>
+  <thead><tr><th>Divide 91 by</th><th>Result</th></tr></thead>
+  <tbody>
+    <tr><td>2</td><td>91 is odd: no</td></tr>
+    <tr><td>3</td><td>Digit sum 9 + 1 = 10, not divisible by 3: no</td></tr>
+    <tr><td>5</td><td>Last digit is not 0 or 5: no</td></tr>
+    <tr><td>7</td><td>91 ÷ 7 = <b>13</b> exactly. Yes!</td></tr>
+  </tbody>
+</table>
+<p>So 91 = 7 × 13 is <b>composite</b>. It only looked prime.</p>
+<div class="box tip"><span class="label">The rule</span><p>To check if n is prime, divide it by each prime up to √n. If <b>none</b> divides it, n is prime. If <b>one</b> does, n is composite.</p></div>
+
+<div class="tool" id="pc">
+  <div class="lab-tag">Prime checker · type any number and press Check</div>
+  <div class="inrow"><input id="pc-n" inputmode="numeric" value="91" aria-label="Number to check"><button class="tbtn" id="pc-b" style="font-size:16px;padding:8px 16px">Check</button><div class="err" id="pc-e"></div></div>
+  <div class="pick" id="pc-q"></div>
+  <div class="obs" id="pc-o" aria-live="polite"></div>
+</div>
+
+<h2>6. Divisibility rules (to factorise quickly)</h2>
+<p>These rules let you spot small factors without long division. You will use them all the time in this chapter.</p>
+<table>
+  <thead><tr><th>A number is divisible by</th><th>if</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>2</td><td>its last digit is 0, 2, 4, 6 or 8</td><td>3,826</td></tr>
+    <tr><td>3</td><td>the sum of its digits is divisible by 3</td><td>3825: 3+8+2+5 = 18 ✓</td></tr>
+    <tr><td>4</td><td>the number formed by its last two digits is divisible by 4</td><td>5,316: 16 ✓</td></tr>
+    <tr><td>5</td><td>its last digit is 0 or 5</td><td>3,825</td></tr>
+    <tr><td>9</td><td>the sum of its digits is divisible by 9</td><td>3825: 18 ✓</td></tr>
+    <tr><td>10</td><td>its last digit is 0</td><td>140</td></tr>
+    <tr><td>11</td><td>(sum of digits in odd places) − (sum in even places) is 0 or a multiple of 11</td><td>5005: (5+0) − (0+5) = 0 ✓</td></tr>
+  </tbody>
+</table>
+
+<h2>7. Coprime numbers</h2>
+<p>Look at 8 and 9. Factors of 8: 1, 2, 4, 8. Factors of 9: 1, 3, 9. The only factor they share is <b>1</b>.</p>
+<div class="box def"><span class="label">Coprime (co-prime) numbers</span><p>Two numbers are <b>coprime</b> if their only common factor is 1.</p></div>
+<div class="box mist"><span class="label">Common confusion</span><p>Coprime numbers do <b>not</b> have to be prime. 8 and 9 are both composite, yet they are coprime. And two different primes, like 5 and 7, are always coprime.</p></div>
+<p>Coprime numbers are very important later. When we write a fraction in its <b>lowest terms</b> (like 6/8 = 3/4), the top and bottom become coprime. The proof that √2 is irrational starts exactly there.</p>
+
+<h2>8. How many primes are there?</h2>
+<p>Primes get rarer as numbers grow (there are 25 primes below 100, but only 21 between 100 and 200). Do they ever stop? No: <b>there are infinitely many primes</b>. This was known to Euclid, over 2,000 years ago.</p>
+<div class="box tip"><span class="label">Did you know? (Euclid's idea, not for the exam)</span><p>Take some primes, say 2, 3 and 5. Multiply them and add 1: 2 × 3 × 5 + 1 = 31. Dividing 31 by 2, 3 or 5 leaves remainder 1, so none of them is a factor. So 31 is either a new prime, or it is made of primes that were not in our list. Either way, our list was not complete. This works for any list, so no list of primes can ever be complete.</p></div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>b is a factor of a (b divides a) if a ÷ b leaves remainder 0.</li>
+  <li>Prime: exactly two factors (1 and itself). 2 is the only even prime.</li>
+  <li>Composite: more than two factors. 1 is neither prime nor composite.</li>
+  <li>To test n for primality, try only the primes up to √n.</li>
+  <li>Coprime: only common factor is 1 (e.g. 8 and 9). They need not be prime.</li>
+  <li>There are infinitely many primes.</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="d" data-why="51 = 3 × 17 (digit sum 5 + 1 = 6 is divisible by 3). 87 = 3 × 29, and 1 is not prime. 53 has no prime factor up to √53 ≈ 7.3 (2, 3, 5, 7 all fail), so it is prime.">
+  <p>1. Which one is a prime number?</p>
+  <button data-k="a">(a) 1</button>
+  <button data-k="b">(b) 51</button>
+  <button data-k="c">(c) 87</button>
+  <button data-k="d">(d) 53</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="Factors of 15: 1, 3, 5, 15. Factors of 28: 1, 2, 4, 7, 14, 28. Only 1 is common, so they are coprime, even though neither is prime.">
+  <p>2. Which pair is coprime?</p>
+  <button data-k="a">(a) 15 and 28</button>
+  <button data-k="b">(b) 12 and 18</button>
+  <button data-k="c">(c) 21 and 35</button>
+  <button data-k="d">(d) 6 and 9</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Write all the factors of 36 in pairs.</summary>
+<div class="ans">(1, 36), (2, 18), (3, 12), (4, 9), (6, 6). So the factors are 1, 2, 3, 4, 6, 9, 12, 18, 36. (36 is a perfect square, so 6 pairs with itself and the number of factors is odd: 9.)</div></details>
+<details><summary><span class="q-num">Q2.</span>Is 221 prime? Show your test.</summary>
+<div class="ans">√221 ≈ 14.9, so test the primes 2, 3, 5, 7, 11, 13. 221 is odd (not 2); digit sum 5 (not 3); doesn't end in 0 or 5; 221 ÷ 7 = 31 r 4; 221 ÷ 11 = 20 r 1; 221 ÷ 13 = <b>17</b> exactly. So 221 = 13 × 17 is <b>composite</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Is 157 prime?</summary>
+<div class="ans">√157 ≈ 12.5. Test 2, 3, 5, 7, 11: 157 is odd; digit sum 13 (not 3); last digit 7 (not 5); 157 ÷ 7 = 22 r 3; 157 ÷ 11 = 14 r 3. None divides it, so 157 is <b>prime</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>"The product of two prime numbers is always odd." True or false?</summary>
+<div class="ans"><b>False.</b> 2 is a prime, and 2 × 3 = 6 is even. The statement is only true when both primes are odd.</div></details>
+<details><summary><span class="q-num">Q5.</span>Give two composite numbers that are coprime.</summary>
+<div class="ans">For example <b>4 and 9</b> (factors 1, 2, 4 and 1, 3, 9: only 1 is common). Others: 8 and 15, 25 and 27.</div></details>

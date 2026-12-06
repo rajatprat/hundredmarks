@@ -25,8 +25,11 @@
               ]
             },
             {
-              "slug": "mathematics",
-              "status": "planned"
+              "slug": "maths",
+              "status": "partial",
+              "availableChapters": [
+                1
+              ]
             },
             {
               "slug": "social-science",
