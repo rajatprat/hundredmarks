@@ -717,7 +717,17 @@
     "/cbse/class-10/science/": "/cbse/class-10/science",
     "/cbse/class-10/science/index.html": "/cbse/class-10/science",
     "/icse/": "/icse",
-    "/icse/index.html": "/icse"
+    "/icse/index.html": "/icse",
+    "/about/": "/about",
+    "/about/index.html": "/about",
+    "/contact/": "/contact",
+    "/contact/index.html": "/contact",
+    "/privacy-policy/": "/privacy-policy",
+    "/privacy-policy/index.html": "/privacy-policy",
+    "/terms/": "/terms",
+    "/terms/index.html": "/terms",
+    "/advertising-policy/": "/advertising-policy",
+    "/advertising-policy/index.html": "/advertising-policy"
   },
   "pages": {
     "/cbse/class-10/science/chemical-reactions-and-equations/ncert-solutions": {
@@ -1338,6 +1348,31 @@
     "/": {
       "title": "School Learning for CBSE and ICSE | hundredmarks",
       "description": "hundredmarks brings clear school learning together by board, class and subject. Start with CBSE Class 10 Science Chapters 1–4 and 9–12, and Maths Chapter 1.",
+      "noindex": false
+    },
+    "/about": {
+      "title": "About hundredmarks | hundredmarks",
+      "description": "Learn about hundredmarks, our approach to simple school learning, and the chapters currently available.",
+      "noindex": false
+    },
+    "/contact": {
+      "title": "Contact hundredmarks | hundredmarks",
+      "description": "Contact hundredmarks for support, content corrections, rights questions and privacy requests.",
+      "noindex": false
+    },
+    "/privacy-policy": {
+      "title": "Privacy Policy | hundredmarks",
+      "description": "How hundredmarks uses technical data, Google Analytics, advertising cookies and contact information.",
+      "noindex": false
+    },
+    "/terms": {
+      "title": "Terms of Use | hundredmarks",
+      "description": "Terms for using the hundredmarks learning website, educational resources and interactive tools.",
+      "noindex": false
+    },
+    "/advertising-policy": {
+      "title": "Advertising Policy | hundredmarks",
+      "description": "How advertising is separated from learning on hundredmarks, and how to report a problem.",
       "noindex": false
     }
   }
