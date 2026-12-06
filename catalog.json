@@ -26,7 +26,7 @@
             },
             {
               "slug": "maths",
-              "status": "partial",
+              "status": "available",
               "availableChapters": [
                 1,
                 2,
@@ -46,7 +46,17 @@
             },
             {
               "slug": "social-science",
-              "status": "planned"
+              "status": "partial",
+              "subjects": [
+                {
+                  "slug": "political-science",
+                  "status": "partial",
+                  "availableChapters": [
+                    1,
+                    2
+                  ]
+                }
+              ]
             }
           ]
         }
