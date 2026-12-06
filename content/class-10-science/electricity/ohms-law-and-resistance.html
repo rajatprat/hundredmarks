@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ohm&#x27;s Law (V = IR), V–I Graph and Resistance | Class 10 Science</title>
-<meta name="description" content="Ohm&#x27;s law explained with NCERT Activity 11.1 as a virtual experiment: add cells, read the ammeter and voltmeter, plot the V–I graph and find resistance. Learn V = IR, the ohm, rheostat, good and poor conductors, and solve NCERT Examples 11.3, 11.4 and Exercise Q7, Q8. Class 10 Science Chapter 11.">
+<title>Ohm&#x27;s Law (V = IR), V–I Graph and Resistance | Class 10</title>
+<meta name="description" content="Ohm&#x27;s law explained with a virtual circuit: change the voltage, read the current, plot the V–I graph and find resistance. Simple Class 10 notes.">
 <link rel="canonical" href="https://hundredmarks.com/class-10-science/electricity/ohms-law-and-resistance">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Ohm&#x27;s Law (V = IR), V–I Graph and Resistance | Class 10 Science">
-<meta property="og:description" content="Ohm&#x27;s law explained with NCERT Activity 11.1 as a virtual experiment: add cells, read the ammeter and voltmeter, plot the V–I graph and find resistance. Learn V = IR, the ohm, rheostat, good and poor conductors, and solve NCERT Examples 11.3, 11.4 and Exercise Q7, Q8. Class 10 Science Chapter 11.">
+<meta property="og:title" content="Ohm&#x27;s Law (V = IR), V–I Graph and Resistance | Class 10">
+<meta property="og:description" content="Ohm&#x27;s law explained with a virtual circuit: change the voltage, read the current, plot the V–I graph and find resistance. Simple Class 10 notes.">
 <meta property="og:url" content="https://hundredmarks.com/class-10-science/electricity/ohms-law-and-resistance">
 <meta property="og:site_name" content="Hundred Marks">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,7 +22,7 @@
   {
    "@type": "LearningResource",
    "name": "Ohm's Law and Resistance",
-   "description": "Ohm's law explained with NCERT Activity 11.1 as a virtual experiment: add cells, read the ammeter and voltmeter, plot the V–I graph and find resistance. Learn V = IR, the ohm, rheostat, good and poor conductors, and solve NCERT Examples 11.3, 11.4 and Exercise Q7, Q8. Class 10 Science Chapter 11.",
+   "description": "Ohm's law explained with a virtual circuit: change the voltage, read the current, plot the V–I graph and find resistance. Simple Class 10 notes.",
    "educationalLevel": "Class 10",
    "learningResourceType": "Study notes",
    "inLanguage": "en",
@@ -273,6 +273,10 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
 .brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
 .eq{white-space:pre-line}
 .rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
 </style>
 </head>
 <body>
@@ -322,7 +326,7 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
     <div style="flex:1 1 260px;overflow-x:auto"><svg viewBox="0 0 300 250" style="min-width:240px;width:100%;font-family:Nunito,sans-serif" role="img" aria-label="V–I graph" id="oh-g"></svg></div>
   </div>
   <div class="ctrl"><button id="oh-r">Record this reading</button><button class="ghost" id="oh-x">Clear table</button></div>
-  <div style="overflow-x:auto"><table class="rt-t" id="oh-t"><tr><th>Cells</th><th>Current I (A)</th><th>Potential difference V (V)</th><th>V/I (Ω)</th></tr></table></div>
+  <div style="overflow-x:auto"><div class="tscroll"><table class="rt-t" id="oh-t"><tr><th>Cells</th><th>Current I (A)</th><th>Potential difference V (V)</th><th>V/I (Ω)</th></tr></table></div></div>
   <p class="obs" id="oh-o" aria-live="polite"></p>
 </div>
 <p>You'll find <b>V/I is the same</b> every time, and the V–I graph is a <b>straight line through the origin</b>.</p>
@@ -338,7 +342,7 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
 
 <h2>Activity 11.2: same battery, different components</h2>
 <p>Connect a nichrome wire, then a torch bulb, then a 10 W bulb into the same gap in a circuit with four cells. The ammeter readings are <b>different</b>. Electrons in a conductor aren't completely free: the atoms they move among hold them back. Different materials hold them back by different amounts.</p>
-<table>
+<div class="tscroll"><table>
   <thead><tr><th>Component</th><th>Resistance</th></tr></thead>
   <tbody>
     <tr><td>Good conductor</td><td>Low</td></tr>
@@ -346,7 +350,7 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
     <tr><td>Poor conductor</td><td>Higher</td></tr>
     <tr><td>Insulator</td><td>Very high</td></tr>
   </tbody>
-</table>
+</table></div>
 
 <h2>Worked examples</h2>
 <p><b>NCERT Example 11.3.</b> (a) Current drawn by a bulb of 1200 Ω from 220 V: I = V/R = 220/1200 = <b>0.18 A</b>. (b) Heater coil of 100 Ω on 220 V: I = 220/100 = <b>2.2 A</b>. Notice: the heater draws far more current from the same supply.</p>

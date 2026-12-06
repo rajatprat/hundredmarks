@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Resistors in Parallel: 1/Rp = 1/R1 + 1/R2 + 1/R3 | Class 10 Science</title>
-<meta name="description" content="Resistors in parallel explained with a virtual circuit: same voltage across each, branch currents add up, and 1/Rp = 1/R1 + 1/R2 + 1/R3 derived step by step. NCERT Activity 11.6, Examples 11.8 and 11.9 (series-parallel combination), why homes use parallel circuits, and all in-text questions solved. Class 10 Science Chapter 11.">
+<title>Resistors in Parallel: 1/Rp = 1/R1 + 1/R2 | Class 10 Science</title>
+<meta name="description" content="Why voltage is the same across resistors in parallel and how to find total resistance. Virtual circuit, derivation and solved examples for Class 10.">
 <link rel="canonical" href="https://hundredmarks.com/class-10-science/electricity/resistors-in-parallel">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Resistors in Parallel: 1/Rp = 1/R1 + 1/R2 + 1/R3 | Class 10 Science">
-<meta property="og:description" content="Resistors in parallel explained with a virtual circuit: same voltage across each, branch currents add up, and 1/Rp = 1/R1 + 1/R2 + 1/R3 derived step by step. NCERT Activity 11.6, Examples 11.8 and 11.9 (series-parallel combination), why homes use parallel circuits, and all in-text questions solved. Class 10 Science Chapter 11.">
+<meta property="og:title" content="Resistors in Parallel: 1/Rp = 1/R1 + 1/R2 | Class 10 Science">
+<meta property="og:description" content="Why voltage is the same across resistors in parallel and how to find total resistance. Virtual circuit, derivation and solved examples for Class 10.">
 <meta property="og:url" content="https://hundredmarks.com/class-10-science/electricity/resistors-in-parallel">
 <meta property="og:site_name" content="Hundred Marks">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,7 +22,7 @@
   {
    "@type": "LearningResource",
    "name": "Resistors in Parallel",
-   "description": "Resistors in parallel explained with a virtual circuit: same voltage across each, branch currents add up, and 1/Rp = 1/R1 + 1/R2 + 1/R3 derived step by step. NCERT Activity 11.6, Examples 11.8 and 11.9 (series-parallel combination), why homes use parallel circuits, and all in-text questions solved. Class 10 Science Chapter 11.",
+   "description": "Why voltage is the same across resistors in parallel and how to find total resistance. Virtual circuit, derivation and solved examples for Class 10.",
    "educationalLevel": "Class 10",
    "learningResourceType": "Study notes",
    "inLanguage": "en",
@@ -266,6 +266,10 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
 .brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
 .eq{white-space:pre-line}
 .rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
 </style>
 </head>
 <body>
@@ -325,33 +329,33 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
 </ul>
 
 <h2>Deriving 1/Rp = 1/R₁ + 1/R₂ + 1/R₃</h2>
-<table><tbody>
+<div class="tscroll"><table><tbody>
   <tr><td>Whole combination</td><td>I = V/Rp</td></tr>
   <tr><td>Each resistor (same V)</td><td>I₁ = V/R₁, I₂ = V/R₂, I₃ = V/R₃</td></tr>
   <tr><td>Put into I = I₁ + I₂ + I₃</td><td>V/Rp = V/R₁ + V/R₂ + V/R₃</td></tr>
   <tr><td>Divide by V</td><td><b>1/Rp = 1/R₁ + 1/R₂ + 1/R₃</b></td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>The <b>reciprocal</b> of the equivalent resistance is the <b>sum of the reciprocals</b>. Rp is always <b>smaller than the smallest</b> resistor: adding a path makes it <i>easier</i> for current to flow.</p>
 <div class="box tip"><span class="label">Shortcut for two resistors</span><p>For just two in parallel: Rp = (R₁ × R₂)/(R₁ + R₂), "product over sum". Two equal resistors R in parallel give R/2.</p></div>
 <div class="box warn"><span class="label">Common mistake</span><p>After adding 1/R₁ + 1/R₂ + …, students forget to <b>flip</b> the answer. If 1/Rp = 1/3, then Rp = <b>3 Ω</b>, not 1/3 Ω.</p></div>
 
 <h2>Worked example 1 (NCERT Example 11.8)</h2>
 <p>R₁ = 5 Ω, R₂ = 10 Ω, R₃ = 30 Ω in parallel with a 12 V battery.</p>
-<table><tbody>
+<div class="tscroll"><table><tbody>
   <tr><td>(a) Branch currents</td><td>I₁ = 12/5 = <b>2.4 A</b>; I₂ = 12/10 = <b>1.2 A</b>; I₃ = 12/30 = <b>0.4 A</b></td></tr>
   <tr><td>(b) Total current</td><td>I = 2.4 + 1.2 + 0.4 = <b>4 A</b></td></tr>
   <tr><td>(c) Total resistance</td><td>1/Rp = 1/5 + 1/10 + 1/30 = (6 + 3 + 1)/30 = 10/30 = 1/3 → Rp = <b>3 Ω</b></td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>(This is the default setting of the virtual circuit above.)</p>
 
 <h2>Worked example 2 (NCERT Example 11.9): series + parallel</h2>
 <p>R₁ = 10 Ω and R₂ = 40 Ω are in parallel; R₃ = 30 Ω, R₄ = 20 Ω and R₅ = 60 Ω are in parallel; the two groups are in series with a 12 V battery.</p>
-<table><tbody>
+<div class="tscroll"><table><tbody>
   <tr><td>First group</td><td>1/R′ = 1/10 + 1/40 = 5/40 → R′ = <b>8 Ω</b></td></tr>
   <tr><td>Second group</td><td>1/R″ = 1/30 + 1/20 + 1/60 = (2 + 3 + 1)/60 = 6/60 → R″ = <b>10 Ω</b></td></tr>
   <tr><td>In series</td><td>R = 8 + 10 = <b>18 Ω</b></td></tr>
   <tr><td>Current</td><td>I = 12/18 = <b>0.67 A</b></td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><b>Method:</b> simplify each parallel group first, then add the series parts.</p>
 
 <h2>Why homes use parallel circuits</h2>
