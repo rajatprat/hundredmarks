@@ -15,7 +15,7 @@ CSS='''*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:10
 (SITE/'assets/favicon.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#254dd9"/><text x="32" y="45" text-anchor="middle" font-family="system-ui,sans-serif" font-size="45" font-weight="800" fill="white">h</text></svg>')
 meta_pages={};redirects={};topics=[]
 def write(url,s):
- p=SITE/('index.html' if url=='/' else url.strip('/')+'/index.html');p.parent.mkdir(parents=True,exist_ok=True);s=s.replace('TOPIC_COUNT',str(len(topics)));s=s.replace('</head>', '<script defer src="/assets/analytics.js"></script></head>');p.write_text(s)
+ p=SITE/('index.html' if url=='/' else url.strip('/')+'/index.html');p.parent.mkdir(parents=True,exist_ok=True);s=s.replace('TOPIC_COUNT',str(len(topics)));s=s.replace('</head>', '<script defer src="/assets/analytics.js"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script></head>');p.write_text(s)
 def shell(url,title,desc,body,noindex=False,crumbs=None):
  title=title+' | hundredmarks'
  graph=[{'@type':'WebSite','@id':DOMAIN+'/#website','url':DOMAIN+'/','name':'hundredmarks','publisher':{'@id':DOMAIN+'/#organization'}},{'@type':'Organization','@id':DOMAIN+'/#organization','name':'hundredmarks','url':DOMAIN+'/','logo':DOMAIN+'/assets/hundredmarks-logo.png'}]
