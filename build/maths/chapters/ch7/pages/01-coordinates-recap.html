@@ -27,9 +27,10 @@
 META-->
 <p>In Class 9 you learnt to locate a point with two numbers. Coordinate geometry takes that idea much further: it lets you do geometry (lengths, shapes, midpoints) using only algebra, and see algebra (equations) as pictures. It is used in navigation, engineering, physics, earthquake studies and even art. This short page refreshes what you need for the rest of the chapter.</p>
 
+<style>.coordinate-graph{max-width:100%;overflow-x:auto;border:1px solid #d5deec;border-radius:12px;background:#fff}.coordinate-graph svg{min-width:480px}.plot-inputs{display:flex;gap:14px;flex-wrap:wrap;align-items:end}.plot-inputs label{display:grid;gap:6px;font-weight:700}.plot-inputs input{width:110px;padding:10px;border:1px solid #b8c5d8;border-radius:8px;font:inherit}.plot-actions{display:flex;gap:8px;flex-wrap:wrap}.plot-actions .tbtn,.plot-inputs .tbtn{font-size:16px;padding:10px 14px;min-height:44px}.plot-actions .plot-primary{background:#254dd9;color:#fff}.plot-actions button:disabled{opacity:.5;cursor:default}.plot-hint{font-size:14px;color:#5b6272}.plot-presets button{min-height:44px}#plot-guide-status{min-height:90px;font-size:17px}#pp table caption{text-align:left;font-weight:750;margin:14px 0 8px}</style>
 <h2>1. Axes, origin and quadrants</h2>
 <p>Two perpendicular number lines, the <b>x-axis</b> (across) and the <b>y-axis</b> (up), meet at the <b>origin</b> O(0, 0). They split the plane into four <b>quadrants</b>, numbered anticlockwise.</p>
-<table>
+<div class="tscroll"><table>
   <thead><tr><th>Quadrant</th><th>Sign of x</th><th>Sign of y</th><th>Example</th></tr></thead>
   <tbody>
     <tr><td>I (top right)</td><td>+</td><td>+</td><td>(3, 2)</td></tr>
@@ -37,8 +38,24 @@ META-->
     <tr><td>III (bottom left)</td><td>−</td><td>−</td><td>(−3, −2)</td></tr>
     <tr><td>IV (bottom right)</td><td>+</td><td>−</td><td>(3, −2)</td></tr>
   </tbody>
-</table>
-<div id="g-quad" style="margin:8px 0"></div>
+</table></div>
+<div class="coordinate-graph" id="g-quad" style="margin:16px 0"></div><p><b>Read the points:</b> A(3, 2) is in I; B(−3, 2) in II; C(−3, −2) in III; D(3, −2) in IV. O(0, 0) is the origin. Each grid gap is 1 unit.</p>
+<h2>How to plot a point: x first, then y</h2>
+<p>A point is written as <b>(x, y)</b>. The <b>first number</b> tells you to move right or left. The <b>second number</b> tells you to move up or down. Start at the origin every time.</p>
+<ol><li><b>Start at O(0, 0).</b></li><li><b>Move along x:</b> positive means right; negative means left.</li><li><b>Move along y:</b> positive means up; negative means down. Start this move where the first move ended.</li><li><b>Mark the point.</b> Use its signs to name its quadrant.</li></ol>
+<div class="tool" id="plot-guide">
+ <div class="lab-tag">Follow one move at a time</div>
+ <form id="plot-guide-form" class="plot-inputs"><label for="plot-x">First number: x<input type="number" id="plot-x" min="-6" max="6" step="1" value="3" required></label><label for="plot-y">Second number: y<input type="number" id="plot-y" min="-6" max="6" step="1" value="2" required></label><button class="tbtn" type="submit">Use these coordinates</button></form>
+ <p id="plot-guide-error" class="err" role="alert"></p>
+ <div class="pick plot-presets"><button type="button" data-plot-example="3,2">I: (3, 2)</button><button type="button" data-plot-example="-3,2">II: (−3, 2)</button><button type="button" data-plot-example="-3,-2">III: (−3, −2)</button><button type="button" data-plot-example="3,-2">IV: (3, −2)</button><button type="button" data-plot-example="4,0">x-axis: (4, 0)</button><button type="button" data-plot-example="0,4">y-axis: (0, 4)</button><button type="button" data-plot-example="0,0">Origin: (0, 0)</button></div>
+ <p><b>Plotting <span id="plot-target">P (3, 2)</span></b> · Each grid gap is 1 unit.</p>
+ <div class="plot-actions"><button class="tbtn" id="plot-back" type="button">Previous step</button><button class="tbtn plot-primary" id="plot-next" type="button">1. Move along x</button><button class="tbtn" id="plot-all" type="button">Show all steps</button><button class="tbtn" id="plot-reset" type="button">Start again</button></div>
+ <p class="obs" id="plot-guide-status" aria-live="polite"></p>
+ <div class="coordinate-graph" id="plot-guide-graph"></div>
+ <p class="plot-hint">On a small screen, scroll the graph sideways to see all four quadrants.</p>
+</div>
+<div class="box warn"><span class="label">Do not swap the numbers</span><p>For (−3, 2), move <b>3 left</b> and then <b>2 up</b>. For (2, −3), move <b>2 right</b> and then <b>3 down</b>. These are different points. Points on an axis are not in any quadrant.</p></div>
+
 
 <h2>2. Abscissa and ordinate</h2>
 <div class="box def"><span class="label">Coordinates of a point</span>
@@ -50,12 +67,12 @@ META-->
 <p>Plot and join A(4, 8) → B(3, 9) → C(3, 8) → D(1, 6) → E(1, 5) → F(3, 3) → G(6, 3) → H(8, 5) → I(8, 6) → J(6, 8) → K(6, 9) → L(5, 8) → A. Then join the triangles P(3.5, 7), Q(3, 6), R(4, 6); X(5.5, 7), Y(5, 6), Z(6, 6); S(4, 5), T(4.5, 4), U(5, 5). Finally join S to (0, 5) and (0, 6), and U to (9, 5) and (9, 6). What do you get? Try it on paper first, then press the preset below.</p>
 
 <div class="tool" id="pp">
-  <div class="lab-tag">Point plotter · points like (2, 3); each line is joined in order</div>
-  <textarea id="pp-in" rows="4" style="width:100%;font-size:15px;font-family:inherit;padding:8px;border:1px solid var(--line);border-radius:8px">(2, 3) (-3, 1) (-1, -4) (2, 3)</textarea>
+  <div class="lab-tag">Your turn: plot labelled points and see where each one lies</div>
+  <label for="pp-in">Points to plot (names are optional)</label><textarea id="pp-in" rows="4" style="width:100%;font-size:15px;font-family:inherit;padding:8px;border:1px solid var(--line);border-radius:8px">A(2, 3) B(-3, 1) C(-1, -4) A(2, 3)</textarea>
   <div class="inrow"><button class="tbtn" id="pp-go" style="font-size:16px;padding:8px 16px">Plot</button><div class="err" id="pp-e"></div></div>
-  <div class="pick" id="pp-q"></div>
-  <div id="pp-g" style="margin:8px 0"></div>
-  <div class="obs" id="pp-o" aria-live="polite" style="line-height:1.9"></div>
+  <p><label><input id="pp-join" type="checkbox" checked> Join points in order (use a new line for a separate path)</label></p><div class="pick" id="pp-q"></div>
+  <div class="coordinate-graph" id="pp-g" style="margin:8px 0"></div>
+  <div class="obs" id="pp-o" aria-live="polite" style="line-height:1.9"></div><div class="tscroll"><table><caption>Every plotted point</caption><thead><tr><th>Point</th><th>Coordinates (x, y)</th><th>Quadrant or axis</th></tr></thead><tbody id="pp-points"></tbody></table></div>
 </div>
 
 <h2>Quick check</h2>
@@ -105,3 +122,10 @@ META-->
 <div class="ans"><b>(4, 0) or (−4, 0)</b>.</div></details>
 <details><summary><span class="q-num">Q3.</span>What is the distance of (−3, 8) from each axis?</summary>
 <div class="ans">From the x-axis: <b>8</b>. From the y-axis: <b>3</b>.</div></details>
+
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>What are the abscissa and ordinate of a point?</summary><div class="ans">For the point (x, y), the abscissa is x, its distance from the y-axis (with sign), and the ordinate is y, its distance from the x-axis (with sign).</div></details>
+<details><summary>What are the coordinates of a point on the x-axis and on the y-axis?</summary><div class="ans">Every point on the x-axis has y-coordinate 0, so it is (x, 0). Every point on the y-axis has x-coordinate 0, so it is (0, y).</div></details>
+</div>
