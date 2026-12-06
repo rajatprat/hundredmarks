@@ -1,0 +1,136 @@
+<!--META
+{
+ "slug": "probability-two-coins-two-dice",
+ "short": "Two coins, three coins, two dice",
+ "minutes": 25,
+ "title": "Probability with Two Coins, Three Coins and Two Dice | Class 10",
+ "description": "Sample spaces for two and three coins and two dice (36 outcomes), sums and 'at least one' events, and wrong arguments. NCERT Examples 9, 13, Ex 14.1.",
+ "h1": "Two Coins, Three Coins, Two Dice",
+ "teaches": [
+  "Listing all outcomes (the sample space) carefully",
+  "Two coins: 4 outcomes; three coins: 8 outcomes",
+  "Two dice: the 6 × 6 grid of 36 outcomes",
+  "'At least one' with the complement",
+  "Why '11 sums, so 1/11 each' is wrong",
+  "Geometric probability (for understanding only)",
+  "NCERT Examples 9, 10, 11, 13 and Exercise 14.1 Q20, Q22–Q25"
+ ],
+ "faqs": [
+  [
+   "How many outcomes are there when two dice are thrown?",
+   "36. Each die has 6 faces, and every face of the first die can go with every face of the second: 6 × 6 = 36. The pairs (1, 4) and (4, 1) are different outcomes."
+  ],
+  [
+   "What is the probability of getting a sum of 7 with two dice?",
+   "6/36 = 1/6: (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1)."
+  ]
+ ]
+}
+META-->
+<p>When two things happen together (two coins, two dice), the outcomes are <b>pairs</b>. Most mistakes come from listing them carelessly. This page shows how to list every outcome so that they really are equally likely.</p>
+
+<h2>1. Two coins (NCERT Example 9)</h2>
+<p>Harpreet tosses a ₹1 coin and a ₹2 coin. Write the ₹1 coin first. The outcomes are</p>
+<div class="big-eq">(H, H), (H, T), (T, H), (T, T)</div>
+<p>(H, T) and (T, H) are <b>different</b>: in one the ₹1 coin shows heads, in the other the ₹2 coin does. So there are 4 equally likely outcomes, not 3.</p>
+<div class="reveal">
+  <div class="st">P(at least one head): favourable (H, H), (H, T), (T, H) → <b>3/4</b>.</div>
+  <div class="st">Quicker with the complement: "no head" is only (T, T), so P = 1 − 1/4 = 3/4.</div>
+</div>
+<div class="box tip"><span class="label">"At least one" ⇒ think "none"</span><p>P(at least one) = 1 − P(none). "None" is usually a single, easy case.</p></div>
+
+<h2>2. Three coins (NCERT Ex 14.1, Q23)</h2>
+<p>Each toss doubles the list: 2 × 2 × 2 = 8 outcomes: HHH, HHT, HTH, HTT, THH, THT, TTH, TTT.</p>
+<p><b>Q23. Hanif tosses a coin 3 times. He wins if all three tosses are the same (HHH or TTT), and loses otherwise. P(he loses)?</b></p>
+<div class="reveal">
+  <div class="st">P(win) = 2/8 = 1/4, so P(lose) = 1 − 1/4 = <b>3/4</b>.</div>
+</div>
+
+<h2>3. Two dice: the 36-cell grid (NCERT Example 13)</h2>
+<p>A blue die and a grey die are thrown together. Each of the 6 blue results goes with each of the 6 grey results: <b>6 × 6 = 36</b> outcomes, written (blue, grey). Throwing one die twice is the same experiment.</p>
+
+<div class="tool" id="dd">
+  <div class="lab-tag">Two-dice grid · pick an event, see the favourable outcomes</div>
+  <div class="pick" id="dd-q"></div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">sum = <select id="dd-s" style="font-size:16px;padding:5px"></select></div>
+  <div id="dd-g" style="margin:8px 0;overflow-x:auto"></div>
+  <div class="obs" id="dd-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<p><b>Example 13. Find P(sum = 8), P(sum = 13), P(sum ≤ 12).</b></p>
+<div class="reveal">
+  <div class="st">Sum 8: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2) → <b>5/36</b>.</div>
+  <div class="st">Sum 13: impossible (the most is 6 + 6 = 12) → <b>0</b>.</div>
+  <div class="st">Sum ≤ 12: every outcome → <b>1</b> (sure event).</div>
+</div>
+
+<h2>4. NCERT Exercise 14.1, Q22, Q24, Q25</h2>
+<p><b>Q22. (i) Complete the table of P(sum) for two dice. (ii) A student says there are 11 possible sums (2 to 12), so each has probability 1/11. Do you agree?</b></p>
+<table>
+  <thead><tr><th>Sum</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr></thead>
+  <tbody><tr><td>P</td><td>1/36</td><td>2/36</td><td>3/36</td><td>4/36</td><td>5/36</td><td>6/36</td><td>5/36</td><td>4/36</td><td>3/36</td><td>2/36</td><td>1/36</td></tr></tbody>
+</table>
+<div class="reveal">
+  <div class="st">(ii) <b>No.</b> The 11 sums are not equally likely: sum 7 can happen in 6 ways, sum 2 in only 1 way. The equally likely outcomes are the 36 pairs, not the 11 sums.</div>
+</div>
+<p><b>Q24. A die is thrown twice. P(5 will not come up either time)? P(5 will come up at least once)?</b></p>
+<div class="reveal">
+  <div class="st">No 5 on either throw: 5 choices × 5 choices = 25 outcomes → <b>25/36</b>.</div>
+  <div class="st">At least one 5: 1 − 25/36 = <b>11/36</b>. (Check on the grid: row 5 and column 5 together have 6 + 6 − 1 = 11 cells.)</div>
+</div>
+<p><b>Q25. Which arguments are correct?</b></p>
+<div class="reveal">
+  <div class="st">(i) "Two coins give three outcomes (two heads, two tails, one of each), so each has probability 1/3." <b>Incorrect.</b> "One of each" covers two outcomes, (H, T) and (T, H). The correct probabilities are 1/4, 1/4 and 1/2.</div>
+  <div class="st">(ii) "A die gives odd or even, so P(odd) = 1/2." <b>Correct.</b> Odd {1, 3, 5} and even {2, 4, 6} have 3 outcomes each, so they really are equally likely.</div>
+</div>
+<div class="box mist"><span class="label">The common trap</span><p>Grouping outcomes into categories (sums, "one of each") and then treating the categories as equally likely. Always count the <b>basic</b> equally likely outcomes first.</p></div>
+
+<h2>5. Geometric probability (not for the exam)</h2>
+<p>Sometimes there are infinitely many outcomes, like all the points of a field. Then we compare <b>lengths or areas</b> instead of counting. NCERT marks these as "not from the examination point of view", but they show that the idea of probability goes further.</p>
+<ul>
+  <li><b>Example 10.</b> Music stops at a random time in the first 2 minutes. P(it stops in the first half-minute) = (1/2)/2 = <b>1/4</b>.</li>
+  <li><b>Example 11.</b> A helicopter crashes at a random point of a 9 km × 4.5 km region containing a 3 km × 2.5 km lake. P(in the lake) = 7.5/40.5 = <b>5/27</b>.</li>
+  <li><b>Ex 14.1, Q20.</b> A die is dropped at random on a 3 m × 2 m rectangle with a circle of diameter 1 m inside. P(inside the circle) = (π × 0.5²)/6 = <b>π/24</b> (≈ 0.13).</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="Doublets: (1,1), (2,2), …, (6,6): 6 of 36 = 1/6.">
+  <p>1. Two dice are thrown. P(both show the same number) =</p>
+  <button data-k="a">(a) 1/36</button>
+  <button data-k="b">(b) 1/12</button>
+  <button data-k="c">(c) 1/6</button>
+  <button data-k="d">(d) 1/3</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="Three coins have 8 outcomes; exactly two heads: HHT, HTH, THH → 3/8.">
+  <p>2. Three coins are tossed. P(exactly two heads) =</p>
+  <button data-k="a">(a) 1/4</button>
+  <button data-k="b">(b) 3/8</button>
+  <button data-k="c">(c) 1/2</button>
+  <button data-k="d">(d) 2/3</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="Sum 7 has 6 favourable pairs, the most of any sum.">
+  <p>3. With two dice, which sum is the most likely?</p>
+  <button data-k="a">(a) 12</button>
+  <button data-k="b">(b) 6</button>
+  <button data-k="c">(c) 8</button>
+  <button data-k="d">(d) 7</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Two coins: 4 outcomes; three coins: 8; two dice: 36.</li>
+  <li>(H, T) ≠ (T, H) and (1, 4) ≠ (4, 1).</li>
+  <li>P(at least one) = 1 − P(none).</li>
+  <li>Sums of two dice are not equally likely; 7 is the most likely.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Two dice are thrown. Find P(the product is 12).</summary>
+<div class="ans">(2, 6), (3, 4), (4, 3), (6, 2) → 4/36 = <b>1/9</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Two dice are thrown. Find P(the sum is a prime number).</summary>
+<div class="ans">Sums 2, 3, 5, 7, 11: 1 + 2 + 4 + 6 + 2 = 15 outcomes → 15/36 = <b>5/12</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Two coins are tossed. Find P(at most one head).</summary>
+<div class="ans">Outcomes with 0 or 1 head: TT, HT, TH → <b>3/4</b>.</div></details>

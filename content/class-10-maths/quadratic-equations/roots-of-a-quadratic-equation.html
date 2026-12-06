@@ -310,7 +310,7 @@ figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
       <li><a href="/class-10-maths/quadratic-equations/chapter-test">Chapter test (with marking scheme)</a></li>
     </ol>
     <h2 class="other-h">Other chapters</h2>
-    <ul class="other-ch"><li><a href="/class-10-maths/real-numbers">Ch 1: Real Numbers</a></li><li><a href="/class-10-maths/polynomials">Ch 2: Polynomials</a></li><li><a href="/class-10-maths/pair-of-linear-equations-in-two-variables">Ch 3: Pair of Linear Equations in Two Variables</a></li><li><a href="/class-10-maths/arithmetic-progressions">Ch 5: Arithmetic Progressions</a></li><li><a href="/class-10-maths/triangles">Ch 6: Triangles</a></li><li><a href="/class-10-maths/coordinate-geometry">Ch 7: Coordinate Geometry</a></li><li><a href="/class-10-maths/introduction-to-trigonometry">Ch 8: Introduction to Trigonometry</a></li><li><a href="/class-10-maths/some-applications-of-trigonometry">Ch 9: Some Applications of Trigonometry</a></li><li><a href="/class-10-maths/circles">Ch 10: Circles</a></li></ul>
+    <ul class="other-ch"><li><a href="/class-10-maths/real-numbers">Ch 1: Real Numbers</a></li><li><a href="/class-10-maths/polynomials">Ch 2: Polynomials</a></li><li><a href="/class-10-maths/pair-of-linear-equations-in-two-variables">Ch 3: Pair of Linear Equations in Two Variables</a></li><li><a href="/class-10-maths/arithmetic-progressions">Ch 5: Arithmetic Progressions</a></li><li><a href="/class-10-maths/triangles">Ch 6: Triangles</a></li><li><a href="/class-10-maths/coordinate-geometry">Ch 7: Coordinate Geometry</a></li><li><a href="/class-10-maths/introduction-to-trigonometry">Ch 8: Introduction to Trigonometry</a></li><li><a href="/class-10-maths/some-applications-of-trigonometry">Ch 9: Some Applications of Trigonometry</a></li><li><a href="/class-10-maths/circles">Ch 10: Circles</a></li><li><a href="/class-10-maths/areas-related-to-circles">Ch 11: Areas Related to Circles</a></li><li><a href="/class-10-maths/surface-areas-and-volumes">Ch 12: Surface Areas and Volumes</a></li><li><a href="/class-10-maths/statistics">Ch 13: Statistics</a></li><li><a href="/class-10-maths/probability">Ch 14: Probability</a></li></ul>
   </nav>
 </aside>
 
@@ -557,7 +557,7 @@ function plotSVG(fns,o){
     s+='<path d="'+d+'" fill="none" stroke="'+((o.colors&&o.colors[i])||'#1d6fd6')+'" stroke-width="2.6" clip-path="url(#pc'+(o.id||'')+')"/>';});
   (o.vlines||[]).forEach(function(v,i){if(v[0]<xmin||v[0]>xmax)return;s+='<line x1="'+X(v[0])+'" y1="'+Y(ymin)+'" x2="'+X(v[0])+'" y2="'+Y(ymax)+'" stroke="'+(v[1]||'#1d6fd6')+'" stroke-width="2.6"/>';});
   (o.polys||[]).forEach(function(pg){s+='<polygon points="'+pg[0].map(function(p){return X(p[0])+','+Y(p[1]);}).join(' ')+'" fill="'+(pg[1]||'rgba(29,111,214,.18)')+'"/>';});
-  (o.marks||[]).forEach(function(m){s+='<circle cx="'+X(m[0])+'" cy="'+Y(m[1])+'" r="5.5" fill="#c62828" stroke="#fff" stroke-width="1.5"/>'+(m[2]?'<text x="'+X(m[0])+'" y="'+(Y(m[1])+(m[3]||-10))+'" text-anchor="middle" font-size="12" font-weight="800" fill="#c62828">'+m[2]+'</text>':'');});
+  (o.marks||[]).forEach(function(m){s+='<circle cx="'+X(m[0])+'" cy="'+Y(m[1])+'" r="5.5" fill="#c62828" stroke="#fff" stroke-width="1.5"/>'+(m[2]?'<text x="'+(X(m[0])+(m[4]||0))+'" y="'+(Y(m[1])+(m[3]>0?m[3]+5:(m[3]||-10)))+'" text-anchor="'+(m[4]>0?'start':(m[4]<0?'end':'middle'))+'" font-size="12" font-weight="800" fill="#c62828" paint-order="stroke" stroke="#fff" stroke-width="3">'+m[2]+'</text>':'');});
   return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(o.label||'graph')+'"><defs><clipPath id="pc'+(o.id||'')+'"><rect x="'+pad+'" y="'+pad+'" width="'+(W-2*pad)+'" height="'+(H-2*pad)+'"/></clipPath></defs>'+s+'</svg>';
 }
 /* real roots of ax^2+bx+c */
@@ -621,6 +621,11 @@ function geoSVG(S){
   function X(p){return pad+(p[0]-x0)*sc;}function Y(p){return H-pad-(p[1]-y0)*sc;}
   var cx=xs.reduce(function(a,b){return a+b;},0)/ks.length,cy=ys.reduce(function(a,b){return a+b;},0)/ks.length,s='';
   (S.circ||[]).forEach(function(c){var o=c[2]||{};s+='<circle cx="'+X(P[c[0]])+'" cy="'+Y(P[c[0]])+'" r="'+c[1]*sc+'" fill="'+(o.fill||'none')+'" stroke="'+(o.color||'#6d28d9')+'" stroke-width="'+(o.w||2.2)+'"'+(o.dash?' stroke-dasharray="6 5"':'')+'/>';});
+  (S.wedge||[]).forEach(function(w){var o=P[w[0]],r=w[1],a1=w[2]*Math.PI/180,a2=w[3]*Math.PI/180,op=w[4]||{},cx=X(o),cy=Y(o),R=r*sc,
+    sx=cx+R*Math.cos(a1),sy=cy-R*Math.sin(a1),ex=cx+R*Math.cos(a2),ey=cy-R*Math.sin(a2),lg=(w[3]-w[2])>180?1:0,
+    d=(op.seg?'M'+sx+' '+sy:'M'+cx+' '+cy+' L'+sx+' '+sy)+' A'+R+' '+R+' 0 '+lg+' 0 '+ex+' '+ey+' Z';
+    if(Math.abs(w[3]-w[2])>=360)d='M'+(cx+R)+' '+cy+' A'+R+' '+R+' 0 1 0 '+(cx-R)+' '+cy+' A'+R+' '+R+' 0 1 0 '+(cx+R)+' '+cy+' Z';
+    s+='<path d="'+d+'" fill="'+(op.fill||'rgba(109,40,217,.18)')+'" stroke="'+(op.color||'none')+'" stroke-width="'+(op.w||0)+'"/>';});
   (S.fill||[]).forEach(function(f){var pts=f.slice(0,-1),col=f[f.length-1];s+='<polygon points="'+pts.map(function(k){return X(P[k])+','+Y(P[k]);}).join(' ')+'" fill="'+col+'"/>';});
   (S.segs||[]).forEach(function(g){var a=P[g[0]],b=P[g[1]],o=g[2]||{};s+='<line x1="'+X(a)+'" y1="'+Y(a)+'" x2="'+X(b)+'" y2="'+Y(b)+'" stroke="'+(o.color||'#1d6fd6')+'" stroke-width="'+(o.w||2.2)+'"'+(o.dash?' stroke-dasharray="6 5"':'')+' stroke-linecap="round"/>';});
   (S.par||[]).forEach(function(g){var a=P[g[0]],b=P[g[1]],n=g[2]||1,mx=(X(a)+X(b))/2,my=(Y(a)+Y(b))/2,ang=Math.atan2(Y(b)-Y(a),X(b)-X(a));
@@ -654,13 +659,50 @@ function gridSVG(o){
   if(lab&&xmin<=0&&xmax>=0)for(gy=Math.ceil(ymin/st)*st;gy<=ymax+1e-9;gy+=st){if(Math.abs(gy)<1e-9)continue;s+='<text x="'+(X(0)-4)+'" y="'+(Y(gy)+3)+'" text-anchor="end" font-size="9.5" fill="#6b7280">'+mn(+gy.toFixed(2))+'</text>';}
   (o.polys||[]).forEach(function(p){s+='<polygon points="'+p[0].map(function(q){return X(q[0])+','+Y(q[1]);}).join(' ')+'" fill="'+(p[1]||'rgba(29,111,214,.12)')+'"/>';});
   (o.segs||[]).forEach(function(g){s+='<line x1="'+X(g[0])+'" y1="'+Y(g[1])+'" x2="'+X(g[2])+'" y2="'+Y(g[3])+'" stroke="'+(g[4]||'#1d6fd6')+'" stroke-width="2.2"'+(g[5]?' stroke-dasharray="6 5"':'')+' stroke-linecap="round"/>';});
-  (o.pts||[]).forEach(function(p){var dx=p[3]==null?0:p[3],dy=p[4]==null?-10:p[4];s+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="4.2" fill="'+(p[5]||'#c62828')+'" stroke="#fff" stroke-width="1.3"/>'+(p[2]?'<text x="'+(X(p[0])+dx)+'" y="'+(Y(p[1])+dy)+'" text-anchor="middle" font-size="12" font-weight="800" fill="'+(p[5]||'#c62828')+'">'+p[2]+'</text>':'');});
+  (o.pts||[]).forEach(function(p){var dx=p[3]==null?0:p[3],dy=p[4]==null?-10:p[4];s+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="4.2" fill="'+(p[5]||'#c62828')+'" stroke="#fff" stroke-width="1.3"/>'+(p[2]?'<text x="'+(X(p[0])+dx)+'" y="'+(Y(p[1])+dy)+'" text-anchor="middle" font-size="12" font-weight="800" fill="'+(p[5]||'#c62828')+'" paint-order="stroke" stroke="#fff" stroke-width="3">'+p[2]+'</text>':'');});
   return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(o.label||'coordinate plane')+'">'+s+'</svg>';}
 /* bounds helper: pts [[x,y]...] -> {xmin..} with margin, square-ish */
 function gridBounds(P,m){m=m==null?1:m;var xs=P.map(function(p){return p[0];}).concat([0]),ys=P.map(function(p){return p[1];}).concat([0]);
   return{xmin:Math.floor(Math.min.apply(null,xs))-m,xmax:Math.ceil(Math.max.apply(null,xs))+m,ymin:Math.floor(Math.min.apply(null,ys))-m,ymax:Math.ceil(Math.max.apply(null,ys))+m};}
 /* exact distance string from squared integer-or-rational distance (Q) */
 function rootStr(q){if(q.n===0)return '0';if(q.d===1){var km=sqf(q.n);return km[1]===1?String(km[0]):surdStr(km[0],km[1]);}var km1=sqf(q.n*q.d);return km1[1]===1?Qs(Q(km1[0],q.d)):'('+surdStr(km1[0],km1[1])+')/'+q.d;}
+
+/* solidSVG: simple side views of combined solids. parts listed bottom to top:
+   {t:'cyl'|'cone'|'icone'|'dome'|'bowl'|'box', r (or w for box), h, d (box depth), fill, lab, cav:true (draw dashed, hollow)}
+   cone: base at bottom, apex up. icone: apex at bottom, base up. dome: hemisphere flat face down. bowl: hemisphere flat face up.
+   Each part may carry y (start height) to overlap; else stacked. o: {W, k (ellipse ratio), dims:[[x1,y1,x2,y2,text]]} */
+function solidSVG(parts,o){o=o||{};var W=o.W||300,k=o.k||0.28,pad=o.pad||48,y=0,maxr=0,ymax=0,ymin=0,L=[];
+  parts.forEach(function(p){var h=p.t==='dome'||p.t==='bowl'?p.r:p.h,y0=(p.y!=null?p.y:y);p._y=y0;p._h=h;if(p.y==null&&!p.cav)y=y0+h;maxr=Math.max(maxr,p.r||p.w/2+(p.d||0)*0.35);ymax=Math.max(ymax,y0+h+(p.r||0)*k);ymin=Math.min(ymin,y0-(p.r||(p.d||0)*0.5)*k);});
+  (o.dims||[]).forEach(function(d){maxr=Math.max(maxr,Math.abs(d[0]),Math.abs(d[2]));});
+  var sc=(W-2*pad)/(2*maxr),H=Math.round((ymax-ymin)*sc+2*pad),cx=W/2;
+  function X(x){return cx+x*sc;}function Y(v){return H-pad-(v-ymin)*sc;}
+  var s='<svg viewBox="0 0 '+W+' '+H+'" width="100%" style="max-width:'+W+'px;display:block;margin:auto" role="img" aria-label="'+(o.label||'solid')+'">';
+  function ell(yv,r,full,dash){var ry=r*k*sc,rx=r*sc;if(full)return '<ellipse cx="'+cx+'" cy="'+Y(yv)+'" rx="'+rx+'" ry="'+ry+'" fill="none" stroke="#374151" stroke-width="1.6"'+(dash?' stroke-dasharray="5 4"':'')+'/>';
+    return '<path d="M'+X(-r)+' '+Y(yv)+' A'+rx+' '+ry+' 0 0 0 '+X(r)+' '+Y(yv)+'" fill="none" stroke="#374151" stroke-width="1.6"'+(dash?' stroke-dasharray="5 4"':'')+'/><path d="M'+X(-r)+' '+Y(yv)+' A'+rx+' '+ry+' 0 0 1 '+X(r)+' '+Y(yv)+'" fill="none" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4 4"/>';}
+  var gx=0,gy=0;
+  parts.forEach(function(p,i){s+='<g transform="translate('+gx+' '+gy+')">';var y0=p._y,h=p._h,r=p.r,f=p.cav?(p.fill||'rgba(255,255,255,.85)'):(p.fill||['#ddd6fe','#fde68a','#bbf7d0','#bfdbfe','#fecaca'][i%5]),st=p.cav?' stroke-dasharray="5 4"':'',top=(parts[i+1]&&!parts[i+1].cav)?false:true;
+    if(p.t==='cyl'){s+='<path d="M'+X(-r)+' '+Y(y0)+' L'+X(-r)+' '+Y(y0+h)+' A'+r*sc+' '+r*k*sc+' 0 0 0 '+X(r)+' '+Y(y0+h)+' L'+X(r)+' '+Y(y0)+' A'+r*sc+' '+r*k*sc+' 0 0 1 '+X(-r)+' '+Y(y0)+' Z" fill="'+f+'" stroke="#374151" stroke-width="1.6"'+st+'/>';
+      s+='<path d="M'+X(-r)+' '+Y(y0+h)+' A'+r*sc+' '+r*k*sc+' 0 0 1 '+X(r)+' '+Y(y0+h)+'" fill="none" stroke="#374151" stroke-width="1.6"'+(p.topHidden?' stroke-dasharray="4 4"':'')+st+'/>';
+      if(top&&!p.cav)s+='<ellipse cx="'+cx+'" cy="'+Y(y0+h)+'" rx="'+r*sc+'" ry="'+r*k*sc+'" fill="#f5f3ff" stroke="#374151" stroke-width="1.6"/>';
+      if(i===0||p.cav)s+=ell(y0,r,false,p.cav);}
+    else if(p.t==='cone'||p.t==='icone'){var ya=p.t==='cone'?y0:y0+h,yb=p.t==='cone'?y0+h:y0;
+      s+='<path d="M'+X(-r)+' '+Y(ya)+' L'+X(0)+' '+Y(yb)+' L'+X(r)+' '+Y(ya)+' A'+r*sc+' '+r*k*sc+' 0 0 1 '+X(-r)+' '+Y(ya)+' Z" fill="'+f+'" stroke="#374151" stroke-width="1.6"'+st+'/>';
+      if(p.t==='icone')s+='<ellipse cx="'+cx+'" cy="'+Y(ya)+'" rx="'+r*sc+'" ry="'+r*k*sc+'" fill="'+(top?'#f5f3ff':f)+'" stroke="#374151" stroke-width="1.6"'+st+'/>';
+      else if(i===0||p.cav)s+=ell(ya,r,false,p.cav);}
+    else if(p.t==='dome'||p.t==='bowl'){var yf=p.t==='dome'?y0:y0+r,sw=p.t==='dome'?1:0;
+      s+='<path d="M'+X(-r)+' '+Y(yf)+' A'+r*sc+' '+r*sc+' 0 0 '+sw+' '+X(r)+' '+Y(yf)+' A'+r*sc+' '+r*k*sc+' 0 0 '+(p.t==='dome'?1:0)+' '+X(-r)+' '+Y(yf)+' Z" fill="'+f+'" stroke="#374151" stroke-width="1.6"'+st+'/>';
+      if(p.t==='bowl')s+=(top&&!p.cav)?'<ellipse cx="'+cx+'" cy="'+Y(yf)+'" rx="'+r*sc+'" ry="'+r*k*sc+'" fill="#f5f3ff" stroke="#374151" stroke-width="1.6"/>':'<path d="M'+X(-r)+' '+Y(yf)+' A'+r*sc+' '+r*k*sc+' 0 0 0 '+X(r)+' '+Y(yf)+'" fill="none" stroke="#374151" stroke-width="1.6"'+st+'/>';
+      else if(i===0||p.cav)s+=ell(yf,r,false,p.cav);}
+    else if(p.t==='box'){var w=p.w/2,d=(p.d||p.w)*0.35,dx=d*sc,dy=d*sc*0.6;
+      s+='<path d="M'+X(-w)+' '+Y(y0)+' L'+X(w)+' '+Y(y0)+' L'+X(w)+' '+Y(y0+h)+' L'+X(-w)+' '+Y(y0+h)+' Z" fill="'+f+'" stroke="#374151" stroke-width="1.6"/>';
+      s+='<path d="M'+X(-w)+' '+Y(y0+h)+' L'+(X(-w)+dx)+' '+(Y(y0+h)-dy)+' L'+(X(w)+dx)+' '+(Y(y0+h)-dy)+' L'+X(w)+' '+Y(y0+h)+' Z" fill="'+f+'" stroke="#374151" stroke-width="1.6" opacity=".85"/>';
+      s+='<path d="M'+X(w)+' '+Y(y0)+' L'+(X(w)+dx)+' '+(Y(y0)-dy)+' L'+(X(w)+dx)+' '+(Y(y0+h)-dy)+' L'+X(w)+' '+Y(y0+h)+' Z" fill="'+f+'" stroke="#374151" stroke-width="1.6" opacity=".7"/>';s+='</g>';gx+=dx/2;gy-=dy/2;return;}
+    s+='</g>';
+  });
+  (o.dims||[]).forEach(function(d){var x1=X(d[0]),y1=Y(d[1]),x2=X(d[2]),y2=Y(d[3]),mx=(x1+x2)/2,my=(y1+y2)/2,vert=Math.abs(x1-x2)<1;
+    s+='<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="#c62828" stroke-width="1.4"/><circle cx="'+x1+'" cy="'+y1+'" r="2.2" fill="#c62828"/><circle cx="'+x2+'" cy="'+y2+'" r="2.2" fill="#c62828"/>';
+    s+='<text x="'+(vert?mx+(d[5]==='l'?-6:6):mx)+'" y="'+(vert?my+4:my-6)+'" font-size="12.5" font-weight="700" fill="#c62828" text-anchor="'+(vert?(d[5]==='l'?'end':'start'):'middle')+'" paint-order="stroke" stroke="#fff" stroke-width="3">'+d[4]+'</text>';});
+  return s+'</svg>';}
 
 (function(){
 $('g-roots').innerHTML=plotSVG(function(x){return 2*x*x-3*x+1;},{xmin:-2,xmax:3,ymin:-2,ymax:6,ticks:true,id:'r',marks:[[0.5,0,'1/2',18],[1,0,'1',18]],label:'Parabola y = 2x² − 3x + 1 crossing the x-axis at 1/2 and 1'});

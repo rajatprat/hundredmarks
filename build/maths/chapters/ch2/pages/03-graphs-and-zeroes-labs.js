@@ -1,6 +1,6 @@
 (function(){
-$('g-lin').innerHTML=plotSVG(function(x){return 2*x+3;},{xmin:-4,xmax:4,ymin:-3,ymax:9,ticks:true,id:'l',marks:[[-1.5,0,'(−3/2, 0)',-10],[-2,-1],[2,7]],label:'Graph of y = 2x + 3'});
-$('g-par').innerHTML=plotSVG(function(x){return x*x-3*x-4;},{xmin:-3,xmax:6,ymin:-8,ymax:8,ticks:true,id:'p',marks:[[-1,0,'−1'],[4,0,'4']],label:'Parabola y = x² − 3x − 4 cutting the x-axis at −1 and 4'});
+$('g-lin').innerHTML=plotSVG(function(x){return 2*x+3;},{xmin:-4,xmax:4,ymin:-3,ymax:9,ticks:true,id:'l',marks:[[-1.5,0,'(−3/2, 0)',-10,-8],[-2,-1],[2,7]],label:'Graph of y = 2x + 3'});
+$('g-par').innerHTML=plotSVG(function(x){return x*x-3*x-4;},{xmin:-3,xmax:6,ymin:-8,ymax:8,ticks:true,id:'p',marks:[[-1,0,'−1',-10,-8],[4,0,'4',-10,8]],label:'Parabola y = x² − 3x − 4 cutting the x-axis at −1 and 4'});
 var cs=[[function(x){return x*x-4;},'(i) two zeroes',[[-2,0],[2,0]]],[function(x){return (x-1)*(x-1);},'(ii) two equal zeroes',[[1,0]]],[function(x){return x*x+2;},'(iii) no zero',[]]];
 $('g-cases').innerHTML='<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px">'+cs.map(function(c,i){return '<div>'+plotSVG(c[0],{xmin:-4,xmax:4,ymin:-5,ymax:7,W:220,H:170,id:'c'+i,marks:c[2],label:c[1]})+'<div style="text-align:center;font-weight:800;font-size:14px">'+c[1]+'</div></div>';}).join('')+'</div>';
 $('g-c1').innerHTML=plotSVG(function(x){return x*x*x-4*x;},{xmin:-3,xmax:3,ymin:-5,ymax:5,W:220,H:170,id:'k1',marks:[[-2,0],[0,0],[2,0]],label:'y = x³ − 4x'});

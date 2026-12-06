@@ -1,6 +1,6 @@
 import {chemistryTex} from '/assets/chemistry-tex.mjs?v=a99a6f0b6fe1';
 import {physicsTex} from '/assets/physics-tex.mjs?v=1ba74024916d';
-import {mathsTex,renderMathsInline} from '/assets/maths-tex.mjs?v=95bdcf73971a';
+import {mathsTex,renderMathsInline} from '/assets/maths-tex.mjs?v=e6f0d89a0f06';
 const kind=document.querySelector('article')?.dataset.equationKind;
 const formatter=kind==='maths'?mathsTex:kind==='physics'?physicsTex:chemistryTex;
 const selector='.eq,.big-eq,.bal-f,.bal-op';

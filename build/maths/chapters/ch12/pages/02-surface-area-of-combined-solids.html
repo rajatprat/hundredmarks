@@ -1,0 +1,176 @@
+<!--META
+{
+ "slug": "surface-area-of-combination-of-solids",
+ "short": "Surface area of combined solids",
+ "minutes": 28,
+ "title": "Surface Area of a Combination of Solids | Class 10 Maths Ex 12.1",
+ "description": "Find the surface area of toys, capsules, tents and blocks made of two solids: count only the visible surfaces. NCERT Examples 1–4 and all of Exercise 12.1 solved.",
+ "h1": "Surface Area of a Combination of Solids",
+ "teaches": [
+  "The rule: count only the surfaces you can touch",
+  "Joined faces disappear; cut-out hollows add an inner surface",
+  "Cone on hemisphere, capsule, rocket, tent, block with a hemisphere",
+  "NCERT Examples 1–4",
+  "NCERT Exercise 12.1 Q1–Q9"
+ ],
+ "faqs": [
+  [
+   "Is the surface area of a combined solid the sum of the TSAs of its parts?",
+   "No. Where two solids are joined, the touching faces are hidden and are not part of the outer surface. Add only the surfaces that remain visible (usually the curved surfaces), and adjust for any flat face that is partly covered."
+  ],
+  [
+   "What is the answer to NCERT Exercise 12.1 Q3?",
+   "214.5 cm². Cone height 12 cm, slant height 12.5 cm; TSA = 2πr² + πrl = 77 + 137.5."
+  ]
+ ]
+}
+META-->
+<p>A water tanker is a cylinder with two hemispheres at its ends. A spinning top (lattu) is a cone on a hemisphere. To paint them, you need their surface areas. The parts are solids you know; the only new idea is <b>which surfaces to count</b>.</p>
+
+<h2>1. The one rule</h2>
+<div class="box def"><span class="label">Count only what you can touch</span><p>The surface of a combined solid is everything you could paint from outside (or inside, for a hollow). When two solids are stuck together, the faces that touch each other are hidden: <b>do not count them</b>. So:</p>
+<p style="text-align:center"><b>Surface area of combination ≠ sum of the TSAs of the parts</b></p></div>
+<div id="g-join" style="margin:8px 0"></div>
+<p>For the top: before joining, the cone has a flat base and the hemisphere has a flat face. After joining, both flat faces are inside the toy. What is left:</p>
+<div class="big-eq">TSA of toy = CSA of hemisphere + CSA of cone = 2πr² + πrl</div>
+
+<h2>2. Three situations</h2>
+<table>
+  <thead><tr><th>Situation</th><th>What to do</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>Same-size faces joined</td><td>Both faces disappear: add the curved surfaces</td><td>capsule, top, tent</td></tr>
+    <tr><td>Smaller face on a bigger face</td><td>The small face disappears; the bigger face loses only the covered part (subtract it)</td><td>hemisphere on a cube; rocket</td></tr>
+    <tr><td>A hollow is cut out</td><td>Remove the opening's flat area; <b>add</b> the hollow's inner surface</td><td>bird-bath, cube with a hollow</td></tr>
+  </tbody>
+</table>
+
+<h2>3. NCERT Examples</h2>
+<p><b>Example 1. A top is a cone on a hemisphere. Its total height is 5 cm and diameter 3.5 cm. Find the area to be coloured.</b></p>
+<div id="g-ex1" style="margin:8px 0;max-width:220px"></div>
+<div class="reveal">
+  <div class="st">r = 1.75 cm. Hemisphere CSA = 2πr² = 2 × 22/7 × 1.75 × 1.75 = 19.25 cm².</div>
+  <div class="st">Cone height = 5 − 1.75 = 3.25 cm. Slant l = √(1.75² + 3.25²) = √13.625 ≈ 3.7 cm.</div>
+  <div class="st">Cone CSA = πrl = 22/7 × 1.75 × 3.7 ≈ 20.35 cm².</div>
+  <div class="st">Area to colour ≈ 19.25 + 20.35 = <b>39.6 cm²</b>. (NCERT rounds l to 3.7; without rounding, l ≈ 3.69 and the area is about 39.55 cm², which is what the calculator below shows.)</div>
+</div>
+<p><b>Example 2. A block is a cube of edge 5 cm with a hemisphere of diameter 4.2 cm on top. Find its surface area.</b></p>
+<div id="g-ex2" style="margin:8px 0;max-width:220px"></div>
+<div class="reveal">
+  <div class="st">TSA of cube = 6 × 25 = 150 cm².</div>
+  <div class="st">The hemisphere covers a circle of area πr² on the top face, but adds its curved surface 2πr².</div>
+  <div class="st">Surface area = 150 − πr² + 2πr² = 150 + πr² = 150 + 22/7 × 2.1 × 2.1 = 150 + 13.86 = <b>163.86 cm²</b>.</div>
+</div>
+<p><b>Example 3. A toy rocket: a cone (diameter 5 cm, height 6 cm) on a cylinder (diameter 3 cm). The rocket is 26 cm tall. The cone is painted orange, the cylinder yellow. Find each area. (π = 3.14)</b></p>
+<div id="g-ex3" style="margin:8px 0;max-width:180px"></div>
+<div class="reveal">
+  <div class="st">Cone: r = 2.5, h = 6, l = √(6.25 + 36) = 6.5 cm. Cylinder: r = 1.5, h = 26 − 6 = 20 cm.</div>
+  <div class="st">The cone's base is wider than the cylinder, so a <b>ring</b> of the cone's base shows underneath.</div>
+  <div class="st">Orange = CSA of cone + cone's base − cylinder's top = π(2.5 × 6.5 + 2.5² − 1.5²) = 3.14 × 20.25 = <b>63.585 cm²</b>.</div>
+  <div class="st">Yellow = CSA of cylinder + its bottom = π × 1.5 × (2 × 20 + 1.5) = 4.71 × 41.5 = <b>195.465 cm²</b>.</div>
+</div>
+<p><b>Example 4. A bird-bath is a cylinder of height 1.45 m and radius 30 cm with a hemispherical hollow at the top. Find its total surface area.</b></p>
+<div id="g-ex4" style="margin:8px 0;max-width:180px"></div>
+<div class="reveal">
+  <div class="st">The top circle is replaced by the hollow's inside (2πr²); the bottom stands on the ground (NCERT does not count it).</div>
+  <div class="st">TSA = 2πrh + 2πr² = 2πr(h + r) = 2 × 22/7 × 30 × (145 + 30) = <b>33 000 cm² = 3.3 m²</b>.</div>
+</div>
+
+<div class="tool" id="cs">
+  <div class="lab-tag">Combined-solid calculator · surface area</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap"><select id="cs-s" style="font-size:16px;padding:5px;max-width:100%"></select> π = <select id="cs-p" style="font-size:16px;padding:5px"><option value="227">22/7</option><option value="314">3.14</option></select></div>
+  <div class="inrow" id="cs-in" style="gap:8px;align-items:center;flex-wrap:wrap"></div>
+  <div class="inrow"><button class="tbtn" id="cs-go" style="font-size:16px;padding:8px 16px">Calculate</button><div class="err" id="cs-e"></div></div>
+  <div class="pick" id="cs-q"></div>
+  <div id="cs-g" style="margin:8px 0;max-width:240px"></div>
+  <div class="obs" id="cs-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. NCERT Exercise 12.1</h2>
+<p>Use π = 22/7 unless stated.</p>
+<p><b>Q1. Two cubes, each of volume 64 cm³, are joined end to end. Find the surface area of the resulting cuboid.</b></p>
+<div class="reveal">
+  <div class="st">Edge = ∛64 = 4 cm. The cuboid is 8 × 4 × 4.</div>
+  <div class="st">SA = 2(8 × 4 + 4 × 4 + 4 × 8) = 2(32 + 16 + 32) = <b>160 cm²</b>.</div>
+  <div class="st">Check: 2 × 96 = 192, minus the two hidden faces 2 × 16 = 32, gives 160 ✓.</div>
+</div>
+<p><b>Q2. A vessel is a hollow hemisphere of diameter 14 cm with a hollow cylinder on top; total height 13 cm. Find the inner surface area.</b></p>
+<div class="reveal">
+  <div class="st">r = 7, cylinder height = 13 − 7 = 6 cm.</div>
+  <div class="st">Inner SA = 2πr² + 2πrh = 2πr(r + h) = 2 × 22/7 × 7 × 13 = <b>572 cm²</b>.</div>
+</div>
+<p><b>Q3. A toy is a cone of radius 3.5 cm on a hemisphere of the same radius; total height 15.5 cm. Find its TSA.</b></p>
+<div class="reveal">
+  <div class="st">Cone height = 15.5 − 3.5 = 12 cm; l = √(12.25 + 144) = √156.25 = 12.5 cm.</div>
+  <div class="st">TSA = 2πr² + πrl = πr(2r + l) = 22/7 × 3.5 × (7 + 12.5) = 11 × 19.5 = <b>214.5 cm²</b>.</div>
+</div>
+<p><b>Q4. A cube of side 7 cm is surmounted by a hemisphere. What is the greatest diameter possible? Find the surface area.</b></p>
+<div class="reveal">
+  <div class="st">The hemisphere must sit on a face of side 7, so its greatest diameter is <b>7 cm</b> (r = 3.5).</div>
+  <div class="st">SA = 6a² − πr² + 2πr² = 6a² + πr² = 294 + 38.5 = <b>332.5 cm²</b>.</div>
+</div>
+<p><b>Q5. A hemispherical hollow is cut from one face of a cube so that the hollow's diameter l equals the cube's edge. Find the surface area of the remaining solid.</b></p>
+<div class="reveal">
+  <div class="st">r = l/2. Remove the opening πr² and add the inside 2πr²: SA = 6l² − πr² + 2πr² = 6l² + πr².</div>
+  <div class="st">= 6l² + π l²/4 = <b>(l²/4)(24 + π)</b> square units.</div>
+</div>
+<p><b>Q6. A capsule is a cylinder with two hemispheres at its ends. Length 14 mm, diameter 5 mm. Find its surface area.</b></p>
+<div class="reveal">
+  <div class="st">r = 2.5; cylinder length = 14 − 5 = 9 mm.</div>
+  <div class="st">SA = 2πrh + 4πr² = 2πr(h + 2r) = 2 × 22/7 × 2.5 × 14 = <b>220 mm²</b>.</div>
+</div>
+<p><b>Q7. A tent is a cylinder (height 2.1 m, diameter 4 m) with a conical top of slant height 2.8 m. Find the canvas needed and its cost at ₹500 per m². (No canvas on the floor.)</b></p>
+<div class="reveal">
+  <div class="st">Canvas = 2πrh + πrl = πr(2h + l) = 22/7 × 2 × (4.2 + 2.8) = 22/7 × 2 × 7 = <b>44 m²</b>.</div>
+  <div class="st">Cost = 44 × 500 = <b>₹22 000</b>.</div>
+</div>
+<p><b>Q8. From a solid cylinder (height 2.4 cm, diameter 1.4 cm), a cone of the same height and diameter is hollowed out. Find the TSA of the remaining solid, to the nearest cm².</b></p>
+<div class="reveal">
+  <div class="st">r = 0.7, h = 2.4, l = √(0.49 + 5.76) = 2.5 cm.</div>
+  <div class="st">Surfaces: cylinder side 2πrh, top circle πr², inside of the cone πrl (the bottom circle is now the cone's opening).</div>
+  <div class="st">TSA = πr(2h + r + l) = 22/7 × 0.7 × (4.8 + 0.7 + 2.5) = 2.2 × 8 = 17.6 ≈ <b>18 cm²</b>.</div>
+</div>
+<p><b>Q9. A hemisphere is scooped out of each end of a solid cylinder of height 10 cm and radius 3.5 cm. Find the TSA.</b></p>
+<div class="reveal">
+  <div class="st">Surfaces: cylinder side 2πrh and the two hollow insides 2 × 2πr².</div>
+  <div class="st">TSA = 2πr(h + 2r) = 2 × 22/7 × 3.5 × 17 = <b>374 cm²</b>.</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="One cube has 6 faces of 25. Joining hides one face of each: 12 − 2 = 10 faces, 10 × 25 = 250.">
+  <p>1. Two cubes of edge 5 cm are joined face to face. The surface area of the cuboid is</p>
+  <button data-k="a">(a) 300 cm²</button>
+  <button data-k="b">(b) 250 cm²</button>
+  <button data-k="c">(c) 200 cm²</button>
+  <button data-k="d">(d) 275 cm²</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="A hemisphere on a cube adds 2πr² − πr² = πr² to the cube's TSA.">
+  <p>2. Placing a hemisphere of radius r on a face of a cube increases the surface area by</p>
+  <button data-k="a">(a) 2πr²</button>
+  <button data-k="b">(b) 3πr²</button>
+  <button data-k="c">(c) 0</button>
+  <button data-k="d">(d) πr²</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Adding full TSAs.</b> Joined faces are hidden.</p>
+<p><b>Forgetting the inside</b> of a hollow (bird-bath, Q5, Q8, Q9): a cut-out adds surface.</p>
+<p><b>Using total height for the cone</b> (Example 1, Q3). Subtract the hemisphere's radius first.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Count only surfaces you can touch.</li>
+  <li>Joined equal faces: add the curved surfaces only.</li>
+  <li>Hemisphere on a face: + πr² overall. Hemispherical hollow in a face: also + πr² overall.</li>
+  <li>Find hidden lengths first: cone height = total − radius, cylinder length = total − 2r.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>A solid is a cylinder of radius 7 cm and height 10 cm with a hemisphere of the same radius on top. Find its total surface area (including the bottom).</summary>
+<div class="ans">2πrh + πr² + 2πr² = 440 + 154 + 308 = <b>902 cm²</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>A toy is a cone of radius 3 cm and slant height 5 cm on a hemisphere of radius 3 cm. Find its surface area (π = 3.14).</summary>
+<div class="ans">πr(l + 2r) = 3.14 × 3 × 11 = <b>103.62 cm²</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Three cubes of edge 3 cm are placed in a row. Find the surface area of the cuboid.</summary>
+<div class="ans">9 × 3 × 3 cuboid: 2(27 + 9 + 27) = <b>126 cm²</b>.</div></details>

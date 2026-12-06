@@ -1,0 +1,144 @@
+<!--META
+{
+ "slug": "mode-of-grouped-data",
+ "short": "Mode of grouped data",
+ "minutes": 22,
+ "title": "Mode of Grouped Data: Modal Class and Formula | Class 10 Statistics",
+ "description": "Find the modal class and use Mode = l + (f₁ − f₀)/(2f₁ − f₀ − f₂) × h, with the idea behind it and mean versus mode. NCERT Examples 4–6 and Exercise 13.2 solved.",
+ "h1": "Mode of Grouped Data",
+ "teaches": [
+  "Mode of ungrouped data (recap)",
+  "Modal class",
+  "The mode formula and what each letter means",
+  "Why the mode leans towards the bigger neighbour",
+  "Mode versus mean",
+  "NCERT Examples 4–6 and Exercise 13.2 Q1–Q6"
+ ],
+ "faqs": [
+  [
+   "What is the formula for the mode of grouped data?",
+   "Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h, where l is the lower limit of the modal class, h the class size, f₁ the frequency of the modal class, f₀ of the class before it and f₂ of the class after it."
+  ],
+  [
+   "What is the modal class?",
+   "The class interval with the highest frequency. The mode lies inside it."
+  ]
+ ]
+}
+META-->
+<p>The mean answers "what is the average?". The <b>mode</b> answers a different question: "what is the most common value?". A shoe shop doesn't care about the average shoe size; it wants the size most people buy.</p>
+
+<h2>1. Recap: mode of ungrouped data (NCERT Example 4)</h2>
+<p>Wickets taken by a bowler in 10 matches: 2, 6, 4, 5, 0, 2, 1, 3, 2, 3.</p>
+<table>
+  <thead><tr><th>Wickets</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead>
+  <tbody><tr><td>Matches</td><td>1</td><td>1</td><td><b>3</b></td><td>2</td><td>1</td><td>1</td><td>1</td></tr></tbody>
+</table>
+<p>2 occurs most often (3 times), so the <b>mode is 2</b>.</p>
+
+<h2>2. Grouped data: the modal class</h2>
+<p>With grouped data we only see how many values fall in each class, not the values themselves. So we can find the class with the highest frequency, the <b>modal class</b>, and the mode is a value somewhere <b>inside</b> it. Where inside? That depends on the neighbours.</p>
+<div id="g-lean" style="margin:8px 0"></div>
+<p>If the class before the modal class is busier than the class after it, the values are probably crowded towards the <b>left</b> end of the modal class, so the mode should be nearer the left. And the reverse. The formula does exactly this.</p>
+<div class="box def"><span class="label">Mode formula</span>
+<p style="text-align:center"><b>Mode = l + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × h</b></p>
+<ul style="margin:4px 0">
+  <li>l = lower limit of the modal class</li>
+  <li>h = class size (all classes equal)</li>
+  <li>f₁ = frequency of the modal class</li>
+  <li>f₀ = frequency of the class <b>before</b> it; f₂ = frequency of the class <b>after</b> it</li>
+</ul></div>
+<p>Look at the fraction: (f₁ − f₀) / [(f₁ − f₀) + (f₁ − f₂)]. It compares how far the modal class rises above its left neighbour with the total rise above both neighbours. If f₀ = f₂, the fraction is ½ and the mode is the midpoint. If f₀ is bigger (left neighbour busier), the fraction is smaller and the mode moves left.</p>
+
+<h2>3. NCERT Examples</h2>
+<p><b>Example 5. Family sizes of 20 households.</b></p>
+<table>
+  <thead><tr><th>Family size</th><th>1–3</th><th>3–5</th><th>5–7</th><th>7–9</th><th>9–11</th></tr></thead>
+  <tbody><tr><td>Families</td><td>7</td><td>8</td><td>2</td><td>2</td><td>1</td></tr></tbody>
+</table>
+<div class="reveal">
+  <div class="st">Highest frequency 8, so the modal class is <b>3 – 5</b>: l = 3, h = 2, f₁ = 8, f₀ = 7, f₂ = 2.</div>
+  <div class="st">Mode = 3 + [(8 − 7)/(16 − 7 − 2)] × 2 = 3 + 2/7 ≈ <b>3.286</b>.</div>
+  <div class="st">The left neighbour (7) is much busier than the right (2), so the mode sits near the left end of 3 – 5. ✓</div>
+</div>
+<p><b>Example 6. Find the mode of the marks data (Table 13.3) and compare with the mean 62.</b></p>
+<div class="reveal">
+  <div class="st">Modal class 40 – 55 (7 students): l = 40, h = 15, f₁ = 7, f₀ = 3, f₂ = 6.</div>
+  <div class="st">Mode = 40 + [(7 − 3)/(14 − 3 − 6)] × 15 = 40 + (4/5) × 15 = <b>52</b>.</div>
+  <div class="st">Meaning: the largest number of students scored about 52, while the average score is 62. Mode and mean answer different questions; neither is "wrong".</div>
+</div>
+
+<div class="tool" id="gd">
+  <div class="lab-tag">Grouped data calculator · mode</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">classes <input id="gd-c" value="1-3, 3-5, 5-7, 7-9, 9-11" style="flex:1;min-width:220px"></div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">frequencies <input id="gd-f" value="7, 8, 2, 2, 1" style="flex:1;min-width:160px">
+    <button class="tbtn" id="gd-go" style="font-size:16px;padding:8px 16px">Calculate</button><div class="err" id="gd-e"></div></div>
+  <div class="pick" id="gd-q"></div>
+  <div id="gd-g" style="margin:8px 0"></div>
+  <div class="obs" id="gd-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. NCERT Exercise 13.2</h2>
+<p><b>Q1. Ages of hospital patients: find the mode and the mean, and compare.</b> 5–15, …, 55–65; patients 6, 11, 21, 23, 14, 5.</p>
+<div class="reveal">
+  <div class="st">Modal class 35 – 45: l = 35, h = 10, f₁ = 23, f₀ = 21, f₂ = 14. Mode = 35 + (2/11) × 10 ≈ <b>36.8 years</b>.</div>
+  <div class="st">Mean: x = 10, 20, …, 60; Σf = 80, Σfx = 2830; x̄ = 35.375 ≈ <b>35.38 years</b>.</div>
+  <div class="st">Most patients are about 36.8 years old; the average age is about 35.4 years.</div>
+</div>
+<p><b>Q2. Lifetimes of 225 components: modal lifetime.</b> 0–20, …, 100–120; 10, 35, 52, 61, 38, 29.</p>
+<div class="reveal"><div class="st">Modal class 60 – 80: Mode = 60 + [(61 − 52)/(122 − 52 − 38)] × 20 = 60 + (9/32) × 20 = <b>65.625 hours</b>.</div></div>
+<p><b>Q3. Monthly expenditure of 200 families: mode and mean.</b> 1000–1500, …, 4500–5000; 24, 40, 33, 28, 30, 22, 16, 7.</p>
+<div class="reveal">
+  <div class="st">Modal class 1500 – 2000: Mode = 1500 + [(40 − 24)/(80 − 24 − 33)] × 500 = 1500 + (16/23) × 500 ≈ <b>₹1847.83</b>.</div>
+  <div class="st">Mean (a = 3250, h = 500): u = −4, …, 3; Σfu = −96 − 120 − 66 − 28 + 0 + 22 + 32 + 21 = −235. x̄ = 3250 − 500 × 235/200 = <b>₹2662.50</b>.</div>
+</div>
+<p><b>Q4. Students per teacher in states/UTs: mode and mean.</b> 15–20, …, 50–55; 3, 8, 9, 10, 3, 0, 0, 2.</p>
+<div class="reveal">
+  <div class="st">Modal class 30 – 35: Mode = 30 + [(10 − 9)/(20 − 9 − 3)] × 5 = 30 + 5/8 ≈ <b>30.6</b>.</div>
+  <div class="st">Mean: x = 17.5, …, 52.5; Σf = 35, Σfx = 1022.5; x̄ ≈ <b>29.2</b>.</div>
+  <div class="st">Most states have about 30.6 students per teacher; the average is about 29.2.</div>
+</div>
+<p><b>Q5. Runs scored by top batsmen: mode.</b> 3000–4000, …, 10000–11000; 4, 18, 9, 7, 6, 3, 1, 1.</p>
+<div class="reveal"><div class="st">Modal class 4000 – 5000: Mode = 4000 + [(18 − 4)/(36 − 4 − 9)] × 1000 = 4000 + 14000/23 ≈ <b>4608.7 runs</b>.</div></div>
+<p><b>Q6. Cars passing in 100 periods of 3 minutes: mode.</b> 0–10, …, 70–80; 7, 14, 13, 12, 20, 11, 15, 8.</p>
+<div class="reveal"><div class="st">Modal class 40 – 50: Mode = 40 + [(20 − 12)/(40 − 12 − 11)] × 10 = 40 + 80/17 ≈ <b>44.7 cars</b>.</div></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="a" data-why="With f₀ = f₂ the fraction is (f₁ − f₀)/(2(f₁ − f₀)) = ½, so the mode is the midpoint of the modal class.">
+  <p>1. If the classes on both sides of the modal class have equal frequencies, the mode is</p>
+  <button data-k="a">(a) the class mark of the modal class</button>
+  <button data-k="b">(b) its lower limit</button>
+  <button data-k="c">(c) its upper limit</button>
+  <button data-k="d">(d) the mean</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="Modal class 20–30: 20 + (12 − 8)/(24 − 8 − 6) × 10 = 20 + 4 = 24.">
+  <p>2. Classes 10–20, 20–30, 30–40 have frequencies 8, 12, 6. The mode is</p>
+  <button data-k="a">(a) 25</button>
+  <button data-k="b">(b) 22</button>
+  <button data-k="c">(c) 24</button>
+  <button data-k="d">(d) 26</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Using the class with the largest class mark</b> instead of the largest <b>frequency</b>.</p>
+<p><b>Swapping f₀ and f₂.</b> f₀ is the class <b>before</b> (on the left), f₂ the class <b>after</b>.</p>
+<p><b>Writing 2f₁ − f₀ + f₂.</b> Both neighbours are subtracted.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Modal class = class with the highest frequency.</li>
+  <li>Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h.</li>
+  <li>The mode leans towards the busier neighbour.</li>
+  <li>Mean = typical average; mode = most common value.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the mode: classes 0–10, 10–20, 20–30, 30–40, 40–50 with frequencies 5, 8, 15, 10, 2.</summary>
+<div class="ans">Modal class 20–30: 20 + (7/(30 − 8 − 10)) × 10 = 20 + 70/12 ≈ <b>25.83</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>The modal class is the first class 0–10 with frequency 12, and the next class has frequency 8. Find the mode.</summary>
+<div class="ans">f₀ = 0 (no class before): 0 + (12/(24 − 0 − 8)) × 10 = 120/16 = <b>7.5</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Find the mode of the marks of 50 students: 0–20, 20–40, 40–60, 60–80, 80–100 with 6, 10, 18, 12, 4.</summary>
+<div class="ans">40 + (8/(36 − 10 − 12)) × 20 = 40 + 160/14 ≈ <b>51.43</b>.</div></details>

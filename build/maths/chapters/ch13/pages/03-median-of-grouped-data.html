@@ -1,0 +1,208 @@
+<!--META
+{
+ "slug": "median-of-grouped-data",
+ "short": "Cumulative frequency and median",
+ "minutes": 30,
+ "title": "Median of Grouped Data and Cumulative Frequency | Class 10 Statistics",
+ "description": "Cumulative frequency (less than and more than types), the median class and the median formula, with missing frequencies. NCERT Examples 7–8 and all of Ex 13.3.",
+ "h1": "Cumulative Frequency and the Median",
+ "teaches": [
+  "Median of ungrouped data (recap)",
+  "Cumulative frequency: less than and more than types",
+  "Median class and the median formula",
+  "Converting cumulative data and discontinuous classes",
+  "Finding missing frequencies from the median",
+  "Which average to use; 3 Median = Mode + 2 Mean",
+  "NCERT Examples 7–8 and Exercise 13.3 Q1–Q7"
+ ],
+ "faqs": [
+  [
+   "What is the formula for the median of grouped data?",
+   "Median = l + [(n/2 − cf)/f] × h, where l is the lower limit of the median class, n the total frequency, cf the cumulative frequency of the class before the median class, f the frequency of the median class and h the class size."
+  ],
+  [
+   "How do you find the median class?",
+   "Find n/2, then find the first class whose cumulative frequency is greater than n/2."
+  ],
+  [
+   "What is the empirical relationship between mean, median and mode?",
+   "3 Median = Mode + 2 Mean (approximately, for moderately skewed data)."
+  ]
+ ]
+}
+META-->
+<p>The <b>median</b> is the middle value: half the data is below it, half above. Its big advantage: a few extreme values (one billionaire in a village) do not drag it around the way they drag the mean. For grouped data we need one new tool first: the <b>cumulative frequency</b>.</p>
+
+<h2>1. Recap: median of ungrouped data</h2>
+<p>Arrange the values in order. If n is odd, the median is the ((n + 1)/2)th value; if n is even, it is the average of the (n/2)th and (n/2 + 1)th values.</p>
+<p><b>NCERT example:</b> marks of 100 students.</p>
+<table>
+  <thead><tr><th>Marks</th><th>20</th><th>25</th><th>28</th><th>29</th><th>33</th><th>38</th><th>42</th><th>43</th></tr></thead>
+  <tbody>
+    <tr><td>Students</td><td>6</td><td>20</td><td>24</td><td>28</td><td>15</td><td>4</td><td>2</td><td>1</td></tr>
+    <tr><td>Running total (cumulative frequency)</td><td>6</td><td>26</td><td>50</td><td>78</td><td>93</td><td>97</td><td>99</td><td>100</td></tr>
+  </tbody>
+</table>
+<p>n = 100, so we need the 50th and 51st values. The running total reaches 50 at marks 28, so the 50th value is 28; the 51st is 29. Median = (28 + 29)/2 = <b>28.5</b>.</p>
+
+<h2>2. Cumulative frequency</h2>
+<div class="box def"><span class="label">Cumulative frequency (cf)</span><p>The cumulative frequency of a class is the total frequency of that class and all classes before it: the running total. It tells you how many values are <b>less than</b> the upper limit of the class.</p></div>
+<p>Marks of 53 students (NCERT Table 13.12):</p>
+<table>
+  <thead><tr><th>Marks</th><th>f</th><th>Less than type: cf</th><th>More than or equal type</th></tr></thead>
+  <tbody>
+    <tr><td>0–10</td><td>5</td><td>less than 10: 5</td><td>≥ 0: 53</td></tr>
+    <tr><td>10–20</td><td>3</td><td>less than 20: 8</td><td>≥ 10: 48</td></tr>
+    <tr><td>20–30</td><td>4</td><td>less than 30: 12</td><td>≥ 20: 45</td></tr>
+    <tr><td>30–40</td><td>3</td><td>less than 40: 15</td><td>≥ 30: 41</td></tr>
+    <tr><td>40–50</td><td>3</td><td>less than 50: 18</td><td>≥ 40: 38</td></tr>
+    <tr><td>50–60</td><td>4</td><td>less than 60: 22</td><td>≥ 50: 35</td></tr>
+    <tr><td>60–70</td><td>7</td><td>less than 70: 29</td><td>≥ 60: 31</td></tr>
+    <tr><td>70–80</td><td>9</td><td>less than 80: 38</td><td>≥ 70: 24</td></tr>
+    <tr><td>80–90</td><td>7</td><td>less than 90: 45</td><td>≥ 80: 15</td></tr>
+    <tr><td>90–100</td><td>8</td><td>less than 100: 53</td><td>≥ 90: 8</td></tr>
+  </tbody>
+</table>
+<p>"Less than" uses <b>upper</b> limits and adds down; "more than or equal" uses <b>lower</b> limits and subtracts down from the total.</p>
+
+<h2>3. The median of grouped data</h2>
+<p>n = 53, so the middle is at n/2 = 26.5. Looking down the cf column: 22 students are below 60, and 29 are below 70. So the middle student is in <b>60 – 70</b>, the <b>median class</b>: the first class whose cf is greater than n/2.</p>
+<p>Where inside 60 – 70? We need 26.5 − 22 = 4.5 more students out of the 7 in this class. Assuming they are spread evenly across the 10 marks, that is 4.5/7 of the way in:</p>
+<div class="big-eq">Median = 60 + (4.5/7) × 10 = 60 + 6.43 ≈ 66.4</div>
+<div class="box def"><span class="label">Median formula</span>
+<p style="text-align:center"><b>Median = l + [(n/2 − cf) / f] × h</b></p>
+<ul style="margin:4px 0">
+  <li>l = lower limit of the median class; h = class size</li>
+  <li>n = total frequency</li>
+  <li>cf = cumulative frequency of the class <b>before</b> the median class</li>
+  <li>f = frequency of the median class</li>
+</ul></div>
+<p>So about half the students scored less than 66.4 and half scored more.</p>
+
+<div class="tool" id="gn">
+  <div class="lab-tag">Grouped data calculator · cumulative frequency and median</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">classes <input id="gn-c" value="0-10, 10-20, 20-30, 30-40, 40-50, 50-60, 60-70, 70-80, 80-90, 90-100" style="flex:1;min-width:220px"></div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">frequencies <input id="gn-f" value="5, 3, 4, 3, 3, 4, 7, 9, 7, 8" style="flex:1;min-width:160px">
+    <button class="tbtn" id="gn-go" style="font-size:16px;padding:8px 16px">Calculate</button><div class="err" id="gn-e"></div></div>
+  <div class="pick" id="gn-q"></div>
+  <div id="gn-g" style="margin:8px 0"></div>
+  <div class="obs" id="gn-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. NCERT Examples 7 and 8</h2>
+<p><b>Example 7. Heights of 51 girls given as "less than" data: &lt;140: 4, &lt;145: 11, &lt;150: 29, &lt;155: 40, &lt;160: 46, &lt;165: 51. Find the median height.</b></p>
+<div class="reveal">
+  <div class="st">Convert to ordinary frequencies by subtracting: below 140: 4; 140–145: 7; 145–150: 18; 150–155: 11; 155–160: 6; 160–165: 5.</div>
+  <div class="st">n/2 = 25.5. cf: 4, 11, 29, and so on. The first cf above 25.5 is 29, so the median class is <b>145 – 150</b>: l = 145, cf = 11, f = 18, h = 5.</div>
+  <div class="st">Median = 145 + [(25.5 − 11)/18] × 5 = 145 + 72.5/18 ≈ <b>149.03 cm</b>.</div>
+</div>
+<p><b>Example 8. The median is 525 and the total frequency is 100. Find x and y.</b></p>
+<table>
+  <thead><tr><th>Class</th><th>0–100</th><th>100–200</th><th>200–300</th><th>300–400</th><th>400–500</th><th>500–600</th><th>600–700</th><th>700–800</th><th>800–900</th><th>900–1000</th></tr></thead>
+  <tbody><tr><td>f</td><td>2</td><td>5</td><td>x</td><td>12</td><td>17</td><td>20</td><td>y</td><td>9</td><td>7</td><td>4</td></tr></tbody>
+</table>
+<div class="reveal">
+  <div class="st">Total: 76 + x + y = 100, so <b>x + y = 24</b>.</div>
+  <div class="st">Median 525 lies in 500 – 600: l = 500, f = 20, h = 100, and cf before it = 2 + 5 + x + 12 + 17 = 36 + x.</div>
+  <div class="st">525 = 500 + [(50 − 36 − x)/20] × 100 ⇒ 25 = (14 − x) × 5 ⇒ <b>x = 9</b>, so <b>y = 15</b>.</div>
+</div>
+
+<h2>5. Which average should you use?</h2>
+<table>
+  <thead><tr><th>Measure</th><th>Use it when</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>Mean</td><td>every value matters, no extreme values; comparing groups</td><td>average marks of two schools</td></tr>
+    <tr><td>Median</td><td>there are extreme values; you want the "typical" middle</td><td>typical wage in a country</td></tr>
+    <tr><td>Mode</td><td>you want the most frequent or popular value</td><td>most-sold shoe size, most-watched TV show</td></tr>
+  </tbody>
+</table>
+<div class="box tip"><span class="label">Empirical relationship</span><p>For data that is not too lopsided: <b>3 Median = Mode + 2 Mean</b> (approximately). It lets you estimate one measure from the other two. Example: mean 40, median 39 ⇒ mode ≈ 3 × 39 − 2 × 40 = 37.</p></div>
+
+<h2>6. NCERT Exercise 13.3</h2>
+<p><b>Q1. Electricity used by 68 consumers: median, mean and mode.</b> 65–85, …, 185–205; 4, 5, 13, 20, 14, 8, 4.</p>
+<div class="reveal">
+  <div class="st">cf: 4, 9, 22, 42, 56, 64, 68. n/2 = 34 ⇒ median class 125 – 145 (l = 125, cf = 22, f = 20, h = 20). Median = 125 + (12/20) × 20 = <b>137 units</b>.</div>
+  <div class="st">Mean (a = 135, h = 20): u = −3, …, 3; Σfu = −12 − 10 − 13 + 0 + 14 + 16 + 12 = 7. x̄ = 135 + 20 × 7/68 ≈ <b>137.06 units</b>.</div>
+  <div class="st">Mode: modal class 125 – 145: 125 + (7/13) × 20 ≈ <b>135.77 units</b>. All three are close: the data is nearly symmetric.</div>
+</div>
+<p><b>Q2. The median is 28.5 and n = 60. Find x and y.</b> 0–10: 5, 10–20: x, 20–30: 20, 30–40: 15, 40–50: y, 50–60: 5.</p>
+<div class="reveal">
+  <div class="st">45 + x + y = 60 ⇒ x + y = 15.</div>
+  <div class="st">Median 28.5 is in 20 – 30: cf before = 5 + x. 28.5 = 20 + [(30 − 5 − x)/20] × 10 ⇒ 8.5 = (25 − x)/2 ⇒ <b>x = 8</b>, <b>y = 7</b>.</div>
+</div>
+<p><b>Q3. Ages of 100 policy holders ("below" data): below 20: 2, 25: 6, 30: 24, 35: 45, 40: 78, 45: 89, 50: 92, 55: 98, 60: 100. Find the median age.</b></p>
+<div class="reveal">
+  <div class="st">Frequencies: 2 (below 20), 4 (20–25), 18, 21, 33, 11, 3, 6, 2.</div>
+  <div class="st">n/2 = 50; cf 45 then 78 ⇒ median class 35 – 40: l = 35, cf = 45, f = 33, h = 5.</div>
+  <div class="st">Median = 35 + (5/33) × 5 ≈ <b>35.76 years</b>.</div>
+</div>
+<p><b>Q4. Lengths of 40 leaves (classes 118–126, 127–135, …, 172–180): median.</b> Leaves 3, 5, 9, 12, 5, 4, 2.</p>
+<div class="reveal">
+  <div class="st">The classes have gaps (126 to 127), so make them continuous: 117.5–126.5, 126.5–135.5, …, 171.5–180.5 (h = 9).</div>
+  <div class="st">cf: 3, 8, 17, 29, …; n/2 = 20 ⇒ median class 144.5 – 153.5: l = 144.5, cf = 17, f = 12.</div>
+  <div class="st">Median = 144.5 + (3/12) × 9 = <b>146.75 mm</b>.</div>
+</div>
+<p><b>Q5. Lifetimes of 400 neon lamps: median.</b> 1500–2000, …, 4500–5000; 14, 56, 60, 86, 74, 62, 48.</p>
+<div class="reveal">
+  <div class="st">cf: 14, 70, 130, 216, …; n/2 = 200 ⇒ median class 3000 – 3500: l = 3000, cf = 130, f = 86, h = 500.</div>
+  <div class="st">Median = 3000 + (70/86) × 500 ≈ <b>3406.98 hours</b>.</div>
+</div>
+<p><b>Q6. Letters in 100 surnames: median, mean and mode.</b> 1–4, 4–7, …, 16–19; 6, 30, 40, 16, 4, 4.</p>
+<div class="reveal">
+  <div class="st">cf: 6, 36, 76, …; n/2 = 50 ⇒ median class 7 – 10: Median = 7 + (14/40) × 3 = <b>8.05</b>.</div>
+  <div class="st">Mean: x = 2.5, 5.5, 8.5, 11.5, 14.5, 17.5; Σfx = 832; x̄ = <b>8.32</b>.</div>
+  <div class="st">Mode: modal class 7 – 10: 7 + (10/34) × 3 ≈ <b>7.88</b>.</div>
+</div>
+<p><b>Q7. Weights of 30 students: median.</b> 40–45, …, 70–75; 2, 3, 8, 6, 6, 3, 2.</p>
+<div class="reveal">
+  <div class="st">cf: 2, 5, 13, 19, …; n/2 = 15 ⇒ median class 55 – 60: l = 55, cf = 13, f = 6, h = 5.</div>
+  <div class="st">Median = 55 + (2/6) × 5 ≈ <b>56.67 kg</b>.</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="n/2 = 20; the cf passes 20 first at the third class (cf 26), so that is the median class.">
+  <p>1. Cumulative frequencies are 6, 14, 26, 34, 40. The median class is the</p>
+  <button data-k="a">(a) second</button>
+  <button data-k="b">(b) third</button>
+  <button data-k="c">(c) fourth</button>
+  <button data-k="d">(d) fifth</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="3 Median = Mode + 2 Mean ⇒ 3 × 26 = 24 + 2 Mean ⇒ Mean = 27.">
+  <p>2. If the median is 26 and the mode is 24, the mean is about</p>
+  <button data-k="a">(a) 25</button>
+  <button data-k="b">(b) 28</button>
+  <button data-k="c">(c) 30</button>
+  <button data-k="d">(d) 27</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="A “less than” table uses the upper limits of the classes.">
+  <p>3. A "less than" cumulative frequency table uses the</p>
+  <button data-k="a">(a) upper limits</button>
+  <button data-k="b">(b) lower limits</button>
+  <button data-k="c">(c) class marks</button>
+  <button data-k="d">(d) class sizes</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Using the cf of the median class itself</b> in the formula. Use the cf of the class <b>before</b> it.</p>
+<p><b>Forgetting to make classes continuous</b> (Q4): with gaps, l would be wrong.</p>
+<p><b>Using "less than" numbers as frequencies</b> (Example 7, Q3). Subtract to get the real frequencies first.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>cf = running total; median class = first class with cf &gt; n/2.</li>
+  <li>Median = l + [(n/2 − cf)/f] × h, with cf of the previous class.</li>
+  <li>Make classes continuous before using the median or mode formula.</li>
+  <li>3 Median ≈ Mode + 2 Mean.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the median: classes 0–10, 10–20, 20–30, 30–40, 40–50 with frequencies 5, 8, 20, 10, 7.</summary>
+<div class="ans">n = 50, n/2 = 25; cf 5, 13, 33 ⇒ median class 20–30. 20 + (12/20) × 10 = <b>26</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>"More than or equal" data: ≥ 0: 50, ≥ 10: 46, ≥ 20: 36, ≥ 30: 16, ≥ 40: 6. Find the frequencies of 0–10, 10–20, 20–30, 30–40, 40–50.</summary>
+<div class="ans">4, 10, 20, 10, 6 (subtract each from the one before; the last class has 6).</div></details>
+<details><summary><span class="q-num">Q3.</span>If the mean is 30 and the median is 31, estimate the mode.</summary>
+<div class="ans">Mode ≈ 3 × 31 − 2 × 30 = <b>33</b>.</div></details>

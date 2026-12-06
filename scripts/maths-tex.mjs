@@ -2,10 +2,10 @@
 const supers='⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿ',subs='₀₁₂₃₄₅₆₇₈₉₊₋ₙ';
 const escape=s=>s.replace(/[{}%&#_$]/g,c=>'\\'+c);
 const functions=new Set(['sin','cos','tan','cot','sec','cosec']);
-const operators={'×':'\\times ','÷':'\\div ','−':'-','–':'-','→':'\\longrightarrow ','⇒':'\\Rightarrow ','⇔':'\\Leftrightarrow ','≠':'\\ne ','≤':'\\le ','≥':'\\ge ','∈':'\\in ','…':'\\ldots ','✓':'\\checkmark ','π':'\\pi ','∞':'\\infty ','α':'\\alpha ','β':'\\beta ','θ':'\\theta ','Δ':'\\triangle ','∠':'\\angle ','∥':'\\parallel ','⊥':'\\perp ','±':'\\pm ','°':'^{\\circ}','≅':'\\cong ','∼':'\\sim '};
+const operators={'Σ':'\\sum ','≈':'\\approx ','·':'\\cdot ','×':'\\times ','÷':'\\div ','−':'-','–':'-','→':'\\longrightarrow ','⇒':'\\Rightarrow ','⇔':'\\Leftrightarrow ','≠':'\\ne ','≤':'\\le ','≥':'\\ge ','∈':'\\in ','…':'\\ldots ','✓':'\\checkmark ','π':'\\pi ','∞':'\\infty ','α':'\\alpha ','β':'\\beta ','θ':'\\theta ','Δ':'\\triangle ','∠':'\\angle ','∥':'\\parallel ','⊥':'\\perp ','±':'\\pm ','°':'^{\\circ}','≅':'\\cong ','∼':'\\sim '};
 export function mathsText(raw){
- const tokens=String(raw).match(/\d+(?:\.\d+)?|[A-Za-z]+|[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿ]+|[₀₁₂₃₄₅₆₇₈₉₊₋ₙ]+|\s+|./gu)||[];
- let out='';for(let i=0;i<tokens.length;i++){const t=tokens[i];
+ const tokens=String(raw).match(/x̄|\d+(?:\.\d+)?|[A-Za-z]+|[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿ]+|[₀₁₂₃₄₅₆₇₈₉₊₋ₙ]+|\s+|./gu)||[];
+ let out='';for(let i=0;i<tokens.length;i++){const t=tokens[i];if(t==='x̄'){out+='\\bar{x}';continue}if(t==='ᵢ'){out+='_{i}';continue}
  if(/^\s+$/.test(t)){out+=' ';continue}
  if(/^[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿ]+$/.test(t)){out+='^{'+[...t].map(c=>supers.indexOf(c)<10?supers.indexOf(c):c==='ⁿ'?'n':c==='⁺'?'+':'-').join('')+'}';continue}
  if(/^[₀₁₂₃₄₅₆₇₈₉₊₋ₙ]+$/.test(t)){out+='_{'+[...t].map(c=>subs.indexOf(c)<10?subs.indexOf(c):c==='ₙ'?'n':c==='₊'?'+':'-').join('')+'}';continue}
@@ -24,6 +24,13 @@ function convert(node){
 }
 export function mathsTex(html,document){const root=document.createElement('div');root.innerHTML=html;
  const raw=root.textContent.replace(/\s+/g,' ').trim();
+ const statistics={
+ 'Σfx/Σf':String.raw`\frac{\sum fx}{\sum f}`,
+ 'a + Σfd/Σf':String.raw`a+\frac{\sum fd}{\sum f}`,
+ 'a + h·Σfu/Σf':String.raw`a+h\frac{\sum fu}{\sum f}`,
+ 'x̄ = a + h × (Σfu / Σf)':String.raw`\bar{x}=a+h\frac{\sum fu}{\sum f}`
+ };if(statistics[raw])return[statistics[raw]];
+ if(raw==='x̄ = Σfᵢxᵢ / Σfᵢ')return[String.raw`\bar{x}=\frac{\sum f_i x_i}{\sum f_i}`];
  if(raw==='x = (−b ± √(b² − 4ac))/2a')return[String.raw`x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}`];
  return[convert(root)];}
 

@@ -1,0 +1,145 @@
+<!--META
+{
+ "slug": "area-of-segment-of-a-circle",
+ "short": "Area of a segment",
+ "minutes": 22,
+ "title": "Area of a Segment of a Circle: Sector Minus Triangle | Class 10",
+ "description": "Find the area of minor and major segments as sector minus triangle, with the triangle's area for 60°, 90° and 120°. NCERT Example 2 and Ex 11.1 Q4–Q7, Q13 solved.",
+ "h1": "Area of a Segment",
+ "teaches": [
+  "Segment = sector − triangle",
+  "Area of triangle OAB using the perpendicular OM",
+  "Special angles: 60° (equilateral), 90° (right isosceles), 120°",
+  "Major segment = circle − minor segment",
+  "NCERT Example 2 and Exercise 11.1 Q4, Q5(iii), Q6, Q7, Q13"
+ ],
+ "faqs": [
+  [
+   "How do you find the area of a segment of a circle?",
+   "Area of the minor segment = area of the sector − area of triangle OAB. Area of the major segment = πr² − area of the minor segment."
+  ],
+  [
+   "What is the area of triangle OAB when the angle at the centre is 60°?",
+   "The triangle is equilateral with side r, so its area is (√3/4)r². For 120° the area is also (√3/4)r², and for 90° it is r²/2."
+  ]
+ ]
+}
+META-->
+<p>You can already find the area of a sector. A segment is what is left of the sector when you cut away the triangle OAB. So the only new skill is: <b>find the area of triangle OAB</b>.</p>
+
+<h2>1. The method</h2>
+<div id="g-plan" style="margin:8px 0"></div>
+<div class="box def"><span class="label">Area of a segment</span>
+<p style="text-align:center"><b>Minor segment = (θ/360) × πr² − area of ΔOAB</b><br><b>Major segment = πr² − minor segment</b></p></div>
+
+<h2>2. Area of the triangle OAB</h2>
+<p>ΔOAB has two sides equal to r (radii) and the angle θ between them. Drop the perpendicular OM to AB. Since OA = OB, the triangles OMA and OMB are congruent (RHS), so M is the midpoint of AB and ∠AOM = θ/2.</p>
+<div id="g-tri" style="margin:8px 0;max-width:300px"></div>
+<div class="reveal">
+  <div class="st">In right ΔOMA: OM = r cos(θ/2) and AM = r sin(θ/2).</div>
+  <div class="st">AB = 2AM = 2r sin(θ/2).</div>
+  <div class="st">Area of ΔOAB = ½ × AB × OM = ½ × 2r sin(θ/2) × r cos(θ/2) = <b>r² sin(θ/2) cos(θ/2)</b>.</div>
+</div>
+<p>For the angles used in exams:</p>
+<table>
+  <thead><tr><th>θ</th><th>θ/2</th><th>OM</th><th>AB</th><th>Area of ΔOAB</th><th>Shortcut</th></tr></thead>
+  <tbody>
+    <tr><td>60°</td><td>30°</td><td>(√3/2)r</td><td>r</td><td><b>(√3/4)r²</b></td><td>equilateral triangle of side r</td></tr>
+    <tr><td>90°</td><td>45°</td><td>r/√2</td><td>√2 r</td><td><b>r²/2</b></td><td>½ × base r × height r</td></tr>
+    <tr><td>120°</td><td>60°</td><td>r/2</td><td>√3 r</td><td><b>(√3/4)r²</b></td><td>same as 60°!</td></tr>
+  </tbody>
+</table>
+<div class="box tip"><span class="label">Why 60° and 120° give the same triangle area</span><p>For 60°: base r, height (√3/2)r. For 120°: base √3r, height r/2. Both products are (√3/2)r², so both areas are (√3/4)r². The <b>segments</b> are still different, because the sectors are different.</p></div>
+
+<h2>3. NCERT Example 2</h2>
+<p><b>Find the area of the segment AYB if the radius is 21 cm and ∠AOB = 120°. (π = 22/7)</b></p>
+<div id="g-ex2" style="margin:8px 0;max-width:300px"></div>
+<div class="reveal">
+  <div class="st">Sector OAYB = (120/360) × 22/7 × 21 × 21 = <b>462 cm²</b>.</div>
+  <div class="st">Draw OM ⊥ AB. ∠AOM = 60°: OM = 21 cos 60° = 21/2 cm, AM = 21 sin 60° = 21√3/2 cm, so AB = 21√3 cm.</div>
+  <div class="st">ΔOAB = ½ × 21√3 × 21/2 = <b>(441√3)/4 cm²</b>.</div>
+  <div class="st">Segment = 462 − 441√3/4 = <b>(21/4)(88 − 21√3) cm²</b> (≈ 271.0 cm² using √3 = 1.732).</div>
+</div>
+
+<div class="tool" id="sg">
+  <div class="lab-tag">Segment calculator</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">r = <input id="sg-r" value="21" style="width:60px"> cm &nbsp; θ = <select id="sg-t" style="font-size:16px;padding:5px"><option>60</option><option>90</option><option selected>120</option></select>° &nbsp; π = <select id="sg-p" style="font-size:16px;padding:5px"><option value="227">22/7</option><option value="314">3.14</option></select> &nbsp; √3 = <select id="sg-s" style="font-size:16px;padding:5px"><option value="1.732">1.732</option><option value="1.73">1.73</option><option value="1.7">1.7</option></select>
+    <button class="tbtn" id="sg-go" style="font-size:16px;padding:8px 16px">Calculate</button><div class="err" id="sg-e"></div></div>
+  <div class="pick" id="sg-q"></div>
+  <div id="sg-g" style="margin:8px 0;max-width:300px"></div>
+  <div class="obs" id="sg-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. NCERT Exercise 11.1: segment questions</h2>
+<p><b>Q4. A chord of a circle of radius 10 cm subtends a right angle at the centre. Find the area of (i) the minor segment, (ii) the major sector. (π = 3.14)</b></p>
+<div class="reveal">
+  <div class="st">Sector (quadrant) = (1/4) × 3.14 × 100 = 78.5 cm². ΔOAB = ½ × 10 × 10 = 50 cm².</div>
+  <div class="st">(i) Minor segment = 78.5 − 50 = <b>28.5 cm²</b>.</div>
+  <div class="st">(ii) Major sector = 3.14 × 100 − 78.5 = <b>235.5 cm²</b>.</div>
+</div>
+<p><b>Q5 (iii). Radius 21 cm, angle 60°: area of the segment.</b></p>
+<div class="reveal">
+  <div class="st">Sector = 231 cm² (previous page). ΔOAB is equilateral with side 21: (√3/4) × 441 = 441√3/4 cm².</div>
+  <div class="st">Segment = <b>(231 − 441√3/4) cm²</b> ≈ 231 − 190.95 = <b>40.05 cm²</b> (with √3 = 1.732).</div>
+</div>
+<p><b>Q6. A chord of a circle of radius 15 cm subtends 60° at the centre. Find the minor and major segments. (π = 3.14, √3 = 1.73)</b></p>
+<div class="reveal">
+  <div class="st">Sector = (1/6) × 3.14 × 225 = 117.75 cm².</div>
+  <div class="st">ΔOAB (equilateral, side 15) = (1.73/4) × 225 = 97.3125 cm².</div>
+  <div class="st">Minor segment = 117.75 − 97.3125 = <b>20.4375 cm²</b>.</div>
+  <div class="st">Major segment = 3.14 × 225 − 20.4375 = 706.5 − 20.4375 = <b>686.0625 cm²</b>.</div>
+</div>
+<p><b>Q7. A chord of a circle of radius 12 cm subtends 120° at the centre. Find the segment. (π = 3.14, √3 = 1.73)</b></p>
+<div class="reveal">
+  <div class="st">Sector = (1/3) × 3.14 × 144 = 150.72 cm².</div>
+  <div class="st">ΔOAB = (√3/4) × 144 = 36√3 = 36 × 1.73 = 62.28 cm².</div>
+  <div class="st">Segment = 150.72 − 62.28 = <b>88.44 cm²</b>.</div>
+</div>
+<p><b>Q13. A round table cover of radius 28 cm has six equal designs (Fig 11.11). Find the cost of making the designs at ₹0.35 per cm². (√3 = 1.7)</b></p>
+<div id="g-q13" style="margin:8px 0;max-width:300px"></div>
+<div class="reveal">
+  <div class="st">The six chords form a regular hexagon, so each chord subtends 360°/6 = <b>60°</b> at the centre. Each design is a 60° segment.</div>
+  <div class="st">One sector = (1/6) × 22/7 × 784 = 1232/3 cm². One triangle (equilateral, side 28) = (1.7/4) × 784 = 333.2 cm².</div>
+  <div class="st">Six designs = 6 × (1232/3 − 333.2) = 2464 − 1999.2 = <b>464.8 cm²</b>.</div>
+  <div class="st">Cost = 464.8 × 0.35 = <b>₹162.68</b>.</div>
+</div>
+<div class="box tip"><span class="label">Shortcut for Q13</span><p>Six designs = whole circle − hexagon = 22/7 × 784 − 6 × 333.2 = 2464 − 1999.2. Same answer, fewer steps.</p></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="Quadrant = (1/4)(22/7)(196) = 154; triangle = ½ × 14 × 14 = 98; segment = 56.">
+  <p>1. The minor segment cut off by a chord subtending 90° in a circle of radius 14 cm has area (π = 22/7)</p>
+  <button data-k="a">(a) 154 cm²</button>
+  <button data-k="b">(b) 56 cm²</button>
+  <button data-k="c">(c) 98 cm²</button>
+  <button data-k="d">(d) 252 cm²</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="With θ = 60°, OA = OB = r and the angle between them is 60°, so the base angles are also 60°: equilateral.">
+  <p>2. If ∠AOB = 60°, triangle OAB is</p>
+  <button data-k="a">(a) right-angled</button>
+  <button data-k="b">(b) scalene</button>
+  <button data-k="c">(c) equilateral</button>
+  <button data-k="d">(d) obtuse-angled</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Using sector − triangle for a major segment.</b> For the major segment, subtract the minor segment from the whole circle (or add the triangle to the major sector).</p>
+<p><b>Taking OM = r.</b> OM is shorter than r; use OM = r cos(θ/2).</p>
+<p><b>Rounding too early.</b> Keep √3 and π in the expression until the last step, then substitute.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Minor segment = sector − ΔOAB; major segment = πr² − minor segment.</li>
+  <li>ΔOAB = r² sin(θ/2) cos(θ/2).</li>
+  <li>60° and 120°: ΔOAB = (√3/4)r²; 90°: r²/2.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the minor segment of a circle of radius 7 cm cut off by a chord subtending 90° (π = 22/7).</summary>
+<div class="ans">38.5 − 24.5 = <b>14 cm²</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>A chord of a circle of radius 6 cm subtends 60°. Find the minor segment, leaving π and √3 in the answer.</summary>
+<div class="ans">6π − 9√3 = <b>3(2π − 3√3) cm²</b> (≈ 3.26 cm²).</div></details>
+<details><summary><span class="q-num">Q3.</span>A square is inscribed in a circle of radius 14 cm. Find the area of the circle outside the square (π = 22/7).</summary>
+<div class="ans">The square's diagonal is 28, so its area is 28²/2 = 392. 616 − 392 = <b>224 cm²</b> (four 90° segments of 56 each).</div></details>

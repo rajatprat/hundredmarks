@@ -1,0 +1,148 @@
+<!--META
+{
+ "slug": "probability-playing-cards-balls-dice",
+ "short": "Cards, balls, coins and dice (one draw)",
+ "minutes": 25,
+ "title": "Probability with Playing Cards, Balls and Dice | Class 10 Maths",
+ "description": "A deck of 52 cards explained, then one-draw problems: cards, marbles, coins, pens, bulbs, numbered discs, and draws without replacement. NCERT Ex 14.1.",
+ "h1": "Cards, Balls and Everyday Problems",
+ "teaches": [
+  "A deck of 52 cards: suits, colours, face cards",
+  "Counting favourable outcomes carefully",
+  "Using 1 − P(E) to save work",
+  "Draws without replacement: the total changes",
+  "NCERT Examples 4, 7, 8, 12 and Ex 14.1 Q8–Q19, Q21"
+ ],
+ "faqs": [
+  [
+   "How many face cards are in a deck of 52 cards?",
+   "12: a king, a queen and a jack in each of the 4 suits. Aces are not face cards."
+  ],
+  [
+   "What is the probability of drawing a red face card?",
+   "6/52 = 3/26: the king, queen and jack of hearts and of diamonds."
+  ]
+ ]
+}
+META-->
+<p>Most board questions on probability are about drawing <b>one</b> thing at random: a card, a ball, a coin, a pen. The formula is always the same; the skill is <b>counting correctly</b>. This page trains that skill.</p>
+
+<h2>1. The deck of 52 cards</h2>
+<p>Many students have never played with cards, so here is everything you need.</p>
+<table>
+  <thead><tr><th>Suit</th><th>Symbol</th><th>Colour</th><th>Cards</th></tr></thead>
+  <tbody>
+    <tr><td>Spades</td><td>♠</td><td>black</td><td rowspan="4">13 in each suit: A, 2, 3, 4, 5, 6, 7, 8, 9, 10, J, Q, K</td></tr>
+    <tr><td>Clubs</td><td>♣</td><td>black</td></tr>
+    <tr><td>Hearts</td><td>♥</td><td>red</td></tr>
+    <tr><td>Diamonds</td><td>♦</td><td>red</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>4 suits × 13 = <b>52 cards</b>; 26 red, 26 black.</li>
+  <li><b>Face cards</b> = king (K), queen (Q), jack (J): 3 per suit, <b>12</b> in all. The ace is <b>not</b> a face card.</li>
+  <li>There are 4 of each rank: 4 aces, 4 kings, 4 sevens, …</li>
+</ul>
+
+<div class="tool" id="cd">
+  <div class="lab-tag">Deck explorer · pick an event, see the favourable cards</div>
+  <div class="pick" id="cd-q"></div>
+  <div id="cd-g" style="margin:8px 0;overflow-x:auto"></div>
+  <div class="obs" id="cd-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<p><b>NCERT Example 4. One card is drawn from a well-shuffled deck. Find P(ace) and P(not an ace).</b></p>
+<div class="reveal">
+  <div class="st">"Well-shuffled" means all 52 cards are equally likely. Aces: 4. P(ace) = 4/52 = <b>1/13</b>.</div>
+  <div class="st">P(not an ace) = 48/52 = <b>12/13</b> (or 1 − 1/13).</div>
+</div>
+
+<h2>2. Balls, marbles, people</h2>
+<p><b>Example 7. 40 students: 25 girls, 15 boys. One name card is drawn. P(girl)? P(boy)?</b></p>
+<div class="reveal"><div class="st">P(girl) = 25/40 = <b>5/8</b>; P(boy) = 15/40 = <b>3/8</b> (or 1 − 5/8).</div></div>
+<p><b>Example 8. A box has 3 blue, 2 white and 4 red marbles. One is drawn at random. Find P(white), P(blue), P(red).</b></p>
+<div class="reveal">
+  <div class="st">Total = 9. P(W) = <b>2/9</b>, P(B) = 3/9 = <b>1/3</b>, P(R) = <b>4/9</b>. They add to 1 ✓.</div>
+</div>
+<p><b>Example 12. 100 shirts: 88 good, 8 with minor defects, 4 with major defects. Jimmy accepts only good shirts; Sujatha rejects only shirts with major defects. P(acceptable to each)?</b></p>
+<div class="reveal">
+  <div class="st">Jimmy: 88/100 = <b>0.88</b>.</div>
+  <div class="st">Sujatha accepts good + minor = 96: 96/100 = <b>0.96</b>.</div>
+</div>
+
+<h2>3. NCERT Exercise 14.1, Q8–Q19 and Q21</h2>
+<p><b>Q8. 3 red and 5 black balls. P(red)? P(not red)?</b> Total 8: <b>3/8</b>; <b>5/8</b>.</p>
+<p><b>Q9. 5 red, 8 white, 4 green marbles. P(red), P(white), P(not green)?</b> Total 17: <b>5/17</b>, <b>8/17</b>, not green = 13: <b>13/17</b>.</p>
+<p><b>Q10. Piggy bank: 100 coins of 50p, 50 of ₹1, 20 of ₹2, 10 of ₹5. P(50p coin)? P(not a ₹5 coin)?</b></p>
+<div class="reveal"><div class="st">Total 180. P(50p) = 100/180 = <b>5/9</b>. P(not ₹5) = 170/180 = <b>17/18</b>.</div></div>
+<p><b>Q11. 5 male and 8 female fish. P(male)?</b> <b>5/13</b>.</p>
+<p><b>Q12. A spinner with numbers 1 to 8, equally likely. P(8)? P(odd)? P(&gt; 2)? P(&lt; 9)?</b></p>
+<div class="reveal"><div class="st">P(8) = <b>1/8</b>; odd {1, 3, 5, 7}: <b>1/2</b>; &gt; 2 {3, …, 8}: 6/8 = <b>3/4</b>; &lt; 9: all 8, <b>1</b> (sure event).</div></div>
+<p><b>Q13. A die is thrown. P(prime)? P(number between 2 and 6)? P(odd)?</b></p>
+<div class="reveal"><div class="st">Primes {2, 3, 5}: <b>1/2</b>. Between 2 and 6 means {3, 4, 5} (2 and 6 are not "between"): <b>1/2</b>. Odd {1, 3, 5}: <b>1/2</b>.</div></div>
+<p><b>Q14. One card from 52. P(red king), P(face card), P(red face card), P(jack of hearts), P(spade), P(queen of diamonds)?</b></p>
+<div class="reveal">
+  <div class="st">Red kings: 2 → 2/52 = <b>1/26</b>. Face cards: 12 → <b>3/13</b>. Red face cards: 6 → <b>3/26</b>.</div>
+  <div class="st">Jack of hearts: 1 → <b>1/52</b>. Spades: 13 → <b>1/4</b>. Queen of diamonds: <b>1/52</b>.</div>
+</div>
+<p><b>Q15. The 10, J, Q, K, A of diamonds are shuffled face down. (i) P(queen)? (ii) The queen is drawn and put aside. P(second card is an ace)? P(a queen)?</b></p>
+<div class="reveal">
+  <div class="st">(i) 5 cards, 1 queen: <b>1/5</b>.</div>
+  <div class="st">(ii) Now only <b>4</b> cards are left: 10, J, K, A. (a) P(ace) = <b>1/4</b>. (b) P(queen) = 0/4 = <b>0</b> (impossible: the only queen is out).</div>
+</div>
+<div class="box tip"><span class="label">Without replacement</span><p>If an item is taken out and <b>not put back</b>, the next draw has a smaller total, and the counts of that kind go down too. Always rewrite the new contents before computing.</p></div>
+<p><b>Q16. 12 defective pens mixed with 132 good ones. P(good)?</b> Total 144: 132/144 = <b>11/12</b>.</p>
+<p><b>Q17. (i) 20 bulbs, 4 defective. P(defective)? (ii) The bulb drawn is good and not replaced. P(next is not defective)?</b></p>
+<div class="reveal">
+  <div class="st">(i) 4/20 = <b>1/5</b>.</div>
+  <div class="st">(ii) Left: 19 bulbs, of which 15 are good (16 − 1). P = <b>15/19</b>.</div>
+</div>
+<p><b>Q18. Discs numbered 1 to 90. P(two-digit number)? P(perfect square)? P(divisible by 5)?</b></p>
+<div class="reveal">
+  <div class="st">Two-digit: 10 to 90 → 81 numbers: 81/90 = <b>9/10</b>.</div>
+  <div class="st">Perfect squares: 1, 4, 9, 16, 25, 36, 49, 64, 81 → 9: <b>1/10</b>.</div>
+  <div class="st">Multiples of 5: 5, 10, …, 90 → 18: <b>1/5</b>.</div>
+</div>
+<p><b>Q19. A die has faces A, B, C, D, E, A. P(A)? P(D)?</b> A is on 2 faces: 2/6 = <b>1/3</b>; D: <b>1/6</b>.</p>
+<p><b>Q21. 144 pens, 20 defective. Nuri buys only a good pen. P(she buys)? P(she doesn't)?</b> Good = 124: 124/144 = <b>31/36</b>; not buy: <b>5/36</b>.</p>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="Black cards that are not face cards: 26 − 6 = 20; 20/52 = 5/13.">
+  <p>1. One card is drawn. P(a black card that is not a face card) =</p>
+  <button data-k="a">(a) 1/2</button>
+  <button data-k="b">(b) 3/26</button>
+  <button data-k="c">(c) 5/13</button>
+  <button data-k="d">(d) 6/13</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="After one red ball is removed: 4 red, 5 blue, total 9: P(red) = 4/9.">
+  <p>2. A bag has 5 red and 5 blue balls. A red ball is drawn and not replaced. P(next ball is red) =</p>
+  <button data-k="a">(a) 4/9</button>
+  <button data-k="b">(b) 1/2</button>
+  <button data-k="c">(c) 5/9</button>
+  <button data-k="d">(d) 4/10</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Counting the ace as a face card.</b> Face cards are only J, Q, K (12 cards).</p>
+<p><b>"Between 2 and 6"</b> excludes 2 and 6.</p>
+<p><b>Keeping the old total</b> after a draw without replacement.</p>
+<p><b>"Two-digit numbers from 1 to 90"</b> are 10 to 90, which is 81 numbers, not 80.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>52 cards: 4 suits × 13; 26 red, 26 black; 12 face cards; 4 of each rank.</li>
+  <li>Count favourable outcomes slowly; check the total.</li>
+  <li>Use 1 − P(E) when "not E" is easier.</li>
+  <li>Without replacement: update both the total and the counts.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>One card is drawn from 52. Find P(neither a king nor a queen).</summary>
+<div class="ans">8 kings and queens; 44 others: 44/52 = <b>11/13</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>A number is chosen from 1 to 50. Find P(it is a multiple of 3 or 5).</summary>
+<div class="ans">Multiples of 3: 16; of 5: 10; of both (15, 30, 45): 3. 16 + 10 − 3 = 23: <b>23/50</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>A box has 12 balls, x of them white. If P(white) is 1/3, find x. If 6 more white balls are added, P(white) doubles. Check this.</summary>
+<div class="ans">x/12 = 1/3 ⇒ <b>x = 4</b>. After adding 6: 10/18 = 5/9, which is not double 1/3 (= 2/3). So the claim is <b>false</b>; doubling would need (4 + k)/(12 + k) = 2/3 ⇒ k = 12.</div></details>

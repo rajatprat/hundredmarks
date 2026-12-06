@@ -1,0 +1,112 @@
+<!--META
+{
+ "slug": "sector-and-segment-of-a-circle",
+ "short": "Sector and segment",
+ "minutes": 12,
+ "title": "Sector and Segment of a Circle: Minor and Major | Class 10 Maths",
+ "description": "What a sector and a segment of a circle are, minor and major ones, the angle of a sector, and a recap of circumference and area with π = 22/7 or 3.14.",
+ "h1": "Sector and Segment of a Circle",
+ "teaches": [
+  "Recap: circumference 2πr and area πr²",
+  "Sector: region between two radii and an arc",
+  "Segment: region between a chord and an arc",
+  "Minor and major sectors and segments",
+  "Which value of π to use"
+ ],
+ "faqs": [
+  [
+   "What is the difference between a sector and a segment of a circle?",
+   "A sector is bounded by two radii and an arc (a pizza slice). A segment is bounded by a chord and an arc (the piece cut off by a straight cut that does not pass through the centre)."
+  ],
+  [
+   "What is the angle of a major sector?",
+   "360° − θ, where θ is the angle of the minor sector."
+  ]
+ ]
+}
+META-->
+<p>A pizza cut from the centre gives slices shaped like a fan: those are <b>sectors</b>. A slice of bread cut straight across the edge of a round loaf is a <b>segment</b>. This chapter finds their areas. First, a quick look back at the whole circle.</p>
+
+<h2>1. Recap: the whole circle</h2>
+<table>
+  <thead><tr><th>Quantity</th><th>Formula</th><th>Circle of radius 7 cm (π = 22/7)</th></tr></thead>
+  <tbody>
+    <tr><td>Circumference (perimeter)</td><td><b>2πr</b> (or πd)</td><td>2 × 22/7 × 7 = 44 cm</td></tr>
+    <tr><td>Area</td><td><b>πr²</b></td><td>22/7 × 49 = 154 cm²</td></tr>
+  </tbody>
+</table>
+<div class="box tip"><span class="label">Which π?</span><p>π is about 3.14159…. NCERT uses <b>22/7</b> unless the question says "use π = 3.14". Pick 22/7 when the radius is a multiple of 7 (the 7s cancel); use 3.14 whenever the question asks. If no value is given in a board question, 22/7 is safe.</p></div>
+
+<h2>2. Sector</h2>
+<div class="box def"><span class="label">Sector</span><p>The part of a circular region enclosed by <b>two radii</b> and the <b>arc</b> between them is a <b>sector</b>. The angle between the two radii, ∠AOB, is the <b>angle of the sector</b>.</p></div>
+<div id="g-sec" style="margin:8px 0;max-width:330px"></div>
+<p>Two radii OA and OB actually cut the circle into <b>two</b> sectors: the smaller one OAPB is the <b>minor sector</b> (angle θ), and the larger one OAQB is the <b>major sector</b> (angle 360° − θ).</p>
+
+<h2>3. Segment</h2>
+<div class="box def"><span class="label">Segment</span><p>The part of a circular region enclosed by a <b>chord</b> and the <b>arc</b> it cuts off is a <b>segment</b>.</p></div>
+<div id="g-seg" style="margin:8px 0;max-width:330px"></div>
+<p>A chord AB also cuts the circle into two pieces: the smaller APB is the <b>minor segment</b> and the larger AQB is the <b>major segment</b>.</p>
+<div class="box tip"><span class="label">Default meaning</span><p>When a question just says "sector" or "segment", it means the <b>minor</b> one.</p></div>
+
+<div class="tool" id="ss">
+  <div class="lab-tag">Turn the radius · which region is which?</div>
+  <div class="inrow" style="align-items:center;gap:14px;flex-wrap:wrap">
+    <label>angle ∠AOB = <input type="range" id="ss-a" min="10" max="350" step="5" value="70" style="width:200px;border:0;padding:0"> <b id="ss-al"></b>°</label>
+    <select id="ss-m" style="font-size:16px;padding:5px"><option value="sec">show sectors</option><option value="seg">show segments</option></select>
+  </div>
+  <div id="ss-g" style="margin:8px 0;max-width:330px"></div>
+  <div class="obs" id="ss-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. How sector and segment are related</h2>
+<p>Look at the minor sector OAPB again and draw the chord AB. The sector splits into two parts: the triangle OAB and the segment APB. So</p>
+<div class="big-eq">area of segment = area of sector − area of ΔOAB</div>
+<p>This one line is the plan for the whole chapter: the next page finds the area of a sector; the page after that subtracts the triangle.</p>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="The region between two radii and an arc is a sector; a chord and an arc bound a segment.">
+  <p>1. A slice of pizza cut from the centre is shaped like a</p>
+  <button data-k="a">(a) segment</button>
+  <button data-k="b">(b) sector</button>
+  <button data-k="c">(c) chord</button>
+  <button data-k="d">(d) semicircle only</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="The major sector has angle 360° − 100° = 260°.">
+  <p>2. The minor sector has angle 100°. The angle of the major sector is</p>
+  <button data-k="a">(a) 80°</button>
+  <button data-k="b">(b) 100°</button>
+  <button data-k="c">(c) 180°</button>
+  <button data-k="d">(d) 260°</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="A diameter splits the circle into two equal halves; each half is both a sector (angle 180°) and a segment.">
+  <p>3. If the chord is a diameter, each segment is</p>
+  <button data-k="a">(a) a quadrant</button>
+  <button data-k="b">(b) a minor segment only</button>
+  <button data-k="c">(c) a semicircle</button>
+  <button data-k="d">(d) a triangle</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Calling a segment a sector.</b> Check the boundary: two radii → sector; a chord → segment.</p>
+<p><b>Using diameter for r.</b> If the question gives the diameter, halve it first.</p>
+<p><b>Mixing π values</b> within one answer. Use the one the question asks for, throughout.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Circumference 2πr; area πr².</li>
+  <li>Sector = two radii + arc; segment = chord + arc.</li>
+  <li>Minor sector angle θ; major sector angle 360° − θ.</li>
+  <li>Segment = sector − triangle.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>A circle has circumference 88 cm. Find its radius and area.</summary>
+<div class="ans">2 × 22/7 × r = 88 gives r = 14 cm; area = 22/7 × 196 = <b>616 cm²</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>The angle of a major sector is 290°. What is the angle of the minor sector?</summary>
+<div class="ans">360° − 290° = <b>70°</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>What fraction of a circle is a sector of angle 45°?</summary>
+<div class="ans">45/360 = <b>1/8</b>.</div></details>

@@ -1,0 +1,173 @@
+<!--META
+{
+ "slug": "area-of-sector-and-length-of-arc",
+ "short": "Area of a sector, length of an arc",
+ "minutes": 22,
+ "title": "Area of a Sector and Length of an Arc: Formula and Examples | Class 10",
+ "description": "Derive area of a sector (θ/360 × πr²) and arc length (θ/360 × 2πr) by the unitary method. Clock hands, wipers, umbrellas, brooch: NCERT Example 1 and Ex 11.1 solved.",
+ "h1": "Area of a Sector and Length of an Arc",
+ "teaches": [
+  "Deriving the formulas by the unitary method",
+  "Area of a sector: (θ/360) × πr²",
+  "Length of an arc: (θ/360) × 2πr",
+  "Perimeter of a sector: 2r + arc",
+  "Clock hands, wipers, umbrellas, a lighthouse: NCERT Ex 11.1 Q1–Q3, Q5(i)–(ii), Q8–Q12, Q14"
+ ],
+ "faqs": [
+  [
+   "What is the formula for the area of a sector?",
+   "Area of a sector of angle θ (in degrees) = (θ/360) × πr², where r is the radius."
+  ],
+  [
+   "What is the formula for the length of an arc?",
+   "Length of the arc of a sector of angle θ = (θ/360) × 2πr."
+  ],
+  [
+   "How much area does the minute hand of a clock sweep in 5 minutes?",
+   "The minute hand turns 6° per minute, so 30° in 5 minutes. With a 14 cm hand: (30/360) × (22/7) × 14² = 154/3 ≈ 51.33 cm² (NCERT Ex 11.1 Q3)."
+  ]
+ ]
+}
+META-->
+<p>A sector is a <b>fraction</b> of a circle. If you know what fraction, you know its area and its arc: just take that fraction of the whole circle's area and circumference. That is all this page is about.</p>
+
+<h2>1. The unitary method</h2>
+<p>Think of the whole circle as a "sector" with angle 360°. Then:</p>
+<table>
+  <thead><tr><th>Angle at the centre</th><th>Area of the sector</th><th>Length of the arc</th></tr></thead>
+  <tbody>
+    <tr><td>360° (whole circle)</td><td>πr²</td><td>2πr</td></tr>
+    <tr><td>1°</td><td>πr²/360</td><td>2πr/360</td></tr>
+    <tr><td>θ°</td><td><b>(θ/360) × πr²</b></td><td><b>(θ/360) × 2πr</b></td></tr>
+  </tbody>
+</table>
+<div class="box def"><span class="label">The two formulas</span>
+<p style="text-align:center"><b>Area of a sector = (θ/360) × πr²</b><br><b>Length of its arc = (θ/360) × 2πr</b></p>
+<p>θ must be in <b>degrees</b>. The factor θ/360 is just "what fraction of the circle".</p></div>
+<p>Check with familiar shapes:</p>
+<table>
+  <thead><tr><th>Shape</th><th>θ</th><th>Fraction</th><th>Area</th><th>Arc</th></tr></thead>
+  <tbody>
+    <tr><td>semicircle</td><td>180°</td><td>1/2</td><td>πr²/2</td><td>πr</td></tr>
+    <tr><td>quadrant</td><td>90°</td><td>1/4</td><td>πr²/4</td><td>πr/2</td></tr>
+    <tr><td>sector of 60°</td><td>60°</td><td>1/6</td><td>πr²/6</td><td>πr/3</td></tr>
+  </tbody>
+</table>
+<div class="box tip"><span class="label">Perimeter of a sector</span><p>The boundary of a sector is two radii plus the arc: <b>perimeter = 2r + (θ/360) × 2πr</b>. Do not forget the two straight edges.</p></div>
+
+<h2>2. NCERT Example 1</h2>
+<p><b>Find the area of the sector of a circle of radius 4 cm and angle 30°, and of the corresponding major sector. (π = 3.14)</b></p>
+<div class="reveal">
+  <div class="st">Minor sector: (30/360) × 3.14 × 4 × 4 = 12.56/3 ≈ <b>4.19 cm²</b>.</div>
+  <div class="st">Major sector = whole circle − minor sector = 3.14 × 16 − 4.19 = 50.24 − 4.19 = 46.05 ≈ <b>46.1 cm²</b>.</div>
+  <div class="st">Or directly with angle 330°: (330/360) × 3.14 × 16 = 46.05 cm². Same answer.</div>
+</div>
+
+<div class="tool" id="sc">
+  <div class="lab-tag">Sector calculator</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">r = <input id="sc-r" value="21" style="width:64px"> &nbsp; θ = <input id="sc-t" value="60" style="width:64px">° &nbsp; π = <select id="sc-p" style="font-size:16px;padding:5px"><option value="227">22/7</option><option value="314">3.14</option></select> &nbsp; unit <select id="sc-u" style="font-size:16px;padding:5px"><option>cm</option><option>m</option><option>mm</option><option>km</option></select>
+    <button class="tbtn" id="sc-go" style="font-size:16px;padding:8px 16px">Calculate</button><div class="err" id="sc-e"></div></div>
+  <div class="pick" id="sc-q"></div>
+  <div id="sc-g" style="margin:8px 0;max-width:300px"></div>
+  <div class="obs" id="sc-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>3. NCERT Exercise 11.1: sector and arc questions</h2>
+<p>Use π = 22/7 unless stated otherwise.</p>
+<p><b>Q1. Find the area of a sector of a circle of radius 6 cm with angle 60°.</b></p>
+<div class="reveal"><div class="st">(60/360) × 22/7 × 36 = (1/6) × 22/7 × 36 = 132/7 = <b>18 6/7 cm² ≈ 18.86 cm²</b>.</div></div>
+<p><b>Q2. Find the area of a quadrant of a circle whose circumference is 22 cm.</b></p>
+<div class="reveal">
+  <div class="st">2 × 22/7 × r = 22, so r = 7/2 cm.</div>
+  <div class="st">Quadrant = (1/4) × 22/7 × 49/4 = 77/8 = <b>9.625 cm²</b>.</div>
+</div>
+<p><b>Q3. The minute hand of a clock is 14 cm long. Find the area swept by it in 5 minutes.</b></p>
+<div class="reveal">
+  <div class="st">In 60 minutes it turns 360°, so in 1 minute 6°, and in 5 minutes <b>30°</b>.</div>
+  <div class="st">Area = (30/360) × 22/7 × 14 × 14 = 154/3 ≈ <b>51.33 cm²</b>.</div>
+</div>
+<p><b>Q5 (i), (ii). In a circle of radius 21 cm, an arc subtends 60° at the centre. Find the arc length and the sector's area.</b></p>
+<div class="reveal">
+  <div class="st">Arc = (60/360) × 2 × 22/7 × 21 = <b>22 cm</b>.</div>
+  <div class="st">Sector = (60/360) × 22/7 × 21 × 21 = <b>231 cm²</b>. (Part (iii), the segment, is on the next page.)</div>
+</div>
+<p><b>Q8. A horse is tied to a peg at one corner of a square field of side 15 m with a 5 m rope. Find (i) the area it can graze; (ii) the increase if the rope were 10 m. (π = 3.14)</b></p>
+<div id="g-q8" style="margin:8px 0;max-width:280px"></div>
+<div class="reveal">
+  <div class="st">The corner of a square is 90°, so the horse grazes a <b>quadrant</b> of radius equal to the rope.</div>
+  <div class="st">(i) (1/4) × 3.14 × 5² = <b>19.625 m²</b>.</div>
+  <div class="st">(ii) With 10 m: (1/4) × 3.14 × 100 = 78.5 m². Increase = 78.5 − 19.625 = <b>58.875 m²</b>.</div>
+  <div class="st">(10 m &lt; 15 m, so the quadrant still fits inside the field.)</div>
+</div>
+<p><b>Q9. A brooch is a circle of diameter 35 mm made of silver wire, with 5 diameters dividing it into 10 equal sectors. Find (i) the total length of wire; (ii) the area of each sector.</b></p>
+<div class="reveal">
+  <div class="st">(i) Circumference = 22/7 × 35 = 110 mm. Five diameters = 5 × 35 = 175 mm. Total = <b>285 mm</b>.</div>
+  <div class="st">(ii) Each sector is 1/10 of the circle (angle 36°): (1/10) × 22/7 × (35/2)² = <b>385/4 = 96.25 mm²</b>.</div>
+</div>
+<p><b>Q10. An umbrella has 8 equally spaced ribs. Taking it as a flat circle of radius 45 cm, find the area between two consecutive ribs.</b></p>
+<div class="reveal"><div class="st">Each part is 1/8 of the circle: (1/8) × 22/7 × 45 × 45 = 22275/28 ≈ <b>795.54 cm²</b>.</div></div>
+<p><b>Q11. A car has two non-overlapping wipers, each with a 25 cm blade sweeping 115°. Find the total area cleaned per sweep.</b></p>
+<div class="reveal">
+  <div class="st">One wiper: (115/360) × 22/7 × 625.</div>
+  <div class="st">Two wipers: 2 × (115/360) × 22/7 × 625 = 158125/126 ≈ <b>1254.96 cm²</b>.</div>
+</div>
+<p><b>Q12. A lighthouse spreads red light over a sector of angle 80° to a distance of 16.5 km. Find the area of sea warned. (π = 3.14)</b></p>
+<div class="reveal"><div class="st">(80/360) × 3.14 × 16.5 × 16.5 = <b>189.97 km²</b>.</div></div>
+<p><b>Q14. The area of a sector of angle p (degrees) of a circle of radius R is (A) (p/180) × 2πR (B) (p/180) × πR² (C) (p/360) × 2πR (D) (p/720) × 2πR².</b></p>
+<div class="reveal">
+  <div class="st">Area = (p/360) × πR². Multiply top and bottom by 2: = (p/720) × 2πR². <b>(D)</b>.</div>
+  <div class="st">(A) and (C) have R, not R², so they are lengths: (C) is the arc length.</div>
+</div>
+
+<h2>4. Working backwards</h2>
+<p>Sometimes the area or arc is given and the angle or radius is asked. Put the numbers into the formula and solve.</p>
+<p><b>Example.</b> A sector of a circle of radius 14 cm has area 154 cm². Find its angle.</p>
+<div class="reveal"><div class="st">(θ/360) × 22/7 × 196 = 154 → (θ/360) × 616 = 154 → θ/360 = 1/4 → <b>θ = 90°</b>.</div></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="a" data-why="(90/360) × 2 × 22/7 × 14 = 22 cm.">
+  <p>1. The arc of a quadrant of a circle of radius 14 cm is</p>
+  <button data-k="a">(a) 22 cm</button>
+  <button data-k="b">(b) 44 cm</button>
+  <button data-k="c">(c) 154 cm</button>
+  <button data-k="d">(d) 11 cm</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="The hour hand turns 360° in 12 hours, so 30° per hour, and 90° in 3 hours.">
+  <p>2. The angle turned by the hour hand of a clock in 3 hours is</p>
+  <button data-k="a">(a) 30°</button>
+  <button data-k="b">(b) 18°</button>
+  <button data-k="c">(c) 90°</button>
+  <button data-k="d">(d) 180°</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="Area = (θ/360) × πr² depends on r², so doubling r multiplies the area by 2² = 4.">
+  <p>3. If the radius of a sector is doubled and the angle stays the same, its area becomes</p>
+  <button data-k="a">(a) the same</button>
+  <button data-k="b">(b) 2 times</button>
+  <button data-k="c">(c) 8 times</button>
+  <button data-k="d">(d) 4 times</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Using 2πr in the area formula</b> (or πr² in the arc formula). Area has r²; length has r.</p>
+<p><b>Perimeter = arc only.</b> A sector's perimeter also includes the two radii.</p>
+<p><b>Minute hand: 1 minute = 1°.</b> No: 360° ÷ 60 = 6° per minute. Hour hand: 30° per hour.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Area of sector = (θ/360) × πr².</li>
+  <li>Arc length = (θ/360) × 2πr.</li>
+  <li>Perimeter of sector = 2r + arc.</li>
+  <li>Minute hand: 6° per minute. Hour hand: 30° per hour.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the perimeter of a sector of radius 7 cm and angle 90°.</summary>
+<div class="ans">Arc = (1/4) × 2 × 22/7 × 7 = 11; perimeter = 7 + 7 + 11 = <b>25 cm</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>The length of the arc of a sector of angle 72° is 44 cm. Find the radius.</summary>
+<div class="ans">(72/360) × 2 × 22/7 × r = 44 → (1/5)(44/7)r = 44 → <b>r = 35 cm</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Find the area swept by the minute hand 21 cm long between 9:00 and 9:20.</summary>
+<div class="ans">20 minutes = 120° = 1/3 of the circle: (1/3) × 22/7 × 441 = <b>462 cm²</b>.</div></details>

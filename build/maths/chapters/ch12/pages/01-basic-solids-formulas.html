@@ -1,0 +1,130 @@
+<!--META
+{
+ "slug": "surface-area-and-volume-formulas",
+ "short": "The basic solids (formula recap)",
+ "minutes": 15,
+ "title": "Surface Area and Volume Formulas: Cuboid, Cylinder, Cone, Sphere",
+ "description": "Every Class 9–10 formula in one place: curved and total surface area and volume of cuboid, cube, cylinder, cone, sphere and hemisphere, with slant height.",
+ "h1": "The Basic Solids: Formula Recap",
+ "teaches": [
+  "Curved (CSA), total (TSA) surface area and volume",
+  "Cuboid and cube",
+  "Cylinder and cone, slant height l = √(r² + h²)",
+  "Sphere and hemisphere",
+  "Why a cone is one-third of a cylinder"
+ ],
+ "faqs": [
+  [
+   "What is the difference between CSA and TSA?",
+   "CSA (curved surface area) is only the curved part of a solid. TSA (total surface area) adds the flat faces too. For a cylinder: CSA = 2πrh, TSA = 2πrh + 2πr²."
+  ],
+  [
+   "What is the total surface area of a hemisphere?",
+   "3πr²: the curved part 2πr² plus the flat circular face πr²."
+  ]
+ ]
+}
+META-->
+<p>This chapter joins basic solids together: a cone on a hemisphere, a cylinder with two hemispherical ends, and so on. Before joining them, you must know each one perfectly. This page collects every formula from Class 9 in one place, with a reason for each so you do not have to memorise blindly.</p>
+
+<h2>1. Words first</h2>
+<ul>
+  <li><b>Surface area</b> = the area of the outside skin, in cm² or m² (how much paint, paper or cloth is needed).</li>
+  <li><b>CSA</b> (curved or lateral surface area) = only the curved/side part.</li>
+  <li><b>TSA</b> (total surface area) = everything: curved part + flat faces.</li>
+  <li><b>Volume</b> = the space inside, in cm³ or m³ (how much it holds, or how much material it is made of). 1000 cm³ = 1 litre.</li>
+</ul>
+
+<h2>2. The formula table</h2>
+<div id="g-gallery" style="margin:8px 0"></div>
+<table>
+  <thead><tr><th>Solid</th><th>CSA</th><th>TSA</th><th>Volume</th></tr></thead>
+  <tbody>
+    <tr><td>Cuboid l × b × h</td><td>2h(l + b)</td><td>2(lb + bh + hl)</td><td>lbh</td></tr>
+    <tr><td>Cube, edge a</td><td>4a²</td><td>6a²</td><td>a³</td></tr>
+    <tr><td>Cylinder, radius r, height h</td><td>2πrh</td><td>2πrh + 2πr² = 2πr(h + r)</td><td>πr²h</td></tr>
+    <tr><td>Cone, radius r, height h, slant l</td><td>πrl</td><td>πrl + πr² = πr(l + r)</td><td>⅓πr²h</td></tr>
+    <tr><td>Sphere, radius r</td><td>4πr²</td><td>4πr² (no flat face)</td><td>⁴⁄₃πr³</td></tr>
+    <tr><td>Hemisphere, radius r</td><td>2πr²</td><td>3πr²</td><td>⅔πr³</td></tr>
+  </tbody>
+</table>
+
+<h2>3. Where the formulas come from (quick reasons)</h2>
+<p><b>Cylinder CSA.</b> Cut the curved side along a straight line and unroll it: you get a rectangle. Its length is the circumference 2πr and its width is h, so CSA = 2πr × h.</p>
+<p><b>Cylinder volume.</b> A stack of circles of area πr², h units high: πr² × h.</p>
+<p><b>Cone volume.</b> Fill a cone with water and pour it into a cylinder of the same base and height: it takes exactly <b>three</b> cones to fill the cylinder. So a cone is ⅓ of the cylinder: ⅓πr²h.</p>
+<p><b>Cone slant height.</b> The height h, the radius r and the slant height l form a right triangle (height goes straight down to the centre of the base). So <b>l = √(r² + h²)</b>. Use h for volume and l for surface area.</p>
+<p><b>Hemisphere.</b> Half of a sphere: curved part ½ × 4πr² = 2πr², volume ½ × ⁴⁄₃πr³ = ⅔πr³. Its flat face is a circle πr², so TSA = 3πr².</p>
+
+<div class="box tip"><span class="label">Useful values</span><p>With r = 7 and π = 22/7: πr² = 154, 2πr = 44. With r = 3.5: πr² = 38.5, 2πr = 22. Many NCERT numbers are chosen so these appear.</p></div>
+
+<div class="tool" id="bs">
+  <div class="lab-tag">Basic solid calculator</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">
+    <select id="bs-t" style="font-size:16px;padding:5px"><option value="cyl">cylinder</option><option value="cone">cone</option><option value="sph">sphere</option><option value="hemi">hemisphere</option><option value="cube">cube</option><option value="cuboid">cuboid</option></select>
+    <span id="bs-l1">r</span> <input id="bs-a" value="7" style="width:60px"> <span id="bs-l2">h</span> <input id="bs-b" value="10" style="width:60px"> <span id="bs-l3"></span> <input id="bs-c" value="" style="width:60px">
+    π = <select id="bs-p" style="font-size:16px;padding:5px"><option value="227">22/7</option><option value="314">3.14</option></select>
+    <button class="tbtn" id="bs-go" style="font-size:16px;padding:8px 16px">Calculate</button><div class="err" id="bs-e"></div></div>
+  <div id="bs-g" style="margin:8px 0;max-width:260px"></div>
+  <div class="obs" id="bs-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. Two warm-up examples</h2>
+<p><b>A cone has radius 6 cm and height 8 cm. Find its slant height, CSA and volume (π = 3.14).</b></p>
+<div class="reveal">
+  <div class="st">l = √(36 + 64) = √100 = 10 cm.</div>
+  <div class="st">CSA = πrl = 3.14 × 6 × 10 = <b>188.4 cm²</b>.</div>
+  <div class="st">Volume = ⅓ × 3.14 × 36 × 8 = <b>301.44 cm³</b>.</div>
+</div>
+<p><b>A hemispherical bowl has radius 7 cm. Find its volume and the area of its outer curved surface.</b></p>
+<div class="reveal">
+  <div class="st">Volume = ⅔ × 22/7 × 343 = 2156/3 ≈ <b>718.67 cm³</b>.</div>
+  <div class="st">Curved surface = 2 × 22/7 × 49 = <b>308 cm²</b>. (A bowl is open, so no flat face is counted.)</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="TSA of a hemisphere = curved 2πr² + flat face πr² = 3πr².">
+  <p>1. The total surface area of a solid hemisphere of radius r is</p>
+  <button data-k="a">(a) 2πr²</button>
+  <button data-k="b">(b) 4πr²</button>
+  <button data-k="c">(c) 3πr²</button>
+  <button data-k="d">(d) ⅔πr³</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="The cone has ⅓ the volume of the cylinder with the same base and height: 3 cones fill it.">
+  <p>2. A cylinder and a cone have the same base and height. The cylinder's volume is how many times the cone's?</p>
+  <button data-k="a">(a) 2</button>
+  <button data-k="b">(b) 3</button>
+  <button data-k="c">(c) ⅓</button>
+  <button data-k="d">(d) 4</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="l = √(5² + 12²) = 13.">
+  <p>3. A cone has radius 5 cm and height 12 cm. Its slant height is</p>
+  <button data-k="a">(a) 13 cm</button>
+  <button data-k="b">(b) 17 cm</button>
+  <button data-k="c">(c) 7 cm</button>
+  <button data-k="d">(d) √119 cm</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Using h instead of l</b> in the cone's surface area (or l instead of h in its volume).</p>
+<p><b>Using the diameter as r.</b> Halve it first.</p>
+<p><b>Mixing units.</b> Convert everything to cm or everything to m before calculating (1 m = 100 cm, but 1 m² = 10 000 cm² and 1 m³ = 1 000 000 cm³).</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Cylinder: 2πrh, πr²h. Cone: πrl, ⅓πr²h, l = √(r² + h²).</li>
+  <li>Sphere: 4πr², ⁴⁄₃πr³. Hemisphere: CSA 2πr², TSA 3πr², volume ⅔πr³.</li>
+  <li>Cuboid: 2(lb + bh + hl), lbh. Cube: 6a², a³.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the TSA and volume of a cylinder of radius 7 cm and height 10 cm.</summary>
+<div class="ans">TSA = 2 × 22/7 × 7 × 17 = <b>748 cm²</b>; volume = 154 × 10 = <b>1540 cm³</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Find the surface area and volume of a sphere of radius 2.1 cm.</summary>
+<div class="ans">4 × 22/7 × 4.41 = <b>55.44 cm²</b>; ⁴⁄₃ × 22/7 × 9.261 = <b>38.808 cm³</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>A cube has total surface area 150 cm². Find its volume.</summary>
+<div class="ans">6a² = 150, a = 5; volume = <b>125 cm³</b>.</div></details>

@@ -1,9 +1,9 @@
 (function(){
 function L(a,b,c){return b?function(x){return (c-a*x)/b;}:null;}
-$('g-ex1').innerHTML=plotSVG([L(1,3,6),L(2,-3,12)],{xmin:-2,xmax:9,ymin:-6,ymax:5,ticks:true,id:'e',colors:['#1d6fd6','#c77700'],marks:[[0,2,'A'],[6,0,'B (6, 0)',-12],[0,-4,'P',16],[3,-2,'Q',16]],label:'Lines x + 3y = 6 and 2x − 3y = 12 meeting at (6, 0)'});
+$('g-ex1').innerHTML=plotSVG([L(1,3,6),L(2,-3,12)],{xmin:-2,xmax:9,ymin:-6,ymax:5,ticks:true,id:'e',colors:['#1d6fd6','#c77700'],marks:[[0,2,'A',-6,9],[6,0,'B (6, 0)',-12],[0,-4,'P',-6,9],[3,-2,'Q',12]],label:'Lines x + 3y = 6 and 2x − 3y = 12 meeting at (6, 0)'});
 var T=[[[L(1,2,4),L(2,1,5)],'(i) Intersecting: one solution',[[2,1]]],[[L(1,2,4),L(1,2,8)],'(ii) Parallel: no solution',[]],[[L(2,3,9),L(4,6,18)],'(iii) Coincident: infinitely many',[]]];
 $('g-three').innerHTML='<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px">'+T.map(function(t,i){return '<div>'+plotSVG(t[0],{xmin:-2,xmax:8,ymin:-2,ymax:6,W:220,H:170,id:'t'+i,colors:['#1d6fd6',i===2?'#c77700':'#c77700'],marks:t[2],label:t[1]})+'<div style="text-align:center;font-weight:800;font-size:14px">'+t[1]+'</div></div>';}).join('')+'</div>';
-$('g-tri').innerHTML=plotSVG([L(1,-1,-1),L(3,2,12)],{xmin:-3,xmax:7,ymin:-2,ymax:7,ticks:true,id:'r',colors:['#1d6fd6','#c77700'],polys:[[[[-1,0],[4,0],[2,3]]]],marks:[[-1,0,'(−1, 0)',16],[4,0,'(4, 0)',16],[2,3,'(2, 3)']],label:'Triangle with vertices (−1, 0), (4, 0), (2, 3)'});
+$('g-tri').innerHTML=plotSVG([L(1,-1,-1),L(3,2,12)],{xmin:-3,xmax:7,ymin:-2,ymax:7,ticks:true,id:'r',colors:['#1d6fd6','#c77700'],polys:[[[[-1,0],[4,0],[2,3]]]],marks:[[-1,0,'(−1, 0)',-10,-8],[4,0,'(4, 0)',-10,8],[2,3,'(2, 3)']],label:'Triangle with vertices (−1, 0), (4, 0), (2, 3)'});
 /* plotter */
 var Q=$('tl-q');
 [['Example 1',[1,3,6,2,-3,12]],['Parallel',[1,2,4,2,4,12]],['Coincident',[2,3,9,4,6,18]],['Champa',[-2,1,-2,-4,1,-4]],['Fraction answer',[7,-15,2,1,2,3]],['Vertical line',[1,0,3,1,1,5]]].forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t[0];b.onclick=function(){['a1','b1','c1','a2','b2','c2'].forEach(function(k,i){$('tl-'+k).value=t[1][i];});run();};Q.appendChild(b);});

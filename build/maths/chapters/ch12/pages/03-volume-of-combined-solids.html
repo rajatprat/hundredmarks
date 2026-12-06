@@ -1,0 +1,163 @@
+<!--META
+{
+ "slug": "volume-of-combination-of-solids",
+ "short": "Volume of combined solids",
+ "minutes": 28,
+ "title": "Volume of a Combination of Solids | Class 10 Maths Ex 12.2",
+ "description": "Volumes of combined solids: add the parts when joined, subtract a part cut out. Sheds, glasses, toys, gulab jamuns, pen stands: NCERT Examples 5–7, Ex 12.2.",
+ "h1": "Volume of a Combination of Solids",
+ "teaches": [
+  "Why volumes simply add (unlike surface areas)",
+  "Subtracting a hollow or a removed part",
+  "Water displaced by objects dropped into a vessel",
+  "Mass from volume and density",
+  "NCERT Examples 5–7 and Exercise 12.2 Q1–Q8"
+ ],
+ "faqs": [
+  [
+   "How do you find the volume of a combination of solids?",
+   "Add the volumes of the parts that are joined, and subtract the volume of any part that is cut out. Unlike surface area, no volume is lost when solids are joined."
+  ],
+  [
+   "What is the answer to NCERT Exercise 12.2 Q5 (lead shots in a cone)?",
+   "100 lead shots. The cone holds (200/3)π cm³; a quarter of it, (50/3)π, overflows, and each shot is (1/6)π cm³."
+  ]
+ ]
+}
+META-->
+<p>Surface area needed care, because joined faces disappear. Volume is easier: when you stick two solids together, <b>no space is lost</b>. The volume of the whole is simply the sum of the parts. When something is cut out, subtract it.</p>
+
+<h2>1. The rule</h2>
+<div class="box def"><span class="label">Volume of a combination</span>
+<p style="text-align:center"><b>Joined: V = V₁ + V₂</b> &nbsp;&nbsp;&nbsp; <b>Cut out: V = V₁ − V₂</b></p></div>
+<table>
+  <thead><tr><th>Object</th><th>Volume</th></tr></thead>
+  <tbody>
+    <tr><td>cone on a hemisphere (toy)</td><td>⅔πr³ + ⅓πr²h</td></tr>
+    <tr><td>capsule (cylinder + 2 hemispheres)</td><td>πr²h + ⁴⁄₃πr³</td></tr>
+    <tr><td>tent (cylinder + cone)</td><td>πr²h₁ + ⅓πr²h₂</td></tr>
+    <tr><td>glass with a raised hemisphere at the bottom</td><td>πr²h − ⅔πr³</td></tr>
+    <tr><td>cylinder with a conical hollow (same r, h)</td><td>πr²h − ⅓πr²h = ⅔πr²h</td></tr>
+  </tbody>
+</table>
+
+<h2>2. NCERT Examples</h2>
+<p><b>Example 5. A shed is a cuboid (base 15 m × 7 m, height 8 m) with a half cylinder on top (diameter 7 m, length 15 m). Find the volume of air it holds. If machinery takes 300 m³ and 20 workers take 0.08 m³ each, how much air is left?</b></p>
+<div id="g-ex5" style="margin:8px 0;max-width:260px"></div>
+<div class="reveal">
+  <div class="st">Cuboid = 15 × 7 × 8 = 840 m³.</div>
+  <div class="st">Half cylinder = ½ × 22/7 × 3.5 × 3.5 × 15 = 288.75 m³.</div>
+  <div class="st">Air in the empty shed = <b>1128.75 m³</b>.</div>
+  <div class="st">Occupied = 300 + 20 × 0.08 = 301.6 m³. Air left = 1128.75 − 301.6 = <b>827.15 m³</b>.</div>
+</div>
+<p><b>Example 6. A juice glass has inner diameter 5 cm and height 10 cm, but a raised hemisphere at the bottom. Find the apparent and actual capacity. (π = 3.14)</b></p>
+<div id="g-ex6" style="margin:8px 0;max-width:170px"></div>
+<div class="reveal">
+  <div class="st">Apparent capacity (as a cylinder) = 3.14 × 2.5² × 10 = <b>196.25 cm³</b>.</div>
+  <div class="st">The raised hemisphere takes ⅔ × 3.14 × 2.5³ ≈ 32.71 cm³.</div>
+  <div class="st">Actual capacity = 196.25 − 32.71 = <b>163.54 cm³</b>. (The customer gets about 17% less!)</div>
+</div>
+<p><b>Example 7. A toy is a cone of height 2 cm on a hemisphere, base diameter 4 cm. Find its volume. If a cylinder circumscribes the toy, find the difference of their volumes. (π = 3.14)</b></p>
+<div id="g-ex7" style="margin:8px 0;max-width:200px"></div>
+<div class="reveal">
+  <div class="st">r = 2, cone height 2. Toy = ⅔ × 3.14 × 8 + ⅓ × 3.14 × 4 × 2 = 16.75 + 8.37 = <b>25.12 cm³</b>.</div>
+  <div class="st">The cylinder around it has radius 2 and height 2 + 2 = 4: volume = 3.14 × 4 × 4 = 50.24 cm³.</div>
+  <div class="st">Difference = 50.24 − 25.12 = <b>25.12 cm³</b>.</div>
+</div>
+
+<div class="tool" id="cv">
+  <div class="lab-tag">Combined-solid calculator · volume</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap"><select id="cv-s" style="font-size:16px;padding:5px;max-width:100%"></select> π = <select id="cv-p" style="font-size:16px;padding:5px"><option value="227">22/7</option><option value="314">3.14</option></select></div>
+  <div class="inrow" id="cv-in" style="gap:8px;align-items:center;flex-wrap:wrap"></div>
+  <div class="inrow"><button class="tbtn" id="cv-go" style="font-size:16px;padding:8px 16px">Calculate</button><div class="err" id="cv-e"></div></div>
+  <div class="pick" id="cv-q"></div>
+  <div id="cv-g" style="margin:8px 0;max-width:240px"></div>
+  <div class="obs" id="cv-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>3. NCERT Exercise 12.2</h2>
+<p>Use π = 22/7 unless stated.</p>
+<p><b>Q1. A solid is a cone on a hemisphere, both of radius 1 cm, and the cone's height equals its radius. Find the volume in terms of π.</b></p>
+<div class="reveal"><div class="st">⅔π(1)³ + ⅓π(1)²(1) = ⅔π + ⅓π = <b>π cm³</b>.</div></div>
+<p><b>Q2. A model is a cylinder with a cone at each end; diameter 3 cm, total length 12 cm, each cone 2 cm high. Find the volume of air inside.</b></p>
+<div class="reveal">
+  <div class="st">r = 1.5; cylinder length = 12 − 2 − 2 = 8 cm.</div>
+  <div class="st">V = πr²(8) + 2 × ⅓πr²(2) = πr²(8 + 4/3) = 22/7 × 2.25 × 28/3 = <b>66 cm³</b>.</div>
+</div>
+<p><b>Q3. A gulab jamun is a cylinder with two hemispherical ends, length 5 cm and diameter 2.8 cm, and contains syrup up to 30% of its volume. How much syrup is in 45 of them?</b></p>
+<div class="reveal">
+  <div class="st">r = 1.4; cylinder length = 5 − 2.8 = 2.2 cm.</div>
+  <div class="st">One jamun = πr²h + ⁴⁄₃πr³ = 22/7 × 1.96 × 2.2 + ⁴⁄₃ × 22/7 × 2.744 = 13.552 + 11.499 ≈ 25.05 cm³.</div>
+  <div class="st">45 jamuns ≈ 1127.28 cm³. Syrup = 30% ≈ <b>338 cm³</b> (approximately).</div>
+</div>
+<p><b>Q4. A wooden pen stand is a cuboid 15 cm × 10 cm × 3.5 cm with four conical holes, each of radius 0.5 cm and depth 1.4 cm. Find the volume of wood.</b></p>
+<div class="reveal">
+  <div class="st">Cuboid = 15 × 10 × 3.5 = 525 cm³.</div>
+  <div class="st">Four cones = 4 × ⅓ × 22/7 × 0.25 × 1.4 = 1.47 cm³ (≈ 1.4667).</div>
+  <div class="st">Wood ≈ 525 − 1.47 = <b>523.53 cm³</b>.</div>
+</div>
+<p><b>Q5. An inverted cone (height 8 cm, top radius 5 cm) is full of water. Lead shots (spheres of radius 0.5 cm) are dropped in until one-fourth of the water flows out. How many shots?</b></p>
+<div id="g-q5" style="margin:8px 0;max-width:170px"></div>
+<div class="reveal">
+  <div class="st">Water in the cone = ⅓π × 25 × 8 = (200/3)π cm³. Overflow = ¼ of that = (50/3)π cm³.</div>
+  <div class="st">The overflow equals the volume of the shots. One shot = ⁴⁄₃π(0.5)³ = (1/6)π cm³.</div>
+  <div class="st">Number = (50/3)π ÷ (1/6)π = 50/3 × 6 = <b>100</b>.</div>
+</div>
+<div class="box tip"><span class="label">Displacement</span><p>Anything fully dropped into a full vessel pushes out water equal to its own volume. Leave π as π: it cancels.</p></div>
+<p><b>Q6. A solid iron pole is a cylinder (height 220 cm, base diameter 24 cm) with a cylinder of height 60 cm and radius 8 cm on top. Find its mass if 1 cm³ of iron weighs about 8 g. (π = 3.14)</b></p>
+<div class="reveal">
+  <div class="st">V = 3.14 × (12² × 220 + 8² × 60) = 3.14 × (31680 + 3840) = 3.14 × 35520 = 111 532.8 cm³.</div>
+  <div class="st">Mass = 8 × 111 532.8 = 892 262.4 g ≈ <b>892.26 kg</b>.</div>
+</div>
+<p><b>Q7. A solid (cone of height 120 cm and radius 60 cm on a hemisphere of radius 60 cm) is placed upright in a cylinder full of water, radius 60 cm, height 180 cm, touching the bottom. Find the water left.</b></p>
+<div id="g-q7" style="margin:8px 0;max-width:190px"></div>
+<div class="reveal">
+  <div class="st">Cylinder = π × 60² × 180 = 648 000π cm³.</div>
+  <div class="st">Solid = ⅔π × 60³ + ⅓π × 60² × 120 = 144 000π + 144 000π = 288 000π cm³. (Total height 60 + 120 = 180: it fits exactly.)</div>
+  <div class="st">Water left = 360 000π = 360 000 × 22/7 ≈ 1 131 428.57 cm³ ≈ <b>1.131 m³</b>.</div>
+</div>
+<p><b>Q8. A spherical glass vessel has a cylindrical neck 8 cm long and 2 cm in diameter; the spherical part has diameter 8.5 cm. A child measures its volume as 345 cm³. Is she right? (π = 3.14)</b></p>
+<div class="reveal">
+  <div class="st">Sphere = ⁴⁄₃ × 3.14 × 4.25³ ≈ 321.39 cm³. Neck = 3.14 × 1² × 8 = 25.12 cm³.</div>
+  <div class="st">Total ≈ <b>346.51 cm³</b>. So 345 cm³ is <b>not correct</b>; the true volume is 346.51 cm³ (her measurement is close but slightly low).</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="⅔πr³ + ⅓πr²(r) = ⅔πr³ + ⅓πr³ = πr³.">
+  <p>1. A cone of height r stands on a hemisphere of radius r. The volume of the solid is</p>
+  <button data-k="a">(a) ⅔πr³</button>
+  <button data-k="b">(b) 2πr³</button>
+  <button data-k="c">(c) πr³</button>
+  <button data-k="d">(d) ⁴⁄₃πr³</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="Joining loses no space, so volumes add: 100 + 50 = 150.">
+  <p>2. A solid of volume 100 cm³ is glued to one of volume 50 cm³. The combined volume is</p>
+  <button data-k="a">(a) 150 cm³</button>
+  <button data-k="b">(b) less than 150 cm³</button>
+  <button data-k="c">(c) 50 cm³</button>
+  <button data-k="d">(d) depends on the glued face</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Subtracting hidden faces from volume.</b> That is only for surface area. Volumes just add.</p>
+<p><b>Using slant height in a cone's volume.</b> Volume uses the vertical height h.</p>
+<p><b>Mixing cm³ and m³.</b> 1 m³ = 1 000 000 cm³; 1 litre = 1000 cm³.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Joined: add volumes. Cut out: subtract.</li>
+  <li>Hemisphere ⅔πr³; sphere ⁴⁄₃πr³; cone ⅓πr²h.</li>
+  <li>Objects dropped into a full vessel push out their own volume of liquid.</li>
+  <li>Mass = volume × mass per unit volume.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>A capsule is a cylinder 10 mm long (cylindrical part) with hemispherical ends of radius 3.5 mm. Find its volume.</summary>
+<div class="ans">πr²h + ⁴⁄₃πr³ = 385 + 179.67 ≈ <b>564.67 mm³</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>A cylindrical beaker of radius 3 cm has water to a height of 4 cm. How many marbles of radius 1.5 cm must be dropped in to raise the water by 2 cm?</summary>
+<div class="ans">Rise volume = π × 9 × 2 = 18π. One marble = ⁴⁄₃π × 3.375 = 4.5π. Number = <b>4</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>A tent is a cylinder of radius 7 m and height 3 m with a cone of height 6 m on top. Find the volume of air inside.</summary>
+<div class="ans">πr²(3 + 6/3) = 154 × 5 = <b>770 m³</b>.</div></details>
