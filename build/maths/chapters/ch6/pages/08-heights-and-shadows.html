@@ -1,0 +1,110 @@
+<!--META
+{
+ "slug": "heights-and-shadows-similar-triangles",
+ "short": "Heights and shadows",
+ "minutes": 14,
+ "title": "Finding Heights with Shadows and Similar Triangles | Class 10",
+ "description": "How similar triangles measure tall objects: shadows under the same sun, a lamp-post shadow, Thales and the pyramid. NCERT Example 7 and Ex 6.3 Q15.",
+ "h1": "Measuring Heights with Shadows",
+ "teaches": [
+  "Why objects and shadows at the same time form similar triangles",
+  "Thales measuring the Great Pyramid",
+  "Tower and pole problems (NCERT Ex 6.3 Q15)",
+  "Shadow under a lamp-post (NCERT Example 7)"
+ ],
+ "faqs": [
+  [
+   "How do shadows help find the height of a tower?",
+   "At the same time of day the sun's rays are parallel, so a pole and the tower make the same angle with their shadows. Their triangles are similar (AA), so height/shadow is the same for both: tower height = pole height × tower shadow ÷ pole shadow."
+  ],
+  [
+   "What is the answer to NCERT Exercise 6.3 Q15?",
+   "A 6 m pole casts a 4 m shadow and a tower casts a 28 m shadow at the same time. 6/4 = h/28, so the tower is 42 m tall."
+  ]
+ ]
+}
+META-->
+<p>You can't hold a measuring tape against a tower, a tree or a pyramid. But you can measure its <b>shadow</b>, and a stick's shadow. Similar triangles do the rest. This is "indirect measurement", the oldest application of this chapter.</p>
+
+<h2>1. Why shadows make similar triangles</h2>
+<p>The sun is so far away that its rays reaching a pole and a tower at the same moment are <b>parallel</b>.</p>
+<div class="reveal">
+  <div class="st">Pole and tower both stand vertically: each makes a <b>90°</b> angle with the ground.</div>
+  <div class="st">The sun's rays are parallel, so they hit the ground at the <b>same angle</b> for both (corresponding angles).</div>
+  <div class="st">Two pairs of equal angles: the pole–shadow triangle and the tower–shadow triangle are <b>similar (AA)</b>.</div>
+  <div class="st">So height/shadow is the same for both: <b>tower height ÷ tower shadow = pole height ÷ pole shadow</b>.</div>
+</div>
+<div id="g-sun" style="margin:8px 0"></div>
+<div class="box tip"><span class="label">Thales and the pyramid</span><p>About 2600 years ago, Thales is said to have measured the height of the Great Pyramid of Egypt this way. He waited until his own shadow was as long as he was tall. At that moment, every object's shadow equalled its height, so he simply measured the pyramid's shadow (from its centre).</p></div>
+
+<h2>2. NCERT Exercise 6.3, Q15</h2>
+<p><b>A vertical pole 6 m long casts a shadow 4 m long. At the same time a tower casts a shadow 28 m long. Find the height of the tower.</b></p>
+<div class="reveal">
+  <div class="st">Pole triangle: height 6, shadow 4. Tower triangle: height h, shadow 28. Similar (AA: 90° each, same sun angle).</div>
+  <div class="st">h/28 = 6/4, so h = 28 × 6/4 = <b>42 m</b>.</div>
+</div>
+
+<h2>3. A lamp-post is different (NCERT Example 7)</h2>
+<p>A lamp is a nearby point of light, so its rays are <b>not</b> parallel. The trick is to use one big triangle and one small triangle that share the tip of the shadow.</p>
+<p><b>A girl 90 cm tall walks away from a lamp-post at 1.2 m/s. The lamp is 3.6 m above the ground. Find the length of her shadow after 4 seconds.</b></p>
+<div id="g-lamp" style="margin:8px 0;max-width:400px"></div>
+<div class="reveal">
+  <div class="st">After 4 s she is BD = 1.2 × 4 = <b>4.8 m</b> from the post. Let her shadow be DE = x m.</div>
+  <div class="st">ΔABE (lamp-post AB) and ΔCDE (girl CD): ∠B = ∠D = 90° (both vertical), and ∠E is common. So <b>ΔABE ~ ΔCDE</b> (AA).</div>
+  <div class="st">BE/DE = AB/CD: (4.8 + x)/x = 3.6/0.9 = 4. (Change 90 cm to 0.9 m: same units!)</div>
+  <div class="st">4.8 + x = 4x, so 3x = 4.8, <b>x = 1.6 m</b>.</div>
+</div>
+
+<div class="tool" id="hs">
+  <div class="lab-tag">Shadow calculator</div>
+  <div class="inrow" style="gap:8px;align-items:center"><select id="hs-m" style="font-size:16px;padding:6px"><option value="sun">Same sun: find a height</option><option value="lamp">Lamp-post: find a shadow</option></select></div>
+  <div id="hs-in"></div>
+  <div class="inrow"><button class="tbtn" id="hs-go" style="font-size:16px;padding:8px 16px">Calculate</button><div class="err" id="hs-e"></div></div>
+  <div id="hs-g" style="margin:8px 0"></div>
+  <div class="obs" id="hs-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. More practice of the same idea</h2>
+<p><b>A 1.5 m tall boy's shadow is 2 m long when a tree's shadow is 12 m. How tall is the tree?</b></p>
+<div class="reveal"><div class="st">h/12 = 1.5/2, so h = <b>9 m</b>.</div></div>
+<p><b>A 2 m tall man stands 6 m from a 6 m lamp-post. How long is his shadow?</b></p>
+<div class="reveal"><div class="st">(6 + x)/x = 6/2 = 3, so 6 + x = 3x, <b>x = 3 m</b>.</div></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="h/30 = 2/3, so h = 20 m.">
+  <p>1. A 2 m stick casts a 3 m shadow. At the same time a building casts a 30 m shadow. Its height is</p>
+  <button data-k="a">(a) 45 m</button>
+  <button data-k="b">(b) 15 m</button>
+  <button data-k="c">(c) 20 m</button>
+  <button data-k="d">(d) 60 m</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="Both triangles have a right angle at the ground and the sun's rays are parallel, so the angles at the shadow tips are equal: AA.">
+  <p>2. The pole–shadow and tower–shadow triangles are similar by</p>
+  <button data-k="a">(a) AA</button>
+  <button data-k="b">(b) SSS</button>
+  <button data-k="c">(c) SAS</button>
+  <button data-k="d">(d) they are congruent</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Mixing units</b> (90 cm with 3.6 m). Convert first.</p>
+<p><b>Lamp-post problems:</b> the big triangle's base is distance + shadow (4.8 + x), not just the shadow.</p>
+<p><b>Comparing at different times of day.</b> The method needs both shadows measured at the same time.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Same time, same sun: height/shadow is the same for all vertical objects.</li>
+  <li>Lamp-post: big triangle (lamp, base = distance + shadow) ~ small triangle (person, base = shadow).</li>
+  <li>Both are AA similarity: a right angle and one shared or equal angle.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>A 12 m flagpole casts an 8 m shadow. Find the shadow of a 4.5 m tree at the same time.</summary>
+<div class="ans">s/4.5 = 8/12, so <b>s = 3 m</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>A 1.6 m girl stands 4 m from a 4.8 m lamp-post. Find her shadow.</summary>
+<div class="ans">(4 + x)/x = 4.8/1.6 = 3, so 4 + x = 3x, <b>x = 2 m</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>A man 1.8 m tall walks away from a 5.4 m lamp-post at 1 m/s. How long is his shadow after 6 s?</summary>
+<div class="ans">Distance 6 m. (6 + x)/x = 3, so <b>x = 3 m</b>.</div></details>

@@ -1,0 +1,220 @@
+<!--META
+{
+ "slug": "nth-term-problems-ap",
+ "short": "nth-term problem types",
+ "minutes": 22,
+ "title": "AP nth Term Questions: All Types Solved | Class 10 Maths",
+ "description": "Every nth-term question type: two terms given, missing terms, counting multiples, nth term from the end, three terms in AP, real-life problems.",
+ "h1": "nth-Term Problems: Every Type",
+ "teaches": [
+  "Two terms given: find a, d and the AP",
+  "Filling in missing terms",
+  "How many numbers between two limits are divisible by k",
+  "The nth term from the end",
+  "Comparing two APs",
+  "Three terms in AP: a − d, a, a + d",
+  "Real-life nth-term problems (NCERT Examples 5, 7, 8, 10 and Ex 5.2)"
+ ],
+ "faqs": [
+  [
+   "How do you find an AP when two of its terms are given?",
+   "Write both terms using aₙ = a + (n − 1)d to get two equations in a and d. Subtract them to find d, then substitute back to find a."
+  ],
+  [
+   "How do you find the nth term from the end of an AP?",
+   "Reverse the AP: the last term l becomes the first term and the common difference becomes −d. So the nth term from the end is l − (n − 1)d."
+  ],
+  [
+   "How do you count the multiples of a number in a range?",
+   "List the first and last multiples in the range. They form an AP with d equal to the number. Use l = a + (n − 1)d to find n, the count."
+  ]
+ ]
+}
+META-->
+<p>The formula aₙ = a + (n − 1)d is short, but board questions use it in many disguises. This page takes each type in turn. For every type, the first step is the same: <b>write what you know using a + (n − 1)d</b>.</p>
+
+<h2>1. Two terms given: find the AP</h2>
+<p><b>NCERT Example 5. Find the AP whose 3rd term is 5 and 7th term is 9.</b></p>
+<div class="reveal">
+  <div class="st">a₃ = a + 2d = 5 … (1) and a₇ = a + 6d = 9 … (2).</div>
+  <div class="st">Subtract (1) from (2): 4d = 4, so <b>d = 1</b>. (The a's cancel. This is elimination from Chapter 3.)</div>
+  <div class="st">From (1): a = 5 − 2 = <b>3</b>. The AP is <b>3, 4, 5, 6, 7, …</b></div>
+</div>
+<div class="box tip"><span class="label">Shortcut</span><p>Going from the 3rd term to the 7th term takes 7 − 3 = 4 steps of d. So a₇ − a₃ = 4d directly. In general, <b>aₘ − aₖ = (m − k)d</b>.</p></div>
+<p><b>NCERT Ex 5.2, Q7. Find the 31st term of an AP whose 11th term is 38 and 16th term is 73.</b></p>
+<div class="reveal">
+  <div class="st">a₁₆ − a₁₁ = 5d = 73 − 38 = 35, so d = 7.</div>
+  <div class="st">a + 10d = 38, so a = 38 − 70 = −32. a₃₁ = −32 + 30 × 7 = <b>178</b>.</div>
+</div>
+<p><b>NCERT Ex 5.2, Q8. An AP has 50 terms; the 3rd term is 12 and the last term is 106. Find the 29th term.</b></p>
+<div class="reveal">
+  <div class="st">a + 2d = 12 and a + 49d = 106 (the last term is the 50th). Subtract: 47d = 94, d = 2, a = 8.</div>
+  <div class="st">a₂₉ = 8 + 28 × 2 = <b>64</b>.</div>
+</div>
+<p><b>NCERT Ex 5.2, Q9. The 3rd and 9th terms are 4 and −8. Which term is zero?</b></p>
+<div class="reveal">
+  <div class="st">6d = −8 − 4 = −12, d = −2. a + 2(−2) = 4, a = 8.</div>
+  <div class="st">8 + (n − 1)(−2) = 0, so n − 1 = 4, <b>n = 5</b>. The 5th term is zero.</div>
+</div>
+<p><b>NCERT Ex 5.2, Q10. The 17th term exceeds the 10th term by 7. Find d.</b></p>
+<div class="reveal"><div class="st">a₁₇ − a₁₀ = 7d = 7, so <b>d = 1</b>.</div></div>
+<p><b>NCERT Ex 5.2, Q16. The 3rd term is 16 and the 7th term exceeds the 5th by 12. Find the AP.</b></p>
+<div class="reveal">
+  <div class="st">a₇ − a₅ = 2d = 12, d = 6. a + 2d = 16, a = 4.</div>
+  <div class="st">AP: <b>4, 10, 16, 22, …</b></div>
+</div>
+<p><b>NCERT Ex 5.2, Q18. a₄ + a₈ = 24 and a₆ + a₁₀ = 44. Find the first three terms.</b></p>
+<div class="reveal">
+  <div class="st">(a + 3d) + (a + 7d) = 24, so 2a + 10d = 24 … (1). (a + 5d) + (a + 9d) = 44, so 2a + 14d = 44 … (2).</div>
+  <div class="st">Subtract: 4d = 20, d = 5. From (1): 2a = 24 − 50 = −26, a = −13.</div>
+  <div class="st">First three terms: <b>−13, −8, −3</b>.</div>
+</div>
+
+<div class="tool" id="tt">
+  <div class="lab-tag">Two-term solver · give any two terms of an AP</div>
+  <div class="inrow" style="gap:6px;align-items:center">a<sub>k</sub>: k = <input id="tt-k" value="3" style="width:52px"> value <input id="tt-vk" value="5" style="width:70px"></div>
+  <div class="inrow" style="gap:6px;align-items:center">a<sub>m</sub>: m = <input id="tt-m" value="7" style="width:52px"> value <input id="tt-vm" value="9" style="width:70px">
+    <button class="tbtn" id="tt-go" style="font-size:16px;padding:8px 16px">Solve</button><div class="err" id="tt-e"></div></div>
+  <div class="pick" id="tt-q"></div>
+  <div class="obs" id="tt-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>2. Missing terms (NCERT Ex 5.2, Q3)</h2>
+<p>Use the known terms to find d first. Count the steps carefully.</p>
+<p><b>(i) 2, __, 26</b></p>
+<div class="reveal"><div class="st">From 1st to 3rd term: 2 steps. 2d = 26 − 2 = 24, d = 12. Missing term: <b>14</b>.</div></div>
+<p><b>(ii) __, 13, __, 3</b></p>
+<div class="reveal"><div class="st">a₂ = 13, a₄ = 3: 2d = −10, d = −5. a₁ = 13 + 5 = <b>18</b>, a₃ = 13 − 5 = <b>8</b>.</div></div>
+<p><b>(iii) 5, __, __, 9½</b></p>
+<div class="reveal"><div class="st">3d = 9½ − 5 = 4½, d = 1½. Missing: <b>6½, 8</b>.</div></div>
+<p><b>(iv) −4, __, __, __, __, 6</b></p>
+<div class="reveal"><div class="st">6 is the 6th term: 5d = 10, d = 2. Missing: <b>−2, 0, 2, 4</b>.</div></div>
+<p><b>(v) __, 38, __, __, __, −22</b></p>
+<div class="reveal"><div class="st">a₂ = 38, a₆ = −22: 4d = −60, d = −15. Missing: a₁ = <b>53</b>, then <b>23, 8, −7</b>.</div></div>
+
+<h2>3. Counting: how many numbers?</h2>
+<p>The multiples of a number k in a range form an AP with d = k. Find the <b>first</b> and <b>last</b> multiples in the range, then solve l = a + (n − 1)d for n.</p>
+<p><b>NCERT Example 7. How many two-digit numbers are divisible by 3?</b></p>
+<div class="reveal">
+  <div class="st">Two-digit numbers run from 10 to 99. The first multiple of 3 is 12; the last is 99.</div>
+  <div class="st">12, 15, 18, …, 99: a = 12, d = 3, l = 99. 12 + (n − 1)3 = 99, so (n − 1)3 = 87, n − 1 = 29, <b>n = 30</b>.</div>
+</div>
+<p><b>NCERT Ex 5.2, Q13. How many three-digit numbers are divisible by 7?</b></p>
+<div class="reveal">
+  <div class="st">First: 105 (since 7 × 15 = 105). Last: 994 (7 × 142; 7 × 143 = 1001 has four digits).</div>
+  <div class="st">105 + (n − 1)7 = 994, so (n − 1)7 = 889, n − 1 = 127, <b>n = 128</b>.</div>
+</div>
+<p><b>NCERT Ex 5.2, Q14. How many multiples of 4 lie between 10 and 250?</b></p>
+<div class="reveal">
+  <div class="st">First multiple of 4 after 10: 12. Last before 250: 248 (250 is not a multiple of 4).</div>
+  <div class="st">12 + (n − 1)4 = 248, so n − 1 = 59, <b>n = 60</b>.</div>
+</div>
+<div class="box tip"><span class="label">Finding the first and last multiple</span><p>Divide the limit by k. For the last three-digit multiple of 7: 999 ÷ 7 = 142.7…, so take 7 × 142 = 994. For the first: 100 ÷ 7 = 14.2…, so take 7 × 15 = 105. "Between" usually means the limits themselves are not counted.</p></div>
+
+<h2>4. The nth term from the end</h2>
+<p>Read the AP backwards. The last term l becomes the first term, and each step now <b>subtracts</b> d:</p>
+<div class="big-eq">nth term from the end = l − (n − 1)d</div>
+<p><b>NCERT Example 8. Find the 11th term from the last of 10, 7, 4, …, −62.</b></p>
+<div class="reveal">
+  <div class="st">l = −62, d = −3. 11th from the end = l − 10d = −62 − 10(−3) = −62 + 30 = <b>−32</b>.</div>
+  <div class="st">Another way: count the terms. 10 + (n − 1)(−3) = −62 gives n = 25. The 11th from the end is the (25 − 11 + 1) = <b>15th</b> term from the start (not the 14th). a₁₅ = 10 + 14(−3) = −32 ✓</div>
+</div>
+<p><b>NCERT Ex 5.2, Q17. Find the 20th term from the last of 3, 8, 13, …, 253.</b></p>
+<div class="reveal"><div class="st">l = 253, d = 5. 20th from the end = 253 − 19 × 5 = 253 − 95 = <b>158</b>.</div></div>
+
+<h2>5. Comparing two APs</h2>
+<p><b>NCERT Ex 5.2, Q11. Which term of 3, 15, 27, 39, … will be 132 more than its 54th term?</b></p>
+<div class="reveal">
+  <div class="st">d = 12. Being 132 more means 132 ÷ 12 = <b>11 more steps</b> after the 54th term.</div>
+  <div class="st">So it is the 54 + 11 = <b>65th term</b>. (Check: a₅₄ = 3 + 53 × 12 = 639; a₆₅ = 3 + 64 × 12 = 771 = 639 + 132 ✓)</div>
+</div>
+<p><b>NCERT Ex 5.2, Q12. Two APs have the same common difference. The difference between their 100th terms is 100. What is the difference between their 1000th terms?</b></p>
+<div class="reveal">
+  <div class="st">Let the first terms be a and b, both with difference d. 100th terms: a + 99d and b + 99d; their difference is a − b = 100.</div>
+  <div class="st">1000th terms: a + 999d and b + 999d; their difference is again a − b = <b>100</b>. The d's always cancel, so the gap never changes.</div>
+</div>
+<p><b>NCERT Ex 5.2, Q15. For what n are the nth terms of 63, 65, 67, … and 3, 10, 17, … equal?</b></p>
+<div class="reveal">
+  <div class="st">63 + (n − 1)2 = 3 + (n − 1)7, so 60 = 5(n − 1), n − 1 = 12, <b>n = 13</b>.</div>
+  <div class="st">Check: both 13th terms are 87 ✓</div>
+</div>
+
+<h2>6. Real-life nth-term problems</h2>
+<p><b>NCERT Example 10. A flower bed has 23 rose plants in the first row, 21 in the second, 19 in the third, and so on, with 5 in the last row. How many rows?</b></p>
+<div class="reveal"><div class="st">23, 21, 19, …, 5: a = 23, d = −2, l = 5. 23 + (n − 1)(−2) = 5, so n − 1 = 9, <b>10 rows</b>.</div></div>
+<p><b>NCERT Ex 5.2, Q19. Subba Rao started work in 1995 at ₹5000 a year with an increment of ₹200 each year. In which year did his income reach ₹7000?</b></p>
+<div class="reveal">
+  <div class="st">5000 + (n − 1)200 = 7000, so n − 1 = 10, n = 11. His income reached ₹7000 in his 11th year of work.</div>
+  <div class="st">1995 is year 1, so year 11 is 1995 + 10 = <b>2005</b>. (Not 2006: the fence-post idea again.)</div>
+</div>
+<p><b>NCERT Ex 5.2, Q20. Ramkali saved ₹5 in the first week and increased her weekly saving by ₹1.75 each week. In which week did her saving become ₹20.75?</b></p>
+<div class="reveal"><div class="st">5 + (n − 1)(1.75) = 20.75, so (n − 1)(1.75) = 15.75, n − 1 = 9, <b>n = 10</b>: the 10th week.</div></div>
+
+<h2>7. Board favourite: three terms in AP</h2>
+<p>When a question is about three terms in AP with a given sum, call them <b>a − d, a, a + d</b>. Then the d's cancel when you add them.</p>
+<p><b>The sum of three numbers in AP is 21 and their product is 231. Find the numbers.</b></p>
+<div class="reveal">
+  <div class="st">(a − d) + a + (a + d) = 3a = 21, so <b>a = 7</b>.</div>
+  <div class="st">Product: (7 − d) × 7 × (7 + d) = 231, so 7(49 − d²) = 231, 49 − d² = 33, d² = 16, d = ±4.</div>
+  <div class="st">d = 4: <b>3, 7, 11</b>. d = −4: 11, 7, 3 (the same numbers in reverse). Check: 3 + 7 + 11 = 21, 3 × 7 × 11 = 231 ✓</div>
+</div>
+
+<h2>8. Extra: the first negative term</h2>
+<p><b>Which term of 121, 117, 113, … is its first negative term?</b> (NCERT Ex 5.4 Q1, optional.)</p>
+<div class="reveal">
+  <div class="st">aₙ = 121 + (n − 1)(−4) = 125 − 4n. We want aₙ &lt; 0: 125 − 4n &lt; 0, so n &gt; 31.25.</div>
+  <div class="st">The smallest whole number above 31.25 is 32. a₃₁ = 1 (still positive) and a₃₂ = −3. The <b>32nd term</b> is the first negative term.</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="a₉ − a₄ = 5d = 29 − 14 = 15, so d = 3.">
+  <p>1. In an AP, a₄ = 14 and a₉ = 29. Then d =</p>
+  <button data-k="a">(a) 5</button>
+  <button data-k="b">(b) 3</button>
+  <button data-k="c">(c) 15</button>
+  <button data-k="d">(d) 4</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="First 12, last 96, d = 6: 12 + (n − 1)6 = 96 gives n = 15.">
+  <p>2. How many two-digit numbers are divisible by 6?</p>
+  <button data-k="a">(a) 16</button>
+  <button data-k="b">(b) 14</button>
+  <button data-k="c">(c) 15</button>
+  <button data-k="d">(d) 17</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="nth from the end = l − (n − 1)d = 50 − 4 × 3 = 38.">
+  <p>3. The 5th term from the end of 2, 5, 8, …, 50 is</p>
+  <button data-k="a">(a) 38</button>
+  <button data-k="b">(b) 35</button>
+  <button data-k="c">(c) 14</button>
+  <button data-k="d">(d) 41</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Counting steps wrongly.</b> From a₃ to a₇ is 4 steps, not 3 and not 7.</p>
+<p><b>Using the limits themselves</b> in counting questions. Between 10 and 250, the first multiple of 4 is 12, not 10.</p>
+<p><b>nth from the end as l + (n − 1)d.</b> Going backwards you subtract d.</p>
+<p><b>Year problems:</b> if 1995 is year 1, year 11 is 2005.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Two terms given: aₘ − aₖ = (m − k)d gives d; then find a.</li>
+  <li>Multiples of k in a range: AP from the first to the last multiple, d = k; solve for n.</li>
+  <li>nth term from the end = l − (n − 1)d.</li>
+  <li>Three terms in AP with known sum: take a − d, a, a + d.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>The 5th term of an AP is 19 and the 12th term is 47. Find the AP.</summary>
+<div class="ans">7d = 28, d = 4; a = 19 − 16 = 3. <b>3, 7, 11, 15, …</b></div></details>
+<details><summary><span class="q-num">Q2.</span>How many numbers between 100 and 300 are divisible by 9?</summary>
+<div class="ans">First 108, last 297. 108 + (n − 1)9 = 297 gives n − 1 = 21, <b>n = 22</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Find the 8th term from the end of 7, 10, 13, …, 184.</summary>
+<div class="ans">184 − 7 × 3 = <b>163</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>The sum of three numbers in AP is 15 and their product is 80. Find them.</summary>
+<div class="ans">3a = 15, a = 5. 5(25 − d²) = 80, d² = 9, d = ±3. <b>2, 5, 8</b>.</div></details>
+<details><summary><span class="q-num">Q5.</span>If 7 times the 7th term of an AP equals 11 times its 11th term, show that its 18th term is 0.</summary>
+<div class="ans">7(a + 6d) = 11(a + 10d), so 7a + 42d = 11a + 110d, giving 4a + 68d = 0, i.e. a + 17d = 0. But a + 17d = a₁₈. So <b>a₁₈ = 0</b>.</div></details>

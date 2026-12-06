@@ -1,0 +1,147 @@
+<!--META
+{
+ "slug": "converse-of-basic-proportionality-theorem",
+ "short": "Converse of BPT",
+ "minutes": 14,
+ "title": "Converse of the Basic Proportionality Theorem with Examples | Class 10",
+ "description": "If a line divides two sides of a triangle in the same ratio, it is parallel to the third side. Using it to prove lines parallel; NCERT Ex 6.2 Q2, Q8.",
+ "h1": "The Converse of the Basic Proportionality Theorem",
+ "teaches": [
+  "What a converse is",
+  "Theorem 6.2: equal ratios ⟹ parallel lines",
+  "Why it is true (the idea of the proof)",
+  "Using it to decide whether two lines are parallel",
+  "NCERT Example 3 and Exercise 6.2 Q2, Q8"
+ ],
+ "faqs": [
+  [
+   "What is the converse of the Basic Proportionality Theorem?",
+   "If a line divides any two sides of a triangle in the same ratio, then the line is parallel to the third side. In ΔABC, if AD/DB = AE/EC, then DE ∥ BC."
+  ],
+  [
+   "How do you check whether a line is parallel to a side of a triangle?",
+   "Find the ratios in which the line divides the other two sides. If the ratios are equal, the line is parallel (converse of BPT). If they are not equal, it is not parallel."
+  ]
+ ]
+}
+META-->
+<p>The BPT says: <b>parallel ⟹ same ratio</b>. Does it work the other way round? If a line cuts two sides in the same ratio, must it be parallel? Turning a statement around like this gives its <b>converse</b>.</p>
+
+<h2>1. What is a converse?</h2>
+<p>"If P then Q" has the converse "If Q then P". A converse is <b>not automatically true</b>. "If it is a square, its angles are 90°" is true; its converse "If the angles are 90°, it is a square" is false (a rectangle). So each converse must be checked separately.</p>
+
+<h2>2. Test it with an activity</h2>
+<p>Draw an angle XAY. Mark 5 equal steps on each arm: B₁, B₂, B₃, B₄, B on AX and C₁, C₂, C₃, C₄, C on AY. Join B₁C₁, B₂C₂, B₃C₃, B₄C₄ and BC.</p>
+<div class="reveal">
+  <div class="st">B₁ cuts AB in the ratio AB₁/B₁B = 1/4, and C₁ cuts AC in the ratio 1/4. Same ratio.</div>
+  <div class="st">B₂C₂: ratios 2/3 and 2/3. B₃C₃: 3/2 and 3/2. B₄C₄: 4/1 and 4/1.</div>
+  <div class="st">Every one of these lines is parallel to BC. Repeat with any angle and any number of steps: same result.</div>
+</div>
+<div id="g-steps" style="margin:8px 0"></div>
+
+<h2>3. The theorem</h2>
+<div class="box def"><span class="label">Theorem 6.2: Converse of BPT</span>
+<p>If a line divides any two sides of a triangle <b>in the same ratio</b>, then the line is <b>parallel to the third side</b>.</p>
+<div class="big-eq">In ΔABC, if <span class="fr"><span>AD</span><span>DB</span></span> = <span class="fr"><span>AE</span><span>EC</span></span>, then DE ∥ BC</div></div>
+
+<h3>Why it is true (the idea)</h3>
+<p>The syllabus asks you to understand this, not to write the proof. Here is the idea, in the style of a detective story.</p>
+<div class="reveal">
+  <div class="st">Suppose AD/DB = AE/EC, but DE is <b>not</b> parallel to BC.</div>
+  <div class="st">Draw the line through D that <b>is</b> parallel to BC. It meets AC at some point E′.</div>
+  <div class="st">By the BPT (for the parallel line DE′): AD/DB = AE′/E′C. So AE/EC = AE′/E′C.</div>
+  <div class="st">Add 1 to both sides: (AE + EC)/EC = (AE′ + E′C)/E′C, i.e. AC/EC = AC/E′C. So EC = E′C.</div>
+  <div class="st">Two points on AC at the same distance from C must be the same point: E′ = E. So DE <b>is</b> the parallel line after all. Our assumption was impossible.</div>
+</div>
+
+<div class="tool" id="cv">
+  <div class="lab-tag">Converse explorer · choose where D and E cut the two sides</div>
+  <div class="inrow" style="align-items:center;gap:14px;flex-wrap:wrap">
+    <label>AD/AB = <input type="range" id="cv-d" min="0.1" max="0.9" step="0.1" value="0.4" style="width:130px;border:0;padding:0"> <b id="cv-dl"></b></label>
+    <label>AE/AC = <input type="range" id="cv-e" min="0.1" max="0.9" step="0.1" value="0.6" style="width:130px;border:0;padding:0"> <b id="cv-el"></b></label>
+  </div>
+  <div id="cv-g" style="margin:8px 0"></div>
+  <div class="obs" id="cv-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. Is EF parallel to QR? (NCERT Ex 6.2, Q2)</h2>
+<p>E and F are points on PQ and PR of ΔPQR. Compare the ratios PE/EQ and PF/FR.</p>
+<p><b>(i) PE = 3.9 cm, EQ = 3 cm, PF = 3.6 cm, FR = 2.4 cm</b></p>
+<div class="reveal"><div class="st">PE/EQ = 3.9/3 = 1.3; PF/FR = 3.6/2.4 = 1.5. Not equal: <b>EF is not parallel to QR</b>.</div></div>
+<p><b>(ii) PE = 4 cm, QE = 4.5 cm, PF = 8 cm, RF = 9 cm</b></p>
+<div class="reveal"><div class="st">PE/EQ = 4/4.5 = 8/9; PF/FR = 8/9. Equal, so by the converse of BPT <b>EF ∥ QR</b>.</div></div>
+<p><b>(iii) PQ = 1.28 cm, PR = 2.56 cm, PE = 0.18 cm, PF = 0.36 cm</b></p>
+<div class="reveal">
+  <div class="st">Here whole sides are given. EQ = 1.28 − 0.18 = 1.10 and FR = 2.56 − 0.36 = 2.20.</div>
+  <div class="st">PE/EQ = 0.18/1.10 = 9/55; PF/FR = 0.36/2.20 = 9/55. Equal: <b>EF ∥ QR</b>.</div>
+  <div class="st">(Quicker: PE/PQ = 0.18/1.28 = 9/64 and PF/PR = 0.36/2.56 = 9/64. Equal part-to-whole ratios also mean the part-to-part ratios are equal.)</div>
+</div>
+
+<h2>5. Using it in a proof: NCERT Example 3</h2>
+<p><b>In ΔPQR, S is on PQ and T on PR with PS/SQ = PT/TR, and ∠PST = ∠PRQ. Prove that ΔPQR is isosceles.</b></p>
+<div id="g-ex3" style="margin:8px 0;max-width:320px"></div>
+<div class="reveal">
+  <div class="st">PS/SQ = PT/TR (given), so <b>ST ∥ QR</b> (converse of BPT).</div>
+  <div class="st">So ∠PST = ∠PQR (corresponding angles, ST ∥ QR) … (1).</div>
+  <div class="st">Also ∠PST = ∠PRQ (given) … (2). From (1) and (2): ∠PQR = ∠PRQ.</div>
+  <div class="st">Sides opposite equal angles are equal: PR = PQ. So <b>ΔPQR is isosceles</b>.</div>
+</div>
+
+<h2>6. The converse of the mid-point theorem (NCERT Ex 6.2, Q8)</h2>
+<p><b>Using Theorem 6.2, prove that the line joining the mid-points of two sides of a triangle is parallel to the third side.</b></p>
+<div class="reveal">
+  <div class="st">In ΔABC, let D and E be the mid-points of AB and AC. Then AD = DB and AE = EC.</div>
+  <div class="st">So AD/DB = 1 = AE/EC. The line DE divides the two sides in the same ratio, so <b>DE ∥ BC</b> (converse of BPT).</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="a" data-why="AD/DB = 2/4 = 1/2 and AE/EC = 3/6 = 1/2. Equal ratios, so DE ∥ BC.">
+  <p>1. In ΔABC, AD = 2, DB = 4, AE = 3, EC = 6. Then</p>
+  <button data-k="a">(a) DE ∥ BC</button>
+  <button data-k="b">(b) DE is not parallel to BC</button>
+  <button data-k="c">(c) DE = BC</button>
+  <button data-k="d">(d) nothing can be said</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="BPT: parallel ⟹ equal ratios. Converse: equal ratios ⟹ parallel.">
+  <p>2. The converse of BPT lets you conclude</p>
+  <button data-k="a">(a) two sides are equal</button>
+  <button data-k="b">(b) two triangles are congruent</button>
+  <button data-k="c">(c) two lines are parallel</button>
+  <button data-k="d">(d) two angles are 90°</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="PE/EQ = 5/4 but PF/FR = 6/5. Not equal, so EF is not parallel to QR.">
+  <p>3. PE = 5, EQ = 4, PF = 6, FR = 5. Is EF ∥ QR?</p>
+  <button data-k="a">(a) yes, both ratios are more than 1</button>
+  <button data-k="b">(b) yes, by BPT</button>
+  <button data-k="c">(c) cannot be decided</button>
+  <button data-k="d">(d) no, the ratios differ</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Quoting BPT when you mean its converse.</b> If you start from ratios and conclude parallel lines, the reason is "converse of BPT".</p>
+<p><b>Comparing part/part with part/whole</b> (PE/EQ with PF/PR). Use the same type on both sides.</p>
+<p><b>Rounding too early.</b> 1.3 and 1.33 are different ratios. Use fractions.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Converse of BPT: AD/DB = AE/EC ⟹ DE ∥ BC.</li>
+  <li>To test for parallel lines, compare the two ratios exactly.</li>
+  <li>Equal part : whole ratios also prove it (AD/AB = AE/AC).</li>
+  <li>Reason to write: "converse of BPT" (or Theorem 6.2).</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>In ΔABC, D and E are on AB and AC with AD = 1.5, AB = 4.5, AE = 2, AC = 6. Is DE ∥ BC?</summary>
+<div class="ans">AD/AB = 1/3 and AE/AC = 1/3: <b>yes</b>, DE ∥ BC.</div></details>
+<details><summary><span class="q-num">Q2.</span>In ΔPQR, PE = 3, EQ = 5, PF = 4, FR = 6. Is EF ∥ QR?</summary>
+<div class="ans">3/5 = 0.6, 4/6 ≈ 0.667: <b>no</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>For what value of x is DE ∥ BC, if AD = x, DB = x − 2, AE = x + 2 and EC = x − 1?</summary>
+<div class="ans">Need x/(x − 2) = (x + 2)/(x − 1): x² − x = x² − 4, so <b>x = 4</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>State the BPT and its converse in one sentence each.</summary>
+<div class="ans">BPT: a line parallel to one side of a triangle divides the other two sides in the same ratio. Converse: a line dividing two sides of a triangle in the same ratio is parallel to the third side.</div></details>
+<details><summary><span class="q-num">Q5.</span>In ΔABC, D on AB and E on AC with AD/DB = AE/EC, and ∠ADE = 70°. Find ∠ABC.</summary>
+<div class="ans">DE ∥ BC (converse of BPT), so ∠ABC = ∠ADE = <b>70°</b> (corresponding angles).</div></details>

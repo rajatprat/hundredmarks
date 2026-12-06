@@ -1,0 +1,120 @@
+<!--META
+{
+ "slug": "tangent-and-secant-of-a-circle",
+ "short": "A line and a circle",
+ "minutes": 14,
+ "title": "Tangent, Secant and Non-Intersecting Line of a Circle | Class 10",
+ "description": "The three ways a line can meet a circle: not at all, at two points (secant) or at one point (tangent). Point of contact, and the tangent as a limit of secants.",
+ "h1": "A Line and a Circle: Tangent and Secant",
+ "teaches": [
+  "Non-intersecting line, secant and tangent",
+  "Point of contact",
+  "Deciding the case from the distance of the line from the centre",
+  "A tangent as a secant whose two points have come together",
+  "Only one tangent at a point; at most two tangents parallel to a given line"
+ ],
+ "faqs": [
+  [
+   "What is the difference between a tangent and a secant?",
+   "A secant cuts a circle at two points. A tangent touches the circle at exactly one point, called the point of contact."
+  ],
+  [
+   "How many tangents can a circle have?",
+   "Infinitely many: one at every point of the circle. But at any one point there is exactly one tangent."
+  ],
+  [
+   "How many tangents of a circle can be parallel to a given line?",
+   "At most two, one on each side of the circle."
+  ]
+ ]
+}
+META-->
+<p>In Class 9 you learned the parts of a circle: centre, radius, chord, arc. This chapter is about one new idea: a <b>tangent</b>, a straight line that just <b>touches</b> a circle. You see tangents every day without noticing: a bicycle wheel touching the road, a rope leaving a pulley.</p>
+
+<h2>1. Three ways a line can meet a circle</h2>
+<p>Draw a circle. Now put a ruler on the paper as a straight line. There are only three things that can happen.</p>
+<div id="g-three" style="margin:8px 0"></div>
+<table>
+  <thead><tr><th>Case</th><th>Common points</th><th>Name of the line</th></tr></thead>
+  <tbody>
+    <tr><td>(i) The line misses the circle</td><td>0</td><td><b>non-intersecting line</b></td></tr>
+    <tr><td>(ii) The line cuts through the circle</td><td>2 (A and B)</td><td><b>secant</b></td></tr>
+    <tr><td>(iii) The line just touches the circle</td><td>1 (A)</td><td><b>tangent</b></td></tr>
+  </tbody>
+</table>
+<div class="box def"><span class="label">Tangent and point of contact</span><p>A <b>tangent</b> to a circle is a line that meets the circle at <b>exactly one point</b>. That point is called the <b>point of contact</b>. We say the tangent <b>touches</b> the circle there.</p></div>
+<p>The word comes from the Latin <i>tangere</i>, "to touch". There is no fourth case: a line cannot meet a circle at three points, because a circle bends the same way everywhere.</p>
+
+<h2>2. The distance rule (a quick test)</h2>
+<p>Let the radius be r, and let d be the <b>perpendicular distance</b> from the centre O to the line.</p>
+<ul>
+  <li>d &gt; r: the line passes outside, so it is <b>non-intersecting</b>.</li>
+  <li>d &lt; r: the line passes inside, so it is a <b>secant</b>. The chord it cuts has length 2√(r² − d²).</li>
+  <li>d = r: the line just touches: a <b>tangent</b>.</li>
+</ul>
+<p>Why the chord length? The perpendicular from the centre <b>bisects</b> a chord (Class 9). So half the chord, d and r make a right triangle: half-chord = √(r² − d²).</p>
+
+<div class="tool" id="lc">
+  <div class="lab-tag">Slide the line · watch the secant become a tangent</div>
+  <div class="inrow" style="align-items:center;gap:14px;flex-wrap:wrap">
+    <label>radius r = <input type="range" id="lc-r" min="2" max="5" step="0.5" value="4" style="width:120px;border:0;padding:0"> <b id="lc-rl"></b> cm</label>
+    <label>distance of line from centre d = <input type="range" id="lc-d" min="0" max="7" step="0.25" value="2.5" style="width:160px;border:0;padding:0"> <b id="lc-dl"></b> cm</label>
+  </div>
+  <div class="pick" id="lc-q"></div>
+  <div id="lc-g" style="margin:8px 0;max-width:360px"></div>
+  <div class="obs" id="lc-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>3. A tangent is a secant that has closed up</h2>
+<p><b>NCERT Activity 1.</b> Fix a straight wire AB at a point P of a circular wire so that it can turn about P. In most positions it cuts the circle at P <b>and</b> at a second point Q. As you turn it, Q slides closer and closer to P. In one position Q lands exactly on P: the wire now meets the circle at P only. That position is the <b>tangent at P</b>. Turn a little more and a new second point R appears on the other side.</p>
+<div class="box tip"><span class="label">The key idea</span><p>A tangent is the special case of a secant when the two ends of its chord come together. Since this happens in only <b>one</b> position, there is <b>exactly one tangent at each point</b> of a circle.</p></div>
+<p><b>NCERT Activity 2.</b> Draw a secant and then lines parallel to it, moving away on one side. The chords get shorter and shorter until the length becomes zero: that line is a tangent. The same happens on the other side. So there are <b>exactly two tangents parallel to a given secant</b>, one on each side, and a circle can have <b>at most two parallel tangents</b> in any direction.</p>
+<div id="g-par" style="margin:8px 0;max-width:340px"></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="d = 5 equals r = 5, so the line touches the circle: a tangent.">
+  <p>1. A circle has radius 5 cm. A line is 5 cm from its centre. The line is a</p>
+  <button data-k="a">(a) secant</button>
+  <button data-k="b">(b) tangent</button>
+  <button data-k="c">(c) non-intersecting line</button>
+  <button data-k="d">(d) diameter</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="Half-chord = √(13² − 5²) = √144 = 12, so the chord is 24 cm.">
+  <p>2. A line 5 cm from the centre of a circle of radius 13 cm cuts a chord of length</p>
+  <button data-k="a">(a) 12 cm</button>
+  <button data-k="b">(b) 8 cm</button>
+  <button data-k="c">(c) 24 cm</button>
+  <button data-k="d">(d) 18 cm</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="One tangent at each of the infinitely many points of the circle.">
+  <p>3. How many tangents can a circle have in all?</p>
+  <button data-k="a">(a) 1</button>
+  <button data-k="b">(b) 2</button>
+  <button data-k="c">(c) 4</button>
+  <button data-k="d">(d) infinitely many</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>"A circle has only two tangents."</b> No: infinitely many in total. Two is the most that can be <b>parallel</b> to each other.</p>
+<p><b>Calling any line through one point of the circle a tangent.</b> A line through a point of the circle is a tangent only if it does not cut the circle again.</p>
+<p><b>Using a slanting distance</b> in the distance rule. d must be the perpendicular distance from the centre.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>0 common points: non-intersecting; 2: secant; 1: tangent.</li>
+  <li>d &gt; r, d &lt; r, d = r decide the three cases.</li>
+  <li>Exactly one tangent at each point of a circle; infinitely many tangents in all.</li>
+  <li>At most two tangents parallel to a given line.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>A circle has radius 6 cm. Classify lines at distances 4 cm, 6 cm and 7 cm from its centre.</summary>
+<div class="ans">Secant (4 &lt; 6), tangent (6 = 6), non-intersecting (7 &gt; 6).</div></details>
+<details><summary><span class="q-num">Q2.</span>A secant is 6 cm from the centre of a circle of radius 10 cm. Find the length of the chord.</summary>
+<div class="ans">2√(100 − 36) = 2 × 8 = <b>16 cm</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Two parallel tangents of a circle are 14 cm apart. Find the radius.</summary>
+<div class="ans">The two parallel tangents are on opposite ends of a diameter, so 14 cm is the diameter (the next page proves why the points of contact are the ends of a diameter): <b>r = 7 cm</b>.</div></details>

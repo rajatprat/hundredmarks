@@ -1,0 +1,129 @@
+<!--META
+{
+ "slug": "distance-formula",
+ "short": "Distance formula",
+ "minutes": 16,
+ "title": "Distance Formula with Derivation and Examples | Class 10",
+ "description": "Derive the distance formula from Pythagoras step by step, use it in any quadrant, find distance from the origin. NCERT Ex 7.1 Q1, Q2 and a calculator.",
+ "h1": "The Distance Formula",
+ "teaches": [
+  "Distance between points on the same axis",
+  "Building a right triangle and using Pythagoras",
+  "The distance formula and distance from the origin",
+  "Why the order of the points doesn't matter",
+  "NCERT Exercise 7.1 Q1 and Q2"
+ ],
+ "faqs": [
+  [
+   "What is the distance formula?",
+   "The distance between P(x₁, y₁) and Q(x₂, y₂) is PQ = √[(x₂ − x₁)² + (y₂ − y₁)²]. It comes from Pythagoras' theorem applied to the right triangle with horizontal side x₂ − x₁ and vertical side y₂ − y₁."
+  ],
+  [
+   "What is the distance of a point from the origin?",
+   "The distance of P(x, y) from O(0, 0) is √(x² + y²)."
+  ],
+  [
+   "Does it matter which point is taken first in the distance formula?",
+   "No. (x₂ − x₁)² = (x₁ − x₂)² because squaring removes the sign, so the answer is the same either way."
+  ]
+ ]
+}
+META-->
+<p>Town B is 36 km east and 15 km north of town A. How far apart are they, in a straight line? You can't walk it with a tape, but you can calculate it from those two numbers.</p>
+
+<h2>1. Two points on the same axis</h2>
+<p>A(4, 0) and B(6, 0) are both on the x-axis. The distance is just the difference: AB = 6 − 4 = <b>2</b>. Likewise C(0, 3) and D(0, 8) on the y-axis: CD = 8 − 3 = <b>5</b>.</p>
+<p>Now A(4, 0) to C(0, 3): they are on different axes. OA = 4 and OC = 3, and the axes meet at a right angle, so triangle AOC is right-angled at O. By Pythagoras, AC = √(4² + 3²) = √25 = <b>5</b>.</p>
+
+<h2>2. Two points anywhere: build a right triangle</h2>
+<p><b>P(4, 6) and Q(6, 8)</b> (NCERT Fig 7.3).</p>
+<div class="reveal">
+  <div class="st">From P go across (horizontally) until you are directly below Q: you reach T(6, 6). Then go up to Q.</div>
+  <div class="st">PT = 6 − 4 = 2 (change in x). TQ = 8 − 6 = 2 (change in y). The angle at T is 90°.</div>
+  <div class="st">Pythagoras: PQ² = PT² + TQ² = 2² + 2² = 8, so PQ = √8 = <b>2√2</b>.</div>
+</div>
+<p><b>P(6, 4) and Q(−5, −3)</b>, in different quadrants (NCERT Fig 7.4).</p>
+<div class="reveal">
+  <div class="st">Horizontal side: from x = −5 to x = 6 is 6 − (−5) = <b>11</b>. Vertical side: from y = −3 to y = 4 is 4 − (−3) = <b>7</b>.</div>
+  <div class="st">PQ = √(11² + 7²) = √(121 + 49) = <b>√170</b>.</div>
+</div>
+<div id="g-pq" style="margin:8px 0"></div>
+
+<h2>3. The formula</h2>
+<p>For any P(x₁, y₁) and Q(x₂, y₂), the right triangle has horizontal side <b>x₂ − x₁</b> and vertical side <b>y₂ − y₁</b>. Pythagoras gives PQ² = (x₂ − x₁)² + (y₂ − y₁)². A distance can't be negative, so we take the positive square root:</p>
+<div class="box def"><span class="label">Distance formula</span>
+<div class="big-eq">PQ = <span class="sq">√<span>(x₂ − x₁)² + (y₂ − y₁)²</span></span></div>
+<p>Distance of P(x, y) from the origin: <b>OP = √(x² + y²)</b>.</p></div>
+<p><b>Order doesn't matter.</b> (x₁ − x₂)² = (x₂ − x₁)², because a number and its negative have the same square. So you may subtract in either order; each bracket is squared, so the sign disappears.</p>
+
+<div class="tool" id="ds">
+  <div class="lab-tag">Distance calculator · fractions and decimals allowed</div>
+  <div class="inrow" style="gap:6px;align-items:center">P( <input id="ds-a" value="6" style="width:56px"> , <input id="ds-b" value="4" style="width:56px"> ) &nbsp; Q( <input id="ds-c" value="-5" style="width:56px"> , <input id="ds-d" value="-3" style="width:56px"> )
+    <button class="tbtn" id="ds-go" style="font-size:16px;padding:8px 16px">Find PQ</button><div class="err" id="ds-e"></div></div>
+  <div class="pick" id="ds-q"></div>
+  <div id="ds-g" style="margin:8px 0"></div>
+  <div class="obs" id="ds-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. NCERT Exercise 7.1, Q1 and Q2</h2>
+<p><b>Q1. Find the distance between: (i) (2, 3), (4, 1) (ii) (−5, 7), (−1, 3) (iii) (a, b), (−a, −b)</b></p>
+<div class="reveal">
+  <div class="st">(i) √[(4 − 2)² + (1 − 3)²] = √(4 + 4) = √8 = <b>2√2</b>.</div>
+  <div class="st">(ii) √[(−1 + 5)² + (3 − 7)²] = √(16 + 16) = √32 = <b>4√2</b>.</div>
+  <div class="st">(iii) √[(−a − a)² + (−b − b)²] = √(4a² + 4b²) = <b>2√(a² + b²)</b>.</div>
+</div>
+<p><b>Q2. Find the distance between (0, 0) and (36, 15). Now find the distance between towns A and B of Section 7.2.</b></p>
+<div class="reveal">
+  <div class="st">√(36² + 15²) = √(1296 + 225) = √1521 = <b>39</b>.</div>
+  <div class="st">Put town A at the origin with 1 unit = 1 km: B is (36, 15). So the towns are <b>39 km</b> apart.</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="√[(4 − 1)² + (6 − 2)²] = √(9 + 16) = √25 = 5.">
+  <p>1. The distance between (1, 2) and (4, 6) is</p>
+  <button data-k="a">(a) 7</button>
+  <button data-k="b">(b) 5</button>
+  <button data-k="c">(c) √7</button>
+  <button data-k="d">(d) 25</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="√((−8)² + 6²) = √(64 + 36) = 10.">
+  <p>2. The distance of (−8, 6) from the origin is</p>
+  <button data-k="a">(a) −2</button>
+  <button data-k="b">(b) 14</button>
+  <button data-k="c">(c) 10</button>
+  <button data-k="d">(d) 2</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="The x-change is 3 − (−2) = 5 and the y-change is 0, so the distance is 5.">
+  <p>3. The distance between (−2, 4) and (3, 4) is</p>
+  <button data-k="a">(a) 5</button>
+  <button data-k="b">(b) 1</button>
+  <button data-k="c">(c) 8</button>
+  <button data-k="d">(d) √29</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Subtracting negatives:</b> −1 − (−5) = −1 + 5 = 4, not −6.</p>
+<p><b>√(a² + b²) = a + b.</b> Never! √(9 + 16) = 5, not 3 + 4 = 7.</p>
+<p><b>Leaving √32 unsimplified</b> when a simpler form (4√2) is expected.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>PQ = √[(x₂ − x₁)² + (y₂ − y₁)²], from Pythagoras.</li>
+  <li>Distance from the origin: √(x² + y²).</li>
+  <li>Same y: distance = difference of x. Same x: difference of y.</li>
+  <li>Simplify surds: √32 = 4√2, √50 = 5√2.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the distance between (−3, 4) and (5, −2).</summary>
+<div class="ans">√(64 + 36) = <b>10</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Find the distance between (2, −1) and (7, 11).</summary>
+<div class="ans">√(25 + 144) = <b>13</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Find the distance of (5, −12) from the origin.</summary>
+<div class="ans">√(25 + 144) = <b>13</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>Find the distance between (a, 0) and (0, a), where a &gt; 0.</summary>
+<div class="ans">√(a² + a²) = √(2a²) = <b>a√2</b>.</div></details>

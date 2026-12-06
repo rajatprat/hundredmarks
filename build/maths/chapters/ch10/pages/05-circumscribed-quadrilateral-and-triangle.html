@@ -1,0 +1,129 @@
+<!--META
+{
+ "slug": "quadrilateral-and-triangle-circumscribing-a-circle",
+ "short": "Polygons around a circle",
+ "minutes": 22,
+ "title": "Quadrilateral and Triangle Circumscribing a Circle | Class 10 Circles",
+ "description": "Use equal tangent lengths to prove AB + CD = AD + BC, show a circumscribing parallelogram is a rhombus, and find triangle sides. NCERT Ex 10.2 Q8, Q11, Q12.",
+ "h1": "Quadrilaterals and Triangles Around a Circle",
+ "teaches": [
+  "The tangent-length method: label the equal pieces",
+  "AB + CD = AD + BC for a circumscribed quadrilateral (Q8)",
+  "A parallelogram circumscribing a circle is a rhombus (Q11)",
+  "Tangent lengths in a triangle: s − a, s − b, s − c",
+  "Finding the sides from the radius: NCERT Ex 10.2 Q12"
+ ],
+ "faqs": [
+  [
+   "Why is AB + CD = AD + BC for a quadrilateral circumscribing a circle?",
+   "Each vertex sends two equal tangents to the circle. Each side is made of two tangent pieces, and AB + CD and AD + BC each contain one piece from every vertex, so the sums are equal."
+  ],
+  [
+   "What is the answer to NCERT Exercise 10.2 Q12?",
+   "AB = 15 cm and AC = 13 cm. If the tangent from A is x, the area by Heron's formula equals r × semi-perimeter, which gives x = 7."
+  ]
+ ]
+}
+META-->
+<p>When a polygon is drawn <b>around</b> a circle so that every side touches it, we say the polygon <b>circumscribes</b> the circle (and the circle is <b>inscribed</b> in the polygon). Every such question is solved by one idea from Theorem 10.2.</p>
+
+<h2>1. The tangent-length method</h2>
+<div class="box def"><span class="label">Label the equal pieces</span><p>Each vertex is an external point with two tangents to the circle, and these two are equal. So split every side at its point of contact, and give the two pieces next to each vertex the <b>same letter</b>.</p></div>
+<div id="g-q8" style="margin:8px 0;max-width:340px"></div>
+<p>In the figure, the circle touches AB, BC, CD, DA at P, Q, R, S. Then AP = AS, BP = BQ, CQ = CR, DR = DS.</p>
+
+<h2>2. NCERT Ex 10.2, Q8</h2>
+<p><b>A quadrilateral ABCD is drawn to circumscribe a circle. Prove that AB + CD = AD + BC.</b></p>
+<div class="reveal">
+  <div class="st">Tangents from an external point are equal (Theorem 10.2): AP = AS, BP = BQ, CR = CQ, DR = DS.</div>
+  <div class="st">AB + CD = (AP + PB) + (CR + RD).</div>
+  <div class="st">Replace each piece by its equal: = (AS + BQ) + (CQ + DS).</div>
+  <div class="st">Regroup: = (AS + DS) + (BQ + CQ) = AD + BC. ∎</div>
+</div>
+<div class="box tip"><span class="label">In words</span><p>Each side is "tangent from one end + tangent from the other end". AB + CD uses one tangent from each of A, B, C, D, and so does AD + BC. So both sums are the same.</p></div>
+<p><b>Use it:</b> if a circumscribed quadrilateral has AB = 6 cm, BC = 7 cm, CD = 4 cm, then AD = AB + CD − BC = 6 + 4 − 7 = <b>3 cm</b>.</p>
+
+<h2>3. NCERT Ex 10.2, Q11</h2>
+<p><b>Prove that the parallelogram circumscribing a circle is a rhombus.</b></p>
+<div class="reveal">
+  <div class="st">Let parallelogram ABCD circumscribe a circle. By Q8, AB + CD = AD + BC.</div>
+  <div class="st">In a parallelogram opposite sides are equal: CD = AB and BC = AD.</div>
+  <div class="st">So AB + AB = AD + AD, i.e. 2AB = 2AD, and <b>AB = AD</b>.</div>
+  <div class="st">Then AB = BC = CD = DA: all four sides are equal, so ABCD is a <b>rhombus</b>. ∎</div>
+</div>
+<p>(So a rectangle that is not a square can never circumscribe a circle.)</p>
+
+<h2>4. A triangle around a circle</h2>
+<div id="g-tri" style="margin:8px 0;max-width:340px"></div>
+<p>Let the circle touch BC, CA, AB at D, E, F. Call the equal tangent lengths x (from A), y (from B), z (from C):</p>
+<ul>
+  <li>AF = AE = x, BF = BD = y, CD = CE = z;</li>
+  <li>sides: AB = x + y, BC = y + z, CA = z + x;</li>
+  <li>perimeter = 2(x + y + z). If s is the semi-perimeter, then x + y + z = s.</li>
+</ul>
+<div class="big-eq">x = s − BC, &nbsp; y = s − CA, &nbsp; z = s − AB</div>
+<p>For example, a triangle with sides AB = 7, BC = 8, CA = 9 has s = 12, so x = 12 − 8 = 4, y = 12 − 9 = 3, z = 12 − 7 = 5. Check: AB = 4 + 3 = 7 ✓.</p>
+<div class="box def"><span class="label">Area and the radius</span><p>Join O to A, B, C. Triangles OBC, OCA, OAB have heights r (radius ⊥ tangent), so</p>
+<p style="text-align:center"><b>Area = ½ r·BC + ½ r·CA + ½ r·AB = r × s</b></p></div>
+
+<h2>5. NCERT Ex 10.2, Q12</h2>
+<p><b>A triangle ABC circumscribes a circle of radius 4 cm. The point of contact D divides BC into BD = 8 cm and DC = 6 cm. Find AB and AC.</b></p>
+<div id="g-q12" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">Tangent lengths: BF = BD = 8, CE = CD = 6. Let AF = AE = x.</div>
+  <div class="st">AB = x + 8, AC = x + 6, BC = 14. Semi-perimeter s = (2x + 28)/2 = x + 14.</div>
+  <div class="st">Heron: s − BC = x, s − AC = 8, s − AB = 6. Area = √[(x + 14) × x × 8 × 6] = √[48x(x + 14)].</div>
+  <div class="st">Also Area = r × s = 4(x + 14).</div>
+  <div class="st">Square both: 48x(x + 14) = 16(x + 14)². Divide by 16(x + 14) (it is not 0): 3x = x + 14, so <b>x = 7</b>.</div>
+  <div class="st"><b>AB = 15 cm, AC = 13 cm.</b> Check: s = 21, area = √(21 × 7 × 6 × 8) = √7056 = 84 = 4 × 21 ✓</div>
+</div>
+
+<div class="tool" id="tc">
+  <div class="lab-tag">Triangle around a circle</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap"><select id="tc-m" style="font-size:16px;padding:5px"><option value="r">know BD, DC and the radius</option><option value="s">know the three sides</option></select></div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap"><span id="tc-l1">BD</span> <input id="tc-a" value="8" style="width:60px"> <span id="tc-l2">DC</span> <input id="tc-b" value="6" style="width:60px"> <span id="tc-l3">r</span> <input id="tc-c" value="4" style="width:60px"> cm
+    <button class="tbtn" id="tc-go" style="font-size:16px;padding:8px 16px">Solve</button><div class="err" id="tc-e"></div></div>
+  <div class="pick" id="tc-q"></div>
+  <div id="tc-g" style="margin:8px 0;max-width:360px"></div>
+  <div class="obs" id="tc-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="AB + CD = AD + BC: 5 + 7 = AD + 8, so AD = 4.">
+  <p>1. ABCD circumscribes a circle with AB = 5 cm, BC = 8 cm, CD = 7 cm. AD =</p>
+  <button data-k="a">(a) 10 cm</button>
+  <button data-k="b">(b) 6 cm</button>
+  <button data-k="c">(c) 4 cm</button>
+  <button data-k="d">(d) 2 cm</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="s = (6 + 8 + 10)/2 = 12. The tangent from B is s − CA = 12 − 10 = 2. (Check: from A, 12 − 8 = 4, and AB = 4 + 2 = 6.)">
+  <p>2. A circle is inscribed in a triangle with AB = 6, BC = 8, CA = 10. The tangent length from B is</p>
+  <button data-k="a">(a) 4</button>
+  <button data-k="b">(b) 2</button>
+  <button data-k="c">(c) 6</button>
+  <button data-k="d">(d) 8</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Giving equal letters to pieces on the same side.</b> Equal pieces meet at a <b>vertex</b>, on two different sides.</p>
+<p><b>Claiming the point of contact is the midpoint</b> of a side. It usually is not (in Q12, D divides BC into 8 and 6).</p>
+<p><b>Using adjacent sides</b> in AB + CD = AD + BC. It is always opposite sides.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Mark equal tangent pieces at each vertex.</li>
+  <li>Circumscribed quadrilateral: AB + CD = AD + BC.</li>
+  <li>A circumscribed parallelogram is a rhombus.</li>
+  <li>Circumscribed triangle: tangent from A = s − BC (and so on); Area = r × s.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>A circle is inscribed in ΔABC touching AB, BC, CA at F, D, E. If AF = 4 cm, BD = 3 cm and CE = 5 cm, find the perimeter.</summary>
+<div class="ans">2(4 + 3 + 5) = <b>24 cm</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>A circle is inscribed in a right triangle with legs 6 cm and 8 cm. Find its radius.</summary>
+<div class="ans">Hypotenuse 10, s = 12, area = 24. r = area/s = <b>2 cm</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>A quadrilateral ABCD circumscribes a circle, with AB = 2x cm, BC = 7 cm, CD = 9 cm and AD = x + 6 cm. Find x.</summary>
+<div class="ans">2x + 9 = x + 6 + 7, so <b>x = 4</b>.</div></details>

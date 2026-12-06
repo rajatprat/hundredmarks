@@ -1,0 +1,107 @@
+<!--META
+{
+ "slug": "using-sum-and-product-of-zeroes-alpha-beta-problems",
+ "short": "α, β problems and finding k",
+ "minutes": 18,
+ "title": "Alpha Beta Problems: Using Sum and Product of Zeroes | Class 10",
+ "description": "Find α² + β², 1/α + 1/β, (α − β)² and α³ + β³ without finding the zeroes, and find an unknown k from conditions on the zeroes. Board-exam practice with steps.",
+ "h1": "Using α + β and αβ Without Finding the Zeroes",
+ "teaches": [
+  "α² + β², 1/α + 1/β, (α − β)², α³ + β³ from α + β and αβ",
+  "Finding k when one zero is given",
+  "Reciprocal zeroes, opposite zeroes, one zero twice the other",
+  "Polynomial whose zeroes are 2α, 2β or 1/α, 1/β"
+ ],
+ "faqs": [
+  [
+   "How do you find α² + β² without finding the zeroes?",
+   "Use α² + β² = (α + β)² − 2αβ, with α + β = −b/a and αβ = c/a."
+  ],
+  [
+   "If the zeroes of a quadratic are reciprocals of each other, what does that tell you?",
+   "Their product is 1, so c/a = 1, that is, c = a."
+  ]
+ ]
+}
+META-->
+<p>NCERT's exercises stop at the two formulas. Board papers go one step further: they give you a quadratic with zeroes α and β, and ask for things like α² + β², <b>without</b> finding α and β. The trick is to rewrite each expression using only <b>α + β</b> and <b>αβ</b>, which we can read straight from the coefficients.</p>
+
+<h2>1. The identities you need</h2>
+<table>
+  <thead><tr><th>Expression</th><th>Rewrite as</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>α² + β²</td><td>(α + β)² − 2αβ</td><td>(α + β)² = α² + 2αβ + β²; take away 2αβ</td></tr>
+    <tr><td>1/α + 1/β</td><td>(α + β)/αβ</td><td>Common denominator αβ</td></tr>
+    <tr><td>(α − β)²</td><td>(α + β)² − 4αβ</td><td>(α − β)² = α² − 2αβ + β² = (α² + β²) − 2αβ</td></tr>
+    <tr><td>α²β + αβ²</td><td>αβ(α + β)</td><td>Take αβ common</td></tr>
+    <tr><td>α³ + β³</td><td>(α + β)³ − 3αβ(α + β)</td><td>(α + β)³ = α³ + β³ + 3αβ(α + β)</td></tr>
+  </tbody>
+</table>
+
+<h2>2. Worked example</h2>
+<p><b>α and β are the zeroes of x² − 5x + 6. Find α² + β², 1/α + 1/β, (α − β)² and α³ + β³.</b></p>
+<div class="reveal">
+  <div class="st">a = 1, b = −5, c = 6. So <b>α + β = 5</b> and <b>αβ = 6</b>.</div>
+  <div class="st">α² + β² = (α + β)² − 2αβ = 25 − 12 = <b>13</b></div>
+  <div class="st">1/α + 1/β = (α + β)/αβ = <b>5/6</b></div>
+  <div class="st">(α − β)² = (α + β)² − 4αβ = 25 − 24 = <b>1</b></div>
+  <div class="st">α³ + β³ = (α + β)³ − 3αβ(α + β) = 125 − 90 = <b>35</b></div>
+  <div class="st">Check: x² − 5x + 6 = (x − 2)(x − 3), zeroes 2 and 3. 4 + 9 = 13 ✓, 1/2 + 1/3 = 5/6 ✓, (2 − 3)² = 1 ✓, 8 + 27 = 35 ✓</div>
+</div>
+
+<div class="tool" id="ab">
+  <div class="lab-tag">α, β calculator · enter a, b, c of ax² + bx + c</div>
+  <div class="inrow">
+    <label>a <input id="ab-a" value="2" style="width:70px"></label>
+    <label>b <input id="ab-b" value="-7" style="width:70px"></label>
+    <label>c <input id="ab-c" value="3" style="width:70px"></label>
+    <button class="tbtn" id="ab-go" style="font-size:16px;padding:8px 16px">Calculate</button>
+    <div class="err" id="ab-e"></div>
+  </div>
+  <div class="obs" id="ab-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>3. Finding an unknown k</h2>
+<p>Turn the condition into an equation using the sum, the product, or by substituting.</p>
+<table>
+  <thead><tr><th>The question says…</th><th>Write</th></tr></thead>
+  <tbody>
+    <tr><td>"m is a zero"</td><td>p(m) = 0</td></tr>
+    <tr><td>"the zeroes are reciprocals of each other" (α and 1/α)</td><td>product = 1, so c = a</td></tr>
+    <tr><td>"one zero is the negative of the other" (α and −α)</td><td>sum = 0, so b = 0</td></tr>
+    <tr><td>"sum of zeroes = product of zeroes"</td><td>−b/a = c/a, so −b = c</td></tr>
+    <tr><td>"one zero is twice the other" (α and 2α)</td><td>α + 2α = −b/a and α × 2α = c/a</td></tr>
+  </tbody>
+</table>
+<details><summary><span class="q-num">K1.</span>If 2 is a zero of x² + kx − 10, find k and the other zero.</summary>
+<div class="ans">p(2) = 4 + 2k − 10 = 0, so <b>k = 3</b>. Product of zeroes = −10, so other zero = −10/2 = <b>−5</b>.</div></details>
+<details><summary><span class="q-num">K2.</span>If the zeroes of (a² + 9)x² + 13x + 6a are reciprocals of each other, find a.</summary>
+<div class="ans">Product = 1: 6a/(a² + 9) = 1, so a² − 6a + 9 = 0, (a − 3)² = 0, <b>a = 3</b>.</div></details>
+<details><summary><span class="q-num">K3.</span>If one zero of x² + (k − 3)x + 7 is the negative of the other, find k. Then check whether the zeroes are real.</summary>
+<div class="ans">Sum = 0: −(k − 3) = 0, so <b>k = 3</b>, giving x² + 7. But x² + 7 is never 0 for real x (x² + 7 ≥ 7), so it has <b>no real zeroes</b>. The condition gives k = 3, but the zeroes are not real numbers. Always check!</div></details>
+<details><summary><span class="q-num">K4.</span>For 3x² − kx + 6, the sum of the zeroes equals their product. Find k.</summary>
+<div class="ans">Sum = k/3, product = 6/3 = 2. k/3 = 2, so <b>k = 6</b>.</div></details>
+<details><summary><span class="q-num">K5.</span>One zero of x² − 6x + k is twice the other. Find k.</summary>
+<div class="ans">Zeroes α, 2α. Sum: 3α = 6, so α = 2; zeroes 2 and 4. Product = 8, so <b>k = 8</b>.</div></details>
+<details><summary><span class="q-num">K6.</span>The zeroes of x² + kx + 12 differ by 1. Find k.</summary>
+<div class="ans">(α − β)² = (α + β)² − 4αβ: 1 = k² − 48, so k² = 49, <b>k = ±7</b>. (Zeroes −3, −4 for k = 7; 3, 4 for k = −7.)</div></details>
+
+<h2>4. A new polynomial from old zeroes</h2>
+<details><summary><span class="q-num">N1.</span>α, β are zeroes of x² − 3x + 2. Find a quadratic whose zeroes are 2α and 2β.</summary>
+<div class="ans">α + β = 3, αβ = 2. New sum = 2(α + β) = 6; new product = 4αβ = 8. <b>x² − 6x + 8</b>. (Check: α, β = 1, 2 → 2, 4 ✓)</div></details>
+<details><summary><span class="q-num">N2.</span>For the same α, β, find a quadratic whose zeroes are 1/α and 1/β.</summary>
+<div class="ans">New sum = (α + β)/αβ = 3/2; new product = 1/(αβ) = 1/2. x² − (3/2)x + 1/2, times 2: <b>2x² − 3x + 1</b>. (Check: zeroes 1 and 1/2 ✓)</div></details>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>α² + β² = (α + β)².</b> Wrong: you must subtract 2αβ.</p>
+<p><b>Not checking whether the zeroes are real</b> (see K3).</p>
+<p><b>Losing a ± sign</b> when solving k² = 49: both +7 and −7 work.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Rewrite every symmetric expression in α + β and αβ, then substitute −b/a and c/a.</li>
+  <li>α² + β² = (α + β)² − 2αβ; (α − β)² = (α + β)² − 4αβ; 1/α + 1/β = (α + β)/αβ.</li>
+  <li>Reciprocal zeroes: c = a. Opposite zeroes: b = 0.</li>
+  <li>For a new polynomial, find the new sum and product, then use x² − (sum)x + product.</li>
+</ul>

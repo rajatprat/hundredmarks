@@ -1,0 +1,120 @@
+<!--META
+{
+ "slug": "graphical-method-of-solution",
+ "short": "Graphical method",
+ "minutes": 16,
+ "title": "Graphical Method of Solving a Pair of Linear Equations | Class 10",
+ "description": "Solve a pair of linear equations by drawing two lines: intersecting, parallel or coincident; consistent or inconsistent. NCERT examples and a line plotter.",
+ "h1": "The Graphical Method: Solving by Drawing Two Lines",
+ "teaches": [
+  "Drawing the line of a linear equation",
+  "Intersecting lines: unique solution",
+  "Parallel lines: no solution",
+  "Coincident lines: infinitely many solutions",
+  "Consistent, inconsistent and dependent pairs",
+  "Triangle formed by two lines and an axis"
+ ],
+ "faqs": [
+  [
+   "What does it mean if the lines of a pair of linear equations are parallel?",
+   "They never meet, so there is no common point: the pair has no solution and is called inconsistent."
+  ],
+  [
+   "What is a consistent pair of linear equations?",
+   "A pair that has at least one solution: either a unique solution (intersecting lines) or infinitely many (coincident lines)."
+  ],
+  [
+   "What is a dependent pair of linear equations?",
+   "A pair whose lines coincide, so every point on the line is a common solution. A dependent pair is always consistent."
+  ]
+ ]
+}
+META-->
+<p>Each linear equation is a straight line. A solution of the pair is a point on <b>both</b> lines. So: draw both lines and look where they meet. That is the <b>graphical method</b>.</p>
+
+<h2>1. How to draw the line of an equation</h2>
+<p>Two points fix a line; a third point is a check. Make y the subject, then choose x-values that give whole-number y.</p>
+<p><b>NCERT Example 1: x + 3y = 6 and 2x − 3y = 12</b></p>
+<table>
+  <thead><tr><th colspan="3">x + 3y = 6, so y = (6 − x)/3</th><th></th><th colspan="3">2x − 3y = 12, so y = (2x − 12)/3</th></tr></thead>
+  <tbody>
+    <tr><td>x</td><td>0</td><td>6</td><td></td><td>x</td><td>0</td><td>3</td></tr>
+    <tr><td>y</td><td>2</td><td>0</td><td></td><td>y</td><td>−4</td><td>−2</td></tr>
+  </tbody>
+</table>
+<div id="g-ex1" style="max-width:440px"></div>
+<p>Both lines pass through <b>(6, 0)</b>. So the solution is <b>x = 6, y = 0</b>, and the pair has a solution: it is <b>consistent</b>. Always check in both equations: 6 + 0 = 6 ✓, 12 − 0 = 12 ✓.</p>
+
+<h2>2. The three things two lines can do</h2>
+<div id="g-three"></div>
+<table>
+  <thead><tr><th>Lines</th><th>Solutions</th><th>Name of the pair</th></tr></thead>
+  <tbody>
+    <tr><td><b>Intersect</b> at one point</td><td>Exactly one (unique)</td><td><b>Consistent</b></td></tr>
+    <tr><td><b>Parallel</b> (never meet)</td><td>None</td><td><b>Inconsistent</b></td></tr>
+    <tr><td><b>Coincident</b> (the same line)</td><td>Infinitely many</td><td><b>Dependent</b> (and so consistent)</td></tr>
+  </tbody>
+</table>
+<div class="box def"><span class="label">Words to know</span><p><b>Consistent:</b> has at least one solution. <b>Inconsistent:</b> has no solution. <b>Dependent:</b> the two equations are really the same line, so there are infinitely many solutions. A dependent pair is always consistent.</p></div>
+
+<div class="tool" id="tl">
+  <div class="lab-tag">Two-line plotter · each equation in the form a x + b y = c</div>
+  <div class="inrow" style="gap:6px;align-items:center"><b style="width:28px">L₁</b>
+    <input id="tl-a1" value="1" style="width:60px"> x +
+    <input id="tl-b1" value="3" style="width:60px"> y =
+    <input id="tl-c1" value="6" style="width:70px"></div>
+  <div class="inrow" style="gap:6px;align-items:center"><b style="width:28px">L₂</b>
+    <input id="tl-a2" value="2" style="width:60px"> x +
+    <input id="tl-b2" value="-3" style="width:60px"> y =
+    <input id="tl-c2" value="12" style="width:70px">
+    <button class="tbtn" id="tl-go" style="font-size:16px;padding:8px 16px">Draw</button><div class="err" id="tl-e"></div></div>
+  <div class="pick" id="tl-q"></div>
+  <div id="tl-g" style="max-width:460px;margin-top:8px"></div>
+  <div class="obs" id="tl-o" aria-live="polite" style="line-height:1.8"></div>
+</div>
+
+<h2>3. NCERT Example 2: coincident lines</h2>
+<p><b>5x − 8y + 1 = 0 and 3x − (24/5)y + 3/5 = 0.</b></p>
+<div class="reveal">
+  <div class="st">Multiply the second equation by 5/3: 5x − 8y + 1 = 0.</div>
+  <div class="st">That is exactly the first equation. The two lines are the <b>same line</b> (coincident), so there are <b>infinitely many solutions</b>: the pair is dependent.</div>
+</div>
+
+<h2>4. NCERT Example 3: Champa's shopping</h2>
+<p><b>"The number of skirts is two less than twice the number of pants. Also, the number of skirts is four less than four times the number of pants."</b></p>
+<div class="reveal">
+  <div class="st">Let x = pants, y = skirts. y = 2x − 2 and y = 4x − 4.</div>
+  <div class="st">Points: for y = 2x − 2, (2, 2) and (0, −2). For y = 4x − 4, (0, −4) and (1, 0).</div>
+  <div class="st">The lines meet at <b>(1, 0)</b>: Champa bought <b>1 pant and no skirt</b>. Check: 2(1) − 2 = 0 ✓, 4(1) − 4 = 0 ✓.</div>
+</div>
+
+<h2>5. Triangle formed by two lines and the x-axis (NCERT Ex 3.1, Q7)</h2>
+<p><b>Draw x − y + 1 = 0 and 3x + 2y − 12 = 0. Find the vertices of the triangle formed by these lines and the x-axis.</b></p>
+<div class="reveal">
+  <div class="st">x − y + 1 = 0, so y = x + 1: points (−1, 0), (0, 1), (2, 3).</div>
+  <div class="st">3x + 2y − 12 = 0, so y = (12 − 3x)/2: points (4, 0), (2, 3), (0, 6).</div>
+  <div class="st">The lines meet each other at <b>(2, 3)</b>. They meet the x-axis (where y = 0) at <b>(−1, 0)</b> and <b>(4, 0)</b>.</div>
+  <div class="st">Vertices of the triangle: <b>(−1, 0), (4, 0) and (2, 3)</b>.</div>
+</div>
+<div id="g-tri" style="max-width:440px"></div>
+
+<h2>6. The weakness of drawing</h2>
+<p>Drawing works well when the answer is a whole number. But if the solution is something like (49/29, 19/29), nobody can read that accurately from graph paper. For such cases we use <b>algebraic methods</b> (substitution and elimination), coming up next.</p>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Draw each line from 2–3 points; the solution is where the lines meet.</li>
+  <li>Intersecting: one solution (consistent). Parallel: none (inconsistent). Coincident: infinitely many (dependent, consistent).</li>
+  <li>Where a line meets the x-axis, y = 0; where it meets the y-axis, x = 0.</li>
+  <li>Always check the solution in both equations.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Solve graphically: x + y = 10 and x − y = 4 (the quiz problem from page 1).</summary>
+<div class="ans">x + y = 10: (0, 10), (10, 0), (5, 5). x − y = 4: (4, 0), (6, 2), (8, 4). The lines meet at <b>(7, 3)</b>: 7 girls and 3 boys.</div></details>
+<details><summary><span class="q-num">Q2.</span>Without drawing, decide what the lines 2x + y = 160 and 4x + 2y = 300 do. Explain.</summary>
+<div class="ans">Double the first: 4x + 2y = 320. The second has the same left side but equals 300. Both can't be true at once, so the lines are <b>parallel</b>: no solution. (The apple-and-grape prices on page 1 can't both be right.)</div></details>
+<details><summary><span class="q-num">Q3.</span>Find where the line 2x + 3y = 12 meets the two axes.</summary>
+<div class="ans">x-axis (y = 0): 2x = 12, so <b>(6, 0)</b>. y-axis (x = 0): 3y = 12, so <b>(0, 4)</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>Solve graphically: 2x + y − 6 = 0 and 4x − 2y − 4 = 0. (NCERT Ex 3.1, Q4 iii)</summary>
+<div class="ans">y = 6 − 2x: (0, 6), (3, 0), (2, 2). y = 2x − 2: (0, −2), (1, 0), (2, 2). They meet at <b>(2, 2)</b>: x = 2, y = 2.</div></details>

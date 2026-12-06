@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeroes of a Polynomial: Meaning and How to Find Them · CBSE | hundredmarks</title>
+<meta name="description" content="What a zero of a polynomial is, the zero of ax + b, and how to find the zeroes of a quadratic by splitting the middle term, a common factor or an identity.">
+<link rel="canonical" href="https://hundredmarks.com/cbse/class-10/maths/polynomials/zeroes-of-a-polynomial-and-factorisation">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Zeroes of a Polynomial: Meaning and How to Find Them · CBSE | hundredmarks">
+<meta property="og:description" content="What a zero of a polynomial is, the zero of ax + b, and how to find the zeroes of a quadratic by splitting the middle term, a common factor or an identity.">
+<meta property="og:url" content="https://hundredmarks.com/cbse/class-10/maths/polynomials/zeroes-of-a-polynomial-and-factorisation">
+<meta property="og:site_name" content="hundredmarks">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Zeroes of a Polynomial and How to Find Them", "description": "What a zero of a polynomial is, the zero of ax + b, and how to find the zeroes of a quadratic by splitting the middle term, a common factor or an identity.", "educationalLevel": "CBSE Class 10", "learningResourceType": "Study notes", "inLanguage": "en-IN", "teaches": ["Meaning of a zero of a polynomial", "Zero of a linear polynomial: −b/a", "Zero-product rule", "Splitting the middle term", "Common factor and identities", "Repeated (equal) zeroes"], "url": "https://hundredmarks.com/cbse/class-10/maths/polynomials/zeroes-of-a-polynomial-and-factorisation", "isPartOf": {"@type": "Course", "name": "Class 10 Maths – Polynomials"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hundredmarks.com/"}, {"@type": "ListItem", "position": 2, "name": "CBSE", "item": "https://hundredmarks.com/cbse"}, {"@type": "ListItem", "position": 3, "name": "Class 10", "item": "https://hundredmarks.com/cbse/class-10"}, {"@type": "ListItem", "position": 4, "name": "Maths", "item": "https://hundredmarks.com/cbse/class-10/maths"}, {"@type": "ListItem", "position": 5, "name": "Polynomials", "item": "https://hundredmarks.com/cbse/class-10/maths/polynomials"}, {"@type": "ListItem", "position": 6, "name": "Zeroes of a Polynomial and How to Find Them", "item": "https://hundredmarks.com/cbse/class-10/maths/polynomials/zeroes-of-a-polynomial-and-factorisation"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a zero of a polynomial?", "acceptedAnswer": {"@type": "Answer", "text": "A real number k is a zero of p(x) if p(k) = 0. For example, −1 and 4 are zeroes of x² − 3x − 4."}}, {"@type": "Question", "name": "What is the zero of ax + b?", "acceptedAnswer": {"@type": "Answer", "text": "x = −b/a, that is, −(constant term)/(coefficient of x)."}}, {"@type": "Question", "name": "What are the zeroes of 4u² + 8u?", "acceptedAnswer": {"@type": "Answer", "text": "4u² + 8u = 4u(u + 2), so the zeroes are 0 and −2."}}]}]}</script>
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=cee9438dd849"></script></head>
+<body>
+
+<header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a class="nav-cta" href="/cbse/class-10">Class 10</a></nav></header>
+
+<div class="wrap">
+
+<aside>
+  <nav aria-label="Chapter sections">
+    <h2><a href="/cbse/class-10/maths/polynomials" style="color:inherit;text-decoration:none">Chapter 2 · Polynomials</a></h2>
+    <ol>
+      <li><a href="/cbse/class-10/maths/polynomials/what-is-a-polynomial-degree-and-types">What is a polynomial?</a></li>
+      <li><a class="here" aria-current="page" href="/cbse/class-10/maths/polynomials/zeroes-of-a-polynomial-and-factorisation">Zeroes of a polynomial</a></li>
+      <li><a href="/cbse/class-10/maths/polynomials/geometrical-meaning-of-zeroes">Zeroes on a graph</a></li>
+      <li><a href="/cbse/class-10/maths/polynomials/relationship-between-zeroes-and-coefficients">Zeroes and coefficients</a></li>
+      <li><a href="/cbse/class-10/maths/polynomials/find-quadratic-polynomial-from-sum-and-product-of-zeroes">Quadratic from sum and product</a></li>
+      <li><a href="/cbse/class-10/maths/polynomials/using-sum-and-product-of-zeroes-alpha-beta-problems">α, β problems and finding k</a></li>
+      <li><a href="/cbse/class-10/maths/polynomials/ncert-solutions">NCERT solutions</a></li>
+      <li><a href="/cbse/class-10/maths/polynomials/chapter-test">Chapter test (with marking scheme)</a></li>
+    </ol>
+    <h2 class="other-h">Other chapters</h2>
+    <ul class="other-ch"><li><a href="/cbse/class-10/maths/real-numbers">Chapter 1: Real Numbers</a></li><li><a href="/cbse/class-10/maths/pair-of-linear-equations-in-two-variables">Chapter 3: Pair of Linear Equations in Two Variables</a></li><li><a href="/cbse/class-10/maths/quadratic-equations">Chapter 4: Quadratic Equations</a></li><li><a href="/cbse/class-10/maths/arithmetic-progressions">Chapter 5: Arithmetic Progressions</a></li><li><a href="/cbse/class-10/maths/triangles">Chapter 6: Triangles</a></li><li><a href="/cbse/class-10/maths/coordinate-geometry">Chapter 7: Coordinate Geometry</a></li><li><a href="/cbse/class-10/maths/introduction-to-trigonometry">Chapter 8: Introduction to Trigonometry</a></li><li><a href="/cbse/class-10/maths/some-applications-of-trigonometry">Chapter 9: Some Applications of Trigonometry</a></li><li><a href="/cbse/class-10/maths/circles">Chapter 10: Circles</a></li></ul>
+  </nav>
+</aside>
+
+<main>
+<article data-equation-kind="maths"><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-10">Class 10</a> / <a href="/cbse/class-10/maths">Maths</a> · Chapter 2</div>
+
+<div class="crumbs"><a href="/cbse/class-10/maths">Class 10 Maths</a> › <a href="/cbse/class-10/maths/polynomials">Chapter 2: Polynomials</a> › Zeroes of a polynomial</div>
+
+<h1>Zeroes of a Polynomial and How to Find Them</h1>
+<p class="sub">Class 10 Maths · Chapter 2 · Section 2 of 8 · about 15 minutes to read</p>
+
+<p>On the last page, p(x) = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 3x − 4 gave p(−1) = 0. Let us also try x = 4: p(4) = 16 − 12 − 4 = <b>0</b>. So −1 and 4 both make this polynomial zero. They are its <b>zeroes</b>, and finding them is one of the main jobs in this chapter.</p>
+
+<h2>1. What a zero is</h2>
+<div class="box def"><span class="label">Zero of a polynomial</span><p>A real number k is a <b>zero</b> of the polynomial p(x) if <b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo stretchy="false">(</mo><mi>k</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p(k) = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">p</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span></span></b>.</p></div>
+<p>To <b>check</b> whether a number is a zero, substitute it. To <b>find</b> the zeroes, we solve p(x) = 0.</p>
+
+<h2>2. Zero of a linear polynomial</h2>
+<p>Find the zero of 2x + 3. We want 2k + 3 = 0, so 2k = −3, and <b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mo>−</mo><mfrac><mn>3</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">k = -\frac{3}{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord">−</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></b>.</p>
+<p>In general, for ax + b: ak + b = 0 gives</p>
+<div class="big-eq typeset-equation"><span class="math-line"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>zero</mtext><mi>o</mi><mi>f</mi><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mo>=</mo><mo>−</mo><mfrac><mi>b</mi><mi>a</mi></mfrac><mo>=</mo><mo>−</mo><mo stretchy="false">(</mo><mtext>constantterm</mtext><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mtext>coefficient</mtext><mi>o</mi><mi>f</mi><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\text{zero} of ax + b = -\frac{b}{a} = -(\text{constant} \text{term}) / (\text{coefficient} of x)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord text"><span class="mord">zero</span></span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord mathnormal">a</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.0574em;vertical-align:-0.686em;"></span><span class="mord">−</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">a</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">b</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">−</span><span class="mopen">(</span><span class="mord text"><span class="mord">constant</span></span><span class="mord text"><span class="mord">term</span></span><span class="mclose">)</span><span class="mord">/</span><span class="mopen">(</span><span class="mord text"><span class="mord">coefficient</span></span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord mathnormal">x</span><span class="mclose">)</span></span></span></span></span></span></div>
+<p>So even for a linear polynomial, the zero is tied to the coefficients. Later we find the same kind of link for quadratics.</p>
+
+<h2>3. The key idea for quadratics: the zero-product rule</h2>
+<p>If two numbers multiply to give 0, at least one of them must be 0. (Think: what times 5 gives 0? Only 0.) So:</p>
+<div class="big-eq typeset-equation"><span class="math-line"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>If</mtext><mi>A</mi><mo>×</mo><mi>B</mi><mo>=</mo><mn>0</mn><mo separator="true">,</mo><mtext>then</mtext><mi>A</mi><mo>=</mo><mn>0</mn><mtext>or</mtext><mi>B</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\text{If} A \times  B = 0, \text{then} A = 0 \text{or} B = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord">If</span></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord text"><span class="mord">then</span></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord">0</span><span class="mord text"><span class="mord">or</span></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span></span></span></div>
+<p>This is why <b>factorising</b> finds the zeroes. Once <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 3x − 4 is written as (x + 1)(x − 4), it is zero exactly when x + 1 = 0 or x − 4 = 0, that is, x = −1 or x = 4.</p>
+
+<h2>4. Method 1: splitting the middle term</h2>
+<p>For <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">ax^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord mathnormal">a</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> + bx + c, find <b>two numbers</b> that <b>multiply to a × c</b> and <b>add to b</b>. Split bx using them, then group.</p>
+<p><b>NCERT example: p(x) = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">2</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 8x + 6</b></p>
+<div class="reveal">
+  <div class="st">a × c = 2 × 6 = 12. We need two numbers with product <b>12</b> and sum <b>−8</b>: they are <b>−6 and −2</b>.</div>
+  <div class="st">Split: <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">2</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 8x + 6 = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">2</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 6x − 2x + 6</div>
+  <div class="st">Group: = 2x(x − 3) − 2(x − 3) = (2x − 2)(x − 3) = 2(x − 1)(x − 3)</div>
+  <div class="st">Zero when x − 1 = 0 or x − 3 = 0. <b>Zeroes: 1 and 3.</b></div>
+</div>
+<p><b>NCERT example: p(x) = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">3</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> + 5x − 2</b></p>
+<div class="reveal">
+  <div class="st">a × c = 3 × (−2) = −6. Product −6, sum +5: <b>6 and −1</b>.</div>
+  <div class="st"><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">3</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> + 6x − x − 2 = 3x(x + 2) − 1(x + 2) = (3x − 1)(x + 2)</div>
+  <div class="st">3x − 1 = 0 gives x = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>; x + 2 = 0 gives x = −2. <b>Zeroes: <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span> and −2.</b></div>
+</div>
+<div class="box tip"><span class="label">How to find the two numbers quickly</span><p>List the factor pairs of a × c. If a × c is <b>positive</b>, both numbers have the <b>same sign</b> as b. If a × c is <b>negative</b>, the signs are <b>different</b>, and the bigger one has the sign of b.</p></div>
+
+<div class="tool" id="sp">
+  <div class="lab-tag">Split-the-middle-term helper · enter a, b, c for ax² + bx + c (whole numbers)</div>
+  <div class="inrow">
+    <label>a <input id="sp-a" inputmode="numeric" value="6" style="width:70px"></label>
+    <label>b <input id="sp-b" inputmode="numeric" value="-7" style="width:70px"></label>
+    <label>c <input id="sp-c" inputmode="numeric" value="-3" style="width:70px"></label>
+    <button class="tbtn" id="sp-go" style="font-size:16px;padding:8px 16px">Factorise</button>
+    <div class="err" id="sp-e"></div>
+  </div>
+  <div class="pick" id="sp-q"></div>
+  <div class="obs" id="sp-o" aria-live="polite" style="line-height:1.8"></div>
+</div>
+
+<h2>5. Method 2: take out a common factor</h2>
+<p>When there is no constant term, x is common: <b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>u</mi><mo>=</mo><mn>4</mn><mi>u</mi><mo stretchy="false">(</mo><mi>u</mi><mo>+</mo><mn>2</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">4u^{2} + 8u = 4u(u + 2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">4</span><span class="mord mathnormal">u</span><span class="mopen">(</span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mclose">)</span></span></span></span></span></b>. So 4u = 0 or u + 2 = 0: <b>zeroes 0 and −2</b>.</p>
+<div class="box mist"><span class="label">Common mistake</span><p>Dividing both sides by u ("4u + 8 = 0, so u = −2") throws away the zero <b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span></span></b>. Never divide by the variable; factor it out instead.</p></div>
+
+<h2>6. Method 3: use an identity</h2>
+<p><b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mo stretchy="false">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">a^{2} - b^{2} = (a - b)(a + b).</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">b</span><span class="mclose">)</span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">b</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></span></b> For <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 3, think of 3 as (<span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">3</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span></span>)²:</p>
+<div class="big-eq typeset-equation"><span class="math-line"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>=</mo><mo stretchy="false">(</mo><mi>x</mi><mo>−</mo><msqrt><mn>3</mn></msqrt><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>x</mi><mo>+</mo><msqrt><mn>3</mn></msqrt><mo stretchy="false">)</mo><mo separator="true">,</mo><mtext>sothezeroesare</mtext><msqrt><mn>3</mn></msqrt><mtext>and</mtext><mo>−</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">x^{2} - 3 = (x - \sqrt{3})(x + \sqrt{3}), \text{so} \text{the} \text{zeroes} \text{are} \sqrt{3} \text{and} -\sqrt{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.9474em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.2061em;vertical-align:-0.25em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9561em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">3</span></span></span><span style="top:-2.9161em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.0839em;"><span></span></span></span></span></span><span class="mclose">)</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.2061em;vertical-align:-0.25em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9561em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">3</span></span></span><span style="top:-2.9161em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.0839em;"><span></span></span></span></span></span><span class="mclose">)</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord text"><span class="mord">so</span></span><span class="mord text"><span class="mord">the</span></span><span class="mord text"><span class="mord">zeroes</span></span><span class="mord text"><span class="mord">are</span></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9561em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">3</span></span></span><span style="top:-2.9161em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.0839em;"><span></span></span></span></span></span><span class="mord text"><span class="mord">and</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.0839em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9561em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">3</span></span></span><span style="top:-2.9161em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.0839em;"><span></span></span></span></span></span></span></span></span></span></span></div>
+<p>Zeroes don't have to be whole numbers or fractions; they can be irrational.</p>
+<p><b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">(a - b)^{2} = a^{2} - 2ab + b^{2}.</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord mathnormal">b</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mord mathnormal">ab</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></span></b> For <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><msup><mi>s</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4s^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">4</span><span class="mord"><span class="mord mathnormal">s</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 4s + 1 = (2s − 1)², both factors are the same, so both zeroes are the same: <b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mtext>and</mtext><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{2} \text{and} \frac{1}{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mord text"><span class="mord">and</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></b>. We say the polynomial has two <b>equal</b> (repeated) zeroes.</p>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>k is a zero of p(x) if p(k) = 0.</li>
+  <li>Zero of ax + b is −<span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>b</mi><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">\frac{b}{a}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2251em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8801em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">a</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">b</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>.</li>
+  <li>Factorise, then use: A × B = 0 means A = 0 or B = 0.</li>
+  <li>Split the middle term: two numbers with product ac and sum b.</li>
+  <li>Never divide by the variable; factor it out (or you lose the zero 0).</li>
+  <li><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − k = (x − <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>k</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{k}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1078em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9322em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span><span style="top:-2.8922em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1078em;"><span></span></span></span></span></span></span></span></span></span>)(x + <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>k</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{k}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1078em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9322em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span><span style="top:-2.8922em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1078em;"><span></span></span></span></span></span></span></span></span></span>); a perfect square gives two equal zeroes.</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="a" data-why="x² + 5x + 6 = (x + 2)(x + 3). Setting each factor to 0 gives x = −2 and x = −3. The signs flip when you solve x + 2 = 0.">
+  <p>1. The zeroes of <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> + 5x + 6 are</p>
+  <button data-k="a">(a) −2, −3</button>
+  <button data-k="b">(b) 2, 3</button>
+  <button data-k="c">(c) −1, −6</button>
+  <button data-k="d">(d) 1, 6</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="p(2) = 4 − 6 + 2 = 0. The others are not zeroes: p(−1) = 6, p(−2) = 12, p(3) = 2. (The other zero of this polynomial is 1, which is not one of the options.)">
+  <p>2. Which number is a zero of p(x) = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 3x + 2?</p>
+  <button data-k="a">(a) −1</button>
+  <button data-k="b">(b) −2</button>
+  <button data-k="c">(c) 2</button>
+  <button data-k="d">(d) 3</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the zeroes of <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">6x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">6</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 7x − 3.</summary>
+<div class="ans">a × c = −18; product −18, sum −7: −9 and 2. <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">6x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">6</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 9x + 2x − 3 = 3x(2x − 3) + 1(2x − 3) = (3x + 1)(2x − 3). Zeroes: <b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mtext>and</mtext><mfrac><mn>3</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{1}{3} \text{and} \frac{3}{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord">−</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mord text"><span class="mord">and</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Find the zeroes of <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">3</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − x − 4.</summary>
+<div class="ans">a × c = −12; product −12, sum −1: −4 and 3. <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">3</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 4x + 3x − 4 = x(3x − 4) + 1(3x − 4) = (x + 1)(3x − 4). Zeroes: <b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>1</mn><mtext>and</mtext><mfrac><mn>4</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">-1 \text{and} \frac{4}{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord">−</span><span class="mord">1</span><span class="mord text"><span class="mord">and</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Find the zeroes of <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">2</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 50 and of <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">5x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">5</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> + 10x.</summary>
+<div class="ans"><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">2</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 50 = 2(<span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 25) = 2(x − 5)(x + 5): zeroes <b>5, −5</b>. <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">5x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">5</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> + 10x = 5x(x + 2): zeroes <b>0, −2</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>If 3 is a zero of <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> + kx − 6, find k and the other zero.</summary>
+<div class="ans">p(3) = 9 + 3k − 6 = 0, so 3k = −3, <b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k = -1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">1</span></span></span></span></span></b>. Then <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − x − 6 = (x − 3)(x + 2): the other zero is <b>−2</b>.</div></details>
+
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>What is a zero of a polynomial?</summary><div class="ans">A real number k is a zero of p(x) if p(k) = 0. For example, −1 and 4 are zeroes of <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> − 3x − 4.</div></details>
+<details><summary>What is the zero of ax + b?</summary><div class="ans">x = −<span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>b</mi><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">\frac{b}{a}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2251em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8801em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">a</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">b</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, that is, −(constant term)/(coefficient of x).</div></details>
+<details><summary>What are the zeroes of <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><msup><mi>u</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4u^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">4</span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> + 8u?</summary><div class="ans"><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><msup><mi>u</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4u^{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">4</span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span></span> + 8u = 4u(u + 2), so the zeroes are 0 and −2.</div></details>
+</div>
+
+<nav class="next" aria-label="Section navigation">
+  <a href="/cbse/class-10/maths/polynomials/what-is-a-polynomial-degree-and-types"><small>Previous</small><b>← What is a polynomial?</b></a>
+  <a class="right" href="/cbse/class-10/maths/polynomials/geometrical-meaning-of-zeroes"><small>Next section</small><b>Zeroes on a graph →</b></a>
+</nav>
+
+</article>
+</main>
+</div>
+<script>
+/* hundredmarks – maths helpers. Everything responds to the student; nothing moves on its own. */
+function $(id){return document.getElementById(id);}
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t;}return a;}
+function lcm(a,b){return a/gcd(a,b)*b;}
+function isPrime(n){if(n<2||n%1)return false;for(var d=2;d*d<=n;d++)if(n%d===0)return false;return true;}
+/* {2:3,3:2,5:1} for 360 */
+function factorize(n){var f={},d=2;while(n>1&&d*d<=n){while(n%d===0){f[d]=(f[d]||0)+1;n/=d;}d++;}if(n>1)f[n]=(f[n]||0)+1;return f;}
+function primeList(n){var f=factorize(n),o=[];Object.keys(f).map(Number).sort(function(a,b){return a-b;}).forEach(function(p){for(var i=0;i<f[p];i++)o.push(p);});return o;}
+var SUP='⁰¹²³⁴⁵⁶⁷⁸⁹';
+function sup(k){return String(k).split('').map(function(c){return SUP[+c];}).join('');}
+/* "2³ × 3² × 5" */
+function powStr(f){var ks=Object.keys(f).map(Number).sort(function(a,b){return a-b;});if(!ks.length)return '1';return ks.map(function(p){return f[p]>1?p+sup(f[p]):String(p);}).join(' × ');}
+function fmtN(n){return n.toLocaleString('en-IN');}
+function readInt(id,lo,hi){var v=($(id).value||'').replace(/[, ]/g,'');if(!/^\d+$/.test(v))return null;v=+v;return(v>=lo&&v<=hi)?v:null;}
+
+/* Step-by-step reveal: <div class="reveal"><div class="st">…</div>…</div> */
+(function(){
+  document.querySelectorAll('.reveal').forEach(function(box){
+    var st=[].slice.call(box.querySelectorAll(':scope > .st'));if(!st.length)return;
+    var shown=1;
+    var bar=document.createElement('div');bar.className='rv-bar';
+    var b1=document.createElement('button');b1.className='tbtn';b1.type='button';
+    var b2=document.createElement('button');b2.className='tbtn';b2.type='button';b2.textContent='Show all steps';
+    var b3=document.createElement('button');b3.className='tbtn';b3.type='button';b3.textContent='Start again';
+    bar.appendChild(b1);bar.appendChild(b2);bar.appendChild(b3);box.appendChild(bar);
+    function upd(){st.forEach(function(e,i){e.hidden=i>=shown;});var left=st.length-shown;
+      b1.textContent=left?'Show next step ('+left+' left)':'All steps shown';b1.disabled=!left;b2.hidden=!left;b3.hidden=shown<2;}
+    b1.onclick=function(){if(shown<st.length){shown++;upd();}};
+    b2.onclick=function(){shown=st.length;upd();};
+    b3.onclick=function(){shown=1;upd();};
+    upd();
+  });
+})();
+
+/* Quick-check multiple choice: <div class="mcq" data-ans="b"><p>Q</p><button data-k="a">…</button>…<div class="fb"></div></div> */
+(function(){
+  document.querySelectorAll('.mcq').forEach(function(q){
+    var fb=q.querySelector('.fb'),ans=q.getAttribute('data-ans');
+    q.querySelectorAll('button[data-k]').forEach(function(b){
+      b.type='button';
+      b.onclick=function(){
+        q.querySelectorAll('button[data-k]').forEach(function(x){x.classList.remove('right','wrong');});
+        var ok=b.getAttribute('data-k')===ans;b.classList.add(ok?'right':'wrong');
+        if(ok)q.querySelector('button[data-k="'+ans+'"]').classList.add('right');
+        fb.innerHTML=(ok?'<span class="ok">Correct.</span> ':'<span class="bad">Not quite. Try again.</span> ')+(ok?(q.getAttribute('data-why')||''):'');
+      };
+    });
+  });
+})();
+
+/* Factor tree SVG. Splits by the smallest prime each time (left leaf = prime). */
+function factorTreeSVG(n,maxDepth){
+  var nodes=[],x0=40,dx=56,dy=58,depth=0,cur=n,y=28;
+  var s='',x=x0+40;
+  var steps=[];while(cur>1&&!isPrime(cur)&&steps.length<(maxDepth||99)){var p=primeList(cur)[0];steps.push([cur,p,cur/p]);cur=cur/p;}
+  var W=Math.max(260,x0+80+dx*(steps.length+1)),H=y+dy*(steps.length)+40;
+  var cx=x0+20;
+  function circ(cx,cy,v,prime){var w=Math.max(30,String(v).length*10+14);
+    return '<rect x="'+(cx-w/2)+'" y="'+(cy-15)+'" width="'+w+'" height="30" rx="15" fill="'+(prime?'#e8f5e9':'#fff')+'" stroke="'+(prime?'#2e7d32':'#9aa0ad')+'" stroke-width="1.6"/><text x="'+cx+'" y="'+(cy+5)+'" text-anchor="middle" font-size="15" font-weight="800" fill="'+(prime?'#2e7d32':'#1f2430')+'">'+fmtN(v)+'</text>';}
+  var px=cx+60,py=y;
+  s+=circ(px,py,n,isPrime(n));
+  steps.forEach(function(t,i){var ly=py+dy,lx=px-50,rx=px+50;
+    s+='<line x1="'+px+'" y1="'+(py+15)+'" x2="'+lx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/><line x1="'+px+'" y1="'+(py+15)+'" x2="'+rx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/>';
+    s+=circ(lx,ly,t[1],true)+circ(rx,ly,t[2],isPrime(t[2])||t[2]===1);
+    px=rx;py=ly;});
+  W=Math.max(W,px+60);
+  return {svg:'<svg viewBox="0 0 '+W+' '+(py+30)+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif" role="img" aria-label="Factor tree of '+n+'">'+s+'</svg>',steps:steps};
+}
+
+/* Graph of y = f(x). o: {xmin,xmax,ymin,ymax,W,H,marks:[[x,y,label]],color,label,grid:true} */
+function plotSVG(fns,o){
+  o=o||{};var xmin=o.xmin==null?-5:o.xmin,xmax=o.xmax==null?5:o.xmax,ymin=o.ymin==null?-5:o.ymin,ymax=o.ymax==null?5:o.ymax;
+  var W=o.W||420,H=o.H||300,pad=18;
+  function X(x){return pad+(x-xmin)/(xmax-xmin)*(W-2*pad);}
+  function Y(y){return H-pad-(y-ymin)/(ymax-ymin)*(H-2*pad);}
+  var s='<rect x="0" y="0" width="'+W+'" height="'+H+'" fill="#fff"/>';
+  if(o.grid!==false){for(var gx=Math.ceil(xmin);gx<=xmax;gx++)s+='<line x1="'+X(gx)+'" y1="'+Y(ymin)+'" x2="'+X(gx)+'" y2="'+Y(ymax)+'" stroke="#eef0f4"/>';
+    var st=(ymax-ymin)>24?5:1;for(var gy=Math.ceil(ymin/st)*st;gy<=ymax;gy+=st)s+='<line x1="'+X(xmin)+'" y1="'+Y(gy)+'" x2="'+X(xmax)+'" y2="'+Y(gy)+'" stroke="#eef0f4"/>';}
+  s+='<line x1="'+X(xmin)+'" y1="'+Y(0)+'" x2="'+X(xmax)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.4"/><line x1="'+X(0)+'" y1="'+Y(ymin)+'" x2="'+X(0)+'" y2="'+Y(ymax)+'" stroke="#1f2430" stroke-width="1.4"/>';
+  s+='<text x="'+(X(xmax)-4)+'" y="'+(Y(0)-6)+'" text-anchor="end" font-size="13" font-weight="800">x</text><text x="'+(X(0)+6)+'" y="'+(Y(ymax)+12)+'" font-size="13" font-weight="800">y</text>';
+  if(o.ticks){for(var tx=Math.ceil(xmin);tx<=xmax;tx++){if(!tx)continue;s+='<text x="'+X(tx)+'" y="'+(Y(0)+14)+'" text-anchor="middle" font-size="10" fill="#5b6272">'+String(tx).replace('-','−')+'</text>';}}
+  (Array.isArray(fns)?fns:[fns]).forEach(function(f,i){
+    var d='',pen=false,N=400;for(var k=0;k<=N;k++){var x=xmin+(xmax-xmin)*k/N,y=f(x);
+      if(!isFinite(y)||y>ymax+50||y<ymin-50){pen=false;continue;}
+      y=Math.max(ymin-1,Math.min(ymax+1,y));d+=(pen?'L':'M')+X(x).toFixed(1)+','+Y(y).toFixed(1);pen=true;}
+    s+='<path d="'+d+'" fill="none" stroke="'+((o.colors&&o.colors[i])||'#1d6fd6')+'" stroke-width="2.6" clip-path="url(#pc'+(o.id||'')+')"/>';});
+  (o.vlines||[]).forEach(function(v,i){if(v[0]<xmin||v[0]>xmax)return;s+='<line x1="'+X(v[0])+'" y1="'+Y(ymin)+'" x2="'+X(v[0])+'" y2="'+Y(ymax)+'" stroke="'+(v[1]||'#1d6fd6')+'" stroke-width="2.6"/>';});
+  (o.polys||[]).forEach(function(pg){s+='<polygon points="'+pg[0].map(function(p){return X(p[0])+','+Y(p[1]);}).join(' ')+'" fill="'+(pg[1]||'rgba(29,111,214,.18)')+'"/>';});
+  (o.marks||[]).forEach(function(m){s+='<circle cx="'+X(m[0])+'" cy="'+Y(m[1])+'" r="5.5" fill="#c62828" stroke="#fff" stroke-width="1.5"/>'+(m[2]?'<text x="'+X(m[0])+'" y="'+(Y(m[1])+(m[3]||-10))+'" text-anchor="middle" font-size="12" font-weight="800" fill="#c62828">'+m[2]+'</text>':'');});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(o.label||'graph')+'"><defs><clipPath id="pc'+(o.id||'')+'"><rect x="'+pad+'" y="'+pad+'" width="'+(W-2*pad)+'" height="'+(H-2*pad)+'"/></clipPath></defs>'+s+'</svg>';
+}
+/* real roots of ax^2+bx+c */
+function quadRoots(a,b,c){var D=b*b-4*a*c;if(Math.abs(D)<1e-9)return[-b/(2*a)];if(D<0)return[];var r=Math.sqrt(D);return[(-b-r)/(2*a),(-b+r)/(2*a)].sort(function(p,q){return p-q;});}
+/* nice number formatting: 1.5, −2, 0.333… */
+function nf(x){if(Math.abs(x)<1e-9)x=0;var r=Math.round(x*1000)/1000;var s=(Math.abs(r-x)>1e-9?'≈ ':'')+String(r);return s.replace('-','−');}
+/* fraction from decimal (small denominators) */
+function frac(x){if(Math.abs(x-Math.round(x))<1e-9)return String(Math.round(x)).replace('-','−');for(var q=2;q<=24;q++){var p=x*q;if(Math.abs(p-Math.round(p))<1e-9){return (p<0?'−':'')+Math.abs(Math.round(p))+'/'+q;}}return nf(x);}
+
+/* "x² − 3x − 4" from coefficients (numbers), variable v */
+function polyStr(cs,v){v=v||'x';var n=cs.length-1,out='';cs.forEach(function(c,i){var p=n-i;if(Math.abs(c)<1e-12)return;var a=Math.abs(c),s=out?(c<0?' − ':' + '):(c<0?'−':'');var num=(a===1&&p>0)?'':nf(a).replace('≈ ','');out+=s+num+(p>1?v+SUP_(p):p===1?v:'');});return out||'0';}
+function SUP_(p){return p===2?'²':p===3?'³':sup(p);}
+
+/* Exact fractions: Q(n,d) -> {n,d}; operations return reduced fractions */
+function Q(n,d){d=d==null?1:d;if(d<0){n=-n;d=-d;}var g=gcd(n,d)||1;return {n:n/g,d:d/g};}
+function Qp(t){t=String(t).trim().replace(/−/g,'-');var m=t.match(/^(-?\d+)(?:\.(\d+))?(?:\/(\d+))?$/);if(!m)return null;var n,d;if(m[2]){d=Math.pow(10,m[2].length);n=parseInt(m[1]+m[2],10);if(m[1][0]==='-'&&n>0)n=-n;}else{n=+m[1];d=1;}if(m[3])d*=+m[3];if(!d)return null;return Q(n,d);}
+function Qadd(a,b){return Q(a.n*b.d+b.n*a.d,a.d*b.d);}
+function Qsub(a,b){return Q(a.n*b.d-b.n*a.d,a.d*b.d);}
+function Qmul(a,b){return Q(a.n*b.n,a.d*b.d);}
+function Qdiv(a,b){return Q(a.n*b.d,a.d*b.n);}
+function Qz(a){return a.n===0;}
+function Qs(a){return (a.n<0?'−':'')+Math.abs(a.n)+(a.d===1?'':'/'+a.d);}
+/* term "3x", "−y", "(2/3)x" with sign handling; first=true omits leading + */
+function Qterm(c,v,first){if(Qz(c))return '';var neg=c.n<0,ab=Q(Math.abs(c.n),c.d),m=(ab.n===1&&ab.d===1&&v)?'':(ab.d===1?String(ab.n):'('+ab.n+'/'+ab.d+')');return (first?(neg?'−':''):(neg?' − ':' + '))+m+(v||'');}
+function Qeq(a,b,c,vx,vy){vx=vx||'x';vy=vy||'y';var s=Qterm(a,vx,true);s+=Qterm(b,vy,!s);return (s||'0')+' = '+Qs(c);}
+/* ---- exact quadratic helpers (Ch4) ---- */
+function sqf(n){var k=1,m=n;for(var d=2;d*d<=m;d++){while(m%(d*d)===0){m/=d*d;k*=d;}}return[k,m];}
+function surdStr(k,m){return m===1?String(k):(k===1?'':k)+'√'+m;}
+function mn(x){return String(x).replace('-','−');}
+/* integer a,b,c (a≠0) -> {D,type:'two'|'equal'|'none',exact:[str],v:[num],surd:[k,m]|null} */
+function quadExact(a,b,c){
+  var D=b*b-4*a*c,o={D:D,v:quadRoots(a,b,c),surd:null};
+  if(D<0){o.type='none';o.exact=[];return o;}
+  if(D===0){o.type='equal';var r=Q(-b,2*a);o.exact=[Qs(r),Qs(r)];return o;}
+  o.type='two';var s=Math.round(Math.sqrt(D));
+  if(s*s===D){var r1=Q(-b+s,2*a),r2=Q(-b-s,2*a);o.exact=a>0?[Qs(r1),Qs(r2)]:[Qs(r2),Qs(r1)];o.rational=true;return o;}
+  var km=sqf(D),k=km[0],m=km[1];o.surd=km;var g=gcd(gcd(Math.abs(b),k),Math.abs(2*a));
+  var bb=-b/g,kk=k/g,den=2*a/g;if(den<0){bb=-bb;den=-den;}
+  function one(sg){var t=(bb?mn(bb)+(sg>0?' + ':' − '):(sg>0?'':'−'))+surdStr(kk,m);return den===1?t:'('+t+')/'+den;}
+  o.exact=[one(1),one(-1)];o.pm=(den===1?'':'(')+(bb?mn(bb)+' ± ':'±')+surdStr(kk,m)+(den===1?'':')/'+den);return o;}
+/* ---- bar chart for sequences (Ch5) ---- vals: numbers, labels: strings */
+function barsSVG(vals,o){o=o||{};var n=vals.length,bw=Math.max(18,Math.min(44,520/n)),W=50+n*bw,H=o.H||210,pt=22,pb=34;
+  var vmin=Math.min(0,Math.min.apply(null,vals)),vmax=Math.max(0,Math.max.apply(null,vals));if(vmax===vmin)vmax=vmin+1;
+  function Y(v){return pt+(vmax-v)/(vmax-vmin)*(H-pt-pb);}
+  var s='<line x1="30" y1="'+Y(0)+'" x2="'+(W-10)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.3"/>',pts=[];
+  vals.forEach(function(v,i){var x=34+i*bw,y=Math.min(Y(v),Y(0)),h=Math.abs(Y(v)-Y(0));
+    s+='<rect x="'+x+'" y="'+y+'" width="'+(bw-6)+'" height="'+Math.max(h,1)+'" rx="3" fill="'+(o.colors&&o.colors[i]||(v<0?'#e57373':'#64a0e8'))+'"/>';
+    if(o.labels&&n<=16)s+='<text x="'+(x+(bw-6)/2)+'" y="'+(v<0?Y(v)+13:Y(v)-5)+'" text-anchor="middle" font-size="'+(bw<30?9:11)+'" font-weight="800">'+o.labels[i]+'</text>';
+    if(n<=20||i%5===0)s+='<text x="'+(x+(bw-6)/2)+'" y="'+(H-10)+'" text-anchor="middle" font-size="10" fill="#5b6272">'+(o.idx?o.idx(i):'a'+(i+1))+'</text>';
+    pts.push((x+(bw-6)/2)+','+Y(v));});
+  if(o.line!==false&&n>1)s+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="#c62828" stroke-width="1.6" stroke-dasharray="5 4"/>';
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px;background:#fff" role="img" aria-label="'+(o.label||'bar chart of terms')+'">'+s+'</svg>';}
+/* ---- geometry diagrams (Ch6+) ----
+ spec: {pts:{A:[x,y],...} (maths coords, y up), circ:[['O',r,{color,dash,w,fill}]], segs:[['A','B',opts?]], lens:[['A','B','3 cm',side±1]], ang:[['B','A','C','60°',n]], right:[['A','D','B']], par:[['D','E',k]], fill:[['A','B','C','rgba()']], hide:['X'], W, label}
+ opts: {dash:true,color:'#…',w:2} */
+function geoSVG(S){
+  var P=S.pts,ks=Object.keys(P),W=S.W||360,pad=S.pad||(S.lens&&S.lens.length?46:30),xs=ks.map(function(k){return P[k][0];}),ys=ks.map(function(k){return P[k][1];});
+  (S.circ||[]).forEach(function(c){var o=P[c[0]];xs.push(o[0]-c[1],o[0]+c[1]);ys.push(o[1]-c[1],o[1]+c[1]);});
+  var x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs),y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys),sc=(W-2*pad)/Math.max(x1-x0,1e-9);
+  var H=S.H||Math.round((y1-y0)*sc+2*pad);if(S.H)sc=Math.min(sc,(H-2*pad)/Math.max(y1-y0,1e-9));
+  function X(p){return pad+(p[0]-x0)*sc;}function Y(p){return H-pad-(p[1]-y0)*sc;}
+  var cx=xs.reduce(function(a,b){return a+b;},0)/ks.length,cy=ys.reduce(function(a,b){return a+b;},0)/ks.length,s='';
+  (S.circ||[]).forEach(function(c){var o=c[2]||{};s+='<circle cx="'+X(P[c[0]])+'" cy="'+Y(P[c[0]])+'" r="'+c[1]*sc+'" fill="'+(o.fill||'none')+'" stroke="'+(o.color||'#6d28d9')+'" stroke-width="'+(o.w||2.2)+'"'+(o.dash?' stroke-dasharray="6 5"':'')+'/>';});
+  (S.fill||[]).forEach(function(f){var pts=f.slice(0,-1),col=f[f.length-1];s+='<polygon points="'+pts.map(function(k){return X(P[k])+','+Y(P[k]);}).join(' ')+'" fill="'+col+'"/>';});
+  (S.segs||[]).forEach(function(g){var a=P[g[0]],b=P[g[1]],o=g[2]||{};s+='<line x1="'+X(a)+'" y1="'+Y(a)+'" x2="'+X(b)+'" y2="'+Y(b)+'" stroke="'+(o.color||'#1d6fd6')+'" stroke-width="'+(o.w||2.2)+'"'+(o.dash?' stroke-dasharray="6 5"':'')+' stroke-linecap="round"/>';});
+  (S.par||[]).forEach(function(g){var a=P[g[0]],b=P[g[1]],n=g[2]||1,mx=(X(a)+X(b))/2,my=(Y(a)+Y(b))/2,ang=Math.atan2(Y(b)-Y(a),X(b)-X(a));
+    for(var i=0;i<n;i++){var ox=mx+Math.cos(ang)*(i*7-(n-1)*3.5),oy=my+Math.sin(ang)*(i*7-(n-1)*3.5);
+      s+='<path d="M'+(ox-7*Math.cos(ang-0.5))+','+(oy-7*Math.sin(ang-0.5))+' L'+ox+','+oy+' L'+(ox-7*Math.cos(ang+0.5))+','+(oy-7*Math.sin(ang+0.5))+'" fill="none" stroke="#c62828" stroke-width="2"/>';}});
+  (S.right||[]).forEach(function(r){var a=P[r[0]],v=P[r[1]],b=P[r[2]],ux=X(a)-X(v),uy=Y(a)-Y(v),wx=X(b)-X(v),wy=Y(b)-Y(v),lu=Math.hypot(ux,uy),lw=Math.hypot(wx,wy),k=11;
+    ux*=k/lu;uy*=k/lu;wx*=k/lw;wy*=k/lw;s+='<path d="M'+(X(v)+ux)+','+(Y(v)+uy)+' L'+(X(v)+ux+wx)+','+(Y(v)+uy+wy)+' L'+(X(v)+wx)+','+(Y(v)+wy)+'" fill="none" stroke="#5b6272" stroke-width="1.5"/>';});
+  (S.ang||[]).forEach(function(r){var a=P[r[0]],v=P[r[1]],b=P[r[2]],n=r[4]||1,a1=Math.atan2(Y(a)-Y(v),X(a)-X(v)),a2=Math.atan2(Y(b)-Y(v),X(b)-X(v)),d=a2-a1;
+    while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;
+    var R0=r[5]||16;for(var i=0;i<n;i++){var R=R0+i*4,sx=X(v)+R*Math.cos(a1),sy=Y(v)+R*Math.sin(a1),ex=X(v)+R*Math.cos(a1+d),ey=Y(v)+R*Math.sin(a1+d);
+      s+='<path d="M'+sx+','+sy+' A'+R+','+R+' 0 0,'+(d>0?1:0)+' '+ex+','+ey+'" fill="none" stroke="#e08a00" stroke-width="1.8"/>';}
+    if(r[3]){var m=a1+d*(r[7]||0.5),R2=r[6]||(R0+18);s+='<text x="'+(X(v)+R2*Math.cos(m))+'" y="'+(Y(v)+R2*Math.sin(m)+4)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#b26a00">'+r[3]+'</text>';}});
+  (S.lens||[]).forEach(function(l){var a=P[l[0]],b=P[l[1]],mx=(X(a)+X(b))/2,my=(Y(a)+Y(b))/2,dx=X(b)-X(a),dy=Y(b)-Y(a),L=Math.hypot(dx,dy),nx=-dy/L,ny=dx/L;
+    var sg=l[3]||(((mx-X([cx,cy]))*nx+(my-Y([cx,cy]))*ny)>=0?1:-1),hx=nx*sg,anc=hx>0.6?'start':hx<-0.6?'end':'middle',off=anc==='middle'?13:8;s+='<text x="'+(mx+nx*off*sg)+'" y="'+(my+ny*off*sg+4)+'" text-anchor="'+anc+'" font-size="12" font-weight="700" fill="#1f2430">'+l[2]+'</text>';});
+  ks.forEach(function(k){if((S.hide||[]).indexOf(k)>=0)return;var p=P[k],dx=p[0]-cx,dy=p[1]-cy,L=Math.hypot(dx,dy)||1,o=(S.off&&S.off[k])||[dx/L,dy/L];
+    s+='<circle cx="'+X(p)+'" cy="'+Y(p)+'" r="2.6" fill="#1f2430"/><text x="'+(X(p)+o[0]*14)+'" y="'+(Y(p)-o[1]*14+5)+'" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2430">'+k+'</text>';});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;background:#fff;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(S.label||'geometry figure')+'">'+s+'</svg>';
+}
+function drawFigs(F){Object.keys(F).forEach(function(id){var el=$(id);if(el)el.innerHTML=geoSVG(F[id]);});}
+/* ---- coordinate-plane diagrams (Ch7) ----
+ o: {xmin,xmax,ymin,ymax,W, pts:[[x,y,'A(1, 2)',dx,dy,color]], segs:[[x1,y1,x2,y2,color,dash]], polys:[[[x,y]...],fill], step, label} */
+function gridSVG(o){
+  var xmin=o.xmin,xmax=o.xmax,ymin=o.ymin,ymax=o.ymax,W=o.W||380,pad=26,sc=(W-2*pad)/(xmax-xmin),H=Math.round((ymax-ymin)*sc+2*pad),st=o.step||1;
+  function X(x){return pad+(x-xmin)*sc;}function Y(y){return H-pad-(y-ymin)*sc;}
+  var s='<rect width="'+W+'" height="'+H+'" fill="#fff"/>',lab=sc*st>=16;
+  for(var gx=Math.ceil(xmin/st)*st;gx<=xmax+1e-9;gx+=st)s+='<line x1="'+X(gx)+'" y1="'+Y(ymin)+'" x2="'+X(gx)+'" y2="'+Y(ymax)+'" stroke="#e8ecf2"/>';
+  for(var gy=Math.ceil(ymin/st)*st;gy<=ymax+1e-9;gy+=st)s+='<line x1="'+X(xmin)+'" y1="'+Y(gy)+'" x2="'+X(xmax)+'" y2="'+Y(gy)+'" stroke="#e8ecf2"/>';
+  if(ymin<=0&&ymax>=0)s+='<line x1="'+X(xmin)+'" y1="'+Y(0)+'" x2="'+X(xmax)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.4"/><text x="'+(X(xmax)-4)+'" y="'+(Y(0)-6)+'" text-anchor="end" font-size="13" font-weight="800">x</text>';
+  if(xmin<=0&&xmax>=0)s+='<line x1="'+X(0)+'" y1="'+Y(ymin)+'" x2="'+X(0)+'" y2="'+Y(ymax)+'" stroke="#1f2430" stroke-width="1.4"/><text x="'+(X(0)+6)+'" y="'+(Y(ymax)+12)+'" font-size="13" font-weight="800">y</text>';
+  if(lab&&ymin<=0&&ymax>=0)for(gx=Math.ceil(xmin/st)*st;gx<=xmax+1e-9;gx+=st){if(Math.abs(gx)<1e-9)continue;s+='<text x="'+X(gx)+'" y="'+(Y(0)+13)+'" text-anchor="middle" font-size="9.5" fill="#6b7280">'+mn(+gx.toFixed(2))+'</text>';}
+  if(lab&&xmin<=0&&xmax>=0)for(gy=Math.ceil(ymin/st)*st;gy<=ymax+1e-9;gy+=st){if(Math.abs(gy)<1e-9)continue;s+='<text x="'+(X(0)-4)+'" y="'+(Y(gy)+3)+'" text-anchor="end" font-size="9.5" fill="#6b7280">'+mn(+gy.toFixed(2))+'</text>';}
+  (o.polys||[]).forEach(function(p){s+='<polygon points="'+p[0].map(function(q){return X(q[0])+','+Y(q[1]);}).join(' ')+'" fill="'+(p[1]||'rgba(29,111,214,.12)')+'"/>';});
+  (o.segs||[]).forEach(function(g){s+='<line x1="'+X(g[0])+'" y1="'+Y(g[1])+'" x2="'+X(g[2])+'" y2="'+Y(g[3])+'" stroke="'+(g[4]||'#1d6fd6')+'" stroke-width="2.2"'+(g[5]?' stroke-dasharray="6 5"':'')+' stroke-linecap="round"/>';});
+  (o.pts||[]).forEach(function(p){var dx=p[3]==null?0:p[3],dy=p[4]==null?-10:p[4];s+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="4.2" fill="'+(p[5]||'#c62828')+'" stroke="#fff" stroke-width="1.3"/>'+(p[2]?'<text x="'+(X(p[0])+dx)+'" y="'+(Y(p[1])+dy)+'" text-anchor="middle" font-size="12" font-weight="800" fill="'+(p[5]||'#c62828')+'">'+p[2]+'</text>':'');});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(o.label||'coordinate plane')+'">'+s+'</svg>';}
+/* bounds helper: pts [[x,y]...] -> {xmin..} with margin, square-ish */
+function gridBounds(P,m){m=m==null?1:m;var xs=P.map(function(p){return p[0];}).concat([0]),ys=P.map(function(p){return p[1];}).concat([0]);
+  return{xmin:Math.floor(Math.min.apply(null,xs))-m,xmax:Math.ceil(Math.max.apply(null,xs))+m,ymin:Math.floor(Math.min.apply(null,ys))-m,ymax:Math.ceil(Math.max.apply(null,ys))+m};}
+/* exact distance string from squared integer-or-rational distance (Q) */
+function rootStr(q){if(q.n===0)return '0';if(q.d===1){var km=sqf(q.n);return km[1]===1?String(km[0]):surdStr(km[0],km[1]);}var km1=sqf(q.n*q.d);return km1[1]===1?Qs(Q(km1[0],q.d)):'('+surdStr(km1[0],km1[1])+')/'+q.d;}
+
+(function(){
+var Q=$('sp-q');
+[[2,-8,6],[3,5,-2],[6,-7,-3],[1,-2,-8],[4,-4,1],[4,8,0],[1,0,-15],[1,1,1]].forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=poly(t[0],t[1],t[2]);b.onclick=function(){$('sp-a').value=t[0];$('sp-b').value=t[1];$('sp-c').value=t[2];run();};Q.appendChild(b);});
+function sg(n){return n<0?' − '+Math.abs(n):' + '+n;}
+function cf(n,v,first){if(n===0)return '';var a=Math.abs(n),s=(n<0?(first?'−':' − '):(first?'':' + '));return s+(a===1&&v?'':a)+v;}
+function poly(a,b,c){var s=cf(a,'x²',true)+cf(b,'x',false)+(c?(c<0?' − ':' + ')+Math.abs(c):'');return s||'0';}
+function lin(p,q,v){v=v||'x';return '('+(p===1?'':p===-1?'−':String(p).replace('-','−'))+v+(q<0?' − '+(-q):q>0?' + '+q:'')+')';}
+function ri(id){var v=($(id).value||'').trim().replace('−','-');return /^-?\d+$/.test(v)?parseInt(v,10):null;}
+function run(){
+  var a=ri('sp-a'),b=ri('sp-b'),c=ri('sp-c'),O=$('sp-o');$('sp-e').textContent='';
+  if(a===null||b===null||c===null||a===0||Math.abs(a)>99||Math.abs(b)>999||Math.abs(c)>999){$('sp-e').textContent='Enter whole numbers, with a not 0 (up to 2–3 digits).';O.innerHTML='';return;}
+  var L=['<b>'+poly(a,b,c)+'</b>'];
+  if(c===0){var g=gcd(a,b);if(a<0)g=-g;L.push('No constant term, so take out the common factor '+(g===1?'':g)+'x:');
+    L.push(poly(a,b,c)+' = '+(g===1?'':g===-1?'−':g)+'x'+lin(a/g,b/g));L.push('Zeroes: x = 0 and x = '+frac(-b/a)+'.');O.innerHTML=L.join('<br>');return;}
+  var P=a*c,m=null,n=null;
+  for(var i=1;i<=Math.abs(P)||i===1;i++){if(P!==0&&P%i)continue;var j=P/i;[[i,j],[-i,-j]].forEach(function(t){if(m===null&&t[0]+t[1]===b){m=t[0];n=t[1];}});if(m!==null)break;if(i>Math.abs(P))break;}
+  L.push('a × c = '+a+' × '+String(c).replace('-','−')+' = '+String(P).replace('-','−')+'. We need two numbers with product '+String(P).replace('-','−')+' and sum '+String(b).replace('-','−')+'.');
+  if(m===null){
+    var r=quadRoots(a,b,c);
+    L.push('<span class="bad">No such pair of whole numbers exists</span>, so this cannot be split with whole numbers.');
+    if(b===0&&c*a<0){L.push('But it has the form ax² − k: use a² − b² = (a − b)(a + b). Zeroes: x = ±√'+frac(-c/a)+', that is, '+nf(r[1])+' and '+nf(r[0])+'.');}
+    else if(!r.length)L.push('In fact this polynomial has <b>no real zeroes</b> at all: its graph never meets the x-axis (see the next page).');
+    else L.push('Its zeroes are not rational: about '+r.map(nf).join(' and ')+'. (You will find such zeroes with the quadratic formula in Chapter 4.)');
+    O.innerHTML=L.join('<br>');return;}
+  if(Math.abs(m)<Math.abs(n)||(Math.abs(m)===Math.abs(n)&&m>n)){var t=m;m=n;n=t;}
+  L.push('The numbers are <b>'+String(m).replace('-','−')+'</b> and <b>'+String(n).replace('-','−')+'</b> (check: '+String(m).replace('-','−')+' × '+String(n).replace('-','−')+' = '+String(P).replace('-','−')+', '+String(m).replace('-','−')+' + '+String(n).replace('-','−')+' = '+String(b).replace('-','−')+').');
+  L.push('Split: '+cf(a,'x²',true)+cf(m,'x',false)+cf(n,'x',false)+(c<0?' − ':' + ')+Math.abs(c));
+  var g1=gcd(a,m);if(a<0)g1=-g1;var p=a/g1,q=m/g1,g2=n/p;
+  if(Math.abs(g2-Math.round(g2))<1e-9&&Math.abs(g2*q-c)<1e-9){
+    L.push('Group: '+(g1===1?'':g1===-1?'−':g1)+'x'+lin(p,q)+(g2<0?' − ':' + ')+Math.abs(g2)+lin(p,q));
+    L.push('= '+lin(g1,g2)+lin(p,q));
+  }
+  var r1=-q/p,r2=-g2/g1;var zs=[r1,r2].sort(function(x,y){return x-y;});
+  L.push(Math.abs(r1-r2)<1e-9?'Zeroes: <b>'+frac(r1)+'</b> and <b>'+frac(r2)+'</b> (two equal zeroes: a perfect square).':'Zeroes: <b>'+frac(zs[0])+'</b> and <b>'+frac(zs[1])+'</b>.');
+  O.innerHTML=L.join('<br>');
+}
+$('sp-go').onclick=run;['sp-a','sp-b','sp-c'].forEach(function(id){$(id).addEventListener('keydown',function(e){if(e.key==='Enter')run();});});run();
+})();
+
+</script>
+<footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 10 Science Chapters 1–4 and 9–12, and Maths Chapters 1–10.</p></div></footer></body>
+</html>

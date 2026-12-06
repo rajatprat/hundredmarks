@@ -1,0 +1,201 @@
+<!--META
+{
+ "slug": "distance-formula-applications",
+ "short": "Using the distance formula",
+ "minutes": 24,
+ "title": "Distance Formula Questions: Collinear, Triangle, Square, Equidistant",
+ "description": "Use the distance formula to test collinearity, identify triangles and quadrilaterals, and find equidistant points. NCERT Examples 1–5, Ex 7.1 Q3–Q10.",
+ "h1": "Using the Distance Formula",
+ "teaches": [
+  "Collinear points: the two shorter distances add up to the longest",
+  "Type of triangle: isosceles, equilateral, right-angled",
+  "Type of quadrilateral: square, rhombus, rectangle, parallelogram",
+  "Equidistant points and the perpendicular bisector",
+  "Finding an unknown coordinate from a distance",
+  "NCERT Examples 1–5 and Exercise 7.1 Q3–Q10"
+ ],
+ "faqs": [
+  [
+   "How do you check if three points are collinear using the distance formula?",
+   "Find the three distances AB, BC and AC. The points are collinear if the sum of the two smaller distances equals the largest one. If the sum is greater, they form a triangle."
+  ],
+  [
+   "How do you prove four points form a square using the distance formula?",
+   "Show that all four sides are equal and the two diagonals are equal. (Equal sides with unequal diagonals give a rhombus.)"
+  ],
+  [
+   "How do you find a point equidistant from two points?",
+   "Let the point be P(x, y). Set PA² = PB² and expand. On an axis, use (x, 0) or (0, y) so there is only one unknown."
+  ]
+ ]
+}
+META-->
+<p>With one formula you can now answer many geometry questions just from coordinates. The trick in every case: <b>find the right distances, then use a fact about shapes</b>.</p>
+<div class="box tip"><span class="label">Work with squares</span><p>Comparing distances? Compare their <b>squares</b> instead (AB² = 34 is easier than AB = √34). Equal squares mean equal distances.</p></div>
+
+<h2>1. Are three points collinear?</h2>
+<p>If A, B, C lie on one line with B between them, then <b>AB + BC = AC</b>. If they form a triangle, the two shorter sides add up to <b>more</b> than the longest.</p>
+<p><b>NCERT Example 3. Ashima, Bharti and Camella sit at A(3, 1), B(6, 4) and C(8, 6). Are they in a line?</b></p>
+<div class="reveal">
+  <div class="st">AB = √(9 + 9) = √18 = 3√2. BC = √(4 + 4) = √8 = 2√2. AC = √(25 + 25) = √50 = 5√2.</div>
+  <div class="st">AB + BC = 3√2 + 2√2 = 5√2 = AC. So A, B, C are <b>collinear</b>: they sit in a line.</div>
+</div>
+<p><b>NCERT Ex 7.1, Q3. Are (1, 5), (2, 3) and (−2, −11) collinear?</b></p>
+<div class="reveal">
+  <div class="st">AB = √(1 + 4) = √5 ≈ 2.24. BC = √(16 + 196) = √212 = 2√53 ≈ 14.56. AC = √(9 + 256) = √265 ≈ 16.28.</div>
+  <div class="st">AB + BC ≈ 16.80, which is not equal to AC ≈ 16.28. <b>Not collinear</b> (they form a triangle).</div>
+</div>
+
+<h2>2. What kind of triangle?</h2>
+<table>
+  <thead><tr><th>Sides found</th><th>Triangle</th></tr></thead>
+  <tbody>
+    <tr><td>All three equal</td><td>equilateral</td></tr>
+    <tr><td>Two equal</td><td>isosceles</td></tr>
+    <tr><td>Square of the longest = sum of squares of the other two</td><td>right-angled (converse of Pythagoras)</td></tr>
+    <tr><td>None of these</td><td>scalene</td></tr>
+  </tbody>
+</table>
+<p><b>NCERT Example 1. Do (3, 2), (−2, −3), (2, 3) form a triangle? What kind?</b></p>
+<div class="reveal">
+  <div class="st">PQ² = 25 + 25 = 50, QR² = 16 + 36 = 52, PR² = 1 + 1 = 2. So PQ ≈ 7.07, QR ≈ 7.21, PR ≈ 1.41.</div>
+  <div class="st">Any two add to more than the third (1.41 + 7.07 &gt; 7.21): it is a <b>triangle</b>.</div>
+  <div class="st">PQ² + PR² = 50 + 2 = 52 = QR². By the converse of Pythagoras, ∠P = 90°: a <b>right triangle</b>.</div>
+</div>
+<p><b>NCERT Ex 7.1, Q4. Are (5, −2), (6, 4), (7, −2) the vertices of an isosceles triangle?</b></p>
+<div class="reveal"><div class="st">AB² = 1 + 36 = 37, BC² = 1 + 36 = 37, AC² = 4 + 0 = 4. AB = BC = √37: <b>yes, isosceles</b>.</div></div>
+
+<h2>3. What kind of quadrilateral?</h2>
+<p>Take the points <b>in the given order</b> as A, B, C, D. Find the four sides AB, BC, CD, DA and the two diagonals AC, BD.</p>
+<table>
+  <thead><tr><th>Sides</th><th>Diagonals</th><th>Shape</th></tr></thead>
+  <tbody>
+    <tr><td>all four equal</td><td>equal</td><td><b>square</b></td></tr>
+    <tr><td>all four equal</td><td>not equal</td><td><b>rhombus</b></td></tr>
+    <tr><td>opposite sides equal</td><td>equal</td><td><b>rectangle</b></td></tr>
+    <tr><td>opposite sides equal</td><td>not equal</td><td><b>parallelogram</b></td></tr>
+  </tbody>
+</table>
+<div class="box warn"><span class="label">Check for collinear points first</span><p>If three of the four points are on a line, there is <b>no quadrilateral</b> at all (Ex 7.1 Q6(ii) below).</p></div>
+<p><b>NCERT Example 2. Show that (1, 7), (4, 2), (−1, −1), (−4, 4) form a square.</b></p>
+<div class="reveal">
+  <div class="st">AB² = 9 + 25 = 34, BC² = 25 + 9 = 34, CD² = 9 + 25 = 34, DA² = 25 + 9 = 34. All sides √34.</div>
+  <div class="st">AC² = 4 + 64 = 68, BD² = 64 + 4 = 68. Diagonals equal. So ABCD is a <b>square</b>.</div>
+</div>
+<p><b>NCERT Ex 7.1, Q5. Four friends sit at A(3, 4), B(6, 7), C(9, 4), D(6, 1). Champa says ABCD is a square; Chameli disagrees. Who is right?</b></p>
+<div class="reveal">
+  <div class="st">AB² = 9 + 9 = 18, BC² = 9 + 9 = 18, CD² = 9 + 9 = 18, DA² = 9 + 9 = 18: all sides 3√2.</div>
+  <div class="st">AC = √36 = 6, BD = √36 = 6: diagonals equal. ABCD is a square: <b>Champa is right</b>.</div>
+</div>
+<p><b>NCERT Ex 7.1, Q6. Name the quadrilateral, if any.</b></p>
+<p>(i) (−1, −2), (1, 0), (−1, 2), (−3, 0)</p>
+<div class="reveal"><div class="st">All sides √8; diagonals AC = 4, BD = 4. <b>Square</b>.</div></div>
+<p>(ii) (−3, 5), (3, 1), (0, 3), (−1, −4)</p>
+<div class="reveal">
+  <div class="st">Check A(−3, 5), B(3, 1), C(0, 3): AB = √52 = 2√13, BC = √13, AC = √13. AC + CB = √13 + √13 = 2√13 = AB.</div>
+  <div class="st">A, C, B are collinear, so these points do <b>not form a quadrilateral</b>.</div>
+</div>
+<p>(iii) (4, 5), (7, 6), (4, 3), (1, 2)</p>
+<div class="reveal">
+  <div class="st">AB = √10, BC = √18, CD = √10, DA = √18: opposite sides equal.</div>
+  <div class="st">Diagonals AC = 2, BD = √52: not equal. So it is a <b>parallelogram</b> (not a rectangle).</div>
+</div>
+
+<div class="tool" id="sh">
+  <div class="lab-tag">Shape identifier · type 3 or 4 points, in order</div>
+  <div class="inrow" style="gap:8px;align-items:center"><input id="sh-in" value="(1, 7) (4, 2) (-1, -1) (-4, 4)" style="width:min(100%,330px)">
+    <button class="tbtn" id="sh-go" style="font-size:16px;padding:8px 16px">Identify</button><div class="err" id="sh-e"></div></div>
+  <div class="pick" id="sh-q"></div>
+  <div id="sh-g" style="margin:8px 0"></div>
+  <div class="obs" id="sh-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. Points at equal distance (equidistant)</h2>
+<p>"P is equidistant from A and B" means PA = PB. Square both sides to get rid of roots: <b>PA² = PB²</b>.</p>
+<p><b>NCERT Example 4. Find a relation between x and y if (x, y) is equidistant from (7, 1) and (3, 5).</b></p>
+<div class="reveal">
+  <div class="st">(x − 7)² + (y − 1)² = (x − 3)² + (y − 5)².</div>
+  <div class="st">x² − 14x + 49 + y² − 2y + 1 = x² − 6x + 9 + y² − 10y + 25. The x² and y² cancel.</div>
+  <div class="st">−14x − 2y + 50 = −6x − 10y + 34, so −8x + 8y + 16 = 0, i.e. <b>x − y = 2</b>.</div>
+  <div class="st">This is a straight line: the <b>perpendicular bisector</b> of AB. Every point on it is equidistant from A and B.</div>
+</div>
+<p><b>NCERT Example 5. Find the point on the y-axis equidistant from A(6, 5) and B(−4, 3).</b></p>
+<div class="reveal">
+  <div class="st">A point on the y-axis is (0, y). (6 − 0)² + (5 − y)² = (−4 − 0)² + (3 − y)².</div>
+  <div class="st">36 + 25 − 10y + y² = 16 + 9 − 6y + y², so 61 − 10y = 25 − 6y, 4y = 36, y = 9. The point is <b>(0, 9)</b>.</div>
+  <div class="st">Check: AP² = 36 + 16 = 52 and BP² = 16 + 36 = 52 ✓</div>
+</div>
+<p><b>NCERT Ex 7.1, Q7. Find the point on the x-axis equidistant from (2, −5) and (−2, 9).</b></p>
+<div class="reveal">
+  <div class="st">Point (x, 0). (x − 2)² + 25 = (x + 2)² + 81.</div>
+  <div class="st">x² − 4x + 29 = x² + 4x + 85, so −8x = 56, x = −7. The point is <b>(−7, 0)</b>.</div>
+</div>
+<p><b>NCERT Ex 7.1, Q10. Find a relation between x and y if (x, y) is equidistant from (3, 6) and (−3, 4).</b></p>
+<div class="reveal">
+  <div class="st">(x − 3)² + (y − 6)² = (x + 3)² + (y − 4)².</div>
+  <div class="st">−6x + 9 − 12y + 36 = 6x + 9 − 8y + 16, so −12x − 4y + 20 = 0, i.e. <b>3x + y − 5 = 0</b>.</div>
+</div>
+<p><b>NCERT Ex 7.1, Q9. Q(0, 1) is equidistant from P(5, −3) and R(x, 6). Find x, QR and PR.</b></p>
+<div class="reveal">
+  <div class="st">QP² = 25 + 16 = 41. QR² = x² + 25. So x² + 25 = 41, x² = 16, <b>x = 4 or −4</b>.</div>
+  <div class="st">QR = √41 in both cases.</div>
+  <div class="st">x = 4: PR = √(1 + 81) = <b>√82</b>. x = −4: PR = √(81 + 81) = <b>9√2</b>.</div>
+</div>
+
+<h2>5. Finding an unknown coordinate</h2>
+<p><b>NCERT Ex 7.1, Q8. Find y if the distance between P(2, −3) and Q(10, y) is 10.</b></p>
+<div class="reveal">
+  <div class="st">(10 − 2)² + (y + 3)² = 10² = 100, so (y + 3)² = 36.</div>
+  <div class="st">y + 3 = 6 or y + 3 = −6: <b>y = 3 or y = −9</b>. (Both work: there are two such points.)</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="d" data-why="AB = √8, BC = √8, AC = √32 = 2√8 = AB + BC. Collinear.">
+  <p>1. A(0, 0), B(2, 2), C(4, 4) are</p>
+  <button data-k="a">(a) vertices of a right triangle</button>
+  <button data-k="b">(b) vertices of an equilateral triangle</button>
+  <button data-k="c">(c) vertices of an isosceles triangle</button>
+  <button data-k="d">(d) collinear</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="Equal sides with unequal diagonals: a rhombus.">
+  <p>2. A quadrilateral has all four sides equal but its diagonals are 6 and 8. It is a</p>
+  <button data-k="a">(a) square</button>
+  <button data-k="b">(b) rhombus</button>
+  <button data-k="c">(c) rectangle</button>
+  <button data-k="d">(d) trapezium</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="(x − 4)² + 9 = (x + 2)² + 9 gives −8x + 16 = 4x + 4, so x = 1. (Also: both points have y = 3, and x = 1 is halfway between 4 and −2.)">
+  <p>3. The point on the x-axis equidistant from (4, 3) and (−2, 3) is</p>
+  <button data-k="a">(a) (1, 0)</button>
+  <button data-k="b">(b) (2, 0)</button>
+  <button data-k="c">(c) (3, 0)</button>
+  <button data-k="d">(d) (0, 1)</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Calling four equal sides a square</b> without checking the diagonals.</p>
+<p><b>Missing collinearity</b>: always check before naming a quadrilateral.</p>
+<p><b>Losing the second value</b> when solving (y + 3)² = 36: y + 3 = ±6.</p>
+<p><b>Using (0, y) for a point on the x-axis.</b> On the x-axis, y = 0.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Collinear ⟺ the two shorter distances add up to the longest.</li>
+  <li>Right triangle ⟺ longest² = sum of the other two squares.</li>
+  <li>Square: equal sides + equal diagonals. Rhombus: equal sides only. Rectangle: opposite sides + equal diagonals. Parallelogram: opposite sides.</li>
+  <li>Equidistant: PA² = PB²; the answer is the perpendicular bisector of AB.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Show that (−2, 3), (8, 3) and (6, 7) are the vertices of a right triangle.</summary>
+<div class="ans">Sides²: 100, 4 + 16 = 20, 64 + 16 = 80. 20 + 80 = 100: <b>right-angled</b> (at (6, 7)).</div></details>
+<details><summary><span class="q-num">Q2.</span>Find k if (k, 1) is equidistant from (1, 4) and (5, 2).</summary>
+<div class="ans">(k − 1)² + 9 = (k − 5)² + 1 gives −2k + 10 = −10k + 26, so 8k = 16, <b>k = 2</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Show that (1, 1), (−1, −1) and (−√3, √3) form an equilateral triangle.</summary>
+<div class="ans">AB² = 4 + 4 = 8; BC² = (−√3 + 1)² + (√3 + 1)² = (4 − 2√3) + (4 + 2√3) = 8; CA² = (1 + √3)² + (1 − √3)² = 8. All equal: <b>equilateral</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>Find the points on the x-axis at a distance 5 from (2, 3).</summary>
+<div class="ans">(x − 2)² + 9 = 25, (x − 2)² = 16, x = 6 or −2: <b>(6, 0) and (−2, 0)</b>.</div></details>

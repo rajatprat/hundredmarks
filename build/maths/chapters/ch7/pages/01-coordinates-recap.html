@@ -1,0 +1,107 @@
+<!--META
+{
+ "slug": "coordinate-plane-basics",
+ "short": "Coordinates: a quick recap",
+ "minutes": 10,
+ "title": "Coordinate Plane Basics: Quadrants, Abscissa, Ordinate | Class 10",
+ "description": "A quick recap for coordinate geometry: axes, origin, quadrants and their signs, abscissa and ordinate, points on the axes, with a point plotter.",
+ "h1": "The Coordinate Plane: a Quick Recap",
+ "teaches": [
+  "Why coordinate geometry joins algebra and geometry",
+  "Axes, origin, quadrants and the signs in each",
+  "Abscissa and ordinate; distance of a point from each axis",
+  "Points on the axes: (x, 0) and (0, y)",
+  "NCERT's join-the-points picture"
+ ],
+ "faqs": [
+  [
+   "What are the abscissa and ordinate of a point?",
+   "For the point (x, y), the abscissa is x, its distance from the y-axis (with sign), and the ordinate is y, its distance from the x-axis (with sign)."
+  ],
+  [
+   "What are the coordinates of a point on the x-axis and on the y-axis?",
+   "Every point on the x-axis has y-coordinate 0, so it is (x, 0). Every point on the y-axis has x-coordinate 0, so it is (0, y)."
+  ]
+ ]
+}
+META-->
+<p>In Class 9 you learnt to locate a point with two numbers. Coordinate geometry takes that idea much further: it lets you do geometry (lengths, shapes, midpoints) using only algebra, and see algebra (equations) as pictures. It is used in navigation, engineering, physics, earthquake studies and even art. This short page refreshes what you need for the rest of the chapter.</p>
+
+<h2>1. Axes, origin and quadrants</h2>
+<p>Two perpendicular number lines, the <b>x-axis</b> (across) and the <b>y-axis</b> (up), meet at the <b>origin</b> O(0, 0). They split the plane into four <b>quadrants</b>, numbered anticlockwise.</p>
+<table>
+  <thead><tr><th>Quadrant</th><th>Sign of x</th><th>Sign of y</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>I (top right)</td><td>+</td><td>+</td><td>(3, 2)</td></tr>
+    <tr><td>II (top left)</td><td>−</td><td>+</td><td>(−3, 2)</td></tr>
+    <tr><td>III (bottom left)</td><td>−</td><td>−</td><td>(−3, −2)</td></tr>
+    <tr><td>IV (bottom right)</td><td>+</td><td>−</td><td>(3, −2)</td></tr>
+  </tbody>
+</table>
+<div id="g-quad" style="margin:8px 0"></div>
+
+<h2>2. Abscissa and ordinate</h2>
+<div class="box def"><span class="label">Coordinates of a point</span>
+<p>For P(x, y): the <b>x-coordinate</b> (or <b>abscissa</b>) tells how far P is from the <b>y-axis</b>; the <b>y-coordinate</b> (or <b>ordinate</b>) tells how far P is from the <b>x-axis</b>. Always write x first.</p></div>
+<div class="box warn"><span class="label">A common mix-up</span><p>The distance of (−5, 3) from the <b>x-axis</b> is <b>3</b> (its y-value), and from the <b>y-axis</b> is <b>5</b> (the size of its x-value). Distance from an axis uses the <b>other</b> coordinate, and a distance is never negative.</p></div>
+<p><b>Points on the axes.</b> Every point on the x-axis has y = 0, so it looks like <b>(x, 0)</b>. Every point on the y-axis has x = 0: <b>(0, y)</b>. You will use this many times: "a point on the y-axis" means "call it (0, y)".</p>
+
+<h2>3. A picture puzzle (from NCERT)</h2>
+<p>Plot and join A(4, 8) → B(3, 9) → C(3, 8) → D(1, 6) → E(1, 5) → F(3, 3) → G(6, 3) → H(8, 5) → I(8, 6) → J(6, 8) → K(6, 9) → L(5, 8) → A. Then join the triangles P(3.5, 7), Q(3, 6), R(4, 6); X(5.5, 7), Y(5, 6), Z(6, 6); S(4, 5), T(4.5, 4), U(5, 5). Finally join S to (0, 5) and (0, 6), and U to (9, 5) and (9, 6). What do you get? Try it on paper first, then press the preset below.</p>
+
+<div class="tool" id="pp">
+  <div class="lab-tag">Point plotter · points like (2, 3); each line is joined in order</div>
+  <textarea id="pp-in" rows="4" style="width:100%;font-size:15px;font-family:inherit;padding:8px;border:1px solid var(--line);border-radius:8px">(2, 3) (-3, 1) (-1, -4) (2, 3)</textarea>
+  <div class="inrow"><button class="tbtn" id="pp-go" style="font-size:16px;padding:8px 16px">Plot</button><div class="err" id="pp-e"></div></div>
+  <div class="pick" id="pp-q"></div>
+  <div id="pp-g" style="margin:8px 0"></div>
+  <div class="obs" id="pp-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="x is negative and y is negative: third quadrant.">
+  <p>1. The point (−4, −7) lies in quadrant</p>
+  <button data-k="a">(a) I</button>
+  <button data-k="b">(b) II</button>
+  <button data-k="c">(c) III</button>
+  <button data-k="d">(d) IV</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="Distance from the x-axis is the size of the y-coordinate: |−6| = 6.">
+  <p>2. The distance of (4, −6) from the x-axis is</p>
+  <button data-k="a">(a) 4</button>
+  <button data-k="b">(b) 6</button>
+  <button data-k="c">(c) −6</button>
+  <button data-k="d">(d) 10</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="On the y-axis the x-coordinate is 0, so the point is (0, y).">
+  <p>3. A point on the y-axis has the form</p>
+  <button data-k="a">(a) (x, 0)</button>
+  <button data-k="b">(b) (x, x)</button>
+  <button data-k="c">(c) (y, 0)</button>
+  <button data-k="d">(d) (0, y)</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Writing (y, x)</b> instead of (x, y).</p>
+<p><b>Distance from the x-axis = x.</b> It is the size of y.</p>
+<p><b>Giving a negative distance.</b> Distances are 0 or positive.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Quadrant signs: I (+, +), II (−, +), III (−, −), IV (+, −).</li>
+  <li>Abscissa = x, ordinate = y.</li>
+  <li>Distance from the x-axis = |y|; from the y-axis = |x|.</li>
+  <li>On the x-axis: (x, 0). On the y-axis: (0, y).</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>In which quadrant or on which axis do (0, −3), (−2, 5) and (7, 0) lie?</summary>
+<div class="ans">(0, −3): on the <b>y-axis</b>. (−2, 5): <b>quadrant II</b>. (7, 0): on the <b>x-axis</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Write the coordinates of a point on the x-axis at a distance of 4 from the origin.</summary>
+<div class="ans"><b>(4, 0) or (−4, 0)</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>What is the distance of (−3, 8) from each axis?</summary>
+<div class="ans">From the x-axis: <b>8</b>. From the y-axis: <b>3</b>.</div></details>

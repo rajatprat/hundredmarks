@@ -1,0 +1,158 @@
+<!--META
+{
+ "slug": "criteria-for-similarity-of-triangles",
+ "short": "Similarity criteria: AA, SSS, SAS",
+ "minutes": 22,
+ "title": "Criteria for Similarity of Triangles: AA, SSS, SAS | Class 10",
+ "description": "The AA, SSS and SAS similarity criteria explained with activities, why SSA fails, writing the correspondence, NCERT Ex 6.3 Q1, with a checker.",
+ "h1": "Criteria for Similarity of Triangles: AA, SSS and SAS",
+ "teaches": [
+  "Why we need criteria (shortcuts instead of checking six facts)",
+  "AAA and AA similarity",
+  "SSS similarity",
+  "SAS similarity: the angle must be included",
+  "Why SSA is not a criterion",
+  "Writing the correct correspondence; NCERT Example 5 and Exercise 6.3 Q1"
+ ],
+ "faqs": [
+  [
+   "What are the criteria for similarity of triangles?",
+   "AA (or AAA): two angles of one triangle equal two angles of the other. SSS: all three pairs of corresponding sides are in the same ratio. SAS: one angle equal and the sides including that angle in the same ratio."
+  ],
+  [
+   "Why is AA enough for similarity?",
+   "If two angles are equal, the third angles are equal too, because the angles of a triangle add up to 180°. And equal angles force the sides to be proportional (AAA criterion)."
+  ],
+  [
+   "Is SSA a similarity criterion?",
+   "No. If the equal angle is not between the two proportional sides, the triangles need not be similar. In SAS the angle must be the included angle."
+  ]
+ ]
+}
+META-->
+<p>By definition, to show two triangles are similar you would check <b>three</b> pairs of equal angles <b>and</b> <b>three</b> equal side ratios. That is six facts. In Class 9, congruence had shortcuts (SSS, SAS, ASA, RHS) needing only three facts. Similarity has shortcuts too.</p>
+
+<h2>1. AAA (and AA) similarity</h2>
+<p><b>Activity.</b> Draw BC = 3 cm and EF = 5 cm. At B and E make 60° angles; at C and F make 40° angles. The rays meet at A and D. Now all three angles match (the third is 80° in both).</p>
+<div class="reveal">
+  <div class="st">BC/EF = 3/5 = 0.6.</div>
+  <div class="st">Measure AB, DE, CA, FD: you will find AB/DE and CA/FD are also 0.6 (up to measuring error).</div>
+  <div class="st">Equal angles have <b>forced</b> the sides to be in the same ratio.</div>
+</div>
+<div class="box def"><span class="label">Theorem 6.3: AAA similarity</span>
+<p>If in two triangles the corresponding <b>angles are equal</b>, then their corresponding sides are in the same ratio, and so the triangles are <b>similar</b>.</p></div>
+<p><b>AA is enough.</b> If two angles match, the third angles match too, because each is 180° minus the other two. So:</p>
+<div class="box def"><span class="label">AA similarity</span><p>If <b>two angles</b> of one triangle are respectively equal to two angles of another, the triangles are similar.</p></div>
+<p><b>Why it works (idea).</b> Slide the smaller triangle into the corner of the bigger one so that their equal angles at A and D overlap. Its third side is then parallel to the big triangle's third side (equal corresponding angles), and the BPT gives equal ratios.</p>
+<div id="g-aa" style="margin:8px 0"></div>
+
+<h2>2. SSS similarity</h2>
+<p><b>Activity.</b> Draw ΔABC with AB = 3, BC = 6, CA = 8 cm and ΔDEF with DE = 4.5, EF = 9, FD = 12 cm. Every ratio is 2/3. Measure the angles: ∠A = ∠D, ∠B = ∠E and ∠C = ∠F.</p>
+<div class="box def"><span class="label">Theorem 6.4: SSS similarity</span>
+<p>If in two triangles the <b>sides</b> of one are <b>proportional</b> to the sides of the other, then their corresponding angles are equal, and the triangles are <b>similar</b>.</p></div>
+<div class="box tip"><span class="label">Triangles are special</span><p>For quadrilaterals, equal angles did not force proportional sides (square vs rectangle), and proportional sides did not force equal angles (square vs rhombus). For <b>triangles</b>, either condition forces the other. That is what AAA and SSS say.</p></div>
+<p><b>Matching the sides in SSS.</b> Put both triangles' sides in order, smallest to largest, and compare in that order. The smallest side of one matches the smallest of the other.</p>
+
+<h2>3. SAS similarity</h2>
+<p><b>Activity.</b> Draw ΔABC with AB = 2 cm, ∠A = 50°, AC = 4 cm, and ΔDEF with DE = 3 cm, ∠D = 50°, DF = 6 cm. AB/DE = AC/DF = 2/3 and the angle <b>between</b> those sides is the same. Measure: ∠B = ∠E and ∠C = ∠F, so the triangles are similar.</p>
+<div class="box def"><span class="label">Theorem 6.5: SAS similarity</span>
+<p>If one angle of a triangle equals one angle of another, and the <b>sides including these angles</b> are proportional, the triangles are <b>similar</b>.</p></div>
+<div class="box warn"><span class="label">The angle must be between the two sides</span><p>"Including" means the angle is formed by those two sides. If the equal angle is somewhere else (SSA), the triangles need <b>not</b> be similar. NCERT Fig 6.34(v) below is exactly this trap.</p></div>
+
+<h2>4. Summary table and comparison with congruence</h2>
+<table>
+  <thead><tr><th>Similarity criterion</th><th>You need</th><th>Congruence cousin</th></tr></thead>
+  <tbody>
+    <tr><td>AA (AAA)</td><td>2 pairs of equal angles</td><td>ASA / AAS (also need a side)</td></tr>
+    <tr><td>SSS</td><td>3 side ratios equal</td><td>SSS (sides equal)</td></tr>
+    <tr><td>SAS</td><td>1 equal angle + ratios of the 2 sides around it</td><td>SAS</td></tr>
+    <tr><td>RHS (note in NCERT)</td><td>right angle + hypotenuse and one side proportional</td><td>RHS</td></tr>
+    <tr><td><b>SSA</b></td><td><b>not a criterion</b></td><td>not a criterion either</td></tr>
+  </tbody>
+</table>
+
+<div class="tool" id="sm">
+  <div class="lab-tag">Similarity checker · choose what you know about ΔABC and ΔPQR</div>
+  <div class="inrow" style="gap:8px;align-items:center"><select id="sm-m" style="font-size:16px;padding:6px"><option value="sss">SSS: three sides each</option><option value="aa">AA: two angles each</option><option value="sas">SAS: two sides and the angle between</option></select></div>
+  <div id="sm-in"></div>
+  <div class="inrow"><button class="tbtn" id="sm-go" style="font-size:16px;padding:8px 16px">Check</button><div class="err" id="sm-e"></div></div>
+  <div class="pick" id="sm-q"></div>
+  <div class="obs" id="sm-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>5. NCERT Example 5: find ∠P</h2>
+<p><b>In ΔABC: AB = 3.8, BC = 6, CA = 3√3, ∠A = 80°, ∠B = 60°. In ΔPQR: PQ = 12, QR = 7.6, PR = 6√3. Find ∠P.</b></p>
+<div class="reveal">
+  <div class="st">Order the sides. ΔABC: 3.8 (AB), 3√3 ≈ 5.2 (CA), 6 (BC). ΔPQR: 7.6 (RQ), 6√3 ≈ 10.4 (PR), 12 (QP).</div>
+  <div class="st">AB/RQ = 3.8/7.6 = 1/2, CA/PR = 3√3/6√3 = 1/2, BC/QP = 6/12 = 1/2. All equal.</div>
+  <div class="st">Matching: AB ↔ RQ, BC ↔ QP, CA ↔ PR, so A ↔ R, B ↔ Q, C ↔ P. <b>ΔABC ~ ΔRQP</b> (SSS).</div>
+  <div class="st">So ∠P = ∠C = 180° − 80° − 60° = <b>40°</b>.</div>
+</div>
+
+<h2>6. NCERT Exercise 6.3, Q1: which pairs are similar?</h2>
+<p>The values below are read from NCERT Fig 6.34. Decide for each pair first, then reveal.</p>
+<p><b>(i) ΔABC: ∠A = 60°, ∠B = 80°, ∠C = 40°. ΔPQR: ∠P = 60°, ∠Q = 80°, ∠R = 40°.</b></p>
+<div class="reveal"><div class="st">All angles match: <b>ΔABC ~ ΔPQR</b> (AAA).</div></div>
+<p><b>(ii) ΔABC: AB = 2, BC = 2.5, CA = 3. ΔPQR: PQ = 6, QR = 4, RP = 5.</b></p>
+<div class="reveal"><div class="st">Sorted: 2, 2.5, 3 (AB, BC, CA) and 4, 5, 6 (QR, RP, PQ). Ratios 2/4 = 2.5/5 = 3/6 = 1/2.</div><div class="st">AB ↔ QR, BC ↔ RP, CA ↔ PQ, so A ↔ Q, B ↔ R, C ↔ P: <b>ΔABC ~ ΔQRP</b> (SSS).</div></div>
+<p><b>(iii) ΔLMP: LM = 2.7, MP = 2, LP = 3. ΔDEF: DE = 4, EF = 5, DF = 6.</b></p>
+<div class="reveal"><div class="st">Sorted: 2, 2.7, 3 and 4, 5, 6. Ratios 2/4 = 0.5, 2.7/5 = 0.54, 3/6 = 0.5. Not all equal: <b>not similar</b>.</div></div>
+<p><b>(iv) ΔMNL: MN = 2.5, ML = 5, ∠M = 70°. ΔPQR: QP = 5, QR = 10, ∠Q = 70°.</b></p>
+<div class="reveal"><div class="st">∠M = ∠Q = 70°, and the sides including them: MN/QP = 2.5/5 = 1/2, ML/QR = 5/10 = 1/2.</div><div class="st">M ↔ Q, N ↔ P, L ↔ R: <b>ΔMNL ~ ΔQPR</b> (SAS).</div></div>
+<p><b>(v) ΔABC: AB = 2.5, BC = 3, ∠A = 80°. ΔDEF: DF = 5, EF = 6, ∠F = 80°.</b></p>
+<div class="reveal"><div class="st">AB/DF = BC/EF = 1/2 and there is an 80° angle in each. But in ΔABC the 80° angle is at A, which is <b>not</b> between AB and BC (the angle between them is ∠B).</div><div class="st">This is SSA, not SAS: <b>cannot be concluded similar</b> from this information.</div></div>
+<p><b>(vi) ΔDEF: ∠D = 70°, ∠E = 80°. ΔPQR: ∠Q = 80°, ∠R = 30°.</b></p>
+<div class="reveal"><div class="st">∠F = 180 − 70 − 80 = 30°, ∠P = 180 − 80 − 30 = 70°. So ∠D = ∠P, ∠E = ∠Q, ∠F = ∠R.</div><div class="st"><b>ΔDEF ~ ΔPQR</b> (AA).</div></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="a" data-why="Two pairs of equal angles is enough: AA similarity.">
+  <p>1. In ΔABC and ΔDEF, ∠A = ∠D = 45° and ∠B = ∠E = 75°. The triangles are similar by</p>
+  <button data-k="a">(a) AA</button>
+  <button data-k="b">(b) SSS</button>
+  <button data-k="c">(c) SAS</button>
+  <button data-k="d">(d) they are not similar</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="Sorted sides 4, 6, 8 and 6, 9, 12: every ratio is 2/3, so SSS.">
+  <p>2. Triangles with sides 4, 6, 8 and 9, 12, 6 are</p>
+  <button data-k="a">(a) not similar</button>
+  <button data-k="b">(b) similar by SAS</button>
+  <button data-k="c">(c) congruent</button>
+  <button data-k="d">(d) similar by SSS</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="For SAS, the equal angle must be the one between AB and AC, i.e. ∠A, and it must match ∠P (between PQ and PR).">
+  <p>3. AB/PQ = AC/PR. For ΔABC ~ ΔPQR by SAS you also need</p>
+  <button data-k="a">(a) ∠B = ∠Q</button>
+  <button data-k="b">(b) ∠C = ∠R</button>
+  <button data-k="c">(c) ∠A = ∠P</button>
+  <button data-k="d">(d) BC = QR</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Using SSA as if it were SAS.</b> The angle must be between the two sides.</p>
+<p><b>Matching sides by their names</b> instead of by size in SSS. Sort them first.</p>
+<p><b>Writing the similarity in the wrong order</b> after finding the criterion.</p>
+<p><b>Mixing up similar and congruent criteria</b>: AA gives similarity, never congruence on its own.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>AA: two pairs of equal angles. SSS: three equal side ratios. SAS: equal included angle + two equal side ratios.</li>
+  <li>For triangles, equal angles ⟺ proportional sides.</li>
+  <li>SSA is not a criterion.</li>
+  <li>Sort sides to match them in SSS; equal angles tell you the matching in AA.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Are triangles with sides 5, 12, 13 and 10, 24, 26 similar? Write the criterion.</summary>
+<div class="ans">Ratios 1/2 each: <b>similar by SSS</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>In ΔABC, ∠A = 50°, ∠B = 60°. In ΔDEF, ∠E = 60°, ∠F = 70°. Are they similar? Write the statement.</summary>
+<div class="ans">∠C = 70°, ∠D = 50°. <b>ΔABC ~ ΔDEF</b> (AA).</div></details>
+<details><summary><span class="q-num">Q3.</span>In ΔPQR, PQ = 6, PR = 8, ∠P = 40°. In ΔXYZ, XY = 9, XZ = 12, ∠X = 40°. Similar?</summary>
+<div class="ans">PQ/XY = PR/XZ = 2/3 and the included angles are equal: <b>ΔPQR ~ ΔXYZ</b> (SAS).</div></details>
+<details><summary><span class="q-num">Q4.</span>Sides 3, 4, 6 and 4.5, 6, 8. Similar?</summary>
+<div class="ans">3/4.5 = 2/3, 4/6 = 2/3, 6/8 = 3/4. <b>Not similar.</b></div></details>
+<details><summary><span class="q-num">Q5.</span>Why are any two equilateral triangles similar? Which criterion?</summary>
+<div class="ans">All angles are 60° in both: <b>AA</b> (or AAA). (Also SSS: all three ratios are equal.)</div></details>

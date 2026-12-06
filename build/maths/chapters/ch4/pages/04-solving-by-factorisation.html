@@ -1,0 +1,195 @@
+<!--META
+{
+ "slug": "solving-quadratic-equations-by-factorisation",
+ "short": "Solving by factorisation",
+ "minutes": 20,
+ "title": "Solving Quadratic Equations by Factorisation | Class 10",
+ "description": "Solve quadratic equations by splitting the middle term: why it works, how to find the two numbers, special cases, NCERT Examples 3–6 and Exercise 4.2 Q1.",
+ "h1": "Solving Quadratic Equations by Factorisation",
+ "teaches": [
+  "The zero-product rule: if A × B = 0 then A = 0 or B = 0",
+  "Splitting the middle term: product ac, sum b",
+  "A sign rule for finding the two numbers quickly",
+  "Special cases: c = 0, b = 0, perfect squares (repeated roots)",
+  "NCERT Examples 3–6 and Exercise 4.2 Q1"
+ ],
+ "faqs": [
+  [
+   "How do you solve a quadratic equation by factorisation?",
+   "Write it as ax² + bx + c = 0. Find two numbers whose product is ac and whose sum is b. Split bx using them, factorise by grouping into two brackets, and set each bracket equal to 0."
+  ],
+  [
+   "Why do we set each factor equal to zero?",
+   "If the product of two numbers is 0, at least one of them must be 0. So (2x − 3)(x − 1) = 0 means 2x − 3 = 0 or x − 1 = 0."
+  ],
+  [
+   "What if no two numbers with product ac and sum b can be found?",
+   "Then the quadratic does not factorise with whole numbers. Use the quadratic formula instead; it works for every quadratic equation."
+  ]
+ ]
+}
+META-->
+<p>Guessing found the prayer hall's breadth, but only because the answer was a whole number. Factorisation is the first exact method: it breaks the quadratic into two simple pieces, each of which you can solve in one line.</p>
+
+<h2>1. The key fact: the zero-product rule</h2>
+<p>Suppose two numbers multiply to give 0. Can both be non-zero? Try: 3 × 5 = 15, −2 × 7 = −14, 0.1 × 0.1 = 0.01. A product of non-zero numbers is <b>never</b> 0. So:</p>
+<div class="big-eq">If A × B = 0, then A = 0 or B = 0</div>
+<p>This rule is why factorising helps. If we can write 2x² − 5x + 3 as (2x − 3)(x − 1), then</p>
+<p style="text-align:center">(2x − 3)(x − 1) = 0 &nbsp;⟹&nbsp; 2x − 3 = 0 &nbsp;or&nbsp; x − 1 = 0 &nbsp;⟹&nbsp; x = 3/2 or x = 1.</p>
+<div class="box warn"><span class="label">Only works with 0</span><p>(x − 2)(x − 3) = 6 does <b>not</b> mean x − 2 = 6 or x − 3 = 6. Many pairs of numbers multiply to 6. Always bring everything to one side so the right side is <b>0</b> before using the rule.</p></div>
+
+<h2>2. Splitting the middle term</h2>
+<p>You learnt this in Class 9. To factorise ax² + bx + c:</p>
+<div class="box def"><span class="label">Splitting the middle term</span>
+<ol style="margin:6px 0 0">
+  <li>Find <b>two numbers</b> whose <b>product = a × c</b> and whose <b>sum = b</b>.</li>
+  <li>Split bx into two terms using these numbers.</li>
+  <li>Group the four terms in pairs and take out the common factor from each pair.</li>
+  <li>Take out the common bracket.</li>
+</ol></div>
+<p><b>NCERT Example 3. Solve 2x² − 5x + 3 = 0.</b></p>
+<div class="reveal">
+  <div class="st">a × c = 2 × 3 = <b>6</b>, and b = <b>−5</b>. We need two numbers with product 6 and sum −5.</div>
+  <div class="st">Product positive and sum negative, so both are negative. Pairs: (−1, −6) sum −7; (−2, −3) sum <b>−5</b> ✓.</div>
+  <div class="st">Split: 2x² − 2x − 3x + 3 = 0.</div>
+  <div class="st">Group: 2x(x − 1) − 3(x − 1) = 0. Both groups contain (x − 1).</div>
+  <div class="st">(x − 1)(2x − 3) = 0, so x − 1 = 0 or 2x − 3 = 0: <b>x = 1 or x = 3/2</b>.</div>
+  <div class="st">Check x = 3/2: 2(9/4) − 5(3/2) + 3 = 9/2 − 15/2 + 6/2 = 0 ✓</div>
+</div>
+
+<h3>Why "product ac"? (understand, don't memorise)</h3>
+<p>Multiply out (px + q)(rx + s) = <b>pr</b>x² + (<b>ps + qr</b>)x + <b>qs</b>. So a = pr, b = ps + qr and c = qs. The two middle pieces, ps and qr, add up to b, and their product is ps × qr = (pr)(qs) = <b>a × c</b>. That is exactly why we look for two numbers with sum b and product ac.</p>
+
+<h3>A sign rule that saves time</h3>
+<table>
+  <thead><tr><th>Sign of ac</th><th>Sign of b</th><th>The two numbers are</th></tr></thead>
+  <tbody>
+    <tr><td>+</td><td>+</td><td>both positive</td></tr>
+    <tr><td>+</td><td>−</td><td>both negative</td></tr>
+    <tr><td>−</td><td>+</td><td>opposite signs, the bigger one positive</td></tr>
+    <tr><td>−</td><td>−</td><td>opposite signs, the bigger one negative</td></tr>
+  </tbody>
+</table>
+
+<p><b>NCERT Example 4. Find the roots of 6x² − x − 2 = 0.</b></p>
+<div class="reveal">
+  <div class="st">ac = 6 × (−2) = <b>−12</b>, b = <b>−1</b>. Opposite signs, bigger one negative.</div>
+  <div class="st">Pairs of 12: (1, 12), (2, 6), (<b>3, 4</b>). We need a difference of 1 with the bigger negative: <b>3 and −4</b> (3 × −4 = −12, 3 + (−4) = −1 ✓).</div>
+  <div class="st">6x² + 3x − 4x − 2 = 0, so 3x(2x + 1) − 2(2x + 1) = 0.</div>
+  <div class="st">(2x + 1)(3x − 2) = 0: <b>x = −1/2 or x = 2/3</b>.</div>
+</div>
+
+<div class="tool" id="fz">
+  <div class="lab-tag">Middle-term splitter · type whole-number a, b, c for a x² + b x + c = 0</div>
+  <div class="inrow" style="gap:6px;align-items:center"><input id="fz-a" value="6" style="width:62px"> x² + <input id="fz-b" value="-1" style="width:62px"> x + <input id="fz-c" value="-2" style="width:62px"> = 0
+    <button class="tbtn" id="fz-go" style="font-size:16px;padding:8px 16px">Factorise</button><div class="err" id="fz-e"></div></div>
+  <div class="pick" id="fz-q"></div>
+  <div class="obs" id="fz-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>3. The prayer hall, solved (NCERT Example 6)</h2>
+<p>From page 1: the breadth x satisfies 2x² + x − 300 = 0.</p>
+<div class="reveal">
+  <div class="st">ac = 2 × (−300) = −600, b = 1. Opposite signs, bigger one positive, difference 1: <b>25 and −24</b>.</div>
+  <div class="st">2x² − 24x + 25x − 300 = 0, so 2x(x − 12) + 25(x − 12) = 0, giving (x − 12)(2x + 25) = 0.</div>
+  <div class="st">x = 12 or x = −25/2 = −12.5.</div>
+  <div class="st">A breadth cannot be negative, so we <b>reject</b> −12.5. <b>Breadth = 12 m, length = 2(12) + 1 = 25 m.</b></div>
+</div>
+<div class="box tip"><span class="label">Rejecting a root</span><p>Both roots satisfy the <b>equation</b>, but only one may make sense in the <b>situation</b>. Lengths, ages, speeds and counts cannot be negative; numbers of people or toys must be whole numbers. Always write one line saying which root you reject and why: it carries a mark.</p></div>
+
+<h2>4. Special cases</h2>
+<p><b>(a) c = 0, e.g. 3x² − 12x = 0.</b> Take out the common factor x.</p>
+<div class="reveal">
+  <div class="st">3x(x − 4) = 0, so 3x = 0 or x − 4 = 0: <b>x = 0 or x = 4</b>.</div>
+  <div class="st"><b>Do not divide both sides by x.</b> That gives 3x − 12 = 0, x = 4, and the root x = 0 is lost.</div>
+</div>
+<p><b>(b) b = 0, e.g. 4x² − 9 = 0.</b> Use a² − b² = (a − b)(a + b), or take square roots.</p>
+<div class="reveal">
+  <div class="st">(2x − 3)(2x + 3) = 0, so <b>x = 3/2 or x = −3/2</b>.</div>
+  <div class="st">Or: x² = 9/4, so x = ±3/2. Remember <b>both</b> signs.</div>
+</div>
+<p><b>(c) Perfect square, e.g. 100x² − 20x + 1 = 0</b> (NCERT Ex 4.2, Q1(v)).</p>
+<div class="reveal">
+  <div class="st">ac = 100, b = −20: the two numbers are −10 and −10. 100x² − 10x − 10x + 1 = 10x(10x − 1) − 1(10x − 1).</div>
+  <div class="st">(10x − 1)(10x − 1) = 0, i.e. (10x − 1)² = 0. Both factors give x = 1/10.</div>
+  <div class="st">We say the roots are <b>1/10, 1/10</b>: the root is <b>repeated</b>, once for each factor.</div>
+</div>
+<p><b>(d) Surds in the coefficients: NCERT Example 5, 3x² − 2√6x + 2 = 0.</b></p>
+<div class="reveal">
+  <div class="st">ac = 3 × 2 = <b>6</b>, b = <b>−2√6</b>. We need two numbers with product 6 and sum −2√6: <b>−√6 and −√6</b> (their product is 6 and their sum is −2√6 ✓).</div>
+  <div class="st">Split: 3x² − √6x − √6x + 2. Write 3x² = √3x × √3x, √6x = √2 × √3x and 2 = √2 × √2.</div>
+  <div class="st">= √3x(√3x − √2) − √2(√3x − √2) = (√3x − √2)(√3x − √2).</div>
+  <div class="st">√3x − √2 = 0 gives x = √2/√3 = √(2/3). The factor appears twice, so the roots are <b>√(2/3), √(2/3)</b> (repeated).</div>
+</div>
+<p class="note" style="font-size:14px;color:var(--muted)">Shortcut: 3x² − 2√6x + 2 = (√3x)² − 2(√3x)(√2) + (√2)² = (√3x − √2)², using (A − B)² = A² − 2AB + B².</p>
+
+<h2>5. NCERT Exercise 4.2, Q1</h2>
+<p>Find the roots by factorisation. Try first, then reveal.</p>
+<p><b>(i) x² − 3x − 10 = 0</b></p>
+<div class="reveal"><div class="st">ac = −10, b = −3: numbers <b>−5 and 2</b>. x² − 5x + 2x − 10 = x(x − 5) + 2(x − 5) = (x − 5)(x + 2).</div><div class="st"><b>x = 5 or x = −2</b>.</div></div>
+<p><b>(ii) 2x² + x − 6 = 0</b></p>
+<div class="reveal"><div class="st">ac = −12, b = 1: numbers <b>4 and −3</b>. 2x² + 4x − 3x − 6 = 2x(x + 2) − 3(x + 2) = (x + 2)(2x − 3).</div><div class="st"><b>x = −2 or x = 3/2</b>.</div></div>
+<p><b>(iii) √2x² + 7x + 5√2 = 0</b></p>
+<div class="reveal"><div class="st">ac = √2 × 5√2 = 10, b = 7: numbers <b>5 and 2</b>. √2x² + 5x + 2x + 5√2.</div><div class="st">= x(√2x + 5) + √2(√2x + 5) (since 2x = √2 × √2x and 5√2 = √2 × 5) = (√2x + 5)(x + √2).</div><div class="st"><b>x = −5/√2 = −5√2/2 or x = −√2</b>.</div></div>
+<p><b>(iv) 2x² − x + 1/8 = 0</b></p>
+<div class="reveal"><div class="st">Clear the fraction: multiply by 8. 16x² − 8x + 1 = 0. ac = 16, b = −8: numbers −4 and −4.</div><div class="st">16x² − 4x − 4x + 1 = 4x(4x − 1) − 1(4x − 1) = (4x − 1)².</div><div class="st"><b>x = 1/4, 1/4</b> (repeated root).</div></div>
+<p><b>(v) 100x² − 20x + 1 = 0</b></p>
+<div class="reveal"><div class="st">Done above: (10x − 1)² = 0, so <b>x = 1/10, 1/10</b>.</div></div>
+
+<h2>6. When factorisation does not work</h2>
+<p>Try x² − 2x − 4 = 0: ac = −4, b = −2. The pairs with product −4 are (1, −4), (−1, 4), (2, −2), with sums −3, 3 and 0. None gives −2. This quadratic has no factors with whole numbers. Its roots are 1 + √5 and 1 − √5, which no "nice pair" could find. For such equations we use the <b>quadratic formula</b>, on the next page. It works every time.</p>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="a" data-why="ac = −12, b = 1: 4 × (−3) = −12 and 4 + (−3) = 1. So x² + 4x − 3x − 12 = (x + 4)(x − 3): roots −4 and 3.">
+  <p>1. The roots of x² + x − 12 = 0 are</p>
+  <button data-k="a">(a) −4 and 3</button>
+  <button data-k="b">(b) 4 and −3</button>
+  <button data-k="c">(c) −6 and 2</button>
+  <button data-k="d">(d) 6 and −2</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="x(5x − 20) = 0 gives x = 0 or x = 4. Dividing by x loses the root 0.">
+  <p>2. The roots of 5x² = 20x are</p>
+  <button data-k="a">(a) 4 only</button>
+  <button data-k="b">(b) 2 and −2</button>
+  <button data-k="c">(c) 0 and 4</button>
+  <button data-k="d">(d) 0 and −4</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="ac = 3 × 2 = 6, b = −7: we need product 6 and sum −7, which is −1 and −6.">
+  <p>3. To factorise 3x² − 7x + 2, the middle term −7x is split as</p>
+  <button data-k="a">(a) −3x − 4x</button>
+  <button data-k="b">(b) −x − 6x</button>
+  <button data-k="c">(c) −2x − 5x</button>
+  <button data-k="d">(d) x − 8x</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Using product c instead of ac</b> when a ≠ 1. For 6x² − x − 2 you need product −12, not −2.</p>
+<p><b>Sign of the root.</b> The factor (x + 2) gives x = <b>−2</b>, not 2.</p>
+<p><b>Dividing by x</b> in equations like 3x² = 12x, and losing the root 0.</p>
+<p><b>Not making the right side 0</b> before factorising.</p>
+<p><b>Forgetting to reject</b> a negative length, age or count in word problems.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>If A × B = 0 then A = 0 or B = 0; the right side must be 0 first.</li>
+  <li>Split bx using two numbers with product ac and sum b, then group.</li>
+  <li>A perfect square gives a repeated root, counted twice.</li>
+  <li>c = 0: take x common; never divide by x.</li>
+  <li>No pair found means no whole-number factors: use the formula.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Solve x² − 11x + 28 = 0.</summary>
+<div class="ans">−4 and −7 (product 28, sum −11). (x − 4)(x − 7) = 0: <b>x = 4 or 7</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Solve 3x² + 5x − 2 = 0.</summary>
+<div class="ans">ac = −6, b = 5: 6 and −1. 3x² + 6x − x − 2 = 3x(x + 2) − 1(x + 2) = (x + 2)(3x − 1): <b>x = −2 or 1/3</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Solve 4x² − 12x + 9 = 0.</summary>
+<div class="ans">(2x − 3)² = 0: <b>x = 3/2, 3/2</b> (repeated).</div></details>
+<details><summary><span class="q-num">Q4.</span>Solve x² + 3x − 70 = 0 and find the breadth of the rectangle from page 1 (length 3 cm more than breadth, area 70 cm²).</summary>
+<div class="ans">10 and −7: (x + 10)(x − 7) = 0, so x = −10 or 7. Reject −10. <b>Breadth 7 cm, length 10 cm.</b></div></details>
+<details><summary><span class="q-num">Q5.</span>Solve x(x + 4) = 12.</summary>
+<div class="ans">First make the right side 0: x² + 4x − 12 = 0. Numbers 6 and −2: (x + 6)(x − 2) = 0, so <b>x = −6 or x = 2</b>. (Writing x = 12 or x + 4 = 12 would be wrong: the zero-product rule needs 0 on the right.)</div></details>

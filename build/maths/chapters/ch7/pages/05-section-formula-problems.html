@@ -1,0 +1,161 @@
+<!--META
+{
+ "slug": "section-formula-questions",
+ "short": "Section formula question types",
+ "minutes": 24,
+ "title": "Section Formula Questions: Ratio, Axes, Trisection, Parallelogram",
+ "description": "Every section-formula question type: finding the ratio, division by an axis, trisection, parallelogram vertices, rhombus area. NCERT Examples 7–10.",
+ "h1": "Section Formula: Every Type of Question",
+ "teaches": [
+  "Finding the ratio using the k : 1 form",
+  "The ratio in which an axis divides a segment",
+  "Points of trisection and dividing into four parts",
+  "Using 'diagonals bisect each other' for parallelograms",
+  "NCERT Examples 7–10 and Exercise 7.2 Q2–Q6, Q8–Q10"
+ ],
+ "faqs": [
+  [
+   "How do you find the ratio in which a point divides a line segment?",
+   "Let the ratio be k : 1 and write the point using the section formula. Equate one coordinate to the given point's coordinate and solve for k. Check that the other coordinate also matches."
+  ],
+  [
+   "How do you find the ratio in which the x-axis divides a segment?",
+   "Any point on the x-axis has y-coordinate 0. Write the dividing point with the k : 1 form and set its y-coordinate equal to 0, then solve for k."
+  ],
+  [
+   "How do you find the fourth vertex of a parallelogram?",
+   "The diagonals of a parallelogram bisect each other, so the mid-point of one diagonal equals the mid-point of the other. Equate the two mid-points and solve."
+  ]
+ ]
+}
+META-->
+<p>The section formula is used in a handful of standard question types. Each one has a key idea; once you know it, the algebra is short.</p>
+
+<h2>1. Finding the ratio</h2>
+<p>When the ratio is unknown, call it <b>k : 1</b>. Then there is only one unknown.</p>
+<p><b>NCERT Example 7. In what ratio does (−4, 6) divide the join of A(−6, 10) and B(3, −8)?</b></p>
+<div class="reveal">
+  <div class="st">Let the ratio be k : 1. The dividing point is ((3k − 6)/(k + 1), (−8k + 10)/(k + 1)).</div>
+  <div class="st">Its x-coordinate is −4: (3k − 6)/(k + 1) = −4, so 3k − 6 = −4k − 4, 7k = 2, <b>k = 2/7</b>.</div>
+  <div class="st">The ratio is k : 1 = 2/7 : 1 = <b>2 : 7</b>.</div>
+  <div class="st">Check y: (−8 × 2/7 + 10)/(2/7 + 1) = (−16/7 + 70/7)/(9/7) = (54/7)/(9/7) = 6 ✓</div>
+</div>
+<div class="box tip"><span class="label">Why check the other coordinate?</span><p>If the y-coordinate does not match, the point is <b>not on line AB</b> at all, so it does not divide AB in any ratio.</p></div>
+<p><b>NCERT Ex 7.2, Q4. In what ratio does (−1, 6) divide the join of (−3, 10) and (6, −8)?</b></p>
+<div class="reveal">
+  <div class="st">(6k − 3)/(k + 1) = −1, so 6k − 3 = −k − 1, 7k = 2, k = 2/7. Ratio <b>2 : 7</b>.</div>
+  <div class="st">Check y: (−8k + 10)/(k + 1) = (−16/7 + 70/7)/(9/7) = 6 ✓</div>
+</div>
+
+<div class="tool" id="rf">
+  <div class="lab-tag">Ratio finder · in what ratio does P divide AB?</div>
+  <div class="inrow" style="gap:6px;align-items:center">A( <input id="rf-a" value="-6" style="width:52px"> , <input id="rf-b" value="10" style="width:52px"> ) B( <input id="rf-c" value="3" style="width:52px"> , <input id="rf-d" value="-8" style="width:52px"> )</div>
+  <div class="inrow" style="gap:6px;align-items:center">P( <input id="rf-p" value="-4" style="width:52px"> , <input id="rf-q" value="6" style="width:52px"> ) <button class="tbtn" id="rf-go" style="font-size:16px;padding:8px 16px">Find ratio</button><div class="err" id="rf-e"></div></div>
+  <div class="pick" id="rf-k"></div>
+  <div class="obs" id="rf-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>2. Division by an axis</h2>
+<p>A point on the <b>y-axis</b> has x = 0; a point on the <b>x-axis</b> has y = 0. Set that coordinate of the k : 1 point to 0.</p>
+<p><b>NCERT Example 9. In what ratio does the y-axis divide the join of (5, −6) and (−1, −4)? Find the point.</b></p>
+<div class="reveal">
+  <div class="st">Point: ((−k + 5)/(k + 1), (−4k − 6)/(k + 1)). On the y-axis, x = 0: −k + 5 = 0, <b>k = 5</b>. Ratio <b>5 : 1</b>.</div>
+  <div class="st">y = (−20 − 6)/6 = −26/6 = −13/3. The point is <b>(0, −13/3)</b>.</div>
+</div>
+<p><b>NCERT Ex 7.2, Q5. In what ratio does the x-axis divide the join of A(1, −5) and B(−4, 5)? Find the point.</b></p>
+<div class="reveal">
+  <div class="st">Point: ((−4k + 1)/(k + 1), (5k − 5)/(k + 1)). On the x-axis, y = 0: 5k − 5 = 0, <b>k = 1</b>. Ratio <b>1 : 1</b> (the x-axis bisects AB).</div>
+  <div class="st">x = (−4 + 1)/2 = −3/2. The point is <b>(−3/2, 0)</b>.</div>
+</div>
+
+<h2>3. Trisection and equal parts</h2>
+<p>Points of <b>trisection</b> cut AB into three equal parts: P divides AB in 1 : 2, Q divides it in 2 : 1.</p>
+<p><b>NCERT Example 8. Find the points of trisection of A(2, −2) and B(−7, 4).</b></p>
+<div class="reveal">
+  <div class="st">P (1 : 2): ((1 × (−7) + 2 × 2)/3, (1 × 4 + 2 × (−2))/3) = <b>(−1, 0)</b>.</div>
+  <div class="st">Q (2 : 1): ((2 × (−7) + 1 × 2)/3, (2 × 4 + 1 × (−2))/3) = <b>(−4, 2)</b>.</div>
+  <div class="st">(Shortcut: Q is also the mid-point of PB.)</div>
+</div>
+<p><b>NCERT Ex 7.2, Q2. Find the points of trisection of (4, −1) and (−2, −3).</b></p>
+<div class="reveal">
+  <div class="st">1 : 2: ((−2 + 8)/3, (−3 − 2)/3) = <b>(2, −5/3)</b>.</div>
+  <div class="st">2 : 1: ((−4 + 4)/3, (−6 − 1)/3) = <b>(0, −7/3)</b>.</div>
+</div>
+<p><b>NCERT Ex 7.2, Q9. Find the points dividing A(−2, 2) and B(2, 8) into four equal parts.</b></p>
+<div class="reveal">
+  <div class="st">The middle point is the mid-point: ((−2 + 2)/2, (2 + 8)/2) = <b>(0, 5)</b>.</div>
+  <div class="st">The first point is the mid-point of A and (0, 5): <b>(−1, 7/2)</b>. The third is the mid-point of (0, 5) and B: <b>(1, 13/2)</b>.</div>
+</div>
+<p><b>NCERT Ex 7.2, Q8. A(−2, −2), B(2, −4) and P on AB with AP = (3/7)AB. Find P.</b></p>
+<div class="reveal">
+  <div class="st">AP = 3/7 of AB means PB = 4/7 of AB, so AP : PB = <b>3 : 4</b>.</div>
+  <div class="st">P = ((3 × 2 + 4 × (−2))/7, (3 × (−4) + 4 × (−2))/7) = <b>(−2/7, −20/7)</b>.</div>
+</div>
+
+<h2>4. Parallelograms: diagonals bisect each other</h2>
+<p>In a parallelogram ABCD (vertices in order), the diagonals AC and BD bisect each other, so <b>mid-point of AC = mid-point of BD</b>.</p>
+<p><b>NCERT Example 10. A(6, 1), B(8, 2), C(9, 4), D(p, 3) form a parallelogram in order. Find p.</b></p>
+<div class="reveal">
+  <div class="st">Mid-point of AC = ((6 + 9)/2, (1 + 4)/2) = (15/2, 5/2). Mid-point of BD = ((8 + p)/2, 5/2).</div>
+  <div class="st">(8 + p)/2 = 15/2, so <b>p = 7</b>.</div>
+</div>
+<p><b>NCERT Ex 7.2, Q6. (1, 2), (4, y), (x, 6), (3, 5) form a parallelogram in order. Find x and y.</b></p>
+<div class="reveal">
+  <div class="st">Mid-point of AC = ((1 + x)/2, 4). Mid-point of BD = (7/2, (y + 5)/2).</div>
+  <div class="st">(1 + x)/2 = 7/2 gives <b>x = 6</b>; (y + 5)/2 = 4 gives <b>y = 3</b>.</div>
+</div>
+
+<h2>5. Two more NCERT applications</h2>
+<p><b>NCERT Ex 7.2, Q3. Sports Day: lines are 1 m apart and flower pots 1 m apart along AD (100 pots). Niharika runs 1/4 of AD on the 2nd line and posts a green flag; Preet runs 1/5 of AD on the 8th line and posts a red flag. How far apart are the flags? Where should Rashmi post a blue flag exactly halfway between them?</b></p>
+<div class="reveal">
+  <div class="st">Take A as the origin, lines along the x-axis and AD along the y-axis. AD = 100 m.</div>
+  <div class="st">Green flag: 2nd line, 1/4 × 100 = 25 m up: <b>(2, 25)</b>. Red flag: 8th line, 1/5 × 100 = 20 m up: <b>(8, 20)</b>.</div>
+  <div class="st">Distance = √(6² + 5²) = <b>√61 m</b> (about 7.8 m).</div>
+  <div class="st">Blue flag at the mid-point: ((2 + 8)/2, (25 + 20)/2) = <b>(5, 22.5)</b>: on the 5th line, 22.5 m from AB.</div>
+</div>
+<p><b>NCERT Ex 7.2, Q10. Find the area of the rhombus with vertices (3, 0), (4, 5), (−1, 4), (−2, −1) in order. (Area = ½ × product of diagonals.)</b></p>
+<div class="reveal">
+  <div class="st">Diagonal AC: (3, 0) to (−1, 4): √(16 + 16) = √32 = 4√2. Diagonal BD: (4, 5) to (−2, −1): √(36 + 36) = √72 = 6√2.</div>
+  <div class="st">Area = ½ × 4√2 × 6√2 = ½ × 24 × 2 = <b>24 square units</b>.</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="With ratio k : 1, the y-coordinate is (3k − 2)/(k + 1). On the x-axis y = 0, so 3k − 2 = 0, k = 2/3: ratio 2 : 3.">
+  <p>1. The x-axis divides the join of A(1, −2) and B(4, 3) in the ratio</p>
+  <button data-k="a">(a) 3 : 2</button>
+  <button data-k="b">(b) 1 : 1</button>
+  <button data-k="c">(c) 2 : 3</button>
+  <button data-k="d">(d) 1 : 2</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="Mid-points equal: (1 + 5)/2 = (2 + x)/2 gives x = 4; (1 + 5)/2 = (3 + y)/2 gives y = 3. D = (4, 3).">
+  <p>2. A(1, 1), B(2, 3), C(5, 5) and D are vertices of a parallelogram in order. D is</p>
+  <button data-k="a">(a) (4, 3)</button>
+  <button data-k="b">(b) (6, 7)</button>
+  <button data-k="c">(c) (3, 4)</button>
+  <button data-k="d">(d) (2, 1)</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Writing k : 1 as the final answer</b> without simplifying (2/7 : 1 should be 2 : 7).</p>
+<p><b>Setting x = 0 for the x-axis.</b> On the x-axis it is y that is 0.</p>
+<p><b>Using AP : AB as the ratio.</b> The ratio is AP : PB (3 : 4 when AP = 3/7 AB).</p>
+<p><b>Pairing the wrong diagonals</b> in a parallelogram: with vertices in order, the diagonals are AC and BD.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Unknown ratio: use k : 1; solve with one coordinate, check with the other.</li>
+  <li>y-axis: set x = 0. x-axis: set y = 0.</li>
+  <li>Trisection: ratios 1 : 2 and 2 : 1. Four parts: use mid-points.</li>
+  <li>Parallelogram ABCD: mid-point of AC = mid-point of BD.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>In what ratio does P(2, −5) divide the join of A(−3, 5) and B(4, −9)?</summary>
+<div class="ans">(4k − 3)/(k + 1) = 2 gives 2k = 5, k = 5/2: ratio <b>5 : 2</b>. Check y: (−45/2 + 5)/(7/2) = (−35/2)/(7/2) = −5 ✓</div></details>
+<details><summary><span class="q-num">Q2.</span>Find the ratio in which the y-axis divides the join of (−3, 2) and (6, 1), and the point of division.</summary>
+<div class="ans">(6k − 3)/(k + 1) = 0 gives k = 1/2: ratio <b>1 : 2</b>. Point: (0, (1/2 + 2)/(3/2)) = <b>(0, 5/3)</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Three vertices of a parallelogram ABCD are A(3, −4), B(−1, −3), C(−6, 2). Find D.</summary>
+<div class="ans">Mid-point of AC = (−3/2, −1) = mid-point of BD = ((−1 + x)/2, (−3 + y)/2): x = −2, y = 1. <b>D(−2, 1)</b>.</div></details>

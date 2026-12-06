@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find All Trigonometric Ratios When One is Given | Class 10</title>
+<meta name="description" content="Given sin, cos, tan or any one ratio, find all the others using the k-method and Pythagoras. Ranges of the ratios, NCERT Examples 1–5 and Exercise 8.1 solved.">
+<link rel="canonical" href="https://hundredmarks.com/class-10-maths/introduction-to-trigonometry/find-all-trigonometric-ratios-from-one">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Find All Trigonometric Ratios When One is Given | Class 10">
+<meta property="og:description" content="Given sin, cos, tan or any one ratio, find all the others using the k-method and Pythagoras. Ranges of the ratios, NCERT Examples 1–5 and Exercise 8.1 solved.">
+<meta property="og:url" content="https://hundredmarks.com/class-10-maths/introduction-to-trigonometry/find-all-trigonometric-ratios-from-one">
+<meta property="og:site_name" content="Hundred Marks">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LearningResource",
+   "name": "Finding All Ratios When One is Given",
+   "description": "Given sin, cos, tan or any one ratio, find all the others using the k-method and Pythagoras. Ranges of the ratios, NCERT Examples 1–5 and Exercise 8.1 solved.",
+   "educationalLevel": "Class 10",
+   "learningResourceType": "Study notes",
+   "inLanguage": "en",
+   "teaches": [
+    "The k-method: turn a ratio into sides",
+    "Using Pythagoras for the third side",
+    "Possible values: sin and cos at most 1, sec and cosec at least 1",
+    "Equal ratios mean equal angles (NCERT Example 2)",
+    "NCERT Examples 1–5 and Exercise 8.1"
+   ],
+   "url": "https://hundredmarks.com/class-10-maths/introduction-to-trigonometry/find-all-trigonometric-ratios-from-one",
+   "isPartOf": {
+    "@type": "Course",
+    "name": "Class 10 Maths – Introduction to Trigonometry"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Class 10 Maths",
+     "item": "https://hundredmarks.com/class-10-maths"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Introduction to Trigonometry",
+     "item": "https://hundredmarks.com/class-10-maths/introduction-to-trigonometry"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Finding all ratios from one"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do you find all trigonometric ratios if one ratio is given?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Write the given ratio as a fraction of two sides, say opposite = 4k and adjacent = 3k for tan A = 4/3. Find the third side with Pythagoras (here hypotenuse = 5k). Then read off every ratio from the definitions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can sin A be greater than 1?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. sin A = opposite/hypotenuse, and the hypotenuse is the longest side, so sin A ≤ 1. The same is true for cos A. Their reciprocals sec A and cosec A are therefore at least 1."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="/">Hundred <span>Marks</span></a> <a class="brand-sub" href="/class-10-maths">Class 10 Maths</a>
+</header>
+
+<div class="wrap">
+
+<aside>
+  <nav aria-label="Chapter sections">
+    <h2><a href="/class-10-maths/introduction-to-trigonometry" style="color:inherit;text-decoration:none">Chapter 8 · Trigonometry</a></h2>
+    <ol>
+      <li><a href="/class-10-maths/introduction-to-trigonometry/trigonometric-ratios">Trigonometric ratios</a></li>
+      <li><a class="here" aria-current="page" href="/class-10-maths/introduction-to-trigonometry/find-all-trigonometric-ratios-from-one">Finding all ratios from one</a></li>
+      <li><a href="/class-10-maths/introduction-to-trigonometry/trigonometric-ratios-of-standard-angles">Ratios of 0°, 30°, 45°, 60°, 90°</a></li>
+      <li><a href="/class-10-maths/introduction-to-trigonometry/evaluating-trigonometric-expressions">Evaluating expressions, finding angles</a></li>
+      <li><a href="/class-10-maths/introduction-to-trigonometry/trigonometric-identities">The three identities</a></li>
+      <li><a href="/class-10-maths/introduction-to-trigonometry/proving-trigonometric-identities">Proving identities (Ex 8.3 Q4)</a></li>
+      <li><a href="/class-10-maths/introduction-to-trigonometry/ncert-solutions">NCERT solutions</a></li>
+      <li><a href="/class-10-maths/introduction-to-trigonometry/chapter-test">Chapter test (with marking scheme)</a></li>
+    </ol>
+    <h2 class="other-h">Other chapters</h2>
+    <ul class="other-ch"><li><a href="/class-10-maths/real-numbers">Ch 1: Real Numbers</a></li><li><a href="/class-10-maths/polynomials">Ch 2: Polynomials</a></li><li><a href="/class-10-maths/pair-of-linear-equations-in-two-variables">Ch 3: Pair of Linear Equations in Two Variables</a></li><li><a href="/class-10-maths/quadratic-equations">Ch 4: Quadratic Equations</a></li><li><a href="/class-10-maths/arithmetic-progressions">Ch 5: Arithmetic Progressions</a></li><li><a href="/class-10-maths/triangles">Ch 6: Triangles</a></li><li><a href="/class-10-maths/coordinate-geometry">Ch 7: Coordinate Geometry</a></li><li><a href="/class-10-maths/some-applications-of-trigonometry">Ch 9: Some Applications of Trigonometry</a></li><li><a href="/class-10-maths/circles">Ch 10: Circles</a></li></ul>
+  </nav>
+</aside>
+
+<main>
+<article>
+
+<div class="crumbs"><a href="/class-10-maths">Class 10 Maths</a> › <a href="/class-10-maths/introduction-to-trigonometry">Chapter 8: Introduction to Trigonometry</a> › Finding all ratios from one</div>
+
+<h1>Finding All Ratios When One is Given</h1>
+<p class="sub">Class 10 Maths · Chapter 8 · Section 2 of 8 · about 22 minutes to read</p>
+
+<p>If you know just <b>one</b> trigonometric ratio of an angle, you can find all the others. The trick: turn the ratio into a triangle.</p>
+
+<h2>1. The k-method</h2>
+<p><b>If sin A = 1/3, find cos A.</b></p>
+<div class="reveal">
+  <div class="st">sin A = opposite/hypotenuse = 1/3. So BC : AC = 1 : 3. Let BC = <b>k</b> and AC = <b>3k</b>, for some positive number k. (We don't know the actual sizes, only the ratio.)</div>
+  <div class="st">Pythagoras: AB² = AC² − BC² = 9k² − k² = 8k², so AB = √8 k = <b>2√2 k</b>. (Not −2√2k: a length is positive.)</div>
+  <div class="st">cos A = adjacent/hypotenuse = 2√2k/3k = <b>2√2/3</b>. The k always cancels.</div>
+</div>
+<div id="g-k" style="margin:8px 0;max-width:320px"></div>
+<div class="box def"><span class="label">The k-method in three steps</span>
+<ol style="margin:6px 0 0">
+  <li>Write the given ratio as two sides, using k (e.g. opposite = 4k, adjacent = 3k).</li>
+  <li>Find the third side with Pythagoras.</li>
+  <li>Write each ratio from its definition; k cancels.</li>
+</ol></div>
+
+<h2>2. NCERT Example 1: tan A = 4/3</h2>
+<div class="reveal">
+  <div class="st">tan A = opposite/adjacent = 4/3: BC = 4k, AB = 3k.</div>
+  <div class="st">AC² = 16k² + 9k² = 25k², AC = 5k.</div>
+  <div class="st">sin A = 4/5, cos A = 3/5, cot A = 3/4, cosec A = 5/4, sec A = 5/3.</div>
+</div>
+
+<div class="tool" id="or">
+  <div class="lab-tag">One ratio → all six · enter one ratio as a fraction</div>
+  <div class="inrow" style="gap:8px;align-items:center"><select id="or-t" style="font-size:16px;padding:6px"><option>sin</option><option>cos</option><option selected>tan</option><option>cot</option><option>sec</option><option>cosec</option></select> A = <input id="or-p" value="4" style="width:56px"> / <input id="or-q" value="3" style="width:56px">
+    <button class="tbtn" id="or-go" style="font-size:16px;padding:8px 16px">Find all</button><div class="err" id="or-e"></div></div>
+  <div class="pick" id="or-k"></div>
+  <div class="obs" id="or-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>3. What values are possible?</h2>
+<p>The hypotenuse is the longest side of a right triangle. So:</p>
+<div class="tscroll"><table>
+  <thead><tr><th>Ratio</th><th>Possible values (acute angle)</th><th>Reason</th></tr></thead>
+  <tbody>
+    <tr><td>sin A, cos A</td><td>between 0 and 1</td><td>a shorter side ÷ the longest side</td></tr>
+    <tr><td>cosec A, sec A</td><td>1 or more</td><td>the longest side ÷ a shorter side</td></tr>
+    <tr><td>tan A, cot A</td><td>any positive number</td><td>either leg may be longer</td></tr>
+  </tbody>
+</table></div>
+<p>So "sin θ = 4/3" is impossible, but "sec A = 12/5" is possible: take hypotenuse 12 and adjacent side 5 (the opposite side is then √(144 − 25) = √119). Any value of sec A that is at least 1 can occur.</p>
+
+<h2>4. More NCERT examples</h2>
+<p><b>Example 3. In ΔACB right-angled at C, AB = 29, BC = 21 and ∠ABC = θ. Find (i) cos²θ + sin²θ, (ii) cos²θ − sin²θ.</b></p>
+<div class="reveal">
+  <div class="st">AC = √(29² − 21²) = √((29 − 21)(29 + 21)) = √(8 × 50) = √400 = 20.</div>
+  <div class="st">For θ at B: sin θ = AC/AB = 20/29, cos θ = BC/AB = 21/29.</div>
+  <div class="st">(i) (441 + 400)/841 = <b>1</b>. (ii) (441 − 400)/841 = <b>41/841</b>.</div>
+</div>
+<p><b>Example 4. In ΔABC right-angled at B, tan A = 1. Verify that 2 sin A cos A = 1.</b></p>
+<div class="reveal">
+  <div class="st">tan A = 1, so BC = AB = k and AC = √2 k. sin A = cos A = 1/√2.</div>
+  <div class="st">2 sin A cos A = 2 × (1/√2) × (1/√2) = 2 × 1/2 = <b>1</b> ✓</div>
+</div>
+<p><b>Example 5. In ΔOPQ right-angled at P, OP = 7 cm and OQ − PQ = 1 cm. Find sin Q and cos Q.</b></p>
+<div class="reveal">
+  <div class="st">OQ = 1 + PQ. Pythagoras: (1 + PQ)² = 7² + PQ², so 1 + 2PQ + PQ² = 49 + PQ².</div>
+  <div class="st">2PQ = 48, PQ = 24 cm, OQ = 25 cm.</div>
+  <div class="st">sin Q = OP/OQ = <b>7/25</b>, cos Q = PQ/OQ = <b>24/25</b>.</div>
+</div>
+<p><b>Example 2. If ∠B and ∠Q are acute and sin B = sin Q, prove ∠B = ∠Q.</b></p>
+<div class="reveal">
+  <div class="st">Take right triangles ABC (right angle at C) and PQR (right angle at R). sin B = AC/AB and sin Q = PR/PQ, so AC/PR = AB/PQ = k, say.</div>
+  <div class="st">BC = √(AB² − AC²) = √(k²PQ² − k²PR²) = k√(PQ² − PR²) = k × QR. So BC/QR = k too.</div>
+  <div class="st">All three sides are in ratio k, so ΔACB ~ ΔPRQ (SSS), and hence ∠B = ∠Q.</div>
+</div>
+
+<h2>5. NCERT Exercise 8.1</h2>
+<p><b>Q1. In ΔABC right-angled at B, AB = 24 cm, BC = 7 cm. Find (i) sin A, cos A (ii) sin C, cos C.</b></p>
+<div class="reveal"><div class="st">AC = √(576 + 49) = 25. (i) sin A = 7/25, cos A = 24/25. (ii) sin C = 24/25, cos C = 7/25.</div></div>
+<p><b>Q2. In Fig 8.13 (right angle at Q, PQ = 12 cm, PR = 13 cm), find tan P − cot R.</b></p>
+<div class="reveal"><div class="st">QR = √(169 − 144) = 5. tan P = QR/PQ = 5/12; cot R = QR/PQ = 5/12. tan P − cot R = <b>0</b>.</div></div>
+<p><b>Q3. If sin A = 3/4, find cos A and tan A.</b></p>
+<div class="reveal"><div class="st">Opposite 3k, hypotenuse 4k, adjacent √7 k. cos A = <b>√7/4</b>, tan A = 3/√7 = <b>3√7/7</b>.</div></div>
+<p><b>Q4. Given 15 cot A = 8, find sin A and sec A.</b></p>
+<div class="reveal"><div class="st">cot A = 8/15: adjacent 8k, opposite 15k, hypotenuse 17k. sin A = <b>15/17</b>, sec A = <b>17/8</b>.</div></div>
+<p><b>Q5. Given sec θ = 13/12, find the other ratios.</b></p>
+<div class="reveal"><div class="st">Hypotenuse 13k, adjacent 12k, opposite 5k. sin θ = 5/13, cos θ = 12/13, tan θ = 5/12, cot θ = 12/5, cosec θ = 13/5.</div></div>
+<p><b>Q6. If ∠A and ∠B are acute and cos A = cos B, show ∠A = ∠B.</b></p>
+<div class="reveal"><div class="st">Take ΔABC right-angled at C. cos A = AC/AB and cos B = BC/AB.</div><div class="st">cos A = cos B gives AC/AB = BC/AB, so AC = BC.</div><div class="st">Angles opposite equal sides are equal: <b>∠B = ∠A</b>. (For angles in two different triangles, the SSS argument of Example 2 works the same way.)</div></div>
+<p><b>Q7. If cot θ = 7/8, evaluate (i) (1 + sin θ)(1 − sin θ)/[(1 + cos θ)(1 − cos θ)] (ii) cot²θ.</b></p>
+<div class="reveal"><div class="st">(i) = (1 − sin²θ)/(1 − cos²θ) = cos²θ/sin²θ = cot²θ = <b>49/64</b>. (ii) <b>49/64</b>.</div></div>
+<p><b>Q8. If 3 cot A = 4, check whether (1 − tan²A)/(1 + tan²A) = cos²A − sin²A.</b></p>
+<div class="reveal"><div class="st">tan A = 3/4: LHS = (1 − 9/16)/(1 + 9/16) = 7/25. sides 3, 4, 5: cos A = 4/5, sin A = 3/5, RHS = 16/25 − 9/25 = 7/25. <b>Yes, equal.</b></div></div>
+<p><b>Q9. In ΔABC right-angled at B, tan A = 1/√3. Find (i) sin A cos C + cos A sin C (ii) cos A cos C − sin A sin C.</b></p>
+<div class="reveal"><div class="st">Opposite k, adjacent √3 k, hypotenuse 2k. sin A = 1/2, cos A = √3/2; for C: sin C = √3/2, cos C = 1/2.</div><div class="st">(i) 1/4 + 3/4 = <b>1</b>. (ii) √3/4 − √3/4 = <b>0</b>.</div></div>
+<p><b>Q10. In ΔPQR right-angled at Q, PR + QR = 25 cm and PQ = 5 cm. Find sin P, cos P, tan P.</b></p>
+<div class="reveal"><div class="st">Let QR = x, PR = 25 − x. (25 − x)² = x² + 25 gives 625 − 50x = 25, x = 12. QR = 12, PR = 13.</div><div class="st">sin P = QR/PR = <b>12/13</b>, cos P = <b>5/13</b>, tan P = <b>12/5</b>.</div></div>
+<p><b>Q11. True or false? Justify.</b></p>
+<div class="reveal">
+  <div class="st">(i) tan A is always less than 1: <b>false</b> (tan 60° = √3 &gt; 1; tan can be any positive number).</div>
+  <div class="st">(ii) sec A = 12/5 for some A: <b>true</b> (sec A ≥ 1 is possible; hypotenuse 12, adjacent 5).</div>
+  <div class="st">(iii) cos A is the abbreviation for cosecant of A: <b>false</b> (cos is cosine; cosecant is cosec).</div>
+  <div class="st">(iv) cot A is the product of cot and A: <b>false</b> (it is one symbol).</div>
+  <div class="st">(v) sin θ = 4/3 for some θ: <b>false</b> (sin θ ≤ 1).</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="a" data-why="cos A = 5/13: adjacent 5k, hypotenuse 13k, opposite 12k. tan A = 12/5.">
+  <p>1. If cos A = 5/13, then tan A =</p>
+  <button data-k="a">(a) 12/5</button>
+  <button data-k="b">(b) 5/12</button>
+  <button data-k="c">(c) 12/13</button>
+  <button data-k="d">(d) 13/12</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="cosec A ≥ 1 always (hypotenuse ÷ a shorter side). 0.5 is impossible.">
+  <p>2. Which value is impossible?</p>
+  <button data-k="a">(a) sin A = 0.8</button>
+  <button data-k="b">(b) tan A = 7</button>
+  <button data-k="c">(c) cosec A = 0.5</button>
+  <button data-k="d">(d) sec A = 2</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Taking the given numbers as the actual sides.</b> sin A = 1/3 does not mean BC = 1 cm; use k.</p>
+<p><b>Adding instead of subtracting</b> in Pythagoras when the hypotenuse is known: adjacent² = hyp² − opp².</p>
+<p><b>Leaving a surd in the denominator</b> when the answer is expected rationalised (3/√7 = 3√7/7).</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>One ratio → two sides (with k) → third side by Pythagoras → all ratios.</li>
+  <li>0 &lt; sin A, cos A ≤ 1 and sec A, cosec A ≥ 1 for acute A; tan and cot can be any positive value.</li>
+  <li>Equal sine (or cosine) of two acute angles means equal angles.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>If sin θ = 8/17, find cos θ and tan θ.</summary>
+<div class="ans">Adjacent 15k. cos θ = <b>15/17</b>, tan θ = <b>8/15</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>If tan A = √3, find sin A and cos A.</summary>
+<div class="ans">Opposite √3k, adjacent k, hypotenuse 2k. sin A = <b>√3/2</b>, cos A = <b>1/2</b>. (A = 60°.)</div></details>
+<details><summary><span class="q-num">Q3.</span>If 4 tan θ = 3, evaluate (4 sin θ − cos θ + 1)/(4 sin θ + cos θ − 1).</summary>
+<div class="ans">sin θ = 3/5, cos θ = 4/5. Numerator: 12/5 − 4/5 + 1 = 13/5. Denominator: 12/5 + 4/5 − 1 = 11/5. Value = <b>13/11</b>.</div></details>
+
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>How do you find all trigonometric ratios if one ratio is given?</summary><div class="ans">Write the given ratio as a fraction of two sides, say opposite = 4k and adjacent = 3k for tan A = 4/3. Find the third side with Pythagoras (here hypotenuse = 5k). Then read off every ratio from the definitions.</div></details>
+<details><summary>Can sin A be greater than 1?</summary><div class="ans">No. sin A = opposite/hypotenuse, and the hypotenuse is the longest side, so sin A ≤ 1. The same is true for cos A. Their reciprocals sec A and cosec A are therefore at least 1.</div></details>
+</div>
+
+<nav class="next" aria-label="Section navigation">
+  <a href="/class-10-maths/introduction-to-trigonometry/trigonometric-ratios"><small>Previous</small><b>← Trigonometric ratios</b></a>
+  <a class="right" href="/class-10-maths/introduction-to-trigonometry/trigonometric-ratios-of-standard-angles"><small>Next section</small><b>Ratios of 0°, 30°, 45°, 60°, 90° →</b></a>
+</nav>
+
+</article>
+</main>
+</div>
+<script>
+/* Hundred Marks – maths helpers. Everything responds to the student; nothing moves on its own. */
+function $(id){return document.getElementById(id);}
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t;}return a;}
+function lcm(a,b){return a/gcd(a,b)*b;}
+function isPrime(n){if(n<2||n%1)return false;for(var d=2;d*d<=n;d++)if(n%d===0)return false;return true;}
+/* {2:3,3:2,5:1} for 360 */
+function factorize(n){var f={},d=2;while(n>1&&d*d<=n){while(n%d===0){f[d]=(f[d]||0)+1;n/=d;}d++;}if(n>1)f[n]=(f[n]||0)+1;return f;}
+function primeList(n){var f=factorize(n),o=[];Object.keys(f).map(Number).sort(function(a,b){return a-b;}).forEach(function(p){for(var i=0;i<f[p];i++)o.push(p);});return o;}
+var SUP='⁰¹²³⁴⁵⁶⁷⁸⁹';
+function sup(k){return String(k).split('').map(function(c){return SUP[+c];}).join('');}
+/* "2³ × 3² × 5" */
+function powStr(f){var ks=Object.keys(f).map(Number).sort(function(a,b){return a-b;});if(!ks.length)return '1';return ks.map(function(p){return f[p]>1?p+sup(f[p]):String(p);}).join(' × ');}
+function fmtN(n){return n.toLocaleString('en-IN');}
+function readInt(id,lo,hi){var v=($(id).value||'').replace(/[, ]/g,'');if(!/^\d+$/.test(v))return null;v=+v;return(v>=lo&&v<=hi)?v:null;}
+
+/* Step-by-step reveal: <div class="reveal"><div class="st">…</div>…</div> */
+(function(){
+  document.querySelectorAll('.reveal').forEach(function(box){
+    var st=[].slice.call(box.querySelectorAll(':scope > .st'));if(!st.length)return;
+    var shown=1;
+    var bar=document.createElement('div');bar.className='rv-bar';
+    var b1=document.createElement('button');b1.className='tbtn';b1.type='button';
+    var b2=document.createElement('button');b2.className='tbtn';b2.type='button';b2.textContent='Show all steps';
+    var b3=document.createElement('button');b3.className='tbtn';b3.type='button';b3.textContent='Start again';
+    bar.appendChild(b1);bar.appendChild(b2);bar.appendChild(b3);box.appendChild(bar);
+    function upd(){st.forEach(function(e,i){e.hidden=i>=shown;});var left=st.length-shown;
+      b1.textContent=left?'Show next step ('+left+' left)':'All steps shown';b1.disabled=!left;b2.hidden=!left;b3.hidden=shown<2;}
+    b1.onclick=function(){if(shown<st.length){shown++;upd();}};
+    b2.onclick=function(){shown=st.length;upd();};
+    b3.onclick=function(){shown=1;upd();};
+    upd();
+  });
+})();
+
+/* Quick-check multiple choice: <div class="mcq" data-ans="b"><p>Q</p><button data-k="a">…</button>…<div class="fb"></div></div> */
+(function(){
+  document.querySelectorAll('.mcq').forEach(function(q){
+    var fb=q.querySelector('.fb'),ans=q.getAttribute('data-ans');
+    q.querySelectorAll('button[data-k]').forEach(function(b){
+      b.type='button';
+      b.onclick=function(){
+        q.querySelectorAll('button[data-k]').forEach(function(x){x.classList.remove('right','wrong');});
+        var ok=b.getAttribute('data-k')===ans;b.classList.add(ok?'right':'wrong');
+        if(ok)q.querySelector('button[data-k="'+ans+'"]').classList.add('right');
+        fb.innerHTML=(ok?'<span class="ok">Correct.</span> ':'<span class="bad">Not quite. Try again.</span> ')+(ok?(q.getAttribute('data-why')||''):'');
+      };
+    });
+  });
+})();
+
+/* Factor tree SVG. Splits by the smallest prime each time (left leaf = prime). */
+function factorTreeSVG(n,maxDepth){
+  var nodes=[],x0=40,dx=56,dy=58,depth=0,cur=n,y=28;
+  var s='',x=x0+40;
+  var steps=[];while(cur>1&&!isPrime(cur)&&steps.length<(maxDepth||99)){var p=primeList(cur)[0];steps.push([cur,p,cur/p]);cur=cur/p;}
+  var W=Math.max(260,x0+80+dx*(steps.length+1)),H=y+dy*(steps.length)+40;
+  var cx=x0+20;
+  function circ(cx,cy,v,prime){var w=Math.max(30,String(v).length*10+14);
+    return '<rect x="'+(cx-w/2)+'" y="'+(cy-15)+'" width="'+w+'" height="30" rx="15" fill="'+(prime?'#e8f5e9':'#fff')+'" stroke="'+(prime?'#2e7d32':'#9aa0ad')+'" stroke-width="1.6"/><text x="'+cx+'" y="'+(cy+5)+'" text-anchor="middle" font-size="15" font-weight="800" fill="'+(prime?'#2e7d32':'#1f2430')+'">'+fmtN(v)+'</text>';}
+  var px=cx+60,py=y;
+  s+=circ(px,py,n,isPrime(n));
+  steps.forEach(function(t,i){var ly=py+dy,lx=px-50,rx=px+50;
+    s+='<line x1="'+px+'" y1="'+(py+15)+'" x2="'+lx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/><line x1="'+px+'" y1="'+(py+15)+'" x2="'+rx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/>';
+    s+=circ(lx,ly,t[1],true)+circ(rx,ly,t[2],isPrime(t[2])||t[2]===1);
+    px=rx;py=ly;});
+  W=Math.max(W,px+60);
+  return {svg:'<svg viewBox="0 0 '+W+' '+(py+30)+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif" role="img" aria-label="Factor tree of '+n+'">'+s+'</svg>',steps:steps};
+}
+
+/* Graph of y = f(x). o: {xmin,xmax,ymin,ymax,W,H,marks:[[x,y,label]],color,label,grid:true} */
+function plotSVG(fns,o){
+  o=o||{};var xmin=o.xmin==null?-5:o.xmin,xmax=o.xmax==null?5:o.xmax,ymin=o.ymin==null?-5:o.ymin,ymax=o.ymax==null?5:o.ymax;
+  var W=o.W||420,H=o.H||300,pad=18;
+  function X(x){return pad+(x-xmin)/(xmax-xmin)*(W-2*pad);}
+  function Y(y){return H-pad-(y-ymin)/(ymax-ymin)*(H-2*pad);}
+  var s='<rect x="0" y="0" width="'+W+'" height="'+H+'" fill="#fff"/>';
+  if(o.grid!==false){for(var gx=Math.ceil(xmin);gx<=xmax;gx++)s+='<line x1="'+X(gx)+'" y1="'+Y(ymin)+'" x2="'+X(gx)+'" y2="'+Y(ymax)+'" stroke="#eef0f4"/>';
+    var st=(ymax-ymin)>24?5:1;for(var gy=Math.ceil(ymin/st)*st;gy<=ymax;gy+=st)s+='<line x1="'+X(xmin)+'" y1="'+Y(gy)+'" x2="'+X(xmax)+'" y2="'+Y(gy)+'" stroke="#eef0f4"/>';}
+  s+='<line x1="'+X(xmin)+'" y1="'+Y(0)+'" x2="'+X(xmax)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.4"/><line x1="'+X(0)+'" y1="'+Y(ymin)+'" x2="'+X(0)+'" y2="'+Y(ymax)+'" stroke="#1f2430" stroke-width="1.4"/>';
+  s+='<text x="'+(X(xmax)-4)+'" y="'+(Y(0)-6)+'" text-anchor="end" font-size="13" font-weight="800">x</text><text x="'+(X(0)+6)+'" y="'+(Y(ymax)+12)+'" font-size="13" font-weight="800">y</text>';
+  if(o.ticks){for(var tx=Math.ceil(xmin);tx<=xmax;tx++){if(!tx)continue;s+='<text x="'+X(tx)+'" y="'+(Y(0)+14)+'" text-anchor="middle" font-size="10" fill="#5b6272">'+String(tx).replace('-','−')+'</text>';}}
+  (Array.isArray(fns)?fns:[fns]).forEach(function(f,i){
+    var d='',pen=false,N=400;for(var k=0;k<=N;k++){var x=xmin+(xmax-xmin)*k/N,y=f(x);
+      if(!isFinite(y)||y>ymax+50||y<ymin-50){pen=false;continue;}
+      y=Math.max(ymin-1,Math.min(ymax+1,y));d+=(pen?'L':'M')+X(x).toFixed(1)+','+Y(y).toFixed(1);pen=true;}
+    s+='<path d="'+d+'" fill="none" stroke="'+((o.colors&&o.colors[i])||'#1d6fd6')+'" stroke-width="2.6" clip-path="url(#pc'+(o.id||'')+')"/>';});
+  (o.vlines||[]).forEach(function(v,i){if(v[0]<xmin||v[0]>xmax)return;s+='<line x1="'+X(v[0])+'" y1="'+Y(ymin)+'" x2="'+X(v[0])+'" y2="'+Y(ymax)+'" stroke="'+(v[1]||'#1d6fd6')+'" stroke-width="2.6"/>';});
+  (o.polys||[]).forEach(function(pg){s+='<polygon points="'+pg[0].map(function(p){return X(p[0])+','+Y(p[1]);}).join(' ')+'" fill="'+(pg[1]||'rgba(29,111,214,.18)')+'"/>';});
+  (o.marks||[]).forEach(function(m){s+='<circle cx="'+X(m[0])+'" cy="'+Y(m[1])+'" r="5.5" fill="#c62828" stroke="#fff" stroke-width="1.5"/>'+(m[2]?'<text x="'+X(m[0])+'" y="'+(Y(m[1])+(m[3]||-10))+'" text-anchor="middle" font-size="12" font-weight="800" fill="#c62828">'+m[2]+'</text>':'');});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(o.label||'graph')+'"><defs><clipPath id="pc'+(o.id||'')+'"><rect x="'+pad+'" y="'+pad+'" width="'+(W-2*pad)+'" height="'+(H-2*pad)+'"/></clipPath></defs>'+s+'</svg>';
+}
+/* real roots of ax^2+bx+c */
+function quadRoots(a,b,c){var D=b*b-4*a*c;if(Math.abs(D)<1e-9)return[-b/(2*a)];if(D<0)return[];var r=Math.sqrt(D);return[(-b-r)/(2*a),(-b+r)/(2*a)].sort(function(p,q){return p-q;});}
+/* nice number formatting: 1.5, −2, 0.333… */
+function nf(x){if(Math.abs(x)<1e-9)x=0;var r=Math.round(x*1000)/1000;var s=(Math.abs(r-x)>1e-9?'≈ ':'')+String(r);return s.replace('-','−');}
+/* fraction from decimal (small denominators) */
+function frac(x){if(Math.abs(x-Math.round(x))<1e-9)return String(Math.round(x)).replace('-','−');for(var q=2;q<=24;q++){var p=x*q;if(Math.abs(p-Math.round(p))<1e-9){return (p<0?'−':'')+Math.abs(Math.round(p))+'/'+q;}}return nf(x);}
+
+/* "x² − 3x − 4" from coefficients (numbers), variable v */
+function polyStr(cs,v){v=v||'x';var n=cs.length-1,out='';cs.forEach(function(c,i){var p=n-i;if(Math.abs(c)<1e-12)return;var a=Math.abs(c),s=out?(c<0?' − ':' + '):(c<0?'−':'');var num=(a===1&&p>0)?'':nf(a).replace('≈ ','');out+=s+num+(p>1?v+SUP_(p):p===1?v:'');});return out||'0';}
+function SUP_(p){return p===2?'²':p===3?'³':sup(p);}
+
+/* Exact fractions: Q(n,d) -> {n,d}; operations return reduced fractions */
+function Q(n,d){d=d==null?1:d;if(d<0){n=-n;d=-d;}var g=gcd(n,d)||1;return {n:n/g,d:d/g};}
+function Qp(t){t=String(t).trim().replace(/−/g,'-');var m=t.match(/^(-?\d+)(?:\.(\d+))?(?:\/(\d+))?$/);if(!m)return null;var n,d;if(m[2]){d=Math.pow(10,m[2].length);n=parseInt(m[1]+m[2],10);if(m[1][0]==='-'&&n>0)n=-n;}else{n=+m[1];d=1;}if(m[3])d*=+m[3];if(!d)return null;return Q(n,d);}
+function Qadd(a,b){return Q(a.n*b.d+b.n*a.d,a.d*b.d);}
+function Qsub(a,b){return Q(a.n*b.d-b.n*a.d,a.d*b.d);}
+function Qmul(a,b){return Q(a.n*b.n,a.d*b.d);}
+function Qdiv(a,b){return Q(a.n*b.d,a.d*b.n);}
+function Qz(a){return a.n===0;}
+function Qs(a){return (a.n<0?'−':'')+Math.abs(a.n)+(a.d===1?'':'/'+a.d);}
+/* term "3x", "−y", "(2/3)x" with sign handling; first=true omits leading + */
+function Qterm(c,v,first){if(Qz(c))return '';var neg=c.n<0,ab=Q(Math.abs(c.n),c.d),m=(ab.n===1&&ab.d===1&&v)?'':(ab.d===1?String(ab.n):'('+ab.n+'/'+ab.d+')');return (first?(neg?'−':''):(neg?' − ':' + '))+m+(v||'');}
+function Qeq(a,b,c,vx,vy){vx=vx||'x';vy=vy||'y';var s=Qterm(a,vx,true);s+=Qterm(b,vy,!s);return (s||'0')+' = '+Qs(c);}
+/* ---- exact quadratic helpers (Ch4) ---- */
+function sqf(n){var k=1,m=n;for(var d=2;d*d<=m;d++){while(m%(d*d)===0){m/=d*d;k*=d;}}return[k,m];}
+function surdStr(k,m){return m===1?String(k):(k===1?'':k)+'√'+m;}
+function mn(x){return String(x).replace('-','−');}
+/* integer a,b,c (a≠0) -> {D,type:'two'|'equal'|'none',exact:[str],v:[num],surd:[k,m]|null} */
+function quadExact(a,b,c){
+  var D=b*b-4*a*c,o={D:D,v:quadRoots(a,b,c),surd:null};
+  if(D<0){o.type='none';o.exact=[];return o;}
+  if(D===0){o.type='equal';var r=Q(-b,2*a);o.exact=[Qs(r),Qs(r)];return o;}
+  o.type='two';var s=Math.round(Math.sqrt(D));
+  if(s*s===D){var r1=Q(-b+s,2*a),r2=Q(-b-s,2*a);o.exact=a>0?[Qs(r1),Qs(r2)]:[Qs(r2),Qs(r1)];o.rational=true;return o;}
+  var km=sqf(D),k=km[0],m=km[1];o.surd=km;var g=gcd(gcd(Math.abs(b),k),Math.abs(2*a));
+  var bb=-b/g,kk=k/g,den=2*a/g;if(den<0){bb=-bb;den=-den;}
+  function one(sg){var t=(bb?mn(bb)+(sg>0?' + ':' − '):(sg>0?'':'−'))+surdStr(kk,m);return den===1?t:'('+t+')/'+den;}
+  o.exact=[one(1),one(-1)];o.pm=(den===1?'':'(')+(bb?mn(bb)+' ± ':'±')+surdStr(kk,m)+(den===1?'':')/'+den);return o;}
+/* ---- bar chart for sequences (Ch5) ---- vals: numbers, labels: strings */
+function barsSVG(vals,o){o=o||{};var n=vals.length,bw=Math.max(18,Math.min(44,520/n)),W=50+n*bw,H=o.H||210,pt=22,pb=34;
+  var vmin=Math.min(0,Math.min.apply(null,vals)),vmax=Math.max(0,Math.max.apply(null,vals));if(vmax===vmin)vmax=vmin+1;
+  function Y(v){return pt+(vmax-v)/(vmax-vmin)*(H-pt-pb);}
+  var s='<line x1="30" y1="'+Y(0)+'" x2="'+(W-10)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.3"/>',pts=[];
+  vals.forEach(function(v,i){var x=34+i*bw,y=Math.min(Y(v),Y(0)),h=Math.abs(Y(v)-Y(0));
+    s+='<rect x="'+x+'" y="'+y+'" width="'+(bw-6)+'" height="'+Math.max(h,1)+'" rx="3" fill="'+(o.colors&&o.colors[i]||(v<0?'#e57373':'#64a0e8'))+'"/>';
+    if(o.labels&&n<=16)s+='<text x="'+(x+(bw-6)/2)+'" y="'+(v<0?Y(v)+13:Y(v)-5)+'" text-anchor="middle" font-size="'+(bw<30?9:11)+'" font-weight="800">'+o.labels[i]+'</text>';
+    if(n<=20||i%5===0)s+='<text x="'+(x+(bw-6)/2)+'" y="'+(H-10)+'" text-anchor="middle" font-size="10" fill="#5b6272">'+(o.idx?o.idx(i):'a'+(i+1))+'</text>';
+    pts.push((x+(bw-6)/2)+','+Y(v));});
+  if(o.line!==false&&n>1)s+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="#c62828" stroke-width="1.6" stroke-dasharray="5 4"/>';
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px;background:#fff" role="img" aria-label="'+(o.label||'bar chart of terms')+'">'+s+'</svg>';}
+/* ---- geometry diagrams (Ch6+) ----
+ spec: {pts:{A:[x,y],...} (maths coords, y up), circ:[['O',r,{color,dash,w,fill}]], segs:[['A','B',opts?]], lens:[['A','B','3 cm',side±1]], ang:[['B','A','C','60°',n]], right:[['A','D','B']], par:[['D','E',k]], fill:[['A','B','C','rgba()']], hide:['X'], W, label}
+ opts: {dash:true,color:'#…',w:2} */
+function geoSVG(S){
+  var P=S.pts,ks=Object.keys(P),W=S.W||360,pad=S.pad||(S.lens&&S.lens.length?46:30),xs=ks.map(function(k){return P[k][0];}),ys=ks.map(function(k){return P[k][1];});
+  (S.circ||[]).forEach(function(c){var o=P[c[0]];xs.push(o[0]-c[1],o[0]+c[1]);ys.push(o[1]-c[1],o[1]+c[1]);});
+  var x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs),y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys),sc=(W-2*pad)/Math.max(x1-x0,1e-9);
+  var H=S.H||Math.round((y1-y0)*sc+2*pad);if(S.H)sc=Math.min(sc,(H-2*pad)/Math.max(y1-y0,1e-9));
+  function X(p){return pad+(p[0]-x0)*sc;}function Y(p){return H-pad-(p[1]-y0)*sc;}
+  var cx=xs.reduce(function(a,b){return a+b;},0)/ks.length,cy=ys.reduce(function(a,b){return a+b;},0)/ks.length,s='';
+  (S.circ||[]).forEach(function(c){var o=c[2]||{};s+='<circle cx="'+X(P[c[0]])+'" cy="'+Y(P[c[0]])+'" r="'+c[1]*sc+'" fill="'+(o.fill||'none')+'" stroke="'+(o.color||'#6d28d9')+'" stroke-width="'+(o.w||2.2)+'"'+(o.dash?' stroke-dasharray="6 5"':'')+'/>';});
+  (S.fill||[]).forEach(function(f){var pts=f.slice(0,-1),col=f[f.length-1];s+='<polygon points="'+pts.map(function(k){return X(P[k])+','+Y(P[k]);}).join(' ')+'" fill="'+col+'"/>';});
+  (S.segs||[]).forEach(function(g){var a=P[g[0]],b=P[g[1]],o=g[2]||{};s+='<line x1="'+X(a)+'" y1="'+Y(a)+'" x2="'+X(b)+'" y2="'+Y(b)+'" stroke="'+(o.color||'#1d6fd6')+'" stroke-width="'+(o.w||2.2)+'"'+(o.dash?' stroke-dasharray="6 5"':'')+' stroke-linecap="round"/>';});
+  (S.par||[]).forEach(function(g){var a=P[g[0]],b=P[g[1]],n=g[2]||1,mx=(X(a)+X(b))/2,my=(Y(a)+Y(b))/2,ang=Math.atan2(Y(b)-Y(a),X(b)-X(a));
+    for(var i=0;i<n;i++){var ox=mx+Math.cos(ang)*(i*7-(n-1)*3.5),oy=my+Math.sin(ang)*(i*7-(n-1)*3.5);
+      s+='<path d="M'+(ox-7*Math.cos(ang-0.5))+','+(oy-7*Math.sin(ang-0.5))+' L'+ox+','+oy+' L'+(ox-7*Math.cos(ang+0.5))+','+(oy-7*Math.sin(ang+0.5))+'" fill="none" stroke="#c62828" stroke-width="2"/>';}});
+  (S.right||[]).forEach(function(r){var a=P[r[0]],v=P[r[1]],b=P[r[2]],ux=X(a)-X(v),uy=Y(a)-Y(v),wx=X(b)-X(v),wy=Y(b)-Y(v),lu=Math.hypot(ux,uy),lw=Math.hypot(wx,wy),k=11;
+    ux*=k/lu;uy*=k/lu;wx*=k/lw;wy*=k/lw;s+='<path d="M'+(X(v)+ux)+','+(Y(v)+uy)+' L'+(X(v)+ux+wx)+','+(Y(v)+uy+wy)+' L'+(X(v)+wx)+','+(Y(v)+wy)+'" fill="none" stroke="#5b6272" stroke-width="1.5"/>';});
+  (S.ang||[]).forEach(function(r){var a=P[r[0]],v=P[r[1]],b=P[r[2]],n=r[4]||1,a1=Math.atan2(Y(a)-Y(v),X(a)-X(v)),a2=Math.atan2(Y(b)-Y(v),X(b)-X(v)),d=a2-a1;
+    while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;
+    var R0=r[5]||16;for(var i=0;i<n;i++){var R=R0+i*4,sx=X(v)+R*Math.cos(a1),sy=Y(v)+R*Math.sin(a1),ex=X(v)+R*Math.cos(a1+d),ey=Y(v)+R*Math.sin(a1+d);
+      s+='<path d="M'+sx+','+sy+' A'+R+','+R+' 0 0,'+(d>0?1:0)+' '+ex+','+ey+'" fill="none" stroke="#e08a00" stroke-width="1.8"/>';}
+    if(r[3]){var m=a1+d*(r[7]||0.5),R2=r[6]||(R0+18);s+='<text x="'+(X(v)+R2*Math.cos(m))+'" y="'+(Y(v)+R2*Math.sin(m)+4)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#b26a00">'+r[3]+'</text>';}});
+  (S.lens||[]).forEach(function(l){var a=P[l[0]],b=P[l[1]],mx=(X(a)+X(b))/2,my=(Y(a)+Y(b))/2,dx=X(b)-X(a),dy=Y(b)-Y(a),L=Math.hypot(dx,dy),nx=-dy/L,ny=dx/L;
+    var sg=l[3]||(((mx-X([cx,cy]))*nx+(my-Y([cx,cy]))*ny)>=0?1:-1),hx=nx*sg,anc=hx>0.6?'start':hx<-0.6?'end':'middle',off=anc==='middle'?13:8;s+='<text x="'+(mx+nx*off*sg)+'" y="'+(my+ny*off*sg+4)+'" text-anchor="'+anc+'" font-size="12" font-weight="700" fill="#1f2430">'+l[2]+'</text>';});
+  ks.forEach(function(k){if((S.hide||[]).indexOf(k)>=0)return;var p=P[k],dx=p[0]-cx,dy=p[1]-cy,L=Math.hypot(dx,dy)||1,o=(S.off&&S.off[k])||[dx/L,dy/L];
+    s+='<circle cx="'+X(p)+'" cy="'+Y(p)+'" r="2.6" fill="#1f2430"/><text x="'+(X(p)+o[0]*14)+'" y="'+(Y(p)-o[1]*14+5)+'" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2430">'+k+'</text>';});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;background:#fff;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(S.label||'geometry figure')+'">'+s+'</svg>';
+}
+function drawFigs(F){Object.keys(F).forEach(function(id){var el=$(id);if(el)el.innerHTML=geoSVG(F[id]);});}
+/* ---- coordinate-plane diagrams (Ch7) ----
+ o: {xmin,xmax,ymin,ymax,W, pts:[[x,y,'A(1, 2)',dx,dy,color]], segs:[[x1,y1,x2,y2,color,dash]], polys:[[[x,y]...],fill], step, label} */
+function gridSVG(o){
+  var xmin=o.xmin,xmax=o.xmax,ymin=o.ymin,ymax=o.ymax,W=o.W||380,pad=26,sc=(W-2*pad)/(xmax-xmin),H=Math.round((ymax-ymin)*sc+2*pad),st=o.step||1;
+  function X(x){return pad+(x-xmin)*sc;}function Y(y){return H-pad-(y-ymin)*sc;}
+  var s='<rect width="'+W+'" height="'+H+'" fill="#fff"/>',lab=sc*st>=16;
+  for(var gx=Math.ceil(xmin/st)*st;gx<=xmax+1e-9;gx+=st)s+='<line x1="'+X(gx)+'" y1="'+Y(ymin)+'" x2="'+X(gx)+'" y2="'+Y(ymax)+'" stroke="#e8ecf2"/>';
+  for(var gy=Math.ceil(ymin/st)*st;gy<=ymax+1e-9;gy+=st)s+='<line x1="'+X(xmin)+'" y1="'+Y(gy)+'" x2="'+X(xmax)+'" y2="'+Y(gy)+'" stroke="#e8ecf2"/>';
+  if(ymin<=0&&ymax>=0)s+='<line x1="'+X(xmin)+'" y1="'+Y(0)+'" x2="'+X(xmax)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.4"/><text x="'+(X(xmax)-4)+'" y="'+(Y(0)-6)+'" text-anchor="end" font-size="13" font-weight="800">x</text>';
+  if(xmin<=0&&xmax>=0)s+='<line x1="'+X(0)+'" y1="'+Y(ymin)+'" x2="'+X(0)+'" y2="'+Y(ymax)+'" stroke="#1f2430" stroke-width="1.4"/><text x="'+(X(0)+6)+'" y="'+(Y(ymax)+12)+'" font-size="13" font-weight="800">y</text>';
+  if(lab&&ymin<=0&&ymax>=0)for(gx=Math.ceil(xmin/st)*st;gx<=xmax+1e-9;gx+=st){if(Math.abs(gx)<1e-9)continue;s+='<text x="'+X(gx)+'" y="'+(Y(0)+13)+'" text-anchor="middle" font-size="9.5" fill="#6b7280">'+mn(+gx.toFixed(2))+'</text>';}
+  if(lab&&xmin<=0&&xmax>=0)for(gy=Math.ceil(ymin/st)*st;gy<=ymax+1e-9;gy+=st){if(Math.abs(gy)<1e-9)continue;s+='<text x="'+(X(0)-4)+'" y="'+(Y(gy)+3)+'" text-anchor="end" font-size="9.5" fill="#6b7280">'+mn(+gy.toFixed(2))+'</text>';}
+  (o.polys||[]).forEach(function(p){s+='<polygon points="'+p[0].map(function(q){return X(q[0])+','+Y(q[1]);}).join(' ')+'" fill="'+(p[1]||'rgba(29,111,214,.12)')+'"/>';});
+  (o.segs||[]).forEach(function(g){s+='<line x1="'+X(g[0])+'" y1="'+Y(g[1])+'" x2="'+X(g[2])+'" y2="'+Y(g[3])+'" stroke="'+(g[4]||'#1d6fd6')+'" stroke-width="2.2"'+(g[5]?' stroke-dasharray="6 5"':'')+' stroke-linecap="round"/>';});
+  (o.pts||[]).forEach(function(p){var dx=p[3]==null?0:p[3],dy=p[4]==null?-10:p[4];s+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="4.2" fill="'+(p[5]||'#c62828')+'" stroke="#fff" stroke-width="1.3"/>'+(p[2]?'<text x="'+(X(p[0])+dx)+'" y="'+(Y(p[1])+dy)+'" text-anchor="middle" font-size="12" font-weight="800" fill="'+(p[5]||'#c62828')+'">'+p[2]+'</text>':'');});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(o.label||'coordinate plane')+'">'+s+'</svg>';}
+/* bounds helper: pts [[x,y]...] -> {xmin..} with margin, square-ish */
+function gridBounds(P,m){m=m==null?1:m;var xs=P.map(function(p){return p[0];}).concat([0]),ys=P.map(function(p){return p[1];}).concat([0]);
+  return{xmin:Math.floor(Math.min.apply(null,xs))-m,xmax:Math.ceil(Math.max.apply(null,xs))+m,ymin:Math.floor(Math.min.apply(null,ys))-m,ymax:Math.ceil(Math.max.apply(null,ys))+m};}
+/* exact distance string from squared integer-or-rational distance (Q) */
+function rootStr(q){if(q.n===0)return '0';if(q.d===1){var km=sqf(q.n);return km[1]===1?String(km[0]):surdStr(km[0],km[1]);}var km1=sqf(q.n*q.d);return km1[1]===1?Qs(Q(km1[0],q.d)):'('+surdStr(km1[0],km1[1])+')/'+q.d;}
+
+(function(){
+drawFigs({'g-k':{pts:{A:[0,0],B:[2.83,0],C:[2.83,1]},segs:[['A','B'],['B','C'],['C','A']],right:[['A','B','C']],ang:[['B','A','C','',1]],lens:[['B','C','k'],['C','A','3k'],['A','B','2√2 k']],W:320,label:'Right triangle with sin A = 1/3'}});
+var Pk=$('or-k');[['tan A = 4/3',['tan','4','3']],['sin A = 1/3',['sin','1','3']],['sin A = 3/4',['sin','3','4']],['cot A = 8/15',['cot','8','15']],['sec θ = 13/12',['sec','13','12']],['sin θ = 4/3 (impossible)',['sin','4','3']]].forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t[0];b.onclick=function(){$('or-t').value=t[1][0];$('or-p').value=t[1][1];$('or-q').value=t[1][2];run();};Pk.appendChild(b);});
+function S(c,m){return{c:c,m:m};}
+function root(q){var km=sqf(q.n*q.d);return S(Q(km[0],q.d),km[1]);}
+function div(X,Y){var km=sqf(X.m*Y.m);return S(Qdiv(Qmul(X.c,Q(km[0])),Qmul(Y.c,Q(Y.m))),km[1]);}
+function kS(X){var f=fmt(X);return f==='1'?'k':(X.c.d!==1?'('+f+')k':f+'k');}
+function kq(q){return kS(S(q,1));}
+function kq2(q){var t=Qs(q);return t==='1'?'k²':(q.d!==1?'('+t+')k²':t+'k²');}
+function fmt(X){if(X.m===1)return Qs(X.c);var n=X.c.n,d=X.c.d;return (n===1?'':n)+'√'+X.m+(d===1?'':'/'+d);}
+function run(){var t=$('or-t').value,p=Qp($('or-p').value||''),q=Qp($('or-q').value||''),O=$('or-o');$('or-e').textContent='';
+  if(!p||!q||p.n<=0||q.n<=0){$('or-e').textContent='Use positive numbers or fractions.';O.innerHTML='';return;}
+  var r=Qdiv(p,q),v=r.n/r.d;
+  if((t==='sin'||t==='cos')&&v>=1){O.innerHTML='<span class="bad"><b>Impossible for an acute angle.</b></span> '+t+' A = '+(t==='sin'?'opposite':'adjacent')+' ÷ hypotenuse, and the hypotenuse is the longest side, so '+t+' A must be less than 1 (it equals 1 only when the angle is '+(t==='sin'?'90°':'0°')+', which is not acute).';return;}
+  if((t==='sec'||t==='cosec')&&v<=1){O.innerHTML='<span class="bad"><b>Impossible for an acute angle.</b></span> '+t+' A = hypotenuse ÷ a shorter side, so it must be more than 1.';return;}
+  var o,a,h,L=[];
+  var P_=S(p,1),Q_=S(q,1);
+  if(t==='sin'){o=P_;h=Q_;}else if(t==='cos'){a=P_;h=Q_;}else if(t==='tan'){o=P_;a=Q_;}else if(t==='cot'){a=P_;o=Q_;}else if(t==='sec'){h=P_;a=Q_;}else{h=P_;o=Q_;}
+  var nm={o:'opposite',a:'adjacent',h:'hypotenuse'};
+  L.push(t+' A = '+Qs(r)+': take the two sides as '+(o?'opposite = '+kq(o.c):'')+(o&&(a||h)?', ':'')+(a?'adjacent = '+kq(a.c):'')+(a&&h?', ':'')+(h?'hypotenuse = '+kq(h.c):'')+'.');
+  if(!h){var hs=Qadd(Qmul(o.c,o.c),Qmul(a.c,a.c));h=root(hs);L.push('Hypotenuse² = '+kq2(Qmul(o.c,o.c))+' + '+kq2(Qmul(a.c,a.c))+' = '+kq2(hs)+', so hypotenuse = <b>'+kS(h)+'</b>.');}
+  else if(!o){var os=Qsub(Qmul(h.c,h.c),Qmul(a.c,a.c));o=root(os);L.push('Opposite² = '+kq2(Qmul(h.c,h.c))+' − '+kq2(Qmul(a.c,a.c))+' = '+kq2(os)+', so opposite = <b>'+kS(o)+'</b>.');}
+  else{var as=Qsub(Qmul(h.c,h.c),Qmul(o.c,o.c));a=root(as);L.push('Adjacent² = '+kq2(Qmul(h.c,h.c))+' − '+kq2(Qmul(o.c,o.c))+' = '+kq2(as)+', so adjacent = <b>'+kS(a)+'</b>.');}
+  L.push('<b>sin A</b> = '+fmt(div(o,h))+' &nbsp; <b>cos A</b> = '+fmt(div(a,h))+' &nbsp; <b>tan A</b> = '+fmt(div(o,a)));
+  L.push('<b>cosec A</b> = '+fmt(div(h,o))+' &nbsp; <b>sec A</b> = '+fmt(div(h,a))+' &nbsp; <b>cot A</b> = '+fmt(div(a,o)));
+  L.push('(Surds in denominators are rationalised, e.g. 3/√7 = 3√7/7.)');
+  O.innerHTML=L.join('<br>');}
+$('or-go').onclick=run;['or-p','or-q'].forEach(function(k){$(k).addEventListener('keydown',function(e){if(e.key==='Enter')run();});});run();
+})();
+
+</script>
+</body>
+</html>

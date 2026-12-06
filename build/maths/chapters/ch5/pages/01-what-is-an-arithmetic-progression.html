@@ -1,0 +1,176 @@
+<!--META
+{
+ "slug": "what-is-an-arithmetic-progression",
+ "short": "What is an AP?",
+ "minutes": 14,
+ "title": "What is an Arithmetic Progression (AP)? Class 10 Maths",
+ "description": "What an arithmetic progression is, with real-life patterns, first term a, common difference d (positive, negative or zero) and the general form.",
+ "h1": "What is an Arithmetic Progression?",
+ "teaches": [
+  "Patterns in daily life: adding, multiplying, squaring",
+  "Definition of an AP and its common difference d",
+  "d can be positive, negative or zero",
+  "General form a, a + d, a + 2d, …",
+  "Finite and infinite APs",
+  "Writing an AP from a and d (NCERT Ex 5.1 Q1, Q2)"
+ ],
+ "faqs": [
+  [
+   "What is an arithmetic progression?",
+   "A list of numbers in which every term after the first is obtained by adding the same fixed number to the term before it. That fixed number is called the common difference d."
+  ],
+  [
+   "Can the common difference of an AP be negative or zero?",
+   "Yes. If d is negative the terms decrease (100, 70, 40, …); if d is 0 all terms are equal (3, 3, 3, …). Both are APs."
+  ],
+  [
+   "What is the general form of an AP?",
+   "a, a + d, a + 2d, a + 3d, …, where a is the first term and d is the common difference."
+  ]
+ ]
+}
+META-->
+<p>Look around and you will find numbers that follow a rule: a salary that rises by the same amount every year, the rungs of a ladder that get shorter by the same length, savings that grow by a fixed amount each month. This chapter studies the simplest such rule: <b>add the same number every time</b>.</p>
+
+<h2>1. Patterns in daily life</h2>
+<p>Read each list and ask: <b>how do I get the next number from the one before?</b></p>
+<table>
+  <thead><tr><th>Situation</th><th>Numbers</th><th>Rule</th></tr></thead>
+  <tbody>
+    <tr><td>Reena's salary: starts at ₹8000, rises by ₹500 every year</td><td>8000, 8500, 9000, …</td><td><b>add 500</b></td></tr>
+    <tr><td>Ladder rungs: bottom rung 45 cm, each one 2 cm shorter</td><td>45, 43, 41, …, 31</td><td><b>add −2</b></td></tr>
+    <tr><td>Shakila's money box: ₹100 at age 1, then ₹50 more each birthday</td><td>100, 150, 200, 250, …</td><td><b>add 50</b></td></tr>
+    <tr><td>Savings that become 5/4 of themselves every 3 years</td><td>10000, 12500, 15625, …</td><td>multiply by 5/4</td></tr>
+    <tr><td>Unit squares in squares of side 1, 2, 3, …</td><td>1, 4, 9, 16, …</td><td>squares of 1, 2, 3, …</td></tr>
+    <tr><td>Pairs of rabbits each month</td><td>1, 1, 2, 3, 5, 8, …</td><td>add the two before</td></tr>
+  </tbody>
+</table>
+<p>Only the first three follow the rule "<b>add a fixed number</b>". Those are the lists this chapter is about.</p>
+
+<h2>2. The definition</h2>
+<div class="box def"><span class="label">Arithmetic progression (AP)</span>
+<p>An <b>arithmetic progression</b> is a list of numbers in which each term (except the first) is obtained by <b>adding a fixed number</b> to the term before it.</p>
+<p>The fixed number is called the <b>common difference</b>, written <b>d</b>. Each number in the list is called a <b>term</b>.</p></div>
+<p>Why "common difference"? Because the <b>difference</b> between any term and the one before it is the same, it is <b>common</b> to every pair:</p>
+<div class="big-eq">d = a₂ − a₁ = a₃ − a₂ = a₄ − a₃ = …</div>
+<p>Here a₁ means the 1st term, a₂ the 2nd term, and so on; aₙ is the nth term.</p>
+
+<h3>d can be positive, negative or zero</h3>
+<table>
+  <thead><tr><th>AP</th><th>d</th><th>What happens</th></tr></thead>
+  <tbody>
+    <tr><td>1, 2, 3, 4, …</td><td>1</td><td>terms increase</td></tr>
+    <tr><td>100, 70, 40, 10, …</td><td>−30</td><td>terms decrease</td></tr>
+    <tr><td>−3, −2, −1, 0, …</td><td>1</td><td>negative terms are fine</td></tr>
+    <tr><td>3, 3, 3, 3, …</td><td>0</td><td>all terms equal: still an AP</td></tr>
+    <tr><td>−1.0, −1.5, −2.0, −2.5, …</td><td>−0.5</td><td>decimals are fine</td></tr>
+  </tbody>
+</table>
+
+<h2>3. The general form</h2>
+<p>If the first term is a and the common difference is d, then each term is d more than the one before:</p>
+<div class="reveal">
+  <div class="st">1st term: <b>a</b></div>
+  <div class="st">2nd term: a + d</div>
+  <div class="st">3rd term: (a + d) + d = <b>a + 2d</b></div>
+  <div class="st">4th term: (a + 2d) + d = <b>a + 3d</b></div>
+  <div class="st">So every AP looks like <b>a, a + d, a + 2d, a + 3d, …</b> This is the <b>general form</b> of an AP.</div>
+</div>
+<p>To know an AP completely you need <b>both</b> a and d. With a = 6 alone you can't tell 6, 9, 12, … (d = 3) from 6, 3, 0, … (d = −3). With d = 3 alone you can't tell 6, 9, 12, … from 1, 4, 7, …</p>
+
+<div class="tool" id="bd">
+  <div class="lab-tag">AP builder · choose a and d (fractions and decimals allowed)</div>
+  <div class="inrow" style="gap:8px;align-items:center">a = <input id="bd-a" value="6" style="width:70px"> d = <input id="bd-d" value="3" style="width:70px"> terms: <input id="bd-n" value="8" style="width:56px">
+    <button class="tbtn" id="bd-go" style="font-size:16px;padding:8px 16px">Build</button><div class="err" id="bd-e"></div></div>
+  <div class="pick" id="bd-q"></div>
+  <div class="obs" id="bd-o" aria-live="polite" style="line-height:1.9"></div>
+  <div id="bd-g" style="margin-top:8px"></div>
+</div>
+<p>Notice in the picture: the tops of the bars always rise (or fall) by the <b>same step</b>. They lie on a straight line. That is the visual signature of an AP.</p>
+
+<h2>4. Finite and infinite APs</h2>
+<table>
+  <thead><tr><th></th><th>Finite AP</th><th>Infinite AP</th></tr></thead>
+  <tbody>
+    <tr><td>Number of terms</td><td>limited; there is a <b>last term</b> (written l)</td><td>goes on forever; no last term</td></tr>
+    <tr><td>Example</td><td>Prizes for Classes I to XII: 200, 250, …, 750</td><td>1, 2, 3, 4, …</td></tr>
+    <tr><td>Written as</td><td>ends with a number: …, 750</td><td>ends with dots: …</td></tr>
+  </tbody>
+</table>
+<p>More finite APs from real life: heights in a queue 147, 148, …, 157 cm; a loan balance 950, 900, 850, …, 50 (paying ₹50 each month); savings 50, 100, …, 500 (₹50 a month for 10 months).</p>
+
+<h2>5. NCERT Exercise 5.1, Q1 and Q2</h2>
+<p><b>Q1. Does each list form an AP? Why?</b></p>
+<p><b>(i) Taxi fare after each km: ₹15 for the first km, ₹8 for each additional km.</b></p>
+<div class="reveal"><div class="st">Fares: 15, 23, 31, 39, … Each is 8 more than the one before: <b>AP, d = 8</b>.</div></div>
+<p><b>(ii) Air left in a cylinder when a pump removes 1/4 of the remaining air each time.</b></p>
+<div class="reveal"><div class="st">Start with x. Each time 3/4 of the air is left: x, 3x/4, 9x/16, …</div><div class="st">Differences: 3x/4 − x = −x/4, but 9x/16 − 3x/4 = −3x/16. Not equal: <b>not an AP</b> (each term is multiplied by 3/4, not increased by a fixed amount).</div></div>
+<p><b>(iii) Cost of digging a well after every metre: ₹150 for the first metre, rising by ₹50 for each further metre.</b></p>
+<div class="reveal"><div class="st">Cost after 1 m, 2 m, 3 m: 150, 200, 250, … <b>AP, d = 50</b>.</div></div>
+<p><b>(iv) Money in an account each year when ₹10000 is deposited at 8% compound interest.</b></p>
+<div class="reveal"><div class="st">10000, 10000(1.08), 10000(1.08)², …, i.e. 10800, 11664, … Differences 800, 864, … are not equal: <b>not an AP</b> (compound interest multiplies).</div></div>
+<p><b>Q2. Write the first four terms of the AP.</b></p>
+<table>
+  <thead><tr><th></th><th>a, d</th><th>First four terms</th></tr></thead>
+  <tbody>
+    <tr><td>(i)</td><td>a = 10, d = 10</td><td>10, 20, 30, 40</td></tr>
+    <tr><td>(ii)</td><td>a = −2, d = 0</td><td>−2, −2, −2, −2</td></tr>
+    <tr><td>(iii)</td><td>a = 4, d = −3</td><td>4, 1, −2, −5</td></tr>
+    <tr><td>(iv)</td><td>a = −1, d = 1/2</td><td>−1, −1/2, 0, 1/2</td></tr>
+    <tr><td>(v)</td><td>a = −1.25, d = −0.25</td><td>−1.25, −1.50, −1.75, −2.00</td></tr>
+  </tbody>
+</table>
+<p>Use the AP builder above to check each row.</p>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="Each term is 4 less than the one before: 11 − 15 = 7 − 11 = 3 − 7 = −4.">
+  <p>1. Which list is an AP?</p>
+  <button data-k="a">(a) 2, 4, 8, 16, …</button>
+  <button data-k="b">(b) 1, 4, 9, 16, …</button>
+  <button data-k="c">(c) 15, 11, 7, 3, …</button>
+  <button data-k="d">(d) 1, 1, 2, 3, 5, …</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="a = −5, d = 4: −5, −1, 3, 7. Each step adds 4.">
+  <p>2. The first four terms of the AP with a = −5, d = 4 are</p>
+  <button data-k="a">(a) −5, −9, −13, −17</button>
+  <button data-k="b">(b) −5, −1, 3, 7</button>
+  <button data-k="c">(c) 4, −1, −6, −11</button>
+  <button data-k="d">(d) −5, −20, −80, −320</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="A constant list such as 7, 7, 7, … has d = 0 and is an AP.">
+  <p>3. The list 7, 7, 7, 7, … is</p>
+  <button data-k="a">(a) an AP with d = 0</button>
+  <button data-k="b">(b) not an AP, as nothing is added</button>
+  <button data-k="c">(c) an AP with d = 7</button>
+  <button data-k="d">(d) an AP with d = 1</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Thinking d must be positive.</b> d can be negative (terms fall) or zero (all terms equal).</p>
+<p><b>Calling any pattern an AP.</b> Doubling (2, 4, 8, …) and squaring (1, 4, 9, …) are patterns, but not APs: the differences are not equal.</p>
+<p><b>Compound interest is not an AP</b>; simple interest is (you will see why on the nth-term page).</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>AP: each term = previous term + d (a fixed number).</li>
+  <li>d = a₂ − a₁ = a₃ − a₂ = …; it can be positive, negative or zero.</li>
+  <li>General form: a, a + d, a + 2d, a + 3d, …</li>
+  <li>You need both a and d to know an AP.</li>
+  <li>Finite AP: has a last term l. Infinite AP: no last term.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Write the first five terms of the AP with a = 7 and d = −4.</summary>
+<div class="ans"><b>7, 3, −1, −5, −9</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Write the first four terms of the AP with a = 1/3, d = 1/6.</summary>
+<div class="ans">1/3, 1/2, 2/3, 5/6 (that is 2/6, 3/6, 4/6, 5/6).</div></details>
+<details><summary><span class="q-num">Q3.</span>A plant is 12 cm tall and grows 1.5 cm every week. Write its heights for the first four weeks. Is it an AP?</summary>
+<div class="ans">13.5, 15, 16.5, 18 cm (after weeks 1–4). Each is 1.5 more: <b>yes, AP with d = 1.5</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>A ball bounces to half its previous height each time, starting from 8 m. Do the heights form an AP?</summary>
+<div class="ans">8, 4, 2, 1, … Differences −4, −2, −1 are not equal: <b>not an AP</b>.</div></details>
+<details><summary><span class="q-num">Q5.</span>The first term of an AP is p and the common difference is −q. Write its first three terms.</summary>
+<div class="ans"><b>p, p − q, p − 2q</b>.</div></details>

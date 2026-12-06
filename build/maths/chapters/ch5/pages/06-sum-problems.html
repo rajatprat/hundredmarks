@@ -1,0 +1,189 @@
+<!--META
+{
+ "slug": "sum-of-ap-problems",
+ "short": "Sum problem types",
+ "minutes": 24,
+ "title": "Sum of AP Questions: Find n, a, d from Sₙ | Class 10 Maths",
+ "description": "Every type of AP sum question: how many terms give a sum, the missing a, d, n or aₙ, two sums given, and sums of multiples. NCERT Examples 12, 13 and Ex 5.3.",
+ "h1": "Sum of an AP: Every Type of Question",
+ "teaches": [
+  "How many terms give a sum? (a quadratic in n)",
+  "When both values of n are valid, and when one must be rejected",
+  "Five quantities a, d, n, aₙ, Sₙ: know three, find the rest",
+  "Two sums given: find Sₙ",
+  "Sums of multiples and odd numbers",
+  "NCERT Examples 12, 13 and Ex 5.3 Q3–Q14"
+ ],
+ "faqs": [
+  [
+   "How do you find the number of terms when the sum of an AP is given?",
+   "Substitute a, d and Sₙ into Sₙ = n/2[2a + (n − 1)d]. This gives a quadratic equation in n. Solve it and keep only the positive whole-number values of n."
+  ],
+  [
+   "Why can there be two answers for the number of terms?",
+   "If d is negative, the terms eventually become negative and cancel some earlier positive terms. So the running total can reach the same sum twice, for example after 4 terms and again after 13 terms."
+  ],
+  [
+   "What is the sum of the first n odd numbers?",
+   "1 + 3 + 5 + … + (2n − 1) = n². For example, the odd numbers from 1 to 49 (25 of them) add up to 625."
+  ]
+ ]
+}
+META-->
+<p>The sum formula links <b>a, d, n, aₙ (or l) and Sₙ</b>. Questions give some of these and ask for others. The trick is to write down what you know, pick the formula that uses it, and solve.</p>
+<table>
+  <thead><tr><th>Formula</th><th>Links</th></tr></thead>
+  <tbody>
+    <tr><td>aₙ = a + (n − 1)d</td><td>a, d, n, aₙ</td></tr>
+    <tr><td>Sₙ = n/2[2a + (n − 1)d]</td><td>a, d, n, Sₙ</td></tr>
+    <tr><td>Sₙ = n/2(a + l)</td><td>a, l, n, Sₙ</td></tr>
+  </tbody>
+</table>
+
+<h2>1. Given a and Sₙ: find d, then a later term</h2>
+<p><b>NCERT Example 12. The sum of the first 14 terms of an AP is 1050 and its first term is 10. Find the 20th term.</b></p>
+<div class="reveal">
+  <div class="st">1050 = 14/2 [20 + 13d] = 7(20 + 13d) = 140 + 91d.</div>
+  <div class="st">91d = 910, so <b>d = 10</b>.</div>
+  <div class="st">a₂₀ = 10 + 19 × 10 = <b>200</b>.</div>
+</div>
+
+<h2>2. How many terms give this sum?</h2>
+<p>Now n is unknown. Since Sₙ has n multiplied by a bracket that contains n, you get a <b>quadratic equation in n</b> (Chapter 4). Then:</p>
+<div class="box warn"><span class="label">Which values of n to keep</span><p>n counts terms, so it must be a <b>positive whole number</b>. Reject negative or fractional roots. If <b>both</b> roots are positive whole numbers, check whether both make sense; often both do.</p></div>
+<p><b>NCERT Example 13. How many terms of 24, 21, 18, … must be taken so that their sum is 78?</b></p>
+<div class="reveal">
+  <div class="st">a = 24, d = −3. 78 = n/2 [48 + (n − 1)(−3)] = n/2 [51 − 3n].</div>
+  <div class="st">156 = 51n − 3n², so 3n² − 51n + 156 = 0, i.e. n² − 17n + 52 = 0.</div>
+  <div class="st">(n − 4)(n − 13) = 0: <b>n = 4 or n = 13</b>. Both are positive whole numbers.</div>
+  <div class="st"><b>Both are correct.</b> 24 + 21 + 18 + 15 = 78. The terms then continue 12, 9, 6, 3, 0, −3, −6, −9, −12: these nine terms (5th to 13th) add up to 0. So the sum is 78 again after 13 terms.</div>
+</div>
+<p><b>NCERT Ex 5.3, Q4. How many terms of 9, 17, 25, … give a sum of 636?</b></p>
+<div class="reveal">
+  <div class="st">636 = n/2 [18 + 8(n − 1)] = n/2 [8n + 10] = n(4n + 5).</div>
+  <div class="st">4n² + 5n − 636 = 0. Using the formula: D = 25 + 4 × 4 × 636 = 10201 = 101². n = (−5 ± 101)/8 = 12 or −53/4.</div>
+  <div class="st">Reject −53/4 (negative, not whole). <b>12 terms</b>.</div>
+</div>
+
+<div class="tool" id="hn">
+  <div class="lab-tag">How many terms? · AP with first term a, common difference d and target sum S</div>
+  <div class="inrow" style="gap:8px;align-items:center">a = <input id="hn-a" value="24" style="width:66px"> d = <input id="hn-d" value="-3" style="width:66px"> S = <input id="hn-s" value="78" style="width:80px">
+    <button class="tbtn" id="hn-go" style="font-size:16px;padding:8px 16px">Solve</button><div class="err" id="hn-e"></div></div>
+  <div class="pick" id="hn-q"></div>
+  <div class="obs" id="hn-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>3. NCERT Exercise 5.3, Q3: the missing quantities</h2>
+<p>For each, list what is known, then choose the formula.</p>
+<p><b>(i) a = 5, d = 3, aₙ = 50. Find n and Sₙ.</b></p>
+<div class="reveal"><div class="st">5 + 3(n − 1) = 50, so n − 1 = 15, <b>n = 16</b>. S₁₆ = 8(5 + 50) = <b>440</b>.</div></div>
+<p><b>(ii) a = 7, a₁₃ = 35. Find d and S₁₃.</b></p>
+<div class="reveal"><div class="st">7 + 12d = 35, so <b>d = 7/3</b>. S₁₃ = 13/2 (7 + 35) = 13 × 21 = <b>273</b>.</div></div>
+<p><b>(iii) a₁₂ = 37, d = 3. Find a and S₁₂.</b></p>
+<div class="reveal"><div class="st">a + 33 = 37, <b>a = 4</b>. S₁₂ = 6(4 + 37) = <b>246</b>.</div></div>
+<p><b>(iv) a₃ = 15, S₁₀ = 125. Find d and a₁₀.</b></p>
+<div class="reveal"><div class="st">a + 2d = 15 … (1). 125 = 5(2a + 9d), so 2a + 9d = 25 … (2).</div><div class="st">2 × (1): 2a + 4d = 30. Subtract from (2): 5d = −5, <b>d = −1</b>, a = 17. a₁₀ = 17 − 9 = <b>8</b>.</div></div>
+<p><b>(v) d = 5, S₉ = 75. Find a and a₉.</b></p>
+<div class="reveal"><div class="st">75 = 9/2 (2a + 40), so 2a + 40 = 50/3, 2a = −70/3, <b>a = −35/3</b>.</div><div class="st">a₉ = −35/3 + 40 = <b>85/3</b>.</div></div>
+<p><b>(vi) a = 2, d = 8, Sₙ = 90. Find n and aₙ.</b></p>
+<div class="reveal"><div class="st">90 = n/2 [4 + 8(n − 1)] = n(4n − 2), so 4n² − 2n − 90 = 0, i.e. 2n² − n − 45 = 0, (n − 5)(2n + 9) = 0.</div><div class="st">Reject −9/2: <b>n = 5</b>. a₅ = 2 + 32 = <b>34</b>.</div></div>
+<p><b>(vii) a = 8, aₙ = 62, Sₙ = 210. Find n and d.</b></p>
+<div class="reveal"><div class="st">210 = n/2 (8 + 62) = 35n, so <b>n = 6</b>. 62 = 8 + 5d, <b>d = 54/5</b>.</div></div>
+<p><b>(viii) aₙ = 4, d = 2, Sₙ = −14. Find n and a.</b></p>
+<div class="reveal"><div class="st">From aₙ: a + 2(n − 1) = 4, so a = 6 − 2n.</div><div class="st">Sₙ = n/2 (a + 4) = n/2 (10 − 2n) = n(5 − n) = −14, so n² − 5n − 14 = 0, (n − 7)(n + 2) = 0.</div><div class="st">Reject −2: <b>n = 7</b>, a = 6 − 14 = <b>−8</b>. (Check: −8, −6, …, 4 adds to 7/2 × (−4) = −14 ✓)</div></div>
+<p><b>(ix) a = 3, n = 8, S = 192. Find d.</b></p>
+<div class="reveal"><div class="st">192 = 4(6 + 7d), so 48 = 6 + 7d, <b>d = 6</b>.</div></div>
+<p><b>(x) l = 28, S = 144, n = 9. Find a.</b></p>
+<div class="reveal"><div class="st">144 = 9/2 (a + 28), so a + 28 = 32, <b>a = 4</b>.</div></div>
+
+<h2>4. More NCERT types (Ex 5.3, Q5–Q10)</h2>
+<p><b>Q5. First term 5, last term 45, sum 400. Find n and d.</b></p>
+<div class="reveal"><div class="st">400 = n/2 (50), <b>n = 16</b>. 45 = 5 + 15d, <b>d = 8/3</b>.</div></div>
+<p><b>Q6. First and last terms 17 and 350, d = 9. How many terms, and what is their sum?</b></p>
+<div class="reveal"><div class="st">350 = 17 + 9(n − 1), n − 1 = 37, <b>n = 38</b>. S = 19(17 + 350) = 19 × 367 = <b>6973</b>.</div></div>
+<p><b>Q7. d = 7 and the 22nd term is 149. Find the sum of the first 22 terms.</b></p>
+<div class="reveal"><div class="st">a + 21 × 7 = 149, a = 2. S₂₂ = 11(2 + 149) = <b>1661</b>.</div></div>
+<p><b>Q8. The 2nd and 3rd terms are 14 and 18. Find the sum of the first 51 terms.</b></p>
+<div class="reveal"><div class="st">d = 4, a = 10. S₅₁ = 51/2 [20 + 50 × 4] = 51/2 × 220 = 51 × 110 = <b>5610</b>.</div></div>
+<p><b>Q9. S₇ = 49 and S₁₇ = 289. Find Sₙ.</b></p>
+<div class="reveal">
+  <div class="st">7/2 (2a + 6d) = 49, so a + 3d = 7 … (1). 17/2 (2a + 16d) = 289, so a + 8d = 17 … (2).</div>
+  <div class="st">5d = 10, d = 2, a = 1. Sₙ = n/2 [2 + 2(n − 1)] = n/2 × 2n = <b>n²</b>.</div>
+</div>
+<p><b>Q10. Show that aₙ = 3 + 4n and aₙ = 9 − 5n give APs, and find the sum of the first 15 terms of each.</b></p>
+<div class="reveal">
+  <div class="st">(i) aₙ₊₁ − aₙ = 4, a constant: AP (7, 11, 15, …). a₁₅ = 63. S₁₅ = 15/2 (7 + 63) = <b>525</b>.</div>
+  <div class="st">(ii) aₙ₊₁ − aₙ = −5: AP (4, −1, −6, …). a₁₅ = −66. S₁₅ = 15/2 (4 − 66) = <b>−465</b>.</div>
+</div>
+
+<h2>5. Sums of multiples and odd numbers (Ex 5.3, Q12–Q14)</h2>
+<p><b>Q12. Sum of the first 40 positive integers divisible by 6.</b></p>
+<div class="reveal"><div class="st">6, 12, …, 240 (the 40th is 6 × 40). S = 20(6 + 240) = <b>4920</b>.</div></div>
+<p><b>Q13. Sum of the first 15 multiples of 8.</b></p>
+<div class="reveal"><div class="st">8, 16, …, 120. S = 15/2 (8 + 120) = 15 × 64 = <b>960</b>.</div></div>
+<p><b>Q14. Sum of the odd numbers between 0 and 50.</b></p>
+<div class="reveal">
+  <div class="st">1, 3, 5, …, 49. 1 + 2(n − 1) = 49 gives n = 25. S = 25/2 (1 + 49) = <b>625</b>.</div>
+  <div class="st">Notice 625 = 25². In general, <b>1 + 3 + 5 + … (n odd numbers) = n²</b>, because S = n/2 [2 + 2(n − 1)] = n².</div>
+</div>
+
+<h2>6. Extra: sum of a block of terms</h2>
+<p>The sum from the pth term to the qth term = S<sub>q</sub> − S<sub>p−1</sub> (all terms up to q, minus those before p).</p>
+<p><b>Find the sum of the 11th to the 20th terms of 3, 7, 11, …</b></p>
+<div class="reveal">
+  <div class="st">S₂₀ = 10[6 + 76] = 820. S₁₀ = 5[6 + 36] = 210.</div>
+  <div class="st">Sum = 820 − 210 = <b>610</b>. (Check: a₁₁ = 43, a₂₀ = 79, and 10/2 (43 + 79) = 610 ✓)</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="n/2[2 + 2(n − 1)] = n² = 100, so n = 10 (reject −10).">
+  <p>1. How many terms of 1, 3, 5, … add up to 100?</p>
+  <button data-k="a">(a) 50</button>
+  <button data-k="b">(b) 10</button>
+  <button data-k="c">(c) 20</button>
+  <button data-k="d">(d) 25</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="n must be a positive whole number. −15/2 is neither, so it is rejected; n = 8.">
+  <p>2. Solving for the number of terms gives n = 8 or n = −15/2. The answer is</p>
+  <button data-k="a">(a) 8</button>
+  <button data-k="b">(b) −15/2</button>
+  <button data-k="c">(c) both</button>
+  <button data-k="d">(d) neither</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="Sₙ = n/2(a + l): 120 = n/2 (4 + 20) = 12n, so n = 10.">
+  <p>3. An AP has first term 4, last term 20 and sum 120. The number of terms is</p>
+  <button data-k="a">(a) 5</button>
+  <button data-k="b">(b) 8</button>
+  <button data-k="c">(c) 10</button>
+  <button data-k="d">(d) 12</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Rejecting a valid root.</b> In Example 13, both n = 4 and n = 13 are correct.</p>
+<p><b>Keeping an invalid root.</b> Negative or fractional n must be rejected, with a reason.</p>
+<p><b>Mixing up aₙ and Sₙ</b> in the given information. Read which one the question gives.</p>
+<p><b>Not clearing fractions</b> before solving the quadratic in n.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Five quantities a, d, n, aₙ, Sₙ; pick the formula that contains what you know.</li>
+  <li>Unknown n in Sₙ gives a quadratic; keep only positive whole-number roots.</li>
+  <li>Two equations (two terms, or two sums) are solved like Chapter 3.</li>
+  <li>Sum of the first n odd numbers = n²; sum from term p to q = S<sub>q</sub> − S<sub>p−1</sub>.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>How many terms of 54, 51, 48, … give a sum of 513?</summary>
+<div class="ans">n/2[108 − 3(n − 1)] = 513 gives 3n² − 111n + 1026 = 0, i.e. n² − 37n + 342 = 0, (n − 18)(n − 19) = 0. <b>n = 18 or 19</b>, both valid (the 19th term is 0).</div></details>
+<details><summary><span class="q-num">Q2.</span>The first term is 2 and the sum of the first 5 terms is one-fourth of the sum of the next 5 terms. Find d.</summary>
+<div class="ans">S₅ = 5/2(4 + 4d) = 10 + 10d. Next 5 = S₁₀ − S₅ = 5(4 + 9d) − (10 + 10d) = 10 + 35d. So 4(10 + 10d) = 10 + 35d, giving 40 + 40d = 10 + 35d, <b>d = −6</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Find the sum of all two-digit odd numbers.</summary>
+<div class="ans">11, 13, …, 99: n = 45. S = 45/2 (11 + 99) = 45 × 55 = <b>2475</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>If Sₙ = 3n² + 5n, find a₂₀.</summary>
+<div class="ans">aₙ = Sₙ − Sₙ₋₁ = 6n + 2. a₂₀ = <b>122</b>.</div></details>
+<details><summary><span class="q-num">Q5.</span>Find the sum of all multiples of 7 between 100 and 300.</summary>
+<div class="ans">105, 112, …, 294: 105 + 7(n − 1) = 294 gives n = 28. S = 14(105 + 294) = 14 × 399 = <b>5586</b>.</div></details>

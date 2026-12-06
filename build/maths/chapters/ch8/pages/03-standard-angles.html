@@ -1,0 +1,151 @@
+<!--META
+{
+ "slug": "trigonometric-ratios-of-standard-angles",
+ "short": "Ratios of 0°, 30°, 45°, 60°, 90°",
+ "minutes": 20,
+ "title": "Trigonometric Ratios of 0°, 30°, 45°, 60°, 90°: Table and Derivation",
+ "description": "Derive sin, cos, tan of 30°, 45° and 60° from simple triangles, see why 0° and 90° take their values, learn the table with an easy pattern, and use it to find sides.",
+ "h1": "Trigonometric Ratios of Specific Angles",
+ "teaches": [
+  "45° from an isosceles right triangle",
+  "30° and 60° from half an equilateral triangle",
+  "0° and 90° as limiting cases",
+  "The full table and a pattern to remember it",
+  "Finding sides and angles: NCERT Examples 6 and 7"
+ ],
+ "faqs": [
+  [
+   "What are the values of sin 30°, sin 45° and sin 60°?",
+   "sin 30° = 1/2, sin 45° = 1/√2, sin 60° = √3/2. Also sin 0° = 0 and sin 90° = 1."
+  ],
+  [
+   "How do you remember the trigonometric table?",
+   "For sin 0°, 30°, 45°, 60°, 90° write √0/2, √1/2, √2/2, √3/2, √4/2, which simplify to 0, 1/2, 1/√2, √3/2, 1. cos is the same list in reverse order, and tan = sin/cos."
+  ],
+  [
+   "Why is tan 90° not defined?",
+   "tan 90° = sin 90°/cos 90° = 1/0, and division by zero is not defined."
+  ]
+ ]
+}
+META-->
+<p>Most angles have messy ratios (sin 37° ≈ 0.6018…). But five angles have exact, simple values that appear in almost every problem: <b>0°, 30°, 45°, 60° and 90°</b>. You can work all of them out yourself from two simple triangles.</p>
+
+<h2>1. 45°: half a square</h2>
+<div class="reveal">
+  <div class="st">In ΔABC right-angled at B with ∠A = 45°, ∠C is also 45°. Equal angles give equal opposite sides: <b>AB = BC = a</b>.</div>
+  <div class="st">Pythagoras: AC² = a² + a² = 2a², so AC = <b>a√2</b>.</div>
+  <div class="st">sin 45° = a/(a√2) = <b>1/√2</b>, cos 45° = <b>1/√2</b>, tan 45° = a/a = <b>1</b>.</div>
+  <div class="st">So cosec 45° = √2, sec 45° = √2, cot 45° = 1.</div>
+</div>
+<div id="g-45" style="margin:8px 0;max-width:300px"></div>
+
+<h2>2. 30° and 60°: half an equilateral triangle</h2>
+<div class="reveal">
+  <div class="st">Take an equilateral triangle ABC of side <b>2a</b>; all angles are 60°. Draw the altitude AD. It bisects BC (ΔABD ≅ ΔACD), so <b>BD = a</b>, and it bisects ∠A, so ∠BAD = 30°.</div>
+  <div class="st">ΔABD is right-angled at D with ∠B = 60° and ∠BAD = 30°. AD² = (2a)² − a² = 3a², so <b>AD = a√3</b>.</div>
+  <div class="st">For 30° (at A): opposite = BD = a, adjacent = AD = a√3, hypotenuse = 2a. sin 30° = <b>1/2</b>, cos 30° = <b>√3/2</b>, tan 30° = <b>1/√3</b>.</div>
+  <div class="st">For 60° (at B): opposite = AD = a√3, adjacent = BD = a. sin 60° = <b>√3/2</b>, cos 60° = <b>1/2</b>, tan 60° = <b>√3</b>.</div>
+</div>
+<div id="g-3060" style="margin:8px 0;max-width:300px"></div>
+
+<h2>3. 0° and 90°: what happens at the ends</h2>
+<p>Make angle A smaller and smaller. The opposite side BC shrinks towards 0, and the hypotenuse AC becomes almost the same as AB. So sin A = BC/AC gets close to 0 and cos A = AB/AC gets close to 1. We <b>define</b>:</p>
+<div class="big-eq">sin 0° = 0, &nbsp; cos 0° = 1</div>
+<p>Make A larger, towards 90°. Now AB shrinks towards 0 and AC lines up with BC. So sin A gets close to 1 and cos A close to 0:</p>
+<div class="big-eq">sin 90° = 1, &nbsp; cos 90° = 0</div>
+<p>Then tan 0° = 0/1 = 0, and tan 90° = 1/0 is <b>not defined</b>. Likewise cot 0° and cosec 0° are not defined (they divide by sin 0° = 0), and sec 90° is not defined.</p>
+
+<div class="tool" id="ae">
+  <div class="lab-tag">Angle explorer · hypotenuse fixed at 1, so sin is the height and cos is the base</div>
+  <div class="inrow" style="align-items:center;gap:14px">
+    <label>A = <input type="range" id="ae-a" min="0" max="90" step="1" value="30" style="width:220px;border:0;padding:0"> <b id="ae-al"></b>°</label>
+  </div>
+  <div class="pick" id="ae-q"></div>
+  <div id="ae-g" style="margin:8px 0"></div>
+  <div class="obs" id="ae-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. The table</h2>
+<table>
+  <thead><tr><th>∠A</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th></tr></thead>
+  <tbody>
+    <tr><td><b>sin A</b></td><td>0</td><td>1/2</td><td>1/√2</td><td>√3/2</td><td>1</td></tr>
+    <tr><td><b>cos A</b></td><td>1</td><td>√3/2</td><td>1/√2</td><td>1/2</td><td>0</td></tr>
+    <tr><td><b>tan A</b></td><td>0</td><td>1/√3</td><td>1</td><td>√3</td><td>not defined</td></tr>
+    <tr><td><b>cosec A</b></td><td>not defined</td><td>2</td><td>√2</td><td>2/√3</td><td>1</td></tr>
+    <tr><td><b>sec A</b></td><td>1</td><td>2/√3</td><td>√2</td><td>2</td><td>not defined</td></tr>
+    <tr><td><b>cot A</b></td><td>not defined</td><td>√3</td><td>1</td><td>1/√3</td><td>0</td></tr>
+  </tbody>
+</table>
+<div class="box tip"><span class="label">Build the table in 30 seconds</span>
+<ol style="margin:6px 0 0">
+  <li><b>sin row:</b> write √0/2, √1/2, √2/2, √3/2, √4/2. Simplify: 0, 1/2, 1/√2, √3/2, 1.</li>
+  <li><b>cos row:</b> the sin row backwards.</li>
+  <li><b>tan row:</b> sin ÷ cos, column by column.</li>
+  <li><b>cosec, sec, cot:</b> flip sin, cos, tan.</li>
+</ol></div>
+<p><b>A pattern to notice.</b> As A goes from 0° to 90°, sin A <b>increases</b> from 0 to 1 and cos A <b>decreases</b> from 1 to 0. Also sin 30° = cos 60° and sin 60° = cos 30°: the sine of an angle equals the cosine of the angle that completes 90°.</p>
+
+<h2>5. Using the table to find sides and angles</h2>
+<p><b>NCERT Example 6. In ΔABC right-angled at B, AB = 5 cm and ∠ACB = 30°. Find BC and AC.</b></p>
+<div id="g-e6" style="margin:8px 0;max-width:320px"></div>
+<div class="reveal">
+  <div class="st">For angle C: AB is opposite, BC is adjacent. Use the ratio that links them: tan C = AB/BC.</div>
+  <div class="st">tan 30° = 5/BC, so 1/√3 = 5/BC, <b>BC = 5√3 cm</b>.</div>
+  <div class="st">For AC (hypotenuse): sin 30° = AB/AC, so 1/2 = 5/AC, <b>AC = 10 cm</b>. (Check with Pythagoras: √(25 + 75) = 10 ✓)</div>
+</div>
+<p><b>NCERT Example 7. In ΔPQR right-angled at Q, PQ = 3 cm and PR = 6 cm. Find ∠QPR and ∠PRQ.</b></p>
+<div class="reveal">
+  <div class="st">For angle R: PQ is opposite and PR is the hypotenuse. sin R = 3/6 = 1/2, so <b>∠PRQ = 30°</b>.</div>
+  <div class="st">∠QPR = 90° − 30° = <b>60°</b>.</div>
+</div>
+<div class="box tip"><span class="label">Choosing the ratio</span><p>Write down which two sides are involved (the one you know and the one you want), relative to the given angle. Then pick the ratio that uses exactly those two.</p></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="sin 60° = √3/2.">
+  <p>1. sin 60° =</p>
+  <button data-k="a">(a) 1/2</button>
+  <button data-k="b">(b) √3/2</button>
+  <button data-k="c">(c) 1/√2</button>
+  <button data-k="d">(d) √3</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="tan 90° = sin 90°/cos 90° = 1/0, which is not defined.">
+  <p>2. Which is not defined?</p>
+  <button data-k="a">(a) sin 90°</button>
+  <button data-k="b">(b) cos 0°</button>
+  <button data-k="c">(c) cot 90°</button>
+  <button data-k="d">(d) tan 90°</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="sin 30° = opposite/hypotenuse: 1/2 = 4/h, so h = 8 cm.">
+  <p>3. In a right triangle, an angle is 30° and the side opposite it is 4 cm. The hypotenuse is</p>
+  <button data-k="a">(a) 8 cm</button>
+  <button data-k="b">(b) 4√3 cm</button>
+  <button data-k="c">(c) 2 cm</button>
+  <button data-k="d">(d) 4/√3 cm</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Swapping sin 30° and cos 30°.</b> sin 30° = 1/2 (the small one); cos 30° = √3/2.</p>
+<p><b>Writing tan 90° = ∞ or 0.</b> It is "not defined".</p>
+<p><b>sin 2A = 2 sin A.</b> False in general (sin 60° ≠ 2 sin 30° = 1).</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>45°: sides a, a, a√2. 30°/60°: sides a, a√3, 2a.</li>
+  <li>sin: 0, 1/2, 1/√2, √3/2, 1. cos: the reverse. tan = sin/cos.</li>
+  <li>tan 90°, sec 90°, cot 0°, cosec 0° are not defined.</li>
+  <li>sin increases and cos decreases from 0° to 90°.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>In ΔABC right-angled at B, ∠A = 60° and AB = 4 cm. Find BC and AC.</summary>
+<div class="ans">tan 60° = BC/AB: BC = <b>4√3 cm</b>. cos 60° = AB/AC: AC = <b>8 cm</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>In a right triangle, the hypotenuse is 10 cm and one angle is 45°. Find the other two sides.</summary>
+<div class="ans">Each = 10 × sin 45° = 10/√2 = <b>5√2 cm</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Find θ if 2 cos θ = 1 (θ acute).</summary>
+<div class="ans">cos θ = 1/2: <b>θ = 60°</b>.</div></details>

@@ -1,0 +1,148 @@
+<!--META
+{
+ "slug": "heights-and-distances-two-angles",
+ "short": "Two angles, two triangles",
+ "minutes": 25,
+ "title": "Heights and Distances with Two Angles: Same Side, Opposite Sides",
+ "description": "Height problems with two angles: walking towards a tower, poles across a road, ships, balloons and cars. NCERT Examples 5, 7 and Ex 9.1 solved.",
+ "h1": "Two Angles, Two Triangles",
+ "teaches": [
+  "Setting up two right triangles that share the height",
+  "Observation points on the same side of the object",
+  "Observation points on opposite sides",
+  "Moving objects: balloons, ships, cars",
+  "NCERT Examples 5, 7 and Exercise 9.1 Q6, Q10, Q11, Q13, Q14, Q15"
+ ],
+ "faqs": [
+  [
+   "How do you solve heights and distances problems with two angles?",
+   "Draw two right triangles that share the height. Call the height h and one unknown distance x. Write tan of each angle in terms of h and x, giving two equations. Eliminate h (or x) and solve."
+  ],
+  [
+   "What is the answer to NCERT Exercise 9.1 Q15 (car approaching a tower)?",
+   "3 seconds. The car covers 2h/√3 in 6 seconds and has h/√3 left, which is half the distance, so it takes half the time."
+  ]
+ ]
+}
+META-->
+<p>Board questions usually give <b>two angles</b>: someone walks towards a tower, a balloon drifts, two ships are seen from a lighthouse. Then there are <b>two right triangles</b> that share a side, usually the height. Two triangles give two equations, and two equations solve two unknowns.</p>
+
+<h2>1. The method</h2>
+<div class="box def"><span class="label">Two-triangle method</span>
+<ol style="margin:6px 0 0">
+  <li>Draw the figure. Mark both angles from the horizontal.</li>
+  <li>Let the height be <b>h</b> and the shorter unknown distance be <b>x</b>. Write the other distance in terms of x (e.g. x + 40).</li>
+  <li>Write tan for each triangle: tan(big angle) = h/x and tan(small angle) = h/(x + d).</li>
+  <li>From the first, write h in terms of x; substitute in the second; solve for x, then h.</li>
+</ol></div>
+<p>The point nearer the object always sees it at the <b>bigger</b> angle.</p>
+
+<h2>2. Same side: NCERT Example 5</h2>
+<p><b>A tower's shadow is 40 m longer when the Sun's elevation is 30° than when it is 60°. Find the tower's height.</b></p>
+<div id="g-e5" style="margin:8px 0;max-width:380px"></div>
+<div class="reveal">
+  <div class="st">Height AB = h, shorter shadow BC = x, longer shadow BD = x + 40.</div>
+  <div class="st">ΔABC: tan 60° = h/x, so <b>h = √3 x</b> … (1).</div>
+  <div class="st">ΔABD: tan 30° = h/(x + 40), so x + 40 = √3 h … (2).</div>
+  <div class="st">Put (1) in (2): x + 40 = √3 × √3 x = 3x, so 2x = 40, <b>x = 20</b>.</div>
+  <div class="st">h = 20√3 m (≈ 34.64 m).</div>
+</div>
+<div class="box tip"><span class="label">A pattern for 30° and 60°</span><p>With angles 60° and 30° from points d apart on the same side, the nearer point is always at d/2 from the foot and h = (√3/2)d. Use it to <b>check</b> your answer, but always show the working.</p></div>
+
+<p><b>NCERT Ex 9.1, Q11. A TV tower stands on one bank of a canal. From the opposite bank the angle of elevation of its top is 60°; from a point 20 m further back it is 30°. Find the height and the canal's width.</b></p>
+<div class="reveal">
+  <div class="st">Width x: h = √3x and h = (x + 20)/√3.</div>
+  <div class="st">√3x = (x + 20)/√3, so 3x = x + 20, x = 10. <b>Width 10 m</b>, <b>height 10√3 m</b>.</div>
+</div>
+<p><b>NCERT Ex 9.1, Q6. A 1.5 m tall boy is some distance from a 30 m building. As he walks towards it, the angle of elevation of the top from his eyes rises from 30° to 60°. How far did he walk?</b></p>
+<div class="reveal">
+  <div class="st">Height above his eyes = 30 − 1.5 = 28.5 m.</div>
+  <div class="st">At 30°: distance = 28.5/tan 30° = 28.5√3. At 60°: distance = 28.5/√3.</div>
+  <div class="st">Walked = 28.5√3 − 28.5/√3 = 28.5 × (3 − 1)/√3 = 57/√3 = <b>19√3 m</b> (≈ 32.9 m).</div>
+</div>
+
+<div class="tool" id="tw">
+  <div class="lab-tag">Two-angle solver · exact answers for 30°, 45°, 60°</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap"><select id="tw-m" style="font-size:16px;padding:5px"><option value="same">both points on the same side</option><option value="opp">points on opposite sides</option></select></div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">angles <select id="tw-a" style="font-size:16px;padding:5px"><option>60</option><option>45</option><option>30</option></select>° and <select id="tw-b" style="font-size:16px;padding:5px"><option>30</option><option>45</option><option>60</option></select>° &nbsp; <span id="tw-dl">distance between the points</span> = <input id="tw-d" value="40" style="width:66px"> m
+    <button class="tbtn" id="tw-go" style="font-size:16px;padding:8px 16px">Solve</button><div class="err" id="tw-e"></div></div>
+  <div class="pick" id="tw-q"></div>
+  <div id="tw-g" style="margin:8px 0"></div>
+  <div class="obs" id="tw-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>3. Opposite sides</h2>
+<p>Now the two observation points are on <b>either side</b> of the object, so the two distances <b>add up</b> to the total.</p>
+<p><b>NCERT Ex 9.1, Q10. Two equal poles stand on opposite sides of an 80 m wide road. From a point between them, the angles of elevation of their tops are 60° and 30°. Find the height and the distances.</b></p>
+<div id="g-q10" style="margin:8px 0;max-width:400px"></div>
+<div class="reveal">
+  <div class="st">Distance to the first pole x, to the second 80 − x. Both have height h.</div>
+  <div class="st">tan 60° = h/x gives h = √3x. tan 30° = h/(80 − x) gives 80 − x = √3h = 3x.</div>
+  <div class="st">4x = 80, x = 20. <b>Height 20√3 m</b>; distances <b>20 m and 60 m</b>.</div>
+</div>
+<p><b>NCERT Example 7. From a point on a bridge 3 m above the banks, the angles of depression of the two banks are 30° and 45°. Find the river's width.</b></p>
+<div class="reveal">
+  <div class="st">Depression = elevation from each bank. Height PD = 3 m.</div>
+  <div class="st">45° side: BD = PD = 3 m. 30° side: tan 30° = 3/AD, so AD = 3√3 m.</div>
+  <div class="st">Width AB = 3 + 3√3 = <b>3(√3 + 1) m</b> (≈ 8.2 m).</div>
+</div>
+
+<h2>4. Moving objects</h2>
+<p><b>NCERT Ex 9.1, Q13. From the top of a 75 m lighthouse, the angles of depression of two ships (one behind the other) are 30° and 45°. Find the distance between the ships.</b></p>
+<div class="reveal">
+  <div class="st">Nearer ship (45°): distance = 75/tan 45° = 75 m. Farther ship (30°): distance = 75/tan 30° = 75√3 m.</div>
+  <div class="st">Between the ships: 75√3 − 75 = <b>75(√3 − 1) m</b> (≈ 54.9 m).</div>
+</div>
+<p><b>NCERT Ex 9.1, Q14. A 1.2 m tall girl sees a balloon moving horizontally at 88.2 m above the ground. The angle of elevation changes from 60° to 30°. How far did the balloon travel?</b></p>
+<div id="g-q14" style="margin:8px 0;max-width:400px"></div>
+<div class="reveal">
+  <div class="st">Height above her eyes = 88.2 − 1.2 = 87 m (the same at both moments, because it moves horizontally).</div>
+  <div class="st">At 60°: horizontal distance = 87/√3 = 29√3. At 30°: 87√3.</div>
+  <div class="st">Travelled = 87√3 − 29√3 = <b>58√3 m</b> (≈ 100.46 m).</div>
+</div>
+<p><b>NCERT Ex 9.1, Q15. From the top of a tower, a car approaching it is seen at a depression of 30°; 6 seconds later, at 60°. How much longer does it take to reach the tower?</b></p>
+<div class="reveal">
+  <div class="st">Tower height h. At 30°: distance = √3h. At 60°: distance = h/√3.</div>
+  <div class="st">Covered in 6 s: √3h − h/√3 = (3h − h)/√3 = 2h/√3. Still to cover: h/√3, which is <b>half</b> of 2h/√3.</div>
+  <div class="st">At uniform speed, half the distance takes half the time: <b>3 seconds</b>.</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="The nearer point sees the top more steeply, so it has the larger angle.">
+  <p>1. Two points on the same side of a tower see its top at 30° and 60°. The 60° point is</p>
+  <button data-k="a">(a) farther from the tower</button>
+  <button data-k="b">(b) nearer the tower</button>
+  <button data-k="c">(c) at the same distance</button>
+  <button data-k="d">(d) on the other side</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="With 45° and 45° on opposite sides, each distance equals h, so 2h = 20 and h = 10.">
+  <p>2. From a point between two equal poles 20 m apart, both tops are seen at 45°. The poles are</p>
+  <button data-k="a">(a) 20 m</button>
+  <button data-k="b">(b) 10√2 m</button>
+  <button data-k="c">(c) 5 m</button>
+  <button data-k="d">(d) 10 m</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Adding distances when the points are on the same side</b> (or subtracting when on opposite sides). Look at the figure.</p>
+<p><b>Using the full height</b> when the observer's eye is above the ground (balloon: 88.2 − 1.2).</p>
+<p><b>Giving the total time</b> instead of the remaining time in car problems.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Two angles → two triangles sharing h → two tan equations.</li>
+  <li>Same side: the distances differ by d. Opposite sides: they add to the total.</li>
+  <li>Bigger angle = nearer point.</li>
+  <li>Simplify: √3 × √3 = 3; a/√3 = a√3/3.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>The angles of elevation of a tower's top from two points 100 m apart on the same side are 30° and 60°. Find the height.</summary>
+<div class="ans">x√3 = (x + 100)/√3 gives x = 50, h = <b>50√3 m</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>From the top of a 60 m cliff, the angles of depression of two boats on opposite sides are 30° and 60°. Find the distance between the boats.</summary>
+<div class="ans">60√3 + 60/√3 = 60√3 + 20√3 = <b>80√3 m</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>An aeroplane at 1200 m is seen at 60° elevation; 10 seconds later, at the same height, at 30°. Find its speed.</summary>
+<div class="ans">Distance travelled = 1200√3 − 1200/√3 = 1200 × (3 − 1)/√3 = 2400/√3 = 800√3 m. Speed = 800√3/10 = <b>80√3 m/s</b> (≈ 138.6 m/s).</div></details>

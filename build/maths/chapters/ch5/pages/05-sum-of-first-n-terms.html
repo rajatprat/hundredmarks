@@ -1,0 +1,182 @@
+<!--META
+{
+ "slug": "sum-of-first-n-terms-of-an-ap",
+ "short": "Sum of n terms: Sₙ",
+ "minutes": 20,
+ "title": "Sum of First n Terms of an AP: Sₙ = n/2[2a + (n − 1)d] | Class 10",
+ "description": "Derive the sum of n terms of an AP with Gauss's pairing trick, use Sₙ = n/2[2a + (n − 1)d] and n/2(a + l), sum of first n natural numbers, aₙ = Sₙ − Sₙ₋₁.",
+ "h1": "Sum of the First n Terms of an AP",
+ "teaches": [
+  "Gauss's trick: adding 1 to 100 by pairing",
+  "Deriving Sₙ = n/2[2a + (n − 1)d]",
+  "The second form Sₙ = n/2(a + l), and when to use each",
+  "Sum of the first n natural numbers: n(n + 1)/2",
+  "Getting a term from sums: aₙ = Sₙ − Sₙ₋₁",
+  "NCERT Examples 11, 14, 15 and Ex 5.3 Q1, Q2"
+ ],
+ "faqs": [
+  [
+   "What is the formula for the sum of the first n terms of an AP?",
+   "Sₙ = n/2[2a + (n − 1)d]. If the last term l is known, Sₙ = n/2(a + l)."
+  ],
+  [
+   "What is the sum of the first n natural numbers?",
+   "1 + 2 + 3 + … + n = n(n + 1)/2. For example, 1 + 2 + … + 100 = 100 × 101/2 = 5050."
+  ],
+  [
+   "How do you find the nth term if the sum Sₙ is given?",
+   "aₙ = Sₙ − Sₙ₋₁, because Sₙ contains the nth term and Sₙ₋₁ contains everything except it. Also a₁ = S₁."
+  ]
+ ]
+}
+META-->
+<p>Shakila puts ₹100 in her daughter's money box on her 1st birthday, ₹150 on her 2nd, ₹200 on her 3rd, and so on. How much will be in the box after the 21st birthday? You could write 21 numbers and add them, but there is a much faster way, found by a 10-year-old.</p>
+
+<h2>1. Gauss's trick</h2>
+<p>The mathematician Carl Friedrich Gauss (you met him in Chapter 1) was asked as a schoolboy to add 1 + 2 + 3 + … + 100. He answered 5050 almost at once. Here is how.</p>
+<div class="reveal">
+  <div class="st">Write the sum forwards: S = 1 + 2 + 3 + … + 99 + 100.</div>
+  <div class="st">Write it backwards: S = 100 + 99 + 98 + … + 2 + 1.</div>
+  <div class="st">Add the two lines column by column: (1 + 100) + (2 + 99) + (3 + 98) + … Every column is <b>101</b>.</div>
+  <div class="st">There are 100 columns, so 2S = 100 × 101 = 10100.</div>
+  <div class="st">S = 10100 ÷ 2 = <b>5050</b>.</div>
+</div>
+<p>The key idea: in an AP, <b>first + last = second + second-last = …</b> Each pair has the same total, because as one term goes up by d, its partner goes down by d.</p>
+
+<h2>2. The same trick for any AP</h2>
+<div class="reveal">
+  <div class="st">S = a + (a + d) + (a + 2d) + … + [a + (n − 1)d] … (1)</div>
+  <div class="st">Backwards: S = [a + (n − 1)d] + [a + (n − 2)d] + … + (a + d) + a … (2)</div>
+  <div class="st">Add (1) and (2) column by column. First column: a + [a + (n − 1)d] = 2a + (n − 1)d. Second: (a + d) + [a + (n − 2)d] = 2a + (n − 1)d. Every column gives the <b>same</b> total, <b>2a + (n − 1)d</b>.</div>
+  <div class="st">There are n columns: 2S = n[2a + (n − 1)d].</div>
+  <div class="st">So <b>S = n/2 [2a + (n − 1)d]</b>.</div>
+</div>
+<div class="box def"><span class="label">Sum of the first n terms</span>
+<div class="big-eq">Sₙ = <span class="fr"><span>n</span><span>2</span></span>[2a + (n − 1)d] &nbsp; or &nbsp; Sₙ = <span class="fr"><span>n</span><span>2</span></span>(a + l)</div>
+<p>The second form comes from the first: 2a + (n − 1)d = a + [a + (n − 1)d] = a + l, where l = aₙ is the last term being added.</p></div>
+<table>
+  <thead><tr><th>You know</th><th>Use</th></tr></thead>
+  <tbody>
+    <tr><td>a, d and n</td><td>Sₙ = n/2[2a + (n − 1)d]</td></tr>
+    <tr><td>a, the last term l and n</td><td>Sₙ = n/2(a + l)</td></tr>
+    <tr><td>a, d and the last term l (but not n)</td><td>First find n from l = a + (n − 1)d, then use n/2(a + l)</td></tr>
+  </tbody>
+</table>
+
+<h2>3. See it as a picture</h2>
+<p>Draw each term as a bar (a staircase). Draw the same staircase upside down on top of it. Together they make a <b>rectangle</b>: n bars wide and (a + l) tall. The sum is half the rectangle.</p>
+<div class="tool" id="gs">
+  <div class="lab-tag">Gauss pairing · staircase + upside-down staircase = rectangle</div>
+  <div class="inrow" style="gap:8px;align-items:center">a = <input id="gs-a" value="100" style="width:70px"> d = <input id="gs-d" value="50" style="width:70px"> n = <input id="gs-n" value="21" style="width:56px">
+    <button class="tbtn" id="gs-go" style="font-size:16px;padding:8px 16px">Show</button><div class="err" id="gs-e"></div></div>
+  <div class="pick" id="gs-q"></div>
+  <div id="gs-g" style="margin:8px 0"></div>
+  <div class="obs" id="gs-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. Shakila's money box</h2>
+<div class="reveal">
+  <div class="st">100, 150, 200, …: a = 100, d = 50, n = 21.</div>
+  <div class="st">S₂₁ = 21/2 [2 × 100 + 20 × 50] = 21/2 [200 + 1000] = 21/2 × 1200 = 21 × 600 = <b>₹12600</b>.</div>
+</div>
+
+<h2>5. NCERT examples</h2>
+<p><b>Example 11. Find the sum of the first 22 terms of 8, 3, −2, …</b></p>
+<div class="reveal">
+  <div class="st">a = 8, d = −5, n = 22.</div>
+  <div class="st">S₂₂ = 22/2 [16 + 21(−5)] = 11[16 − 105] = 11 × (−89) = <b>−979</b>. A sum can be negative when d is negative.</div>
+</div>
+<p><b>Example 14. Find the sum of (i) the first 1000 positive integers, (ii) the first n positive integers.</b></p>
+<div class="reveal">
+  <div class="st">(i) a = 1, l = 1000, n = 1000. S = 1000/2 (1 + 1000) = 500 × 1001 = <b>500500</b>.</div>
+  <div class="st">(ii) a = 1, l = n: Sₙ = n/2 (1 + n) = <b>n(n + 1)/2</b>.</div>
+</div>
+<div class="box tip"><span class="label">Worth memorising</span><div class="big-eq">1 + 2 + 3 + … + n = <span class="fr"><span>n(n + 1)</span><span>2</span></span></div></div>
+<p><b>Example 15. Find the sum of the first 24 terms of the list whose nth term is aₙ = 3 + 2n.</b></p>
+<div class="reveal">
+  <div class="st">a₁ = 5, a₂ = 7, a₃ = 9, …: d = 2 (aₙ is linear in n, so it is an AP).</div>
+  <div class="st">S₂₄ = 24/2 [10 + 23 × 2] = 12 × 56 = <b>672</b>.</div>
+  <div class="st">Shortcut: a₂₄ = 3 + 48 = 51, so S₂₄ = 24/2 (5 + 51) = 12 × 56 = 672 ✓</div>
+</div>
+
+<h2>6. Getting a term back from sums: aₙ = Sₙ − Sₙ₋₁</h2>
+<p>Sₙ = a₁ + a₂ + … + aₙ₋₁ + aₙ and Sₙ₋₁ = a₁ + a₂ + … + aₙ₋₁. Subtract, and everything cancels except the last term:</p>
+<div class="big-eq">aₙ = Sₙ − Sₙ₋₁ &nbsp;&nbsp; and &nbsp;&nbsp; a₁ = S₁</div>
+<p><b>NCERT Ex 5.3, Q11. The sum of the first n terms of an AP is 4n − n². Find S₁, S₂, a₂, a₃, a₁₀ and aₙ.</b></p>
+<div class="reveal">
+  <div class="st">S₁ = 4 − 1 = <b>3</b>, so a₁ = 3. S₂ = 8 − 4 = <b>4</b>, so a₂ = S₂ − S₁ = <b>1</b>.</div>
+  <div class="st">S₃ = 12 − 9 = 3, so a₃ = S₃ − S₂ = <b>−1</b>. (d = −2.)</div>
+  <div class="st">S₁₀ = 40 − 100 = −60, S₉ = 36 − 81 = −45, so a₁₀ = <b>−15</b>.</div>
+  <div class="st">aₙ = Sₙ − Sₙ₋₁ = (4n − n²) − [4(n − 1) − (n − 1)²] = 4n − n² − 4n + 4 + n² − 2n + 1 = <b>5 − 2n</b>.</div>
+</div>
+
+<h2>7. NCERT Exercise 5.3, Q1 and Q2</h2>
+<p><b>Q1. Find the sum.</b></p>
+<p>(i) 2, 7, 12, … to 10 terms</p>
+<div class="reveal"><div class="st">a = 2, d = 5: S₁₀ = 5[4 + 45] = <b>245</b>.</div></div>
+<p>(ii) −37, −33, −29, … to 12 terms</p>
+<div class="reveal"><div class="st">a = −37, d = 4: S₁₂ = 6[−74 + 44] = 6 × (−30) = <b>−180</b>.</div></div>
+<p>(iii) 0.6, 1.7, 2.8, … to 100 terms</p>
+<div class="reveal"><div class="st">a = 0.6, d = 1.1: S₁₀₀ = 50[1.2 + 99 × 1.1] = 50[1.2 + 108.9] = 50 × 110.1 = <b>5505</b>.</div></div>
+<p>(iv) 1/15, 1/12, 1/10, … to 11 terms</p>
+<div class="reveal"><div class="st">LCM of 15, 12, 10 is 60: the terms are 4/60, 5/60, 6/60, … So a = 1/15, d = 1/60.</div><div class="st">S₁₁ = 11/2 [2/15 + 10/60] = 11/2 [8/60 + 10/60] = 11/2 × 18/60 = 11/2 × 3/10 = <b>33/20</b>.</div></div>
+<p><b>Q2. Find the sums.</b></p>
+<p>(i) 7 + 10½ + 14 + … + 84</p>
+<div class="reveal"><div class="st">a = 7, d = 3½, l = 84. Number of terms: 7 + (n − 1)(7/2) = 84, so (n − 1) = 77 × 2/7 = 22, n = 23.</div><div class="st">S = 23/2 (7 + 84) = 23/2 × 91 = 2093/2 = <b>1046½</b>.</div></div>
+<p>(ii) 34 + 32 + 30 + … + 10</p>
+<div class="reveal"><div class="st">a = 34, d = −2, l = 10: 34 − 2(n − 1) = 10 gives n = 13. S = 13/2 (34 + 10) = 13 × 22 = <b>286</b>.</div></div>
+<p>(iii) −5 + (−8) + (−11) + … + (−230)</p>
+<div class="reveal"><div class="st">a = −5, d = −3, l = −230: −5 − 3(n − 1) = −230 gives n − 1 = 75, n = 76. S = 38(−5 − 230) = 38 × (−235) = <b>−8930</b>.</div></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="S = 50 × 51/2 = 1275.">
+  <p>1. 1 + 2 + 3 + … + 50 =</p>
+  <button data-k="a">(a) 2500</button>
+  <button data-k="b">(b) 1250</button>
+  <button data-k="c">(c) 1275</button>
+  <button data-k="d">(d) 2550</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="a = 3, d = 4, n = 10: S = 5[6 + 36] = 210.">
+  <p>2. The sum of the first 10 terms of 3, 7, 11, … is</p>
+  <button data-k="a">(a) 210</button>
+  <button data-k="b">(b) 420</button>
+  <button data-k="c">(c) 39</button>
+  <button data-k="d">(d) 195</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="S₅ = 3(25) − 5 = 70 and S₄ = 3(16) − 4 = 44, so a₅ = S₅ − S₄ = 70 − 44 = 26.">
+  <p>3. If Sₙ = 3n² − n, then a₅ =</p>
+  <button data-k="a">(a) 70</button>
+  <button data-k="b">(b) 44</button>
+  <button data-k="c">(c) 14</button>
+  <button data-k="d">(d) 26</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>n/2 [2a + (n − 1)d] with a instead of 2a.</b> Inside the bracket it is <b>2a</b>.</p>
+<p><b>Using n/2(a + l) with the wrong l.</b> l must be the last term <b>being added</b>, the nth term.</p>
+<p><b>Not finding n first</b> when the series is given as "… + 84". Count the terms with l = a + (n − 1)d.</p>
+<p><b>aₙ = Sₙ.</b> Sₙ is the sum of n terms, not the nth term. aₙ = Sₙ − Sₙ₋₁.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Sₙ = n/2[2a + (n − 1)d] = n/2(a + l).</li>
+  <li>Pairs from both ends have equal sums; that is the whole idea.</li>
+  <li>1 + 2 + … + n = n(n + 1)/2.</li>
+  <li>aₙ = Sₙ − Sₙ₋₁; a₁ = S₁.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the sum of the first 15 terms of 2, 6, 10, …</summary>
+<div class="ans">S₁₅ = 15/2 [4 + 56] = 15 × 30 = <b>450</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Find 3 + 11 + 19 + … + 803.</summary>
+<div class="ans">3 + 8(n − 1) = 803 gives n = 101. S = 101/2 (3 + 803) = 101 × 403 = <b>40703</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Find the sum of the first 30 natural numbers.</summary>
+<div class="ans">30 × 31/2 = <b>465</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>If Sₙ = 2n² + 3n, find the AP.</summary>
+<div class="ans">a₁ = S₁ = 5. a₂ = S₂ − S₁ = 14 − 5 = 9. d = 4. <b>5, 9, 13, …</b> (In general aₙ = 4n + 1.)</div></details>
+<details><summary><span class="q-num">Q5.</span>Find the sum of the first 20 terms of the list with aₙ = 7 − 3n.</summary>
+<div class="ans">a₁ = 4, a₂₀ = −53. S₂₀ = 10(4 − 53) = <b>−490</b>.</div></details>

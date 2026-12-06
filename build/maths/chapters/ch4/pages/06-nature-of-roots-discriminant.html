@@ -1,0 +1,189 @@
+<!--META
+{
+ "slug": "nature-of-roots-discriminant",
+ "short": "Nature of roots (discriminant)",
+ "minutes": 18,
+ "title": "Nature of Roots and the Discriminant b² − 4ac | Class 10",
+ "description": "How the discriminant D = b² − 4ac tells you whether roots are distinct, equal or not real, with graphs, finding k for equal or real roots, and NCERT Ex 4.3 Q1–Q2.",
+ "h1": "Nature of Roots: the Discriminant",
+ "teaches": [
+  "The discriminant D = b² − 4ac and why it decides the roots",
+  "D > 0, D = 0, D < 0 and the matching graphs",
+  "Finding k for equal, real, distinct or no real roots",
+  "'Real roots' means D ≥ 0, not D > 0",
+  "NCERT Examples 7 and 9, Exercise 4.3 Q1 and Q2"
+ ],
+ "faqs": [
+  [
+   "What is the discriminant of a quadratic equation?",
+   "For ax² + bx + c = 0, the discriminant is D = b² − 4ac. It is the number under the square root in the quadratic formula."
+  ],
+  [
+   "How does the discriminant decide the nature of roots?",
+   "If D > 0 there are two distinct real roots; if D = 0 there are two equal real roots, both −b/2a; if D < 0 there are no real roots."
+  ],
+  [
+   "What is the condition for a quadratic equation to have real roots?",
+   "D ≥ 0, that is b² − 4ac ≥ 0. This includes equal roots. For two distinct real roots the condition is D > 0."
+  ]
+ ]
+}
+META-->
+<p>Before you solve an equation, you can find out <b>what kind of roots</b> it has: two different ones, one repeated one, or none at all. One number tells you: the <b>discriminant</b>.</p>
+
+<h2>1. Why the number under the root decides everything</h2>
+<p>Look again at the formula: x = (−b ± √D)/2a, where D = b² − 4ac. The ± part is "+√D" for one root and "−√D" for the other. So:</p>
+<table>
+  <thead><tr><th>D is</th><th>√D is</th><th>The two roots are</th></tr></thead>
+  <tbody>
+    <tr><td><b>positive</b>, e.g. 25</td><td>a real number, 5</td><td>(−b + 5)/2a and (−b − 5)/2a: <b>different</b></td></tr>
+    <tr><td><b>zero</b></td><td>0</td><td>(−b + 0)/2a and (−b − 0)/2a: <b>both −b/2a</b></td></tr>
+    <tr><td><b>negative</b>, e.g. −8</td><td>not a real number (no real number squares to −8)</td><td><b>no real roots</b></td></tr>
+  </tbody>
+</table>
+<div class="box def"><span class="label">Discriminant and nature of roots</span>
+<p>For ax² + bx + c = 0, the <b>discriminant</b> is <b>D = b² − 4ac</b>. The equation has</p>
+<ul style="margin:6px 0 0">
+  <li><b>two distinct real roots</b> if D &gt; 0,</li>
+  <li><b>two equal real roots</b> (both −b/2a) if D = 0,</li>
+  <li><b>no real roots</b> if D &lt; 0.</li>
+</ul></div>
+<p>"Discriminant" comes from <i>discriminate</i>, which means "tell apart". D tells the three cases apart.</p>
+
+<h2>2. The picture: where the parabola meets the x-axis</h2>
+<p>The roots are where y = ax² + bx + c meets the x-axis. Move the sliders and watch D and the graph change together.</p>
+<div class="tool" id="dx">
+  <div class="lab-tag">Discriminant explorer · y = a x² + b x + c</div>
+  <div class="inrow" style="align-items:center;gap:14px;flex-wrap:wrap">
+    <label>a <input type="range" id="dx-a" min="-3" max="3" step="0.5" value="1" style="width:120px;border:0;padding:0"> <b id="dx-al"></b></label>
+    <label>b <input type="range" id="dx-b" min="-8" max="8" step="1" value="-4" style="width:120px;border:0;padding:0"> <b id="dx-bl"></b></label>
+    <label>c <input type="range" id="dx-c" min="-8" max="8" step="1" value="3" style="width:120px;border:0;padding:0"> <b id="dx-cl"></b></label>
+  </div>
+  <div class="pick" id="dx-q"></div>
+  <div id="dx-g" style="margin:8px 0"></div>
+  <div class="obs" id="dx-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+<table>
+  <thead><tr><th>D</th><th>Graph</th><th>Roots</th></tr></thead>
+  <tbody>
+    <tr><td>D &gt; 0</td><td>crosses the x-axis at two points</td><td>two distinct real</td></tr>
+    <tr><td>D = 0</td><td>just touches the x-axis at one point (the vertex)</td><td>two equal real</td></tr>
+    <tr><td>D &lt; 0</td><td>does not meet the x-axis</td><td>no real roots</td></tr>
+  </tbody>
+</table>
+
+<h2>3. NCERT examples</h2>
+<p><b>Example 7. Find the nature of the roots of 2x² − 4x + 3 = 0.</b></p>
+<div class="reveal">
+  <div class="st">a = 2, b = −4, c = 3. D = (−4)² − 4(2)(3) = 16 − 24 = <b>−8</b>.</div>
+  <div class="st">D &lt; 0, so the equation has <b>no real roots</b>.</div>
+</div>
+<p><b>Example 9. Find the nature of the roots of 3x² − 2x + 1/3 = 0, and find them if they are real.</b></p>
+<div class="reveal">
+  <div class="st">a = 3, b = −2, c = 1/3. D = 4 − 4 × 3 × (1/3) = 4 − 4 = <b>0</b>.</div>
+  <div class="st">D = 0: <b>two equal real roots</b>, each −b/2a = 2/6 = <b>1/3</b>. Roots: 1/3, 1/3.</div>
+</div>
+
+<h2>4. NCERT Exercise 4.3, Q1</h2>
+<p>Find the nature of the roots; if real roots exist, find them.</p>
+<p><b>(i) 2x² − 3x + 5 = 0</b></p>
+<div class="reveal"><div class="st">D = 9 − 40 = <b>−31</b> &lt; 0: <b>no real roots</b>.</div></div>
+<p><b>(ii) 3x² − 4√3x + 4 = 0</b></p>
+<div class="reveal"><div class="st">a = 3, b = −4√3, c = 4. D = (−4√3)² − 4(3)(4) = 16 × 3 − 48 = 48 − 48 = <b>0</b>.</div><div class="st"><b>Two equal real roots</b>: x = −b/2a = 4√3/6 = 2√3/3 = 2/√3. Roots: <b>2/√3, 2/√3</b>.</div></div>
+<p><b>(iii) 2x² − 6x + 3 = 0</b></p>
+<div class="reveal"><div class="st">D = 36 − 24 = <b>12</b> &gt; 0: <b>two distinct real roots</b>.</div><div class="st">x = (6 ± √12)/4 = (6 ± 2√3)/4 = <b>(3 ± √3)/2</b>.</div></div>
+
+<h2>5. Finding k from the nature of roots</h2>
+<p>This is a favourite board question. Translate the words into a condition on D, then solve for k.</p>
+<table>
+  <thead><tr><th>The question says…</th><th>Condition</th></tr></thead>
+  <tbody>
+    <tr><td>two equal roots / coincident / repeated / "a perfect square"</td><td><b>D = 0</b></td></tr>
+    <tr><td>two distinct (different) real roots</td><td><b>D &gt; 0</b></td></tr>
+    <tr><td>real roots</td><td><b>D ≥ 0</b> (equal roots are real too)</td></tr>
+    <tr><td>no real roots</td><td><b>D &lt; 0</b></td></tr>
+  </tbody>
+</table>
+<p><b>NCERT Ex 4.3, Q2(i). Find k so that 2x² + kx + 3 = 0 has two equal roots.</b></p>
+<div class="reveal">
+  <div class="st">Equal roots: D = 0. a = 2, b = k, c = 3: k² − 4(2)(3) = 0, so k² = 24.</div>
+  <div class="st">k = ±√24 = <b>±2√6</b>. Both values work, so give both.</div>
+</div>
+<p><b>NCERT Ex 4.3, Q2(ii). Find k so that kx(x − 2) + 6 = 0 has two equal roots.</b></p>
+<div class="reveal">
+  <div class="st">Standard form first: kx² − 2kx + 6 = 0. a = k, b = −2k, c = 6.</div>
+  <div class="st">D = 0: (−2k)² − 4(k)(6) = 0, so 4k² − 24k = 0, so 4k(k − 6) = 0. k = 0 or k = 6.</div>
+  <div class="st">But if k = 0 the equation becomes 6 = 0, which is not a quadratic at all (a must not be 0). So <b>k = 6</b>.</div>
+</div>
+<div class="box warn"><span class="label">Check that a ≠ 0</span><p>When k appears in the x² coefficient, any value that makes a = 0 must be thrown out.</p></div>
+<p><b>Extra 1. For what values of k does x² + kx + 9 = 0 have equal roots?</b></p>
+<div class="reveal"><div class="st">k² − 36 = 0, so <b>k = 6 or k = −6</b>. (The equations are (x + 3)² = 0 and (x − 3)² = 0.)</div></div>
+<p><b>Extra 2. For what values of k does 2x² + 4x + k = 0 have real roots?</b></p>
+<div class="reveal"><div class="st">Real roots: D ≥ 0. 16 − 8k ≥ 0, so 8k ≤ 16, <b>k ≤ 2</b>.</div><div class="st">Note the answer is a <b>range</b>, not one number. k = 2 gives equal roots; any k below 2 gives distinct roots.</div></div>
+<p><b>Extra 3. Find k if x² − 2(k + 1)x + k² = 0 has equal roots.</b></p>
+<div class="reveal"><div class="st">a = 1, b = −2(k + 1), c = k². D = 4(k + 1)² − 4k² = 4(k² + 2k + 1) − 4k² = 8k + 4.</div><div class="st">8k + 4 = 0, so <b>k = −1/2</b>.</div></div>
+
+<h2>6. "Is it possible?" questions</h2>
+<p>A situation is possible only if its equation has <b>real</b> roots that also make sense (positive lengths, ages and so on). So: form the equation, find D, and if D &lt; 0 answer "not possible". The word-problems page solves NCERT Ex 4.3 Q3–Q5 this way, and Example 8 (the pole) is solved there in full.</p>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="D = 25 − 4(1)(7) = 25 − 28 = −3 &lt; 0: no real roots.">
+  <p>1. x² − 5x + 7 = 0 has</p>
+  <button data-k="a">(a) two distinct real roots</button>
+  <button data-k="b">(b) no real roots</button>
+  <button data-k="c">(c) two equal real roots</button>
+  <button data-k="d">(d) more than two real roots</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="Equal roots: D = 0. k² − 4(4)(1) = 0, so k² = 16, k = ±4.">
+  <p>2. 4x² + kx + 1 = 0 has equal roots when k =</p>
+  <button data-k="a">(a) 4 only</button>
+  <button data-k="b">(b) 2 or −2</button>
+  <button data-k="c">(c) 16</button>
+  <button data-k="d">(d) 4 or −4</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="'Real roots' includes equal roots, so the condition is D ≥ 0. D &gt; 0 is the condition for distinct real roots.">
+  <p>3. The condition for ax² + bx + c = 0 to have real roots is</p>
+  <button data-k="a">(a) b² − 4ac ≥ 0</button>
+  <button data-k="b">(b) b² − 4ac > 0</button>
+  <button data-k="c">(c) b² − 4ac &lt; 0</button>
+  <button data-k="d">(d) b² − 4ac = 0 only</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="If a and c have opposite signs, then ac &lt; 0, so −4ac &gt; 0, and D = b² − 4ac is b² (≥ 0) plus a positive number: always positive.">
+  <p>4. If a and c have opposite signs (e.g. 2x² + 5x − 3 = 0), the equation always has</p>
+  <button data-k="a">(a) no real roots</button>
+  <button data-k="b">(b) equal roots</button>
+  <button data-k="c">(c) two distinct real roots</button>
+  <button data-k="d">(d) it depends on b</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Using D &gt; 0 for "real roots".</b> Real roots means D ≥ 0.</p>
+<p><b>Giving only k = 2√6</b> when k² = 24. Both +2√6 and −2√6 work.</p>
+<p><b>Keeping k = 0</b> when k is the coefficient of x².</p>
+<p><b>Saying "no roots"</b> for D &lt; 0. Say "<b>no real roots</b>". (There are roots of another kind, studied in Class 11.)</p>
+<p><b>Forgetting to write the standard form</b> first, e.g. kx(x − 2) + 6 = 0.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>D = b² − 4ac: D &gt; 0 distinct real; D = 0 equal real (−b/2a); D &lt; 0 no real roots.</li>
+  <li>Graph: two crossings, one touch, or no meeting with the x-axis.</li>
+  <li>Equal → D = 0; real → D ≥ 0; distinct → D &gt; 0; no real → D &lt; 0.</li>
+  <li>Reject any k that makes the x² coefficient 0.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the nature of the roots of 9x² − 12x + 4 = 0.</summary>
+<div class="ans">D = 144 − 144 = 0: <b>two equal real roots</b>, each 12/18 = <b>2/3</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Find the nature of the roots of 5x² − 2x − 7 = 0.</summary>
+<div class="ans">D = 4 + 140 = 144 &gt; 0: <b>two distinct real roots</b> (they are 7/5 and −1).</div></details>
+<details><summary><span class="q-num">Q3.</span>For what k does kx² + 6x + 1 = 0 have two distinct real roots?</summary>
+<div class="ans">D &gt; 0: 36 − 4k &gt; 0, so k &lt; 9. Also k ≠ 0 (else not quadratic). <b>k &lt; 9, k ≠ 0</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>Find p if 3x² − px + 12 = 0 has equal roots.</summary>
+<div class="ans">p² − 144 = 0, so <b>p = ±12</b>.</div></details>
+<details><summary><span class="q-num">Q5.</span>Show that x² + px − 1 = 0 has two distinct real roots for every real p.</summary>
+<div class="ans">D = p² + 4. p² ≥ 0, so D ≥ 4 &gt; 0 always. Hence two distinct real roots for every p.</div></details>

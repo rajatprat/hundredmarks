@@ -1,0 +1,138 @@
+<!--META
+{
+ "slug": "flagstaff-on-building-and-views-from-a-height",
+ "short": "Objects on top; views from a height",
+ "minutes": 22,
+ "title": "Flagstaff on a Building, Statue on a Pedestal: Heights and Distances",
+ "description": "Flagstaffs, statues, towers on buildings and views from a height, solved step by step. NCERT Examples 4, 6 and Ex 9.1 Q7, Q8, Q9, Q12.",
+ "h1": "Objects on Top, and Views from a Height",
+ "teaches": [
+  "One point, two angles: bottom and top of an object on a building",
+  "Finding the shorter part by subtraction",
+  "Looking from the top of one building at another",
+  "Elevation and depression from the same point",
+  "NCERT Examples 4, 6 and Exercise 9.1 Q7, Q8, Q9, Q12"
+ ],
+ "faqs": [
+  [
+   "How do you find the length of a flagstaff on a building?",
+   "From one point on the ground, use the angle to the bottom of the flagstaff (top of the building) to find the distance. Then use the angle to the top of the flagstaff to find the total height. Flagstaff = total height − building height."
+  ],
+  [
+   "What is the answer to NCERT Exercise 9.1 Q8 (statue on a pedestal)?",
+   "0.8(√3 + 1) m ≈ 2.19 m. If the pedestal is h, the distance is also h (45°), and (h + 1.6)/h = √3."
+  ]
+ ]
+}
+META-->
+<p>On the last page, two angles came from <b>two different points</b>. Here, both angles come from <b>one point</b>: it sees the bottom and the top of something placed on a building, or it is itself high up and looks both up and down. The shared side is now the <b>horizontal distance</b>.</p>
+
+<h2>1. Something standing on something</h2>
+<div class="box def"><span class="label">One point, two lines of sight</span><p>From point P on the ground, one line of sight goes to the <b>top of the building</b> (smaller angle) and another to the <b>top of the flagstaff</b> (bigger angle). Both triangles have the same base: the distance from P to the building.</p>
+<p>Lower angle → find the distance (or the building). Upper angle → find the total height. <b>Object = total − building.</b></p></div>
+
+<p><b>NCERT Example 4. From a point P on the ground, the angle of elevation of the top of a 10 m tall building is 30°. A flag is hoisted at the top of the building and the angle of elevation of the top of the flagstaff from P is 45°. Find the length of the flagstaff and the distance of the building from P. (√3 = 1.732)</b></p>
+<div id="g-e4" style="margin:8px 0;max-width:320px"></div>
+<div class="reveal">
+  <div class="st">Building AB = 10 m, flagstaff BD = ?, distance AP = ?</div>
+  <div class="st">ΔPAB: tan 30° = AB/AP, so 1/√3 = 10/AP, <b>AP = 10√3 m ≈ 17.32 m</b>.</div>
+  <div class="st">ΔPAD: tan 45° = AD/AP = 1, so AD = AP = 10√3 m.</div>
+  <div class="st">Flagstaff BD = AD − AB = 10√3 − 10 = <b>10(√3 − 1) m ≈ 7.32 m</b>.</div>
+</div>
+
+<p><b>NCERT Ex 9.1, Q7. From a point on the ground, the angles of elevation of the bottom and the top of a transmission tower fixed on top of a 20 m building are 45° and 60°. Find the tower's height.</b></p>
+<div class="reveal">
+  <div class="st">Bottom of tower = top of building: tan 45° = 20/d, so d = 20 m.</div>
+  <div class="st">Top of tower: tan 60° = (20 + t)/20, so 20 + t = 20√3.</div>
+  <div class="st">t = 20√3 − 20 = <b>20(√3 − 1) m ≈ 14.64 m</b>.</div>
+</div>
+
+<p><b>NCERT Ex 9.1, Q8. A 1.6 m statue stands on a pedestal. From a point on the ground, the angle of elevation of the top of the statue is 60° and of the top of the pedestal is 45°. Find the pedestal's height.</b></p>
+<p>Here the <b>known</b> length is the top part, so call the pedestal h.</p>
+<div class="reveal">
+  <div class="st">45° to the top of the pedestal: distance d = h.</div>
+  <div class="st">60° to the top of the statue: tan 60° = (h + 1.6)/h, so √3h = h + 1.6.</div>
+  <div class="st">h(√3 − 1) = 1.6, so h = 1.6/(√3 − 1).</div>
+  <div class="st">Rationalise: multiply by (√3 + 1)/(√3 + 1): h = 1.6(√3 + 1)/2 = <b>0.8(√3 + 1) m ≈ 2.19 m</b>.</div>
+</div>
+
+<div class="tool" id="st">
+  <div class="lab-tag">Object-on-a-building solver (one point on the ground)</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">angle to the bottom of the object <select id="st-a" style="font-size:16px;padding:5px"><option>30</option><option>45</option><option>60</option></select>° &nbsp; to its top <select id="st-b" style="font-size:16px;padding:5px"><option>45</option><option>60</option><option>30</option></select>°</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">known: <select id="st-k" style="font-size:16px;padding:5px"><option value="low">building (lower part)</option><option value="up">object (upper part)</option></select> = <input id="st-v" value="10" style="width:66px"> m
+    <button class="tbtn" id="st-go" style="font-size:16px;padding:8px 16px">Solve</button><div class="err" id="st-e"></div></div>
+  <div class="pick" id="st-q"></div>
+  <div id="st-g" style="margin:8px 0"></div>
+  <div class="obs" id="st-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<p><b>NCERT Ex 9.1, Q9. The angle of elevation of the top of a building from the foot of a tower is 30°, and of the top of the tower from the foot of the building is 60°. The tower is 50 m high. Find the building's height.</b></p>
+<div id="g-q9" style="margin:8px 0;max-width:320px"></div>
+<div class="reveal">
+  <div class="st">Two triangles share the <b>ground distance d</b> between the feet.</div>
+  <div class="st">From the building's foot: tan 60° = 50/d, so d = 50/√3.</div>
+  <div class="st">From the tower's foot: tan 30° = b/d, so b = d/√3 = 50/3 = <b>16⅔ m</b>.</div>
+</div>
+
+<h2>2. Looking from a height</h2>
+<p>Now the observer stands on top of a tall building. Draw a horizontal line from the observer's eye <b>at the height of the other object's top</b>. It cuts the picture into an upper triangle and a lower rectangle.</p>
+<p><b>NCERT Example 6. The angles of depression of the top and the bottom of an 8 m tall building from the top of a multi-storeyed building are 30° and 45°. Find the height of the multi-storeyed building and the distance between them.</b></p>
+<div id="g-e6" style="margin:8px 0;max-width:320px"></div>
+<div class="reveal">
+  <div class="st">P is the top of the tall building PC, AB the 8 m building. Draw BD horizontal from B to PC; then DC = 8 m and BD = AC (the distance).</div>
+  <div class="st">Depression = elevation (alternate angles): ∠PBD = 30°, ∠PAC = 45°.</div>
+  <div class="st">ΔPAC: tan 45° = PC/AC, so <b>AC = PC</b>.</div>
+  <div class="st">ΔPBD: tan 30° = PD/BD, so BD = √3·PD. Since BD = AC = PC = PD + 8: √3·PD = PD + 8.</div>
+  <div class="st">PD = 8/(√3 − 1) = 8(√3 + 1)/2 = 4(√3 + 1).</div>
+  <div class="st">PC = 4(√3 + 1) + 8 = <b>4(3 + √3) m ≈ 18.93 m</b>; the distance AC is the same, <b>4(3 + √3) m</b>.</div>
+</div>
+
+<p><b>NCERT Ex 9.1, Q12. From the top of a 7 m building, the angle of elevation of the top of a cable tower is 60° and the angle of depression of its foot is 45°. Find the tower's height.</b></p>
+<div id="g-q12" style="margin:8px 0;max-width:320px"></div>
+<div class="reveal">
+  <div class="st">Draw a horizontal from the observer to the tower: it splits the tower into a lower part (7 m, the building's height) and an upper part x.</div>
+  <div class="st">Depression 45° to the foot: tan 45° = 7/d, so d = 7 m.</div>
+  <div class="st">Elevation 60° to the top: tan 60° = x/7, so x = 7√3 m.</div>
+  <div class="st">Tower = 7 + 7√3 = <b>7(√3 + 1) m ≈ 19.12 m</b>.</div>
+</div>
+<div class="box tip"><span class="label">Same horizontal, two triangles</span><p>From a raised point, the horizontal through the eye splits everything: whatever is <b>above</b> it uses elevation, whatever is <b>below</b> it uses depression, and the horizontal distance is shared.</p></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="Distance = 20 (45°). Total height = 20 tan 60° = 20√3. Pole = 20√3 − 20 = 20(√3 − 1).">
+  <p>1. From a point on the ground, the angles of elevation of the bottom and top of a pole on a 20 m building are 45° and 60°. The pole is</p>
+  <button data-k="a">(a) 20√3 m</button>
+  <button data-k="b">(b) 20(√3 + 1) m</button>
+  <button data-k="c">(c) 20(√3 − 1) m</button>
+  <button data-k="d">(d) 20 m</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="Depression 45° to the foot gives distance = 10. The part above the eye is 10 tan 45° = 10. Total 10 + 10 = 20.">
+  <p>2. From the top of a 10 m building, the angle of elevation of the top of a tower is 45° and the angle of depression of its foot is 45°. The tower is</p>
+  <button data-k="a">(a) 10 m</button>
+  <button data-k="b">(b) 20 m</button>
+  <button data-k="c">(c) 10√2 m</button>
+  <button data-k="d">(d) 10√3 m</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Giving the total height</b> when the question asks for the flagstaff or tower alone. Subtract the building.</p>
+<p><b>Putting the angle of depression inside the tall building</b> instead of between the horizontal and the line of sight.</p>
+<p><b>Leaving 1/(√3 − 1)</b> unrationalised. Multiply by (√3 + 1): (√3 − 1)(√3 + 1) = 2.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>One point, two angles: the horizontal distance is shared.</li>
+  <li>Object on top = total height − lower part.</li>
+  <li>From a height, draw the horizontal through the eye: elevation above it, depression below it.</li>
+  <li>1/(√3 − 1) = (√3 + 1)/2 and 1/(√3 + 1) = (√3 − 1)/2.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>From a point on the ground 30 m from a building, the angles of elevation of the bottom and top of a flagstaff on it are 30° and 60°. Find the flagstaff's length.</summary>
+<div class="ans">Building = 30/√3 = 10√3; total = 30√3. Flagstaff = 30√3 − 10√3 = <b>20√3 m</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>From the top of a 60 m tower, the angles of depression of the top and bottom of a building are 30° and 60°. Find the building's height.</summary>
+<div class="ans">Distance = 60/√3 = 20√3. Drop below the eye to the building's top = 20√3 × tan 30° = 20. Building = 60 − 20 = <b>40 m</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>A 5 m flagpole stands on a tower. From a point on the ground, the angles of elevation of its bottom and top are 45° and 60°. Find the tower's height.</summary>
+<div class="ans">Tower h = distance. (h + 5)/h = √3, h = 5/(√3 − 1) = <b>2.5(√3 + 1) m ≈ 6.83 m</b>.</div></details>

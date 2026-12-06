@@ -1,0 +1,207 @@
+<!--META
+{
+ "slug": "similar-triangles-proofs",
+ "short": "Proofs using similarity",
+ "minutes": 30,
+ "title": "Similar Triangles Proof Questions Solved | NCERT Ex 6.3 Class 10",
+ "description": "How to prove triangles similar: where equal angles come from, turning products into ratios, medians and bisectors. NCERT Examples and Ex 6.3 solved.",
+ "h1": "Proving Triangles Similar: Every NCERT Type",
+ "teaches": [
+  "Five sources of equal angles",
+  "Choosing AA, SAS or SSS",
+  "Turning a product like OA·OB = OC·OD into a ratio",
+  "Using similar triangles to get equal ratios and products (CA² = CB·CD)",
+  "Medians and angle bisectors of similar triangles",
+  "NCERT Examples 4, 6, 8 and Exercise 6.3 Q2–Q14, Q16"
+ ],
+ "faqs": [
+  [
+   "How do you prove two triangles are similar?",
+   "Usually by AA: find two pairs of equal angles, using vertically opposite angles, alternate or corresponding angles with parallel lines, a common angle, right angles, or given information. If ratios of sides are given, use SAS or SSS."
+  ],
+  [
+   "How do you prove CA² = CB·CD in NCERT Ex 6.3 Q13?",
+   "Show ΔADC ~ ΔBAC by AA (∠ADC = ∠BAC given, ∠C common). Then CA/CB = CD/CA, and cross-multiplying gives CA² = CB·CD."
+  ]
+ ]
+}
+META-->
+<p>Most similarity questions in the board exam are short proofs. They look different, but nearly all are solved with <b>AA</b>, by finding two pairs of equal angles. So the real skill is spotting equal angles.</p>
+
+<h2>1. Where do equal angles come from?</h2>
+<table>
+  <thead><tr><th>Source</th><th>What to look for</th><th>Reason to write</th></tr></thead>
+  <tbody>
+    <tr><td>Crossing lines</td><td>two lines crossing at a point</td><td>vertically opposite angles</td></tr>
+    <tr><td>Parallel lines</td><td>∥ marks, trapeziums, parallelograms</td><td>alternate / corresponding angles</td></tr>
+    <tr><td>Shared corner</td><td>one triangle inside another at the same vertex</td><td>common angle</td></tr>
+    <tr><td>Perpendiculars</td><td>altitudes, ⊥, right triangles</td><td>each 90°</td></tr>
+    <tr><td>Given / earlier result</td><td>isosceles triangle, given equal angles, a triangle already proved similar</td><td>given / base angles / corresponding angles of similar triangles</td></tr>
+  </tbody>
+</table>
+<div class="box tip"><span class="label">Products mean ratios</span><p>If you must prove a <b>product</b> like CA² = CB·CD or OA·OB = OC·OD, rewrite it as a <b>ratio</b> (CA/CB = CD/CA). The four lengths tell you which two triangles to look at: each triangle has one length from each side of the equation.</p></div>
+
+<h2>2. NCERT examples</h2>
+<p><b>Example 4. PQ ∥ RS, and PS and QR cross at O. Prove ΔPOQ ~ ΔSOR.</b></p>
+<div id="g-e4" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">∠P = ∠S and ∠Q = ∠R (alternate angles, PQ ∥ RS).</div>
+  <div class="st">∠POQ = ∠SOR (vertically opposite angles).</div>
+  <div class="st">So <b>ΔPOQ ~ ΔSOR</b> (AAA).</div>
+</div>
+<p><b>Example 6. AC and BD cross at O, and OA·OB = OC·OD. Show ∠A = ∠C and ∠B = ∠D.</b></p>
+<div id="g-e6" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">OA·OB = OC·OD, so OA/OC = OD/OB … (1). (Lengths OA, OD in one triangle, ΔAOD; OC, OB in the other, ΔCOB.)</div>
+  <div class="st">∠AOD = ∠COB (vertically opposite) … (2).</div>
+  <div class="st">From (1) and (2), <b>ΔAOD ~ ΔCOB</b> (SAS). So ∠A = ∠C and ∠D = ∠B (corresponding angles of similar triangles).</div>
+</div>
+<p><b>Example 8. CM and RN are medians of ΔABC and ΔPQR, and ΔABC ~ ΔPQR. Prove (i) ΔAMC ~ ΔPNR, (ii) CM/RN = AB/PQ, (iii) ΔCMB ~ ΔRNQ.</b></p>
+<div class="reveal">
+  <div class="st">ΔABC ~ ΔPQR gives AB/PQ = BC/QR = CA/RP … (1) and ∠A = ∠P, ∠B = ∠Q … (2).</div>
+  <div class="st">M and N are mid-points: AB = 2AM and PQ = 2PN. From (1): 2AM/2PN = CA/RP, i.e. AM/PN = CA/RP … (3).</div>
+  <div class="st">(i) With ∠MAC = ∠NPR from (2) and (3): <b>ΔAMC ~ ΔPNR</b> (SAS).</div>
+  <div class="st">(ii) So CM/RN = CA/RP = AB/PQ (from (1)): <b>CM/RN = AB/PQ</b>.</div>
+  <div class="st">(iii) In the same way, BM = AB/2 and QN = PQ/2 give BM/QN = AB/PQ = BC/QR, and ∠B = ∠Q, so <b>ΔCMB ~ ΔRNQ</b> (SAS).</div>
+</div>
+
+<h2>3. Exercise 6.3, Q2–Q5</h2>
+<p><b>Q2. ΔODC ~ ΔOBA, ∠BOC = 125° and ∠CDO = 70°. Find ∠DOC, ∠DCO and ∠OAB.</b></p>
+<div id="g-q2" style="margin:8px 0;max-width:320px"></div>
+<div class="reveal">
+  <div class="st">D, O, B lie on a straight line, so ∠DOC = 180° − 125° = <b>55°</b> (linear pair).</div>
+  <div class="st">In ΔDOC: ∠DCO = 180° − 70° − 55° = <b>55°</b>.</div>
+  <div class="st">ΔODC ~ ΔOBA: O ↔ O, D ↔ B, C ↔ A. So ∠OAB = ∠OCD = <b>55°</b>.</div>
+</div>
+<p><b>Q3. In trapezium ABCD (AB ∥ DC) the diagonals meet at O. Use similarity to show OA/OC = OB/OD.</b></p>
+<div class="reveal">
+  <div class="st">In ΔAOB and ΔCOD: ∠OAB = ∠OCD and ∠OBA = ∠ODC (alternate angles, AB ∥ DC).</div>
+  <div class="st">So ΔAOB ~ ΔCOD (AA), giving OA/OC = OB/OD (and also = AB/CD).</div>
+</div>
+<p><b>Q4. QR/QS = QT/PR and ∠1 = ∠2. Show ΔPQS ~ ΔTQR.</b></p>
+<div id="g-q4" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">∠1 = ∠2 means ∠PQR = ∠PRQ, so PQ = PR (sides opposite equal angles).</div>
+  <div class="st">Replace PR by PQ in the given ratio: QR/QS = QT/PQ, i.e. <b>PQ/QT = QS/QR</b>.</div>
+  <div class="st">In ΔPQS and ΔTQR, ∠Q is common, and the sides around it are proportional. So <b>ΔPQS ~ ΔTQR</b> (SAS).</div>
+</div>
+<p><b>Q5. S and T are on PR and QR of ΔPQR with ∠P = ∠RTS. Show ΔRPQ ~ ΔRTS.</b></p>
+<div class="reveal">
+  <div class="st">∠RPQ = ∠RTS (given) and ∠R is common to both triangles.</div>
+  <div class="st">So <b>ΔRPQ ~ ΔRTS</b> (AA).</div>
+</div>
+
+<h2>4. Exercise 6.3, Q6–Q9</h2>
+<p><b>Q6. If ΔABE ≅ ΔACD, show ΔADE ~ ΔABC.</b></p>
+<div class="reveal">
+  <div class="st">Congruent triangles have equal parts (CPCT): AB = AC and AE = AD. So AD/AB = AE/AC.</div>
+  <div class="st">∠A is common. So <b>ΔADE ~ ΔABC</b> (SAS).</div>
+</div>
+<p><b>Q7. Altitudes AD and CE of ΔABC meet at P. Show (i) ΔAEP ~ ΔCDP, (ii) ΔABD ~ ΔCBE, (iii) ΔAEP ~ ΔADB, (iv) ΔPDC ~ ΔBEC.</b></p>
+<div id="g-q7" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">Every part: one pair of right angles (∠AEP = ∠CDP = ∠ADB = ∠BEC = 90°, since AD and CE are altitudes), plus one more angle.</div>
+  <div class="st">(i) ∠APE = ∠CPD (vertically opposite): ΔAEP ~ ΔCDP (AA).</div>
+  <div class="st">(ii) ∠B is common to ΔABD and ΔCBE: ΔABD ~ ΔCBE (AA).</div>
+  <div class="st">(iii) ∠A (∠PAE = ∠BAD) is common to ΔAEP and ΔADB: ΔAEP ~ ΔADB (AA).</div>
+  <div class="st">(iv) ∠C (∠PCD = ∠BCE) is common to ΔPDC and ΔBEC: ΔPDC ~ ΔBEC (AA).</div>
+</div>
+<p><b>Q8. E is a point on side AD produced of parallelogram ABCD, and BE meets CD at F. Show ΔABE ~ ΔCFB.</b></p>
+<div id="g-q8" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">∠A = ∠C (opposite angles of a parallelogram).</div>
+  <div class="st">AE ∥ BC (AD extended, and AD ∥ BC), with BE crossing them: ∠AEB = ∠CBF (alternate angles).</div>
+  <div class="st">So <b>ΔABE ~ ΔCFB</b> (AA).</div>
+</div>
+<p><b>Q9. ABC and AMP are triangles right-angled at B and M. Prove (i) ΔABC ~ ΔAMP, (ii) CA/PA = BC/MP.</b></p>
+<div class="reveal">
+  <div class="st">(i) ∠ABC = ∠AMP = 90° and ∠A is common: ΔABC ~ ΔAMP (AA).</div>
+  <div class="st">(ii) Corresponding sides are proportional: CA/PA = BC/MP.</div>
+</div>
+
+<h2>5. Exercise 6.3, Q10–Q13</h2>
+<p><b>Q10. CD and GH bisect ∠ACB and ∠EGF (D on AB, H on FE) and ΔABC ~ ΔFEG. Show (i) CD/GH = AC/FG, (ii) ΔDCB ~ ΔHGE, (iii) ΔDCA ~ ΔHGF.</b></p>
+<div class="reveal">
+  <div class="st">ΔABC ~ ΔFEG gives ∠A = ∠F, ∠B = ∠E and ∠ACB = ∠FGE. Halving the last: ∠ACD = ∠FGH and ∠DCB = ∠HGE.</div>
+  <div class="st">(ii) ∠DCB = ∠HGE and ∠B = ∠E: ΔDCB ~ ΔHGE (AA).</div>
+  <div class="st">(iii) ∠ACD = ∠FGH and ∠A = ∠F: ΔDCA ~ ΔHGF (AA).</div>
+  <div class="st">(i) From (iii), corresponding sides: CD/GH = CA/GF, i.e. CD/GH = AC/FG.</div>
+</div>
+<p><b>Q11. In isosceles ΔABC (AB = AC), E is on CB produced, AD ⊥ BC and EF ⊥ AC. Prove ΔABD ~ ΔECF.</b></p>
+<div id="g-q11" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">AB = AC, so ∠ABC = ∠ACB, i.e. ∠ABD = ∠ECF.</div>
+  <div class="st">∠ADB = ∠EFC = 90°.</div>
+  <div class="st">So <b>ΔABD ~ ΔECF</b> (AA).</div>
+</div>
+<p><b>Q12. AB, BC and median AD of ΔABC are proportional to PQ, QR and median PM of ΔPQR. Show ΔABC ~ ΔPQR.</b></p>
+<div class="reveal">
+  <div class="st">AB/PQ = BC/QR = AD/PM (given). BD = BC/2 and QM = QR/2, so BD/QM = BC/QR.</div>
+  <div class="st">So AB/PQ = BD/QM = AD/PM: <b>ΔABD ~ ΔPQM</b> (SSS), giving ∠B = ∠Q.</div>
+  <div class="st">Now in ΔABC and ΔPQR: AB/PQ = BC/QR and ∠B = ∠Q. So <b>ΔABC ~ ΔPQR</b> (SAS).</div>
+</div>
+<p><b>Q13. D is a point on BC of ΔABC with ∠ADC = ∠BAC. Show CA² = CB·CD.</b></p>
+<div id="g-q13" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">Turn the product into a ratio: we need CA/CB = CD/CA. The lengths CA, CD are in ΔADC; CB, CA are in ΔBAC.</div>
+  <div class="st">∠ADC = ∠BAC (given) and ∠C is common.</div>
+  <div class="st">So ΔADC ~ ΔBAC (AA) with A ↔ B, D ↔ A, C ↔ C. Note the order.</div>
+  <div class="st">Corresponding sides: CA/CB = CD/CA. Cross-multiply: <b>CA² = CB·CD</b>.</div>
+</div>
+
+<h2>6. Exercise 6.3, Q14 and Q16 (medians)</h2>
+<p><b>Q16. AD and PM are medians of ΔABC and ΔPQR, and ΔABC ~ ΔPQR. Prove AB/PQ = AD/PM.</b></p>
+<div class="reveal">
+  <div class="st">ΔABC ~ ΔPQR: AB/PQ = BC/QR and ∠B = ∠Q.</div>
+  <div class="st">BD = BC/2 and QM = QR/2, so BD/QM = BC/QR = AB/PQ.</div>
+  <div class="st">In ΔABD and ΔPQM: AB/PQ = BD/QM and ∠B = ∠Q, so ΔABD ~ ΔPQM (SAS). Hence <b>AB/PQ = AD/PM</b>.</div>
+</div>
+<p><b>Q14. AB, AC and median AD of ΔABC are proportional to PQ, PR and median PM of ΔPQR. Show ΔABC ~ ΔPQR.</b></p>
+<div class="reveal">
+  <div class="st">Construction: extend AD to E with DE = AD, and join BE, CE. Similarly extend PM to N with MN = PM, and join QN, RN.</div>
+  <div class="st">The diagonals of ABEC bisect each other (BD = DC, AD = DE), so ABEC is a parallelogram: BE = AC. Likewise QN = PR. Also AE = 2AD and PN = 2PM.</div>
+  <div class="st">So AB/PQ = BE/QN (= AC/PR) = AE/PN (= AD/PM): <b>ΔABE ~ ΔPQN</b> (SSS), giving ∠BAE = ∠QPN.</div>
+  <div class="st">In the same way ΔACE ~ ΔPRN (SSS), giving ∠CAE = ∠RPN.</div>
+  <div class="st">Adding: ∠BAC = ∠QPR. With AB/PQ = AC/PR: <b>ΔABC ~ ΔPQR</b> (SAS).</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="Both triangles contain the right angle and the common angle A, so AA works.">
+  <p>1. In right triangles ABC (∠B = 90°) and AMP (∠M = 90°) sharing vertex A, they are similar by</p>
+  <button data-k="a">(a) SSS</button>
+  <button data-k="b">(b) AA</button>
+  <button data-k="c">(c) SAS</button>
+  <button data-k="d">(d) RHS congruence</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="PA·PB = PC·PD becomes PA/PC = PD/PB: lengths PA, PD in ΔPAD and PC, PB in ΔPCB.">
+  <p>2. To prove PA·PB = PC·PD, which two triangles should you compare?</p>
+  <button data-k="a">(a) ΔPAB and ΔPCD</button>
+  <button data-k="b">(b) ΔPAC and ΔPBD</button>
+  <button data-k="c">(c) ΔABC and ΔABD</button>
+  <button data-k="d">(d) ΔPAD and ΔPCB</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Writing the similarity in the wrong order</b> (Q13 is ΔADC ~ ΔBAC, not ΔADC ~ ΔABC).</p>
+<p><b>Using SAS without checking the angle is included.</b></p>
+<p><b>Not giving a reason</b> for each pair of equal angles.</p>
+<p><b>Jumping from similar triangles to a product</b> without writing the ratio first.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Most proofs use AA: right angles, common angles, vertically opposite and alternate angles.</li>
+  <li>Products → ratios → the two triangles that contain those lengths.</li>
+  <li>Medians and bisectors: halve the matching sides or angles, then use SAS or AA.</li>
+  <li>Always write the correspondence in the correct order.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>In ΔABC, DE ∥ BC with D on AB and E on AC. Prove ΔADE ~ ΔABC, and find DE if AD = 2, AB = 6, BC = 9.</summary>
+<div class="ans">∠ADE = ∠ABC (corresponding), ∠A common: AA. DE/BC = AD/AB = 1/3, so <b>DE = 3</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>In ΔABC right-angled at A, AD ⊥ BC. Prove AB² = BC·BD.</summary>
+<div class="ans">ΔADB ~ ΔCAB (∠ADB = ∠CAB = 90°, ∠B common). So AB/CB = BD/BA, giving <b>AB² = BC·BD</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Two lines AB and CD meet at O, with AO = 6, OB = 4, CO = 8 and OD = 3. Is ΔAOC ~ ΔDOB?</summary>
+<div class="ans">AO/DO = 6/3 = 2 and CO/BO = 8/4 = 2, with ∠AOC = ∠DOB (vertically opposite): <b>yes, SAS</b>.</div></details>

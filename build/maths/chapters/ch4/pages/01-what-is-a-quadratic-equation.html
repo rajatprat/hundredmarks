@@ -1,0 +1,175 @@
+<!--META
+{
+ "slug": "what-is-a-quadratic-equation",
+ "short": "What is a quadratic equation?",
+ "minutes": 14,
+ "title": "What is a Quadratic Equation? Standard Form ax² + bx + c = 0",
+ "description": "What a quadratic equation is, its standard form ax² + bx + c = 0 with a ≠ 0, finding a, b, c, and how to check whether an equation is quadratic (NCERT Ex 4.1 Q1).",
+ "h1": "What is a Quadratic Equation?",
+ "teaches": [
+  "Where quadratic equations come from (the prayer hall problem)",
+  "Standard form ax² + bx + c = 0 and why a ≠ 0",
+  "Reading a, b and c with their signs",
+  "Simplify first, then decide whether an equation is quadratic",
+  "NCERT Example 2 and Exercise 4.1 Q1"
+ ],
+ "faqs": [
+  [
+   "What is a quadratic equation?",
+   "An equation that can be written as ax² + bx + c = 0, where a, b, c are real numbers and a ≠ 0. In other words, after simplifying, the highest power of x is exactly 2."
+  ],
+  [
+   "Why must a not be 0 in a quadratic equation?",
+   "If a = 0, the x² term disappears and the equation becomes bx + c = 0, which is a linear equation, not a quadratic one."
+  ],
+  [
+   "Can an equation that has x³ in it be quadratic?",
+   "Yes, if the x³ terms cancel when you simplify. For example, (x + 2)³ = x³ − 4 simplifies to 6x² + 12x + 12 = 0, which is quadratic. Always simplify before deciding."
+  ]
+ ]
+}
+META-->
+<p>In Chapter 3, every unknown appeared only as x or y: no squares. Many real problems involve <b>areas</b>, <b>products</b> and <b>speeds</b>, and then the unknown gets multiplied by itself. That gives an x². This chapter is about equations with an x² in them.</p>
+
+<h2>1. A story: the prayer hall</h2>
+<p>A charity trust wants to build a prayer hall with a carpet area of <b>300 m²</b>. The length must be <b>one metre more than twice the breadth</b>. What should the length and breadth be?</p>
+<div class="reveal">
+  <div class="st">Let the breadth be <b>x</b> metres. Then the length is <b>2x + 1</b> metres.</div>
+  <div class="st">Area = length × breadth = (2x + 1) × x = <b>2x² + x</b>.</div>
+  <div class="st">The area must be 300, so 2x² + x = 300, which means <b>2x² + x − 300 = 0</b>.</div>
+  <div class="st">This equation has an <b>x²</b> term. It is a <b>quadratic equation</b>. The breadth we want is a number x that makes it true.</div>
+</div>
+<p>Before learning any method, try to find the breadth by guessing. Move the slider.</p>
+
+<div class="tool" id="ph">
+  <div class="lab-tag">Prayer hall · guess the breadth</div>
+  <div class="inrow" style="align-items:center;gap:14px">
+    <label>Breadth x = <input type="range" id="ph-x" min="1" max="20" step="1" value="5" style="width:200px;border:0;padding:0"> <b id="ph-xl"></b> m</label>
+  </div>
+  <div id="ph-svg" style="margin:8px 0"></div>
+  <div class="obs" id="ph-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+<p>Guessing works here because the answer is a whole number. If the answer were 12.37 or √7, guessing would never find it. So this chapter teaches two exact methods: <b>factorisation</b> and the <b>quadratic formula</b>.</p>
+
+<h2>2. The definition</h2>
+<div class="box def"><span class="label">Quadratic equation</span>
+<p>A <b>quadratic equation</b> in x is an equation that can be written as</p>
+<div class="big-eq">ax² + bx + c = 0, &nbsp; where a, b, c are real numbers and a ≠ 0</div>
+<p>This is called the <b>standard form</b>: the terms are written from the highest power of x to the lowest, and the right-hand side is 0.</p></div>
+<p>In Chapter 2 you met the quadratic polynomial ax² + bx + c. A quadratic equation is simply that polynomial <b>set equal to zero</b>.</p>
+<p><b>Why a ≠ 0?</b> If a = 0, the x² term vanishes and you are left with bx + c = 0, a <b>linear</b> equation. The x² term is what makes the equation quadratic. b and c, on the other hand, <i>can</i> be 0.</p>
+
+<h3>Reading a, b and c</h3>
+<p>Always put the equation in standard form first, and keep the <b>sign</b> with each number.</p>
+<table>
+  <thead><tr><th>Given equation</th><th>Standard form</th><th>a</th><th>b</th><th>c</th></tr></thead>
+  <tbody>
+    <tr><td>2x² + x − 300 = 0</td><td>2x² + x − 300 = 0</td><td>2</td><td>1</td><td>−300</td></tr>
+    <tr><td>2x² − 3x + 1 = 0</td><td>2x² − 3x + 1 = 0</td><td>2</td><td>−3</td><td>1</td></tr>
+    <tr><td>4x − 3x² + 2 = 0</td><td>−3x² + 4x + 2 = 0</td><td>−3</td><td>4</td><td>2</td></tr>
+    <tr><td>1 − x² + 300 = 0</td><td>−x² + 301 = 0</td><td>−1</td><td>0</td><td>301</td></tr>
+    <tr><td>x² = 5x</td><td>x² − 5x = 0</td><td>1</td><td>−5</td><td>0</td></tr>
+  </tbody>
+</table>
+<p>Look at the last two rows: b = 0 or c = 0 is allowed. Only a must be non-zero.</p>
+<p>You can also multiply the whole equation by −1. −3x² + 4x + 2 = 0 and 3x² − 4x − 2 = 0 have the <b>same</b> solutions, because multiplying both sides of an equation by −1 does not change which x makes it true. Many students prefer a positive a.</p>
+
+<h2>3. Simplify first, then decide</h2>
+<p>An equation can <b>look</b> quadratic and not be one, or look cubic and turn out to be quadratic. The only safe way is: <b>expand everything, bring all terms to one side, collect like terms</b>, and then look at the highest power left.</p>
+<p><b>NCERT Example 2.</b> Check whether each is a quadratic equation.</p>
+<p><b>(i) (x − 2)² + 1 = 2x − 3</b></p>
+<div class="reveal">
+  <div class="st">LHS = x² − 4x + 4 + 1 = x² − 4x + 5.</div>
+  <div class="st">x² − 4x + 5 = 2x − 3, so x² − 6x + 8 = 0. Highest power is 2: <b>quadratic</b>.</div>
+</div>
+<p><b>(ii) x(x + 1) + 8 = (x + 2)(x − 2)</b></p>
+<div class="reveal">
+  <div class="st">LHS = x² + x + 8. RHS = x² − 4.</div>
+  <div class="st">x² + x + 8 = x² − 4. The x² terms <b>cancel</b>: x + 12 = 0. Highest power is 1: <b>not quadratic</b> (it is linear).</div>
+</div>
+<p><b>(iii) x(2x + 3) = x² + 1</b></p>
+<div class="reveal">
+  <div class="st">2x² + 3x = x² + 1, so x² + 3x − 1 = 0: <b>quadratic</b>.</div>
+</div>
+<p><b>(iv) (x + 2)³ = x³ − 4</b></p>
+<div class="reveal">
+  <div class="st">(x + 2)³ = x³ + 6x² + 12x + 8 (using (a + b)³ = a³ + 3a²b + 3ab² + b³).</div>
+  <div class="st">x³ + 6x² + 12x + 8 = x³ − 4. The x³ terms <b>cancel</b>: 6x² + 12x + 12 = 0, i.e. x² + 2x + 2 = 0.</div>
+  <div class="st">Highest power is 2: <b>quadratic</b>, even though it started with cubes.</div>
+</div>
+<div class="box warn"><span class="label">Be careful</span><p>(ii) looked quadratic but was not. (iv) looked cubic but was quadratic. Never decide by looking. Always simplify.</p></div>
+
+<h2>4. NCERT Exercise 4.1, Q1</h2>
+<p>Check whether each is a quadratic equation. Simplify on paper, then reveal.</p>
+<p><b>(i) (x + 1)² = 2(x − 3)</b></p>
+<div class="reveal"><div class="st">x² + 2x + 1 = 2x − 6, so <b>x² + 7 = 0</b>. Degree 2: <b>quadratic</b>. (b = 0 here, which is allowed.)</div></div>
+<p><b>(ii) x² − 2x = (−2)(3 − x)</b></p>
+<div class="reveal"><div class="st">RHS = −6 + 2x. So x² − 2x = −6 + 2x, giving <b>x² − 4x + 6 = 0</b>: <b>quadratic</b>.</div></div>
+<p><b>(iii) (x − 2)(x + 1) = (x − 1)(x + 3)</b></p>
+<div class="reveal"><div class="st">LHS = x² − x − 2, RHS = x² + 2x − 3. The x² terms cancel: −x − 2 = 2x − 3, so <b>−3x + 1 = 0</b>. Degree 1: <b>not quadratic</b>.</div></div>
+<p><b>(iv) (x − 3)(2x + 1) = x(x + 5)</b></p>
+<div class="reveal"><div class="st">LHS = 2x² + x − 6x − 3 = 2x² − 5x − 3. RHS = x² + 5x. So <b>x² − 10x − 3 = 0</b>: <b>quadratic</b>.</div></div>
+<p><b>(v) (2x − 1)(x − 3) = (x + 5)(x − 1)</b></p>
+<div class="reveal"><div class="st">LHS = 2x² − 7x + 3, RHS = x² + 4x − 5. So <b>x² − 11x + 8 = 0</b>: <b>quadratic</b>.</div></div>
+<p><b>(vi) x² + 3x + 1 = (x − 2)²</b></p>
+<div class="reveal"><div class="st">RHS = x² − 4x + 4. The x² terms cancel: 3x + 1 = −4x + 4, so <b>7x − 3 = 0</b>: <b>not quadratic</b>.</div></div>
+<p><b>(vii) (x + 2)³ = 2x(x² − 1)</b></p>
+<div class="reveal"><div class="st">LHS = x³ + 6x² + 12x + 8, RHS = 2x³ − 2x. The x³ terms do <b>not</b> cancel (1x³ and 2x³).</div><div class="st">Bringing all to one side: <b>−x³ + 6x² + 14x + 8 = 0</b>. Degree 3: <b>not quadratic</b> (it is cubic).</div></div>
+<p><b>(viii) x³ − 4x² − x + 1 = (x − 2)³</b></p>
+<div class="reveal"><div class="st">RHS = x³ − 6x² + 12x − 8. The x³ terms cancel: −4x² − x + 1 = −6x² + 12x − 8.</div><div class="st">So <b>2x² − 13x + 9 = 0</b>: <b>quadratic</b>.</div></div>
+
+<h2>5. A little history</h2>
+<p>People have solved quadratic problems for about 4000 years. The Babylonians could find two numbers with a given sum and product, which is really solving x² − px + q = 0. The Indian mathematician <b>Brahmagupta</b> (598–665 CE) gave a formula for equations like ax² + bx = c, and <b>Sridharacharya</b> (around 1025 CE) found the method that leads to the quadratic formula you will use in this chapter.</p>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="Expand: x² + 4x + 4 = x² + 1 gives 4x + 3 = 0. The x² cancels, so it is linear, not quadratic.">
+  <p>1. Which of these is <b>not</b> a quadratic equation?</p>
+  <button data-k="a">(a) x² = 9</button>
+  <button data-k="b">(b) x(x − 1) = 6</button>
+  <button data-k="c">(c) (x + 2)² = x² + 1</button>
+  <button data-k="d">(d) 3x² = 2x</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="Rewrite as −x² + 5x + 7 = 0 (standard form). So a = −1, b = 5, c = 7. The sign stays with the number.">
+  <p>2. In 5x + 7 − x² = 0, the values of a, b, c are</p>
+  <button data-k="a">(a) 5, 7, −1</button>
+  <button data-k="b">(b) −1, 5, 7</button>
+  <button data-k="c">(c) 1, 5, 7</button>
+  <button data-k="d">(d) −1, 7, 5</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="For the equation to be quadratic, the x² coefficient (k − 3) must not be 0, so k ≠ 3.">
+  <p>3. (k − 3)x² + 4x + 1 = 0 is a quadratic equation when</p>
+  <button data-k="a">(a) k = 3</button>
+  <button data-k="b">(b) k = 0</button>
+  <button data-k="c">(c) k = −3 only</button>
+  <button data-k="d">(d) k ≠ 3</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Deciding without simplifying.</b> An x² on each side may cancel. An x³ on each side may cancel too.</p>
+<p><b>Dropping the sign.</b> In x² − 5x + 6 = 0, b is <b>−5</b>, not 5.</p>
+<p><b>Reading a, b, c before standard form.</b> In 4x − 3x² + 2 = 0, a is −3 (the number with x²), not 4.</p>
+<p><b>Thinking b or c must be non-zero.</b> x² − 9 = 0 (b = 0) and x² − 3x = 0 (c = 0) are both quadratic.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Quadratic equation: ax² + bx + c = 0 with a ≠ 0 (standard form).</li>
+  <li>a ≠ 0 is essential; b and c can be 0.</li>
+  <li>Read a, b, c only after writing the standard form, with their signs.</li>
+  <li>Expand, move everything to one side and collect terms before deciding the degree.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Is (x − 1)² + 2x = x² + 1 a quadratic equation?</summary>
+<div class="ans">x² − 2x + 1 + 2x = x² + 1, so x² + 1 = x² + 1, which simplifies to 0 = 0. It is true for <b>every</b> x and is <b>not</b> a quadratic equation (no x² term is left; it is an identity).</div></details>
+<details><summary><span class="q-num">Q2.</span>Is x(x + 2)(x − 2) = x³ + 3x² a quadratic equation?</summary>
+<div class="ans">LHS = x(x² − 4) = x³ − 4x. So x³ − 4x = x³ + 3x², giving −3x² − 4x = 0, i.e. <b>3x² + 4x = 0</b>: <b>quadratic</b> (c = 0).</div></details>
+<details><summary><span class="q-num">Q3.</span>Write 3x(x − 4) = 2(5 − x) in standard form and state a, b, c.</summary>
+<div class="ans">3x² − 12x = 10 − 2x, so <b>3x² − 10x − 10 = 0</b>. a = 3, b = −10, c = −10.</div></details>
+<details><summary><span class="q-num">Q4.</span>For what value of m is (m² − 4)x² + mx + 3 = 0 <b>not</b> a quadratic equation?</summary>
+<div class="ans">It is not quadratic when the x² coefficient is 0: m² − 4 = 0, so <b>m = 2 or m = −2</b>.</div></details>
+<details><summary><span class="q-num">Q5.</span>The length of a rectangle is 3 cm more than its breadth, and its area is 70 cm². Write the quadratic equation for the breadth.</summary>
+<div class="ans">Breadth x, length x + 3. x(x + 3) = 70, so <b>x² + 3x − 70 = 0</b>. (You will solve it on the factorisation page: x = 7.)</div></details>

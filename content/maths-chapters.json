@@ -1,0 +1,72 @@
+[
+  [
+    1,
+    "real-numbers",
+    "Real Numbers",
+    "Maths",
+    "\u211d"
+  ],
+  [
+    2,
+    "polynomials",
+    "Polynomials",
+    "Maths",
+    "2"
+  ],
+  [
+    3,
+    "pair-of-linear-equations-in-two-variables",
+    "Pair of Linear Equations in Two Variables",
+    "Maths",
+    "3"
+  ],
+  [
+    4,
+    "quadratic-equations",
+    "Quadratic Equations",
+    "Maths",
+    "4"
+  ],
+  [
+    5,
+    "arithmetic-progressions",
+    "Arithmetic Progressions",
+    "Maths",
+    "5"
+  ],
+  [
+    6,
+    "triangles",
+    "Triangles",
+    "Maths",
+    "6"
+  ],
+  [
+    7,
+    "coordinate-geometry",
+    "Coordinate Geometry",
+    "Maths",
+    "7"
+  ],
+  [
+    8,
+    "introduction-to-trigonometry",
+    "Introduction to Trigonometry",
+    "Maths",
+    "8"
+  ],
+  [
+    9,
+    "some-applications-of-trigonometry",
+    "Some Applications of Trigonometry",
+    "Maths",
+    "9"
+  ],
+  [
+    10,
+    "circles",
+    "Circles",
+    "Maths",
+    "10"
+  ]
+]

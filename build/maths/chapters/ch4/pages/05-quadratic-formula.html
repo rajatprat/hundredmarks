@@ -1,0 +1,195 @@
+<!--META
+{
+ "slug": "quadratic-formula",
+ "short": "The quadratic formula",
+ "minutes": 18,
+ "title": "Quadratic Formula: x = (−b ± √(b² − 4ac)) / 2a | Class 10",
+ "description": "Use the quadratic formula step by step: find a, b, c and the discriminant first, simplify surds, and see where the formula comes from. Solved examples and a solver.",
+ "h1": "The Quadratic Formula",
+ "teaches": [
+  "The quadratic formula and when it can be used",
+  "A 4-step routine: standard form, a b c, discriminant, substitute",
+  "Simplifying surds like √20 = 2√5 and cancelling",
+  "Where the formula comes from (completing the square, for understanding)",
+  "Choosing between factorisation and the formula"
+ ],
+ "faqs": [
+  [
+   "What is the quadratic formula?",
+   "For ax² + bx + c = 0 with a ≠ 0, the roots are x = (−b ± √(b² − 4ac)) / 2a, provided b² − 4ac ≥ 0."
+  ],
+  [
+   "When can the quadratic formula be used?",
+   "For every quadratic equation whose discriminant b² − 4ac is 0 or positive. If b² − 4ac is negative, the equation has no real roots."
+  ],
+  [
+   "Is the derivation of the quadratic formula in the Class 10 syllabus?",
+   "The method of completing the square was removed from the current NCERT book, so the derivation is not examined. The formula itself, and its use, are in the syllabus."
+  ]
+ ]
+}
+META-->
+<p>Factorisation is quick when a nice pair of numbers exists. But x² − 2x − 4 = 0 has no such pair: its roots are 1 + √5 and 1 − √5. The <b>quadratic formula</b> solves every quadratic equation, nice or not.</p>
+
+<h2>1. The formula</h2>
+<div class="box def"><span class="label">Quadratic formula</span>
+<p>The roots of ax² + bx + c = 0 (a ≠ 0) are</p>
+<div class="big-eq">x = <span class="fr"><span>−b ± <span class="sq">√<span>b² − 4ac</span></span></span><span>2a</span></span></div>
+<p>provided b² − 4ac ≥ 0. The sign ± means there are two roots: one with + and one with −.</p></div>
+<p>The number b² − 4ac under the root is so important it has its own name, the <b>discriminant</b>, written <b>D</b>. If D is negative, there is no real square root, so there are no real roots. The next page is all about D.</p>
+
+<h2>2. Using it: a 4-step routine</h2>
+<div class="box tip"><span class="label">Always in this order</span>
+<ol style="margin:6px 0 0">
+  <li>Write the equation in <b>standard form</b> ax² + bx + c = 0.</li>
+  <li>Write down <b>a, b, c with their signs</b>.</li>
+  <li>Work out <b>D = b² − 4ac</b> separately. If D &lt; 0, stop: no real roots.</li>
+  <li>Substitute into x = (−b ± √D)/2a and <b>simplify</b>.</li>
+</ol></div>
+<p>Computing D separately keeps the working tidy and avoids most sign errors.</p>
+
+<p><b>Example 1. Solve 2x² − 7x + 3 = 0.</b></p>
+<div class="reveal">
+  <div class="st">a = 2, b = −7, c = 3.</div>
+  <div class="st">D = b² − 4ac = (−7)² − 4(2)(3) = 49 − 24 = <b>25</b>. Positive, so two real roots. √D = 5.</div>
+  <div class="st">x = (−(−7) ± 5)/(2 × 2) = (7 ± 5)/4.</div>
+  <div class="st">x = (7 + 5)/4 = 12/4 = <b>3</b> &nbsp; or &nbsp; x = (7 − 5)/4 = 2/4 = <b>1/2</b>.</div>
+  <div class="st">Same answers as factorising (2x − 1)(x − 3) = 0. The formula always agrees with factorisation.</div>
+</div>
+
+<p><b>Example 2. Solve x² − 2x − 4 = 0.</b></p>
+<div class="reveal">
+  <div class="st">a = 1, b = −2, c = −4.</div>
+  <div class="st">D = (−2)² − 4(1)(−4) = 4 + 16 = <b>20</b>. Note: −4 × 1 × (−4) = <b>+16</b>.</div>
+  <div class="st">√20 = √(4 × 5) = <b>2√5</b>.</div>
+  <div class="st">x = (2 ± 2√5)/2. Every term on top has a factor 2, so cancel it: x = <b>1 ± √5</b>.</div>
+  <div class="st">The roots are <b>1 + √5</b> and <b>1 − √5</b> (about 3.236 and −1.236).</div>
+</div>
+
+<h3>Simplifying surds</h3>
+<p>Look for the biggest perfect square (4, 9, 16, 25, 36, 49, …) that divides the number under the root.</p>
+<table>
+  <thead><tr><th>Surd</th><th>Split</th><th>Simplified</th></tr></thead>
+  <tbody>
+    <tr><td>√8</td><td>√(4 × 2)</td><td>2√2</td></tr>
+    <tr><td>√12</td><td>√(4 × 3)</td><td>2√3</td></tr>
+    <tr><td>√20</td><td>√(4 × 5)</td><td>2√5</td></tr>
+    <tr><td>√48</td><td>√(16 × 3)</td><td>4√3</td></tr>
+    <tr><td>√72</td><td>√(36 × 2)</td><td>6√2</td></tr>
+  </tbody>
+</table>
+<p>Then cancel a common factor only if it divides <b>every</b> term: (6 ± 2√3)/4 = (3 ± √3)/2 is correct, because 6, 2 and 4 all have the factor 2.</p>
+
+<p><b>Example 3. Solve −x² + 6x − 7 = 0.</b></p>
+<div class="reveal">
+  <div class="st">a is negative. Multiply by −1 to make it easier: x² − 6x + 7 = 0. (You could use a = −1 directly; the answer is the same.)</div>
+  <div class="st">a = 1, b = −6, c = 7. D = 36 − 28 = <b>8</b>, √8 = 2√2.</div>
+  <div class="st">x = (6 ± 2√2)/2 = <b>3 ± √2</b>.</div>
+</div>
+
+<p><b>NCERT Example 8 (the pole in the park).</b> The distance x of the pole from gate B satisfies x² + 7x − 60 = 0.</p>
+<div class="reveal">
+  <div class="st">a = 1, b = 7, c = −60. D = 49 + 240 = <b>289</b> = 17².</div>
+  <div class="st">x = (−7 ± 17)/2, so x = 10/2 = <b>5</b> or x = −24/2 = −12.</div>
+  <div class="st">A distance cannot be negative: reject −12. The pole is <b>5 m from gate B</b> and 5 + 7 = <b>12 m from gate A</b>. (The full story is on the word-problems page.)</div>
+</div>
+
+<p><b>Example 4. Surds in the coefficients: 4x² + 4√3x + 3 = 0.</b></p>
+<div class="reveal">
+  <div class="st">a = 4, b = 4√3, c = 3. D = (4√3)² − 4(4)(3) = 16 × 3 − 48 = 48 − 48 = <b>0</b>.</div>
+  <div class="st">x = (−4√3 ± 0)/8 = <b>−√3/2</b>, repeated. (Check: it is (2x + √3)² = 0.)</div>
+</div>
+
+<div class="tool" id="qf">
+  <div class="lab-tag">Formula solver · a x² + b x + c = 0 (whole numbers, fractions or decimals)</div>
+  <div class="inrow" style="gap:6px;align-items:center"><input id="qf-a" value="1" style="width:62px"> x² + <input id="qf-b" value="-2" style="width:62px"> x + <input id="qf-c" value="-4" style="width:62px"> = 0
+    <button class="tbtn" id="qf-go" style="font-size:16px;padding:8px 16px">Solve</button><div class="err" id="qf-e"></div></div>
+  <div class="pick" id="qf-q"></div>
+  <div class="obs" id="qf-o" aria-live="polite" style="line-height:2"></div>
+</div>
+
+<h2>3. Where does the formula come from?</h2>
+<div class="box tip"><span class="label">For understanding: not examined</span>
+<p>The method below, <b>completing the square</b>, has been removed from the current NCERT book and syllabus. You will not be asked to derive the formula. But seeing it once shows the formula is not magic.</p></div>
+<p><b>First with numbers: x² + 6x + 5 = 0.</b></p>
+<div class="reveal">
+  <div class="st">Move the constant: x² + 6x = −5.</div>
+  <div class="st">x² + 6x is the start of (x + 3)² = x² + 6x + 9. So add 9 to both sides: x² + 6x + 9 = −5 + 9.</div>
+  <div class="st">(x + 3)² = 4. A square equals 4, so x + 3 = 2 or x + 3 = −2.</div>
+  <div class="st">x = −1 or x = −5. ✓</div>
+</div>
+<p><b>Now in general: ax² + bx + c = 0.</b></p>
+<div class="reveal">
+  <div class="st">Divide by a: x² + (b/a)x + c/a = 0, so x² + (b/a)x = −c/a.</div>
+  <div class="st">Half of b/a is b/2a. Add (b/2a)² to both sides: x² + (b/a)x + (b/2a)² = (b/2a)² − c/a.</div>
+  <div class="st">The left side is a perfect square: (x + b/2a)² = b²/4a² − c/a = <b>(b² − 4ac)/4a²</b>.</div>
+  <div class="st">If b² − 4ac ≥ 0, take square roots: x + b/2a = ±√(b² − 4ac)/2a.</div>
+  <div class="st">So <b>x = (−b ± √(b² − 4ac))/2a</b>. And if b² − 4ac &lt; 0, the right side is negative, and no real square equals a negative number: no real roots.</div>
+</div>
+<p>This idea was first given as a method by the Indian mathematician <b>Sridharacharya</b> (around 1025 CE), as quoted by Bhaskara II.</p>
+
+<h2>4. Which method should I use?</h2>
+<table>
+  <thead><tr><th>Situation</th><th>Best method</th></tr></thead>
+  <tbody>
+    <tr><td>You can see a pair (product ac, sum b) within a few tries</td><td>Factorisation: faster</td></tr>
+    <tr><td>Big numbers, or no pair appears</td><td>Formula</td></tr>
+    <tr><td>Question says "by factorisation" or "using the formula"</td><td>Use exactly that method</td></tr>
+    <tr><td>Question asks for nature of roots first</td><td>Find D first, then the formula re-uses it</td></tr>
+  </tbody>
+</table>
+<p>Quick test: if D is a perfect square (1, 4, 9, 16, 25, …), the equation <b>can</b> be factorised with whole numbers (when a, b, c are whole numbers). If not, go straight to the formula.</p>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="a = 1, b = 4, c = 1: D = 16 − 4 = 12, √12 = 2√3. x = (−4 ± 2√3)/2 = −2 ± √3.">
+  <p>1. The roots of x² + 4x + 1 = 0 are</p>
+  <button data-k="a">(a) 2 ± √3</button>
+  <button data-k="b">(b) −4 ± √3</button>
+  <button data-k="c">(c) −2 ± √3</button>
+  <button data-k="d">(d) −2 ± 2√3</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="a = 3, b = −5, c = 1. D = (−5)² − 4(3)(1) = 25 − 12 = 13.">
+  <p>2. For 3x² − 5x + 1 = 0, the value of b² − 4ac is</p>
+  <button data-k="a">(a) 13</button>
+  <button data-k="b">(b) 37</button>
+  <button data-k="c">(c) −13</button>
+  <button data-k="d">(d) 19</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="The whole top, −b ± √D, is divided by 2a. Also −b = −(−3) = +3. So x = (3 ± √D)/4.">
+  <p>3. For 2x² − 3x − 1 = 0, which is written correctly?</p>
+  <button data-k="a">(a) x = −3 ± √17 / 4</button>
+  <button data-k="b">(b) x = (−3 ± √17)/4</button>
+  <button data-k="c">(c) x = (3 ± √1)/4</button>
+  <button data-k="d">(d) x = (3 ± √17)/4</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>−b when b is negative.</b> If b = −7, then −b = <b>+7</b>.</p>
+<p><b>Squaring a negative b.</b> (−7)² = 49, never −49.</p>
+<p><b>The sign of 4ac.</b> If c is negative, −4ac becomes <b>plus</b>: −4(1)(−4) = +16.</p>
+<p><b>Dividing only part of the top by 2a.</b> The fraction line goes under the whole of −b ± √D.</p>
+<p><b>Cancelling only one term.</b> (6 ± 2√3)/4 → (3 ± √3)/2 needs every term divided by 2.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>x = (−b ± √(b² − 4ac))/2a, valid when b² − 4ac ≥ 0.</li>
+  <li>Routine: standard form → a, b, c with signs → D → substitute → simplify.</li>
+  <li>Simplify √D using the largest square factor, then cancel a factor common to every term.</li>
+  <li>D a perfect square means it factorises nicely; otherwise the roots are surds.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Solve 3x² − 5x + 1 = 0 using the formula.</summary>
+<div class="ans">D = 25 − 12 = 13. <b>x = (5 ± √13)/6</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Solve x² − 4x − 8 = 0.</summary>
+<div class="ans">D = 16 + 32 = 48, √48 = 4√3. x = (4 ± 4√3)/2 = <b>2 ± 2√3</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Solve 2x² + x − 4 = 0.</summary>
+<div class="ans">D = 1 + 32 = 33. <b>x = (−1 ± √33)/4</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>Solve x² + 7x − 60 = 0 by factorisation and check with the formula.</summary>
+<div class="ans">12 and −5: (x + 12)(x − 5) = 0, so x = −12 or 5. Formula: (−7 ± 17)/2 = 5 or −12 ✓</div></details>
+<details><summary><span class="q-num">Q5.</span>Solve x² − x/2 − 1/2 = 0 (clear the fractions first).</summary>
+<div class="ans">× 2: 2x² − x − 1 = 0. D = 1 + 8 = 9. x = (1 ± 3)/4: <b>x = 1 or x = −1/2</b>.</div></details>

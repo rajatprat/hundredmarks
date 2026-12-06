@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "python3 scripts/restructure.py && node scripts/render-equations.mjs && python3 scripts/build-worker.py",
-    "check": "node scripts/check-site.mjs && node scripts/check-analytics.mjs",
+    "check": "node scripts/check-site.mjs && node scripts/check-analytics.mjs && node scripts/check-maths.mjs",
     "preview": "node scripts/preview.mjs"
   },
   "dependencies": {

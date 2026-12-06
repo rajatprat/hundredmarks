@@ -1,0 +1,201 @@
+<!--META
+{
+ "slug": "how-to-check-an-ap-common-difference",
+ "short": "Checking an AP",
+ "minutes": 16,
+ "title": "How to Check if a List is an AP and Find the Common Difference",
+ "description": "Check whether a list is an AP by comparing differences, find a and d, handle surds, use 2b = a + c, and prove an AP from aₙ. NCERT Ex 5.1 Q3, Q4.",
+ "h1": "Checking an AP and Finding the Common Difference",
+ "teaches": [
+  "Test: find the differences of consecutive terms",
+  "Always subtract a term from the next one: d = aₖ₊₁ − aₖ",
+  "Lists with surds, fractions and letters",
+  "Three numbers in AP: 2b = a + c (arithmetic mean)",
+  "Proving a list given by aₙ is an AP",
+  "NCERT Example 1, 2 and Exercise 5.1 Q3, Q4"
+ ],
+ "faqs": [
+  [
+   "How do you check whether a list of numbers is an AP?",
+   "Find the differences a₂ − a₁, a₃ − a₂, a₄ − a₃, … If all of them are equal, the list is an AP and that common value is d. If any two differ, it is not an AP."
+  ],
+  [
+   "What is the condition for three numbers a, b, c to be in AP?",
+   "b − a = c − b, which gives 2b = a + c. The middle number b = (a + c)/2 is called the arithmetic mean of a and c."
+  ],
+  [
+   "How do you prove that a list with nth term aₙ is an AP?",
+   "Find aₙ₊₁ − aₙ. If the answer is a constant (it has no n in it), the list is an AP with that constant as d."
+  ]
+ ]
+}
+META-->
+<p>Given a list of numbers, how do you know if it is an AP? You can't just look at it. You must <b>test</b> it.</p>
+
+<h2>1. The test: compare the differences</h2>
+<div class="box def"><span class="label">Test for an AP</span>
+<p>Work out a₂ − a₁, a₃ − a₂, a₄ − a₃, …</p>
+<ul style="margin:6px 0 0">
+  <li>All equal: the list <b>is an AP</b>, and that value is <b>d</b>.</li>
+  <li>Any two different: <b>not an AP</b>.</li>
+</ul></div>
+<p><b>6, 9, 12, 15, …</b> &nbsp; 9 − 6 = 3, 12 − 9 = 3, 15 − 12 = 3. All equal: AP with a = 6, d = 3.</p>
+<p><b>6, 3, 0, −3, …</b> &nbsp; 3 − 6 = −3, 0 − 3 = −3, −3 − 0 = −3. AP with a = 6, d = −3.</p>
+<p><b>1, 1, 2, 3, 5, …</b> &nbsp; 0, 1, 1, 2: not all equal. Not an AP.</p>
+<div class="box warn"><span class="label">Always "next minus previous"</span>
+<p>d = a<sub>k+1</sub> − a<sub>k</sub>: the <b>later</b> term minus the <b>earlier</b> term, even when the later one is smaller. In 6, 3, 0, … we do 3 − 6 = −3, not 6 − 3 = 3. Getting this backwards flips the sign of d and ruins every later answer.</p></div>
+
+<div class="tool" id="ck">
+  <div class="lab-tag">AP checker · type at least 3 terms separated by commas (fractions and decimals allowed)</div>
+  <div class="inrow" style="gap:8px;align-items:center"><input id="ck-in" value="3/2, 1/2, -1/2, -3/2" style="width:min(100%,340px)">
+    <button class="tbtn" id="ck-go" style="font-size:16px;padding:8px 16px">Check</button><div class="err" id="ck-e"></div></div>
+  <div class="pick" id="ck-q"></div>
+  <div class="obs" id="ck-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>2. NCERT Examples 1 and 2</h2>
+<p><b>Example 1. For the AP 3/2, 1/2, −1/2, −3/2, …, write a and d.</b></p>
+<div class="reveal"><div class="st">a = <b>3/2</b>. d = 1/2 − 3/2 = <b>−1</b>. Once you know it is an AP, one difference is enough.</div></div>
+<p><b>Example 2. Which form an AP? If they do, write the next two terms.</b></p>
+<p>(i) 4, 10, 16, 22, …</p>
+<div class="reveal"><div class="st">Differences 6, 6, 6: <b>AP</b>, d = 6. Next: 22 + 6 = <b>28</b>, 28 + 6 = <b>34</b>.</div></div>
+<p>(ii) 1, −1, −3, −5, …</p>
+<div class="reveal"><div class="st">−1 − 1 = −2; −3 − (−1) = −2; −5 − (−3) = −2. <b>AP</b>, d = −2. Next: <b>−7, −9</b>.</div></div>
+<p>(iii) −2, 2, −2, 2, −2, …</p>
+<div class="reveal"><div class="st">2 − (−2) = 4 but −2 − 2 = −4. <b>Not an AP</b>.</div></div>
+<p>(iv) 1, 1, 1, 2, 2, 2, 3, 3, 3, …</p>
+<div class="reveal"><div class="st">Differences 0, 0, 1, … Not all equal: <b>not an AP</b>. (Checking only the first two differences would wrongly suggest d = 0. Check enough terms.)</div></div>
+
+<h2>3. Lists with surds, squares and letters</h2>
+<p><b>Surds: simplify first.</b> Is √2, √8, √18, √32, … an AP?</p>
+<div class="reveal">
+  <div class="st">√8 = √(4 × 2) = 2√2, √18 = 3√2, √32 = 4√2. So the list is √2, 2√2, 3√2, 4√2, …</div>
+  <div class="st">Differences: √2, √2, √2. <b>AP with d = √2.</b> Next three: 5√2, 6√2, 7√2, i.e. <b>√50, √72, √98</b>.</div>
+</div>
+<p><b>A trap: √3, √6, √9, √12, …</b></p>
+<div class="reveal">
+  <div class="st">√6 − √3 ≈ 2.449 − 1.732 = 0.717, and √9 − √6 ≈ 3 − 2.449 = 0.551. Not equal: <b>not an AP</b>.</div>
+  <div class="st">The numbers <b>under</b> the roots (3, 6, 9, 12) are in AP, but the roots themselves are not. In the previous example it worked only because 2, 8, 18, 32 = 2 × 1², 2 × 2², 2 × 3², 2 × 4².</div>
+</div>
+<p><b>Letters.</b> a, 2a, 3a, 4a, … has differences a, a, a: an <b>AP with d = a</b>. But a, a², a³, a⁴, … has differences a² − a and a³ − a², which are not equal in general (try a = 2: 2, 4, 8, 16): <b>not an AP</b>.</p>
+
+<h2>4. Three numbers in AP: 2b = a + c</h2>
+<p>If a, b, c are in AP, the step from a to b equals the step from b to c:</p>
+<div class="reveal">
+  <div class="st">b − a = c − b</div>
+  <div class="st">Add a and b to both sides: <b>2b = a + c</b>, i.e. <b>b = (a + c)/2</b>.</div>
+  <div class="st">So the middle term is the <b>average</b> of the other two. b is called the <b>arithmetic mean</b> of a and c. (Example: the arithmetic mean of 4 and 10 is 7, and 4, 7, 10 is an AP.)</div>
+</div>
+<p><b>Board-type question. For what value of k are k + 2, 4k − 6 and 3k − 2 three consecutive terms of an AP?</b></p>
+<div class="reveal">
+  <div class="st">Middle term doubled = sum of the outer terms: 2(4k − 6) = (k + 2) + (3k − 2).</div>
+  <div class="st">8k − 12 = 4k, so 4k = 12, <b>k = 3</b>.</div>
+  <div class="st">Check: the terms are 5, 6, 7: an AP with d = 1 ✓</div>
+</div>
+
+<h2>5. Proving a list is an AP from its nth term</h2>
+<p>Sometimes the list is given by a formula, e.g. aₙ = 3 + 4n. Checking three terms shows a pattern, but to <b>prove</b> it is an AP for every n:</p>
+<div class="reveal">
+  <div class="st">aₙ = 3 + 4n, so aₙ₊₁ = 3 + 4(n + 1) = 4n + 7.</div>
+  <div class="st">aₙ₊₁ − aₙ = (4n + 7) − (3 + 4n) = <b>4</b>. The difference is the same for every n (there is no n left in it), so it is an <b>AP with d = 4</b>.</div>
+</div>
+<p>Compare aₙ = n²: aₙ₊₁ − aₙ = (n + 1)² − n² = 2n + 1. This depends on n (3, 5, 7, …), so 1, 4, 9, 16, … is <b>not</b> an AP.</p>
+<div class="box tip"><span class="label">A pattern worth noticing</span><p>When aₙ is of the form pn + q (linear in n), the list is an AP with d = p, the number multiplying n. If aₙ has n², it is not an AP.</p></div>
+
+<h2>6. NCERT Exercise 5.1, Q3</h2>
+<p>Write the first term and common difference.</p>
+<table>
+  <thead><tr><th></th><th>AP</th><th>a</th><th>d</th></tr></thead>
+  <tbody>
+    <tr><td>(i)</td><td>3, 1, −1, −3, …</td><td>3</td><td>1 − 3 = −2</td></tr>
+    <tr><td>(ii)</td><td>−5, −1, 3, 7, …</td><td>−5</td><td>−1 − (−5) = 4</td></tr>
+    <tr><td>(iii)</td><td>1/3, 5/3, 9/3, 13/3, …</td><td>1/3</td><td>5/3 − 1/3 = 4/3</td></tr>
+    <tr><td>(iv)</td><td>0.6, 1.7, 2.8, 3.9, …</td><td>0.6</td><td>1.7 − 0.6 = 1.1</td></tr>
+  </tbody>
+</table>
+
+<h2>7. NCERT Exercise 5.1, Q4</h2>
+<p>Which are APs? If an AP, find d and write three more terms. Try each, then reveal.</p>
+<p><b>(i) 2, 4, 8, 16, …</b></p>
+<div class="reveal"><div class="st">Differences 2, 4, 8: <b>not an AP</b> (each term doubles).</div></div>
+<p><b>(ii) 2, 5/2, 3, 7/2, …</b></p>
+<div class="reveal"><div class="st">Differences 1/2 each: <b>AP, d = 1/2</b>. Next: <b>4, 9/2, 5</b>.</div></div>
+<p><b>(iii) −1.2, −3.2, −5.2, −7.2, …</b></p>
+<div class="reveal"><div class="st">Differences −2 each: <b>AP, d = −2</b>. Next: <b>−9.2, −11.2, −13.2</b>.</div></div>
+<p><b>(iv) −10, −6, −2, 2, …</b></p>
+<div class="reveal"><div class="st">Differences 4 each: <b>AP, d = 4</b>. Next: <b>6, 10, 14</b>.</div></div>
+<p><b>(v) 3, 3 + √2, 3 + 2√2, 3 + 3√2, …</b></p>
+<div class="reveal"><div class="st">Differences √2 each: <b>AP, d = √2</b>. Next: <b>3 + 4√2, 3 + 5√2, 3 + 6√2</b>.</div></div>
+<p><b>(vi) 0.2, 0.22, 0.222, 0.2222, …</b></p>
+<div class="reveal"><div class="st">Differences 0.02, 0.002, …: <b>not an AP</b>.</div></div>
+<p><b>(vii) 0, −4, −8, −12, …</b></p>
+<div class="reveal"><div class="st">Differences −4 each: <b>AP, d = −4</b>. Next: <b>−16, −20, −24</b>.</div></div>
+<p><b>(viii) −1/2, −1/2, −1/2, −1/2, …</b></p>
+<div class="reveal"><div class="st">Differences 0: <b>AP, d = 0</b>. Next: <b>−1/2, −1/2, −1/2</b>.</div></div>
+<p><b>(ix) 1, 3, 9, 27, …</b></p>
+<div class="reveal"><div class="st">Differences 2, 6, 18: <b>not an AP</b> (each term triples).</div></div>
+<p><b>(x) a, 2a, 3a, 4a, …</b></p>
+<div class="reveal"><div class="st">Differences a each: <b>AP, d = a</b>. Next: <b>5a, 6a, 7a</b>.</div></div>
+<p><b>(xi) a, a², a³, a⁴, …</b></p>
+<div class="reveal"><div class="st">Differences a² − a, a³ − a², … are not equal in general: <b>not an AP</b>.</div></div>
+<p><b>(xii) √2, √8, √18, √32, …</b></p>
+<div class="reveal"><div class="st">= √2, 2√2, 3√2, 4√2: <b>AP, d = √2</b>. Next: <b>√50, √72, √98</b> (5√2, 6√2, 7√2).</div></div>
+<p><b>(xiii) √3, √6, √9, √12, …</b></p>
+<div class="reveal"><div class="st">√6 − √3 ≠ √9 − √6 (about 0.717 vs 0.551): <b>not an AP</b>.</div></div>
+<p><b>(xiv) 1², 3², 5², 7², …</b></p>
+<div class="reveal"><div class="st">= 1, 9, 25, 49. Differences 8, 16, 24: <b>not an AP</b>.</div></div>
+<p><b>(xv) 1², 5², 7², 73, …</b></p>
+<div class="reveal"><div class="st">= 1, 25, 49, 73. Differences 24, 24, 24: <b>AP, d = 24</b>. Next: <b>97, 121, 145</b>.</div></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="d" data-why="d = second − first = 7 − 11 = −4. Next minus previous, always.">
+  <p>1. The common difference of 11, 7, 3, −1, … is</p>
+  <button data-k="a">(a) 4</button>
+  <button data-k="b">(b) 7</button>
+  <button data-k="c">(c) −11</button>
+  <button data-k="d">(d) −4</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="2(2x) = (x + 1) + (x + 7), so 4x = 2x + 8, x = 4. The terms are 5, 8, 11.">
+  <p>2. If x + 1, 2x, x + 7 are in AP, then x =</p>
+  <button data-k="a">(a) 2</button>
+  <button data-k="b">(b) 4</button>
+  <button data-k="c">(c) 6</button>
+  <button data-k="d">(d) 8</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="aₙ = 5 − 3n is linear in n: aₙ₊₁ − aₙ = −3 for every n.">
+  <p>3. The list with aₙ = 5 − 3n is</p>
+  <button data-k="a">(a) an AP with d = −3</button>
+  <button data-k="b">(b) an AP with d = 5</button>
+  <button data-k="c">(c) an AP with d = 3</button>
+  <button data-k="d">(d) not an AP</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Earlier minus later.</b> d = 7 − 11 = −4 for 11, 7, …, not 11 − 7.</p>
+<p><b>Checking only one or two differences</b> for an unknown list (see 1, 1, 1, 2, 2, 2, …).</p>
+<p><b>Subtracting negatives carelessly:</b> −3 − (−1) = −3 + 1 = −2.</p>
+<p><b>Not simplifying surds</b> before deciding (√8 = 2√2).</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>AP test: all consecutive differences equal; d = aₖ₊₁ − aₖ.</li>
+  <li>a, b, c in AP ⟺ 2b = a + c; b is the arithmetic mean of a and c.</li>
+  <li>To prove a list with nth term aₙ is an AP, show aₙ₊₁ − aₙ is a constant.</li>
+  <li>aₙ = pn + q always gives an AP with d = p.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Is 5, 1, −3, −7, … an AP? If so, write the next two terms.</summary>
+<div class="ans">Differences −4 each: AP, d = −4. Next: <b>−11, −15</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Is 1/2, 1/3, 1/4, 1/5, … an AP?</summary>
+<div class="ans">1/3 − 1/2 = −1/6, 1/4 − 1/3 = −1/12. Not equal: <b>not an AP</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Find k if 2k + 1, 13 and 5k − 3 are three consecutive terms of an AP.</summary>
+<div class="ans">2 × 13 = (2k + 1) + (5k − 3), so 26 = 7k − 2, <b>k = 4</b>. Terms: 9, 13, 17 ✓</div></details>
+<details><summary><span class="q-num">Q4.</span>Show that the list with aₙ = 9 − 5n is an AP and find d.</summary>
+<div class="ans">aₙ₊₁ − aₙ = [9 − 5(n + 1)] − (9 − 5n) = −5, a constant. <b>AP with d = −5</b> (4, −1, −6, …).</div></details>
+<details><summary><span class="q-num">Q5.</span>Find the arithmetic mean of −3 and 15.</summary>
+<div class="ans">(−3 + 15)/2 = <b>6</b>. (−3, 6, 15 is an AP with d = 9.)</div></details>

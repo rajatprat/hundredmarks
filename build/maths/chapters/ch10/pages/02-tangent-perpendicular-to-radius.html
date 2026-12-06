@@ -1,0 +1,150 @@
+<!--META
+{
+ "slug": "tangent-perpendicular-to-radius",
+ "short": "Tangent ⟂ radius (Theorem 10.1)",
+ "minutes": 18,
+ "title": "Tangent is Perpendicular to the Radius: Theorem 10.1 Proof | Class 10",
+ "description": "Why the tangent at any point of a circle is perpendicular to the radius, with the full proof, its converse, and NCERT Ex 10.1 and Ex 10.2 Q1, Q4, Q5, Q6 solved.",
+ "h1": "The Tangent is Perpendicular to the Radius",
+ "teaches": [
+  "Theorem 10.1 and its proof (shortest distance)",
+  "The converse: the perpendicular at the point of contact passes through the centre",
+  "Using Pythagoras: OQ² = r² + PQ²",
+  "Tangents at the ends of a diameter are parallel",
+  "NCERT Exercise 10.1 and Exercise 10.2 Q1, Q4, Q5, Q6"
+ ],
+ "faqs": [
+  [
+   "Why is the tangent perpendicular to the radius?",
+   "Every point of the tangent except the point of contact lies outside the circle, so it is farther from the centre than the radius. So the radius is the shortest distance from the centre to the tangent, and the shortest distance from a point to a line is the perpendicular."
+  ],
+  [
+   "What is the answer to NCERT Exercise 10.1 Q3?",
+   "(D) √119 cm. The radius OP is perpendicular to the tangent, so PQ² = 12² − 5² = 119."
+  ]
+ ]
+}
+META-->
+<p>On the last page you saw a right angle appear at the point of contact. That was not luck. It is the most important fact in this chapter, and almost every question uses it.</p>
+
+<h2>1. The theorem</h2>
+<div class="box def"><span class="label">Theorem 10.1</span><p>The tangent at any point of a circle is <b>perpendicular to the radius</b> through the point of contact.</p></div>
+<div id="g-thm" style="margin:8px 0;max-width:320px"></div>
+<p><b>Given:</b> a circle with centre O and a tangent XY touching it at P.<br><b>To prove:</b> OP ⊥ XY.</p>
+<div class="reveal">
+  <div class="st">Take any point Q on XY other than P, and join OQ.</div>
+  <div class="st">Q must lie <b>outside</b> the circle. (If Q were inside, the line XY would enter the circle and cut it at two points: it would be a secant, not a tangent.)</div>
+  <div class="st">A point outside the circle is farther from the centre than the radius. So <b>OQ &gt; OP</b>.</div>
+  <div class="st">This is true for <b>every</b> point Q of XY except P. So OP is the <b>shortest</b> distance from O to the line XY.</div>
+  <div class="st">The shortest distance from a point to a line is the perpendicular one. Therefore <b>OP ⊥ XY</b>. ∎</div>
+</div>
+<div class="box tip"><span class="label">Why "shortest means perpendicular"?</span><p>Drop the perpendicular from O to a line, meeting it at F. For any other point Q on the line, triangle OFQ is right-angled at F, so OQ is its hypotenuse and OQ &gt; OF. So the perpendicular is always the shortest path.</p></div>
+
+<div class="tool" id="sp">
+  <div class="lab-tag">Slide Q along the tangent · OQ is never shorter than OP</div>
+  <div class="inrow" style="align-items:center;gap:14px;flex-wrap:wrap">
+    <label>move Q: <input type="range" id="sp-x" min="-6" max="6" step="0.5" value="3" style="width:200px;border:0;padding:0"> PQ = <b id="sp-xl"></b> cm</label> &nbsp; radius 4 cm
+  </div>
+  <div id="sp-g" style="margin:8px 0;max-width:340px"></div>
+  <div class="obs" id="sp-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<p><b>Two things follow at once (NCERT Remarks):</b></p>
+<ul>
+  <li>At any point of a circle there is <b>one and only one</b> tangent: the line through P perpendicular to OP.</li>
+  <li>The line along the radius through the point of contact is called the <b>normal</b> to the circle at that point.</li>
+</ul>
+
+<h2>2. The converse (NCERT Ex 10.2, Q5)</h2>
+<p><b>Prove that the perpendicular at the point of contact to the tangent to a circle passes through the centre.</b></p>
+<div class="reveal">
+  <div class="st">Let the tangent touch the circle at P, and let PR be the line through P perpendicular to the tangent. Suppose PR does <b>not</b> pass through the centre O.</div>
+  <div class="st">By Theorem 10.1, OP is also perpendicular to the tangent at P.</div>
+  <div class="st">Then two different lines, PR and PO, are both perpendicular to the same line at the same point P. That is impossible: at a point of a line there is only one perpendicular.</div>
+  <div class="st">So our supposition is wrong, and PR passes through O. ∎</div>
+</div>
+
+<h2>3. Tangents at the ends of a diameter (NCERT Ex 10.2, Q4)</h2>
+<p><b>Prove that the tangents drawn at the ends of a diameter of a circle are parallel.</b></p>
+<div id="g-q4" style="margin:8px 0;max-width:320px"></div>
+<div class="reveal">
+  <div class="st">Let AB be a diameter, PQ the tangent at A and RS the tangent at B.</div>
+  <div class="st">By Theorem 10.1, OA ⊥ PQ, so ∠OAQ = 90°. Similarly ∠OBR = 90°.</div>
+  <div class="st">∠BAQ and ∠ABR are <b>alternate angles</b> made by the transversal AB with PQ and RS, and both are 90°.</div>
+  <div class="st">Equal alternate angles mean the lines are parallel: <b>PQ ∥ RS</b>. ∎</div>
+</div>
+<p>The reverse is also true: if two tangents are parallel, their points of contact are the two ends of a diameter.</p>
+
+<h2>4. Using Pythagoras with a tangent</h2>
+<p>Because of the right angle, the centre O, the point of contact P and any other point Q of the tangent form a right triangle with hypotenuse OQ:</p>
+<div class="big-eq">OQ² = OP² + PQ² &nbsp; i.e. &nbsp; (distance from centre)² = r² + (tangent length)²</div>
+<p><b>NCERT Ex 10.1, Q3. A tangent PQ at a point P of a circle of radius 5 cm meets a line through the centre O at Q, with OQ = 12 cm. PQ is (A) 12 cm (B) 13 cm (C) 8.5 cm (D) √119 cm.</b></p>
+<div class="reveal">
+  <div class="st">OP ⊥ PQ, so PQ² = OQ² − OP² = 144 − 25 = 119.</div>
+  <div class="st">PQ = <b>√119 cm, option (D)</b>.</div>
+</div>
+<p><b>NCERT Ex 10.2, Q1. From a point Q, the length of the tangent to a circle is 24 cm and the distance of Q from the centre is 25 cm. The radius is (A) 7 cm (B) 12 cm (C) 15 cm (D) 24.5 cm.</b></p>
+<div class="reveal">
+  <div class="st">r² = 25² − 24² = 625 − 576 = 49, so r = <b>7 cm, option (A)</b>.</div>
+</div>
+<p><b>NCERT Ex 10.2, Q6. The length of a tangent from a point A at distance 5 cm from the centre is 4 cm. Find the radius.</b></p>
+<div class="reveal"><div class="st">r² = 5² − 4² = 9, so <b>r = 3 cm</b>.</div></div>
+
+<h2>5. NCERT Exercise 10.1</h2>
+<p><b>Q1. How many tangents can a circle have?</b> Infinitely many: one at each point of the circle.</p>
+<p><b>Q2. Fill in the blanks.</b></p>
+<ul>
+  <li>(i) A tangent to a circle intersects it in <b>one</b> point.</li>
+  <li>(ii) A line intersecting a circle in two points is called a <b>secant</b>.</li>
+  <li>(iii) A circle can have <b>two</b> parallel tangents at the most.</li>
+  <li>(iv) The common point of a tangent and the circle is called the <b>point of contact</b>.</li>
+</ul>
+<p><b>Q3.</b> Solved above: √119 cm.</p>
+<p><b>Q4. Draw a circle and two lines parallel to a given line such that one is a tangent and the other a secant.</b></p>
+<div class="reveal">
+  <div class="st">Draw a circle with centre O and any line l.</div>
+  <div class="st">Draw the diameter AB perpendicular to l (for example, fold the paper or use a set square).</div>
+  <div class="st"><b>Tangent:</b> through A, draw the line perpendicular to AB. It is parallel to l (both are ⊥ AB) and touches the circle at A (Theorem 10.1).</div>
+  <div class="st"><b>Secant:</b> through any point of AB inside the circle (other than A or B), draw a line perpendicular to AB. It is parallel to l and cuts the circle twice.</div>
+</div>
+<div id="g-q41" style="margin:8px 0;max-width:320px"></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="a" data-why="The radius to the point of contact is perpendicular to the tangent, so the angle is 90°.">
+  <p>1. The angle between a tangent and the radius at the point of contact is</p>
+  <button data-k="a">(a) 90°</button>
+  <button data-k="b">(b) 60°</button>
+  <button data-k="c">(c) 45°</button>
+  <button data-k="d">(d) depends on the circle</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="OQ² = 8² + 15² = 64 + 225 = 289, so OQ = 17.">
+  <p>2. A tangent from Q touches a circle of radius 8 cm; the tangent length is 15 cm. Q is at distance</p>
+  <button data-k="a">(a) 23 cm</button>
+  <button data-k="b">(b) 7 cm</button>
+  <button data-k="c">(c) 17 cm</button>
+  <button data-k="d">(d) √161 cm</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Using Pythagoras the wrong way round.</b> The distance from the centre (OQ) is the <b>hypotenuse</b>, the longest side. r² = OQ² − PQ², not OQ² + PQ².</p>
+<p><b>Writing "OP ⊥ PQ" without a reason.</b> In proofs, write "(tangent ⊥ radius, Theorem 10.1)".</p>
+<p><b>Assuming any radius is perpendicular to the tangent.</b> Only the radius to the <b>point of contact</b>.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Tangent ⟂ radius at the point of contact (Theorem 10.1).</li>
+  <li>Converse: the perpendicular to a tangent at its point of contact passes through the centre.</li>
+  <li>Tangents at the ends of a diameter are parallel.</li>
+  <li>(distance from centre)² = r² + (tangent length)².</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>A point is 13 cm from the centre of a circle of radius 5 cm. Find the length of the tangent from it.</summary>
+<div class="ans">√(169 − 25) = √144 = <b>12 cm</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>The tangent from a point P to a circle is 2√6 cm long, and P is 7 cm from the centre. Find the diameter.</summary>
+<div class="ans">r² = 49 − 24 = 25, r = 5, diameter <b>10 cm</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>PQ is a tangent at P to a circle with centre O. If ∠POQ = 50°, find ∠PQO.</summary>
+<div class="ans">∠OPQ = 90°, so ∠PQO = 180° − 90° − 50° = <b>40°</b>.</div></details>

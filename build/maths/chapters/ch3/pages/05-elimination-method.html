@@ -1,0 +1,110 @@
+<!--META
+{
+ "slug": "elimination-method",
+ "short": "Elimination method",
+ "minutes": 16,
+ "title": "Elimination Method for a Pair of Linear Equations | Class 10",
+ "description": "Solve a pair of linear equations by elimination: make one coefficient equal, add or subtract, solve, substitute back. NCERT Examples 8–10 and Ex 3.3 Q1.",
+ "h1": "The Elimination Method",
+ "teaches": [
+  "Steps of the elimination method",
+  "Making coefficients equal by multiplying",
+  "When to add and when to subtract",
+  "True or false statement with no variable",
+  "Choosing between substitution and elimination",
+  "NCERT Examples 8–10 and Exercise 3.3 Q1"
+ ],
+ "faqs": [
+  [
+   "What are the steps of the elimination method?",
+   "1. Multiply the equations by suitable numbers so that one variable has the same coefficient (ignoring sign) in both. 2. Add or subtract the equations to remove that variable. 3. Solve for the other variable. 4. Substitute back to find the eliminated variable."
+  ],
+  [
+   "When do you add and when do you subtract in elimination?",
+   "If the equal coefficients have the same sign, subtract. If they have opposite signs, add."
+  ]
+ ]
+}
+META-->
+<p>Substitution is great when a variable has coefficient 1. When the coefficients are like 9 and 7, it gets messy. The <b>elimination method</b> makes one variable <b>disappear</b> by adding or subtracting the two equations.</p>
+
+<h2>1. The idea: NCERT Example 8 (incomes and savings)</h2>
+<p><b>The ratio of incomes of two persons is 9 : 7 and of their expenditures 4 : 3. Each saves ₹2000 a month. Find their incomes.</b></p>
+<div class="reveal">
+  <div class="st">Let the incomes be ₹9x and ₹7x and the expenditures ₹4y and ₹3y. Saving = income − expenditure:<br>9x − 4y = 2000 … (1) &nbsp; and &nbsp; 7x − 3y = 2000 … (2)</div>
+  <div class="st"><b>Step 1: make the y-coefficients equal.</b> The LCM of 4 and 3 is 12. Multiply (1) by 3 and (2) by 4:<br>27x − 12y = 6000 … (3) &nbsp; and &nbsp; 28x − 12y = 8000 … (4)</div>
+  <div class="st"><b>Step 2: subtract</b> (both have −12y, the same sign): (4) − (3) gives x = 2000.</div>
+  <div class="st"><b>Step 3: substitute back</b> into (1): 9(2000) − 4y = 2000, so 4y = 16000, y = 4000.</div>
+  <div class="st">Incomes: 9x = <b>₹18,000</b> and 7x = <b>₹14,000</b>. Check: expenditures 16,000 : 12,000 = 4 : 3 ✓</div>
+</div>
+<div class="box def"><span class="label">The elimination method</span>
+<ol style="margin:6px 0 0">
+  <li>Multiply the equations by suitable numbers so that one variable has <b>equal coefficients</b> (ignoring the sign).</li>
+  <li><b>Same sign → subtract. Opposite signs → add.</b> One variable disappears.</li>
+  <li>Solve the one-variable equation.</li>
+  <li>Substitute back into an original equation to find the other variable. Check.</li>
+</ol>
+<p>If both variables disappear: a <b>true</b> statement means infinitely many solutions; a <b>false</b> one means no solution.</p></div>
+
+<h2>2. NCERT Example 9: no solution</h2>
+<p><b>2x + 3y = 8 and 4x + 6y = 7.</b></p>
+<div class="reveal">
+  <div class="st">Multiply the first by 2: 4x + 6y = 16. Now subtract the second: (4x − 4x) + (6y − 6y) = 16 − 7, so <b>0 = 9</b>.</div>
+  <div class="st">False, so <b>no solution</b>. (Ratio test: 2/4 = 3/6 ≠ 8/7: parallel lines ✓)</div>
+</div>
+
+<h2>3. NCERT Example 10: a digits problem</h2>
+<p><b>The sum of a two-digit number and the number formed by reversing its digits is 66. The digits differ by 2. Find the number. How many such numbers are there?</b></p>
+<div class="reveal">
+  <div class="st">Let the tens digit be x and the units digit y. The number is 10x + y; reversed, it is 10y + x.</div>
+  <div class="st">(10x + y) + (10y + x) = 66, so 11x + 11y = 66, giving <b>x + y = 6</b> … (1).</div>
+  <div class="st">"The digits differ by 2" can mean x − y = 2 <b>or</b> y − x = 2: two cases!</div>
+  <div class="st">Case 1: x + y = 6 and x − y = 2. Add: 2x = 8, x = 4, y = 2. Number <b>42</b>.<br>Case 2: x + y = 6 and y − x = 2. Add: 2y = 8, y = 4, x = 2. Number <b>24</b>.</div>
+  <div class="st">There are <b>two</b> such numbers: 42 and 24. Check: 42 + 24 = 66 ✓, 4 − 2 = 2 ✓</div>
+</div>
+
+<div class="tool" id="el">
+  <div class="lab-tag">Elimination solver · each equation as a x + b y = c</div>
+  <div class="inrow" style="gap:6px;align-items:center"><b style="width:28px">(1)</b><input id="el-a1" value="9" style="width:62px"> x + <input id="el-b1" value="-4" style="width:62px"> y = <input id="el-c1" value="2000" style="width:72px"></div>
+  <div class="inrow" style="gap:6px;align-items:center"><b style="width:28px">(2)</b><input id="el-a2" value="7" style="width:62px"> x + <input id="el-b2" value="-3" style="width:62px"> y = <input id="el-c2" value="2000" style="width:72px">
+    <label style="margin-left:6px">eliminate <select id="el-v" style="font:inherit;font-size:16px;padding:3px 6px;border-radius:8px"><option value="1">y</option><option value="0">x</option></select></label>
+    <button class="tbtn" id="el-go" style="font-size:16px;padding:8px 16px">Solve</button><div class="err" id="el-e"></div></div>
+  <div class="pick" id="el-q"></div>
+  <div class="obs" id="el-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>4. NCERT Exercise 3.3, Q1 (by elimination)</h2>
+<p><b>(i) x + y = 5 and 2x − 3y = 4</b></p>
+<div class="reveal"><div class="st">Multiply the first by 3: 3x + 3y = 15. Add to the second (opposite signs on y): 5x = 19, <b>x = 19/5</b>.</div><div class="st">y = 5 − 19/5 = <b>6/5</b>.</div></div>
+<p><b>(ii) 3x + 4y = 10 and 2x − 2y = 2</b></p>
+<div class="reveal"><div class="st">Multiply the second by 2: 4x − 4y = 4. Add to the first: 7x = 14, <b>x = 2</b>.</div><div class="st">2(2) − 2y = 2, so <b>y = 1</b>.</div></div>
+<p><b>(iii) 3x − 5y − 4 = 0 and 9x = 2y + 7</b></p>
+<div class="reveal"><div class="st">Rewrite: 3x − 5y = 4 and 9x − 2y = 7. Multiply the first by 3: 9x − 15y = 12. Subtract the second: −13y = 5, <b>y = −5/13</b>.</div><div class="st">3x = 4 + 5(−5/13) = 27/13, so <b>x = 9/13</b>.</div></div>
+<p><b>(iv) x/2 + 2y/3 = −1 and x − y/3 = 3</b></p>
+<div class="reveal"><div class="st">Clear fractions: × 6 gives 3x + 4y = −6; × 3 gives 3x − y = 9.</div><div class="st">Subtract: 5y = −15, <b>y = −3</b>; then 3x − (−3) = 9, <b>x = 2</b>.</div></div>
+<p>(NCERT asks for both methods. Each of these can also be solved by substitution: try one to compare.)</p>
+
+<h2>5. Substitution or elimination?</h2>
+<table>
+  <thead><tr><th>If you see…</th><th>Prefer</th></tr></thead>
+  <tbody>
+    <tr><td>A variable with coefficient 1 or −1 (like x + 2y = 3)</td><td>Substitution</td></tr>
+    <tr><td>Equal or opposite coefficients already (like 3x + 4y and 3x − y)</td><td>Elimination (just add or subtract)</td></tr>
+    <tr><td>Larger coefficients (like 9x − 4y and 7x − 3y)</td><td>Elimination</td></tr>
+  </tbody>
+</table>
+<p>Both methods always give the same answer.</p>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Subtracting when the signs are opposite</b> (or adding when they're the same). The aim is to make the variable vanish: check that it actually does.</p>
+<p><b>Multiplying only one side</b> of an equation. Every term, including the right-hand side, gets multiplied.</p>
+<p><b>Sign errors when subtracting:</b> −12y − (−12y) = 0 and 6000 − 8000 = −2000. Write the subtraction in brackets.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Make one variable's coefficients equal (use the LCM), then add or subtract to remove it.</li>
+  <li>Same sign: subtract. Opposite signs: add.</li>
+  <li>0 = 9 (false): no solution. 0 = 0 (true): infinitely many.</li>
+  <li>"Differ by 2" can mean two cases.</li>
+</ul>

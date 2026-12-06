@@ -1,0 +1,160 @@
+<!--META
+{
+ "slug": "roots-of-a-quadratic-equation",
+ "short": "Roots of a quadratic equation",
+ "minutes": 12,
+ "title": "Roots of a Quadratic Equation: Meaning, Checking and Finding k",
+ "description": "What a root of a quadratic equation is, how to check if a number is a root, why there are at most two roots, and how to find k when one root is given.",
+ "h1": "Roots of a Quadratic Equation",
+ "teaches": [
+  "What a root (solution) of a quadratic equation is",
+  "Checking whether a given number is a root",
+  "Roots = zeroes of the polynomial = where the parabola meets the x-axis",
+  "Why a quadratic equation has at most two roots",
+  "Finding an unknown k when one root is given"
+ ],
+ "faqs": [
+  [
+   "What is a root of a quadratic equation?",
+   "A real number α is a root of ax² + bx + c = 0 if aα² + bα + c = 0, that is, if putting x = α makes the left side exactly zero."
+  ],
+  [
+   "How many roots can a quadratic equation have?",
+   "At most two. The graph y = ax² + bx + c is a parabola, which can meet the x-axis at two points, one point, or not at all."
+  ],
+  [
+   "How do you find k if one root of a quadratic equation is given?",
+   "Substitute the given root for x in the equation. The left side must equal 0, which gives a simple equation in k. Solve it."
+  ]
+ ]
+}
+META-->
+<p>Solving an equation means finding the values of x that make it true. For a quadratic equation, these values have a special name: <b>roots</b>.</p>
+
+<h2>1. What is a root?</h2>
+<p>Take 2x² − 3x + 1 = 0. Let's try some values of x and see what the left side becomes.</p>
+<table>
+  <thead><tr><th>x</th><th>2x² − 3x + 1</th><th>Equals 0?</th></tr></thead>
+  <tbody>
+    <tr><td>0</td><td>0 − 0 + 1 = 1</td><td>No</td></tr>
+    <tr><td>1</td><td>2(1) − 3(1) + 1 = 2 − 3 + 1 = <b>0</b></td><td><b>Yes: root</b></td></tr>
+    <tr><td>2</td><td>2(4) − 3(2) + 1 = 8 − 6 + 1 = 3</td><td>No</td></tr>
+    <tr><td>1/2</td><td>2(1/4) − 3(1/2) + 1 = 1/2 − 3/2 + 1 = <b>0</b></td><td><b>Yes: root</b></td></tr>
+    <tr><td>−1</td><td>2(1) − 3(−1) + 1 = 2 + 3 + 1 = 6</td><td>No</td></tr>
+  </tbody>
+</table>
+<div class="box def"><span class="label">Root of a quadratic equation</span>
+<p>A real number α is a <b>root</b> (or <b>solution</b>) of ax² + bx + c = 0 if</p>
+<div class="big-eq">aα² + bα + c = 0</div>
+<p>We also say α <b>satisfies</b> the equation. So 1 and 1/2 are the roots of 2x² − 3x + 1 = 0.</p></div>
+
+<h2>2. Roots and zeroes are the same numbers</h2>
+<p>In Chapter 2 you learnt that a <b>zero</b> of the polynomial p(x) = 2x² − 3x + 1 is a value of x where p(x) = 0. That is exactly the definition of a root of the equation 2x² − 3x + 1 = 0.</p>
+<div class="big-eq">roots of ax² + bx + c = 0 &nbsp;=&nbsp; zeroes of ax² + bx + c</div>
+<p>And from Chapter 2, the zeroes are where the graph y = ax² + bx + c (a parabola) <b>meets the x-axis</b>. Below is y = 2x² − 3x + 1: it crosses the x-axis at x = 1/2 and x = 1.</p>
+<div id="g-roots" style="margin:8px 0"></div>
+
+<h2>3. At most two roots</h2>
+<p>A parabola is a U-shape (or an upside-down U). Picture it against the x-axis. It can:</p>
+<table>
+  <thead><tr><th>Picture</th><th>Number of real roots</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>cross the x-axis twice</td><td>2 (different)</td><td>x² − 5x + 6 = 0: roots 2 and 3</td></tr>
+    <tr><td>just touch it once</td><td>2 equal roots (one repeated value)</td><td>x² − 4x + 4 = 0: roots 2 and 2</td></tr>
+    <tr><td>stay completely above or below it</td><td>0 (no real root)</td><td>x² + 1 = 0: x² = −1 is impossible for real x</td></tr>
+  </tbody>
+</table>
+<p>A U-shape can never cross a straight line three times, so a quadratic equation has <b>at most two roots</b>. The discriminant page will show you how to tell which case you have <b>without drawing</b>.</p>
+
+<h2>4. Checking whether a number is a root</h2>
+<p>This is a common 1–2 mark question. Substitute, simplify carefully, and see whether you get 0.</p>
+<p><b>Is x = −1/2 a root of 2x² + 3x + 1 = 0?</b></p>
+<div class="reveal">
+  <div class="st">2(−1/2)² + 3(−1/2) + 1 = 2(1/4) − 3/2 + 1</div>
+  <div class="st">= 1/2 − 3/2 + 1 = −1 + 1 = <b>0</b>. Yes, −1/2 is a root.</div>
+</div>
+<p><b>Are −2 and 3 roots of x² − x − 6 = 0?</b></p>
+<div class="reveal">
+  <div class="st">x = −2: (−2)² − (−2) − 6 = 4 + 2 − 6 = <b>0</b> ✓</div>
+  <div class="st">x = 3: 9 − 3 − 6 = <b>0</b> ✓. Both are roots, and since there are at most two, these are <b>all</b> the roots.</div>
+</div>
+<div class="box warn"><span class="label">Squares of negatives</span><p>(−2)² = (−2) × (−2) = <b>+4</b>. Always put a negative number in brackets before squaring. Writing −2² and getting −4 is the most common error here.</p></div>
+
+<div class="tool" id="rc">
+  <div class="lab-tag">Root checker · equation a x² + b x + c = 0 and a value to test (fractions allowed)</div>
+  <div class="inrow" style="gap:6px;align-items:center"><input id="rc-a" value="2" style="width:58px"> x² + <input id="rc-b" value="-3" style="width:58px"> x + <input id="rc-c" value="1" style="width:58px"> = 0</div>
+  <div class="inrow" style="gap:6px;align-items:center">Test x = <input id="rc-x" value="1/2" style="width:70px"> <button class="tbtn" id="rc-go" style="font-size:16px;padding:8px 16px">Check</button><div class="err" id="rc-e"></div></div>
+  <div class="pick" id="rc-q"></div>
+  <div class="obs" id="rc-o" aria-live="polite" style="line-height:1.9"></div>
+  <div id="rc-g" style="margin-top:8px"></div>
+</div>
+
+<h2>5. Finding k when a root is given</h2>
+<p>If a number is a root, putting it in for x must give 0. That gives an equation for the unknown.</p>
+<p><b>If x = 2 is a root of x² + kx − 6 = 0, find k.</b></p>
+<div class="reveal">
+  <div class="st">Put x = 2: (2)² + k(2) − 6 = 0, so 4 + 2k − 6 = 0.</div>
+  <div class="st">2k − 2 = 0, so <b>k = 1</b>. (The equation is x² + x − 6 = 0. Check: 4 + 2 − 6 = 0 ✓)</div>
+</div>
+<p><b>If x = −3 is a root of 2x² + 5x + k = 0, find k.</b></p>
+<div class="reveal">
+  <div class="st">2(−3)² + 5(−3) + k = 0, so 18 − 15 + k = 0.</div>
+  <div class="st">3 + k = 0, so <b>k = −3</b>.</div>
+</div>
+<p><b>If x = 1/2 is a root of kx² + 3x − 2 = 0, find k.</b></p>
+<div class="reveal">
+  <div class="st">k(1/2)² + 3(1/2) − 2 = 0, so k/4 + 3/2 − 2 = 0.</div>
+  <div class="st">Multiply by 4: k + 6 − 8 = 0, so <b>k = 2</b>.</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="x = 3: 9 − 15 + 6 = 0 ✓. The others: x = −2 gives 4 + 10 + 6 = 20; x = 1 gives 2; x = −3 gives 30.">
+  <p>1. Which number is a root of x² − 5x + 6 = 0?</p>
+  <button data-k="a">(a) −2</button>
+  <button data-k="b">(b) 3</button>
+  <button data-k="c">(c) 1</button>
+  <button data-k="d">(d) −3</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="Put x = −1: 3(1) + k(−1) − 5 = 0, so 3 − k − 5 = 0, which gives k = −2.">
+  <p>2. If x = −1 is a root of 3x² + kx − 5 = 0, then k =</p>
+  <button data-k="a">(a) 2</button>
+  <button data-k="b">(b) 8</button>
+  <button data-k="c">(c) −2</button>
+  <button data-k="d">(d) −8</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="A quadratic equation has at most two roots: a parabola meets the x-axis at most twice.">
+  <p>3. The greatest number of roots a quadratic equation can have is</p>
+  <button data-k="a">(a) 0</button>
+  <button data-k="b">(b) 1</button>
+  <button data-k="c">(c) 3</button>
+  <button data-k="d">(d) 2</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>−2² instead of (−2)².</b> Put negatives in brackets: (−2)² = 4.</p>
+<p><b>Checking only one root</b> when asked about two values. Check each separately.</p>
+<p><b>Mixing up root and coefficient.</b> In "x = 2 is a root of x² + kx − 6 = 0", 2 goes in place of x, and k is what you find.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>α is a root of ax² + bx + c = 0 if aα² + bα + c = 0.</li>
+  <li>Roots of the equation = zeroes of the polynomial = x-values where the parabola meets the x-axis.</li>
+  <li>A quadratic equation has at most two roots (two different, two equal, or no real root).</li>
+  <li>Given a root, substitute it for x and set the result equal to 0 to find an unknown.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Is x = 2/3 a root of 3x² − 5x + 2 = 0?</summary>
+<div class="ans">3(4/9) − 5(2/3) + 2 = 4/3 − 10/3 + 2 = −2 + 2 = <b>0</b>. <b>Yes.</b></div></details>
+<details><summary><span class="q-num">Q2.</span>Is x = −3 a root of x² + 2x − 15 = 0?</summary>
+<div class="ans">9 − 6 − 15 = −12 ≠ 0. <b>No.</b> (The roots are 3 and −5.)</div></details>
+<details><summary><span class="q-num">Q3.</span>If x = 3 is a root of x² − 2kx + 6 = 0, find k.</summary>
+<div class="ans">9 − 6k + 6 = 0, so 6k = 15, <b>k = 5/2</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>If x = −2 is a root of kx² + 7x + 6 = 0, find k.</summary>
+<div class="ans">4k − 14 + 6 = 0, so 4k = 8, <b>k = 2</b>.</div></details>
+<details><summary><span class="q-num">Q5.</span>Without solving, explain why x² + 4 = 0 has no real root.</summary>
+<div class="ans">It means x² = −4. The square of any real number is 0 or positive, never −4. So <b>no real number</b> satisfies it.</div></details>

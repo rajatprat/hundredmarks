@@ -1,0 +1,190 @@
+<!--META
+{
+ "slug": "proving-trigonometric-identities",
+ "short": "Proving identities (Ex 8.3 Q4)",
+ "minutes": 30,
+ "title": "How to Prove Trigonometric Identities: Methods and NCERT Ex 8.3 Q4",
+ "description": "Six strategies for proving trigonometric identities, each step explained: sin–cos form, common denominators, conjugates, 1 = sec² − tan². NCERT Ex 8.3 Q4.",
+ "h1": "Proving Trigonometric Identities",
+ "teaches": [
+  "How to lay out an identity proof (LHS → RHS)",
+  "Six strategies and when to use each",
+  "The trick of replacing 1 by sec²θ − tan²θ or cosec²θ − cot²θ",
+  "NCERT Examples 10–12",
+  "Every part of NCERT Exercise 8.3 Q4"
+ ],
+ "faqs": [
+  [
+   "How do you prove a trigonometric identity?",
+   "Start with the more complicated side and change it step by step, using definitions and identities, until it becomes the other side. Converting everything to sin and cos, combining fractions and multiplying by a conjugate are the most common moves."
+  ],
+  [
+   "Can I move terms from one side to the other when proving an identity?",
+   "No. In a proof you must not treat it like an equation to solve. Work on one side (or simplify both sides separately) until they match."
+  ]
+ ]
+}
+META-->
+<p>Proving identities is about 5–8 marks of the board paper, and it rewards a calm, step-by-step method. You are not solving for an angle; you are showing that two expressions are always equal.</p>
+
+<h2>1. How to lay out a proof</h2>
+<div class="box def"><span class="label">The rules</span>
+<ol style="margin:6px 0 0">
+  <li>Start with <b>one side</b> (usually the more complicated one) and write "LHS = …".</li>
+  <li>Change it one step at a time, with a reason where useful, until you reach the other side.</li>
+  <li>End with "= RHS".</li>
+  <li><b>Never move terms across the "=" sign</b> or cross-multiply: that assumes what you are trying to prove.</li>
+  <li>If both sides look complicated, simplify <b>each side separately</b> to the same expression.</li>
+</ol></div>
+
+<h2>2. Six strategies</h2>
+<table>
+  <thead><tr><th>Strategy</th><th>Use it when…</th></tr></thead>
+  <tbody>
+    <tr><td><b>1. Convert to sin and cos</b></td><td>tan, cot, sec, cosec are mixed together</td></tr>
+    <tr><td><b>2. Use an identity</b></td><td>you see 1 − sin², sec² − 1, 1 + cot², …</td></tr>
+    <tr><td><b>3. Combine fractions</b></td><td>there is a sum of fractions</td></tr>
+    <tr><td><b>4. Factorise</b></td><td>a² − b², a³ − b³, or a common factor appears</td></tr>
+    <tr><td><b>5. Multiply by the conjugate</b></td><td>you see 1 ± sin A, 1 ± cos A, or a square root of a fraction</td></tr>
+    <tr><td><b>6. Replace 1 by sec² − tan² (or cosec² − cot²)</b></td><td>the answer is in sec/tan or cosec/cot and there is a stray "1"</td></tr>
+  </tbody>
+</table>
+
+<h2>3. NCERT Examples</h2>
+<p><b>Example 10. Prove sec A(1 − sin A)(sec A + tan A) = 1.</b></p>
+<div class="reveal">
+  <div class="st">LHS = (1/cos A)(1 − sin A)(1/cos A + sin A/cos A) (strategy 1)</div>
+  <div class="st">= (1/cos A)(1 − sin A)(1 + sin A)/cos A = (1 − sin²A)/cos²A</div>
+  <div class="st">= cos²A/cos²A = 1 = RHS (strategy 2)</div>
+</div>
+<p><b>Example 11. Prove (cot A − cos A)/(cot A + cos A) = (cosec A − 1)/(cosec A + 1).</b></p>
+<div class="reveal">
+  <div class="st">LHS = (cos A/sin A − cos A)/(cos A/sin A + cos A)</div>
+  <div class="st">Take cos A out of top and bottom: = cos A(1/sin A − 1)/[cos A(1/sin A + 1)] = (cosec A − 1)/(cosec A + 1) = RHS</div>
+</div>
+<p><b>Example 12. Prove (sin θ − cos θ + 1)/(sin θ + cos θ − 1) = 1/(sec θ − tan θ), using sec²θ = 1 + tan²θ.</b></p>
+<div class="reveal">
+  <div class="st">The answer has sec and tan, so divide top and bottom by cos θ: LHS = (tan θ − 1 + sec θ)/(tan θ + 1 − sec θ).</div>
+  <div class="st">Top = (sec θ + tan θ) − 1. Replace this 1 by sec²θ − tan²θ (strategy 6): top = (sec θ + tan θ) − (sec θ − tan θ)(sec θ + tan θ).</div>
+  <div class="st">Take out (sec θ + tan θ): top = (sec θ + tan θ)(1 − sec θ + tan θ).</div>
+  <div class="st">The bottom, tan θ + 1 − sec θ, is exactly (1 − sec θ + tan θ). Cancel it: LHS = sec θ + tan θ.</div>
+  <div class="st">Since (sec θ + tan θ)(sec θ − tan θ) = 1, sec θ + tan θ = 1/(sec θ − tan θ) = RHS.</div>
+</div>
+
+<h2>4. NCERT Exercise 8.3, Q4</h2>
+<p>Try each one on paper first. Reveal a step only when you are stuck.</p>
+
+<p><b>(i) (cosec θ − cot θ)² = (1 − cos θ)/(1 + cos θ)</b></p>
+<div class="reveal">
+  <div class="st">LHS = (1/sin θ − cos θ/sin θ)² = (1 − cos θ)²/sin²θ</div>
+  <div class="st">= (1 − cos θ)²/(1 − cos²θ) = (1 − cos θ)²/[(1 − cos θ)(1 + cos θ)]</div>
+  <div class="st">= (1 − cos θ)/(1 + cos θ) = RHS</div>
+</div>
+
+<p><b>(ii) cos A/(1 + sin A) + (1 + sin A)/cos A = 2 sec A</b></p>
+<div class="reveal">
+  <div class="st">LHS = [cos²A + (1 + sin A)²]/[(1 + sin A) cos A] (common denominator)</div>
+  <div class="st">Top = cos²A + 1 + 2 sin A + sin²A = 2 + 2 sin A = 2(1 + sin A)</div>
+  <div class="st">LHS = 2(1 + sin A)/[(1 + sin A) cos A] = 2/cos A = 2 sec A = RHS</div>
+</div>
+
+<p><b>(iii) tan θ/(1 − cot θ) + cot θ/(1 − tan θ) = 1 + sec θ cosec θ</b></p>
+<div class="reveal">
+  <div class="st">Write s = sin θ, c = cos θ. tan θ/(1 − cot θ) = (s/c)/((s − c)/s) = s²/[c(s − c)].</div>
+  <div class="st">cot θ/(1 − tan θ) = (c/s)/((c − s)/c) = c²/[s(c − s)] = −c²/[s(s − c)].</div>
+  <div class="st">Sum = (s³ − c³)/[sc(s − c)]. Use a³ − b³ = (a − b)(a² + ab + b²): = (s − c)(s² + sc + c²)/[sc(s − c)].</div>
+  <div class="st">= (1 + sc)/(sc) = 1/(sc) + 1 = 1 + sec θ cosec θ = RHS</div>
+</div>
+
+<p><b>(iv) (1 + sec A)/sec A = sin²A/(1 − cos A)</b> (simplify both sides)</p>
+<div class="reveal">
+  <div class="st">LHS = (1 + 1/cos A)/(1/cos A) = cos A + 1.</div>
+  <div class="st">RHS = (1 − cos²A)/(1 − cos A) = (1 − cos A)(1 + cos A)/(1 − cos A) = 1 + cos A.</div>
+  <div class="st">Both equal 1 + cos A, so LHS = RHS.</div>
+</div>
+
+<p><b>(v) (cos A − sin A + 1)/(cos A + sin A − 1) = cosec A + cot A, using cosec²A = 1 + cot²A</b></p>
+<div class="reveal">
+  <div class="st">Divide top and bottom by sin A: LHS = (cot A − 1 + cosec A)/(cot A + 1 − cosec A).</div>
+  <div class="st">Top = (cosec A + cot A) − 1 = (cosec A + cot A) − (cosec²A − cot²A) (strategy 6)</div>
+  <div class="st">= (cosec A + cot A) − (cosec A − cot A)(cosec A + cot A) = (cosec A + cot A)(1 − cosec A + cot A).</div>
+  <div class="st">The bottom is (1 − cosec A + cot A). Cancel: LHS = cosec A + cot A = RHS</div>
+</div>
+
+<p><b>(vi) √[(1 + sin A)/(1 − sin A)] = sec A + tan A</b></p>
+<div class="reveal">
+  <div class="st">Multiply inside the root by (1 + sin A)/(1 + sin A) (strategy 5): LHS = √[(1 + sin A)²/(1 − sin²A)]</div>
+  <div class="st">= √[(1 + sin A)²/cos²A] = (1 + sin A)/cos A (positive, as A is acute)</div>
+  <div class="st">= 1/cos A + sin A/cos A = sec A + tan A = RHS</div>
+</div>
+
+<p><b>(vii) (sin θ − 2 sin³θ)/(2 cos³θ − cos θ) = tan θ</b></p>
+<div class="reveal">
+  <div class="st">LHS = sin θ(1 − 2 sin²θ)/[cos θ(2 cos²θ − 1)]</div>
+  <div class="st">1 − 2 sin²θ = 1 − 2(1 − cos²θ) = 2 cos²θ − 1.</div>
+  <div class="st">So LHS = (sin θ/cos θ) × (2 cos²θ − 1)/(2 cos²θ − 1) = tan θ = RHS</div>
+</div>
+
+<p><b>(viii) (sin A + cosec A)² + (cos A + sec A)² = 7 + tan²A + cot²A</b></p>
+<div class="reveal">
+  <div class="st">Expand: sin²A + 2 sin A cosec A + cosec²A + cos²A + 2 cos A sec A + sec²A.</div>
+  <div class="st">sin A cosec A = 1 and cos A sec A = 1: = (sin²A + cos²A) + 2 + 2 + cosec²A + sec²A = 1 + 4 + cosec²A + sec²A.</div>
+  <div class="st">= 5 + (1 + cot²A) + (1 + tan²A) = 7 + tan²A + cot²A = RHS</div>
+</div>
+
+<p><b>(ix) (cosec A − sin A)(sec A − cos A) = 1/(tan A + cot A)</b> (simplify both sides)</p>
+<div class="reveal">
+  <div class="st">LHS = [(1 − sin²A)/sin A] × [(1 − cos²A)/cos A] = (cos²A/sin A)(sin²A/cos A) = sin A cos A.</div>
+  <div class="st">RHS = 1/(sin A/cos A + cos A/sin A) = 1/[(sin²A + cos²A)/(sin A cos A)] = sin A cos A.</div>
+  <div class="st">Both equal sin A cos A, so LHS = RHS.</div>
+</div>
+
+<p><b>(x) (1 + tan²A)/(1 + cot²A) = [(1 − tan A)/(1 − cot A)]² = tan²A</b></p>
+<div class="reveal">
+  <div class="st">First part: (1 + tan²A)/(1 + cot²A) = sec²A/cosec²A = sin²A/cos²A = tan²A.</div>
+  <div class="st">Second part: (1 − tan A)/(1 − 1/tan A) = (1 − tan A)/[(tan A − 1)/tan A] = −tan A. Squared: tan²A.</div>
+  <div class="st">All three are equal to tan²A.</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="Cross-multiplying assumes the two sides are already equal, which is what you must prove.">
+  <p>1. When proving an identity, which step is <b>not</b> allowed?</p>
+  <button data-k="a">(a) Writing tan A as sin A/cos A</button>
+  <button data-k="b">(b) Cross-multiplying the two sides</button>
+  <button data-k="c">(c) Simplifying the RHS separately</button>
+  <button data-k="d">(d) Multiplying a fraction's top and bottom by the same expression</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="Multiplying inside by (1 − cos A)/(1 − cos A) makes the top a perfect square (1 − cos A)² and the bottom 1 − cos²A = sin²A, so the root comes out cleanly.">
+  <p>2. Best first step for √[(1 − cos A)/(1 + cos A)]?</p>
+  <button data-k="a">(a) Square both sides</button>
+  <button data-k="b">(b) Convert to tan</button>
+  <button data-k="c">(c) Expand the root</button>
+  <button data-k="d">(d) Multiply inside by (1 − cos A)/(1 − cos A)</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Working on both sides "as an equation"</b> (adding, squaring or cross-multiplying across =).</p>
+<p><b>Splitting a root:</b> √(a + b) ≠ √a + √b.</p>
+<p><b>Cancelling terms instead of factors:</b> (1 + sin A)/sin A is not 1.</p>
+<p><b>Losing a minus sign</b> when flipping (c − s) to −(s − c).</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Start from one side and transform it to the other; never move terms across "=".</li>
+  <li>Stuck? Convert to sin and cos, then combine fractions.</li>
+  <li>1 ± sin, 1 ± cos, or a root: multiply by the conjugate.</li>
+  <li>Answer in sec/tan or cosec/cot with a stray 1: replace 1 by sec² − tan² or cosec² − cot².</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Prove (1 + cot²A) sin²A = 1.</summary>
+<div class="ans">LHS = cosec²A × sin²A = 1 = RHS.</div></details>
+<details><summary><span class="q-num">Q2.</span>Prove √[(1 − cos A)/(1 + cos A)] = cosec A − cot A.</summary>
+<div class="ans">Multiply inside by (1 − cos A)/(1 − cos A): √[(1 − cos A)²/sin²A] = (1 − cos A)/sin A = cosec A − cot A.</div></details>
+<details><summary><span class="q-num">Q3.</span>Prove sin⁴A − cos⁴A = 2 sin²A − 1.</summary>
+<div class="ans">LHS = (sin²A − cos²A)(sin²A + cos²A) = sin²A − cos²A = sin²A − (1 − sin²A) = 2 sin²A − 1.</div></details>
+<details><summary><span class="q-num">Q4.</span>Prove (sec A − tan A)² = (1 − sin A)/(1 + sin A).</summary>
+<div class="ans">LHS = [(1 − sin A)/cos A]² = (1 − sin A)²/(1 − sin²A) = (1 − sin A)²/[(1 − sin A)(1 + sin A)] = (1 − sin A)/(1 + sin A).</div></details>

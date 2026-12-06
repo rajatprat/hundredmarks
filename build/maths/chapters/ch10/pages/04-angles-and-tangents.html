@@ -1,0 +1,163 @@
+<!--META
+{
+ "slug": "angle-between-two-tangents",
+ "short": "Angles with tangents",
+ "minutes": 22,
+ "title": "Angle Between Two Tangents and Angle at the Centre | Class 10 Circles",
+ "description": "Why the angle between two tangents and the angle at the centre add to 180°, and every angle from one. NCERT Example 2, Ex 10.2 Q2, Q3, Q9, Q10, Q13.",
+ "h1": "Angles Made by Tangents",
+ "teaches": [
+  "∠PTQ + ∠POQ = 180° (Ex 10.2 Q10)",
+  "Finding every angle of the tangent figure from one angle",
+  "∠PTQ = 2∠OPQ (NCERT Example 2)",
+  "Parallel tangents and a third tangent: ∠AOB = 90° (Q9)",
+  "Opposite sides of a circumscribed quadrilateral subtend supplementary angles (Q13)"
+ ],
+ "faqs": [
+  [
+   "What is the relation between the angle between two tangents and the angle at the centre?",
+   "They are supplementary. In quadrilateral OPTQ the angles at P and Q are 90° each, so ∠PTQ + ∠POQ = 360° − 180° = 180°."
+  ],
+  [
+   "What is the answer to NCERT Exercise 10.2 Q3?",
+   "(A) 50°. ∠AOB = 180° − 80° = 100°, and OP bisects it, so ∠POA = 50°."
+  ]
+ ]
+}
+META-->
+<p>Draw two tangents TP and TQ from a point T, and join the centre O to P, Q and T. The picture is full of angles, but they are all controlled by <b>one</b> of them. This page shows how.</p>
+
+<h2>1. The kite OPTQ</h2>
+<div id="g-kite" style="margin:8px 0;max-width:380px"></div>
+<p>The four-sided figure OPTQ has:</p>
+<ul>
+  <li>∠OPT = ∠OQT = 90° (tangent ⊥ radius);</li>
+  <li>TP = TQ (equal tangents) and OP = OQ (radii): two pairs of equal adjacent sides, so it is a <b>kite</b>;</li>
+  <li>OT as a line of symmetry: it bisects ∠PTQ and ∠POQ.</li>
+</ul>
+
+<h2>2. The key result (NCERT Ex 10.2, Q10)</h2>
+<p><b>Prove that the angle between the two tangents drawn from an external point to a circle is supplementary to the angle subtended by the line-segment joining the points of contact at the centre.</b></p>
+<div class="reveal">
+  <div class="st">Let TP and TQ be the tangents from T, touching at P and Q. We must prove ∠PTQ + ∠POQ = 180°.</div>
+  <div class="st">∠OPT = 90° and ∠OQT = 90° (tangent ⊥ radius, Theorem 10.1).</div>
+  <div class="st">The angles of quadrilateral OPTQ add to 360°: ∠PTQ + ∠OPT + ∠POQ + ∠OQT = 360°.</div>
+  <div class="st">∠PTQ + 90° + ∠POQ + 90° = 360°, so <b>∠PTQ + ∠POQ = 180°</b>. ∎</div>
+</div>
+<div class="box tip"><span class="label">Every angle from one angle</span>
+<p>Call the angle between the tangents ∠PTQ = θ. Then:</p>
+<table>
+  <tbody>
+    <tr><td>∠POQ (at the centre)</td><td><b>180° − θ</b></td></tr>
+    <tr><td>∠OTP = ∠OTQ (OT bisects)</td><td><b>θ/2</b></td></tr>
+    <tr><td>∠POT = ∠QOT (OT bisects)</td><td><b>90° − θ/2</b></td></tr>
+    <tr><td>∠TPQ = ∠TQP (isosceles ΔTPQ)</td><td><b>90° − θ/2</b></td></tr>
+    <tr><td>∠OPQ = ∠OQP (isosceles ΔOPQ)</td><td><b>θ/2</b></td></tr>
+  </tbody>
+</table></div>
+
+<div class="tool" id="ang">
+  <div class="lab-tag">Know one angle? Get them all</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">
+    <select id="ang-k" style="font-size:16px;padding:5px">
+      <option value="T">∠PTQ (between the tangents)</option>
+      <option value="O">∠POQ (at the centre)</option>
+      <option value="OPQ">∠OPQ</option>
+      <option value="TPQ">∠TPQ</option>
+      <option value="POT">∠POT</option>
+    </select> = <input id="ang-v" value="80" style="width:64px">°
+    <button class="tbtn" id="ang-go" style="font-size:16px;padding:8px 16px">Find all</button><div class="err" id="ang-e"></div>
+  </div>
+  <div class="pick" id="ang-q"></div>
+  <div id="ang-g" style="margin:8px 0;max-width:380px"></div>
+  <div class="obs" id="ang-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<p><b>NCERT Ex 10.2, Q2. TP and TQ are tangents to a circle with centre O, and ∠POQ = 110°. Then ∠PTQ = (A) 60° (B) 70° (C) 80° (D) 90°.</b></p>
+<div class="reveal"><div class="st">∠PTQ = 180° − 110° = <b>70°, option (B)</b>.</div></div>
+<p><b>NCERT Ex 10.2, Q3. Tangents PA and PB from P are inclined to each other at 80°. Then ∠POA = (A) 50° (B) 60° (C) 70° (D) 80°.</b></p>
+<div class="reveal">
+  <div class="st">∠AOB = 180° − 80° = 100°.</div>
+  <div class="st">OP bisects ∠AOB (ΔOAP ≅ ΔOBP), so ∠POA = <b>50°, option (A)</b>.</div>
+</div>
+
+<h2>3. NCERT Example 2: ∠PTQ = 2∠OPQ</h2>
+<p><b>Two tangents TP and TQ are drawn to a circle with centre O from an external point T. Prove that ∠PTQ = 2∠OPQ.</b></p>
+<div class="reveal">
+  <div class="st">Let ∠PTQ = θ.</div>
+  <div class="st">TP = TQ (Theorem 10.2), so ΔTPQ is isosceles and ∠TPQ = ∠TQP = ½(180° − θ) = 90° − θ/2.</div>
+  <div class="st">∠OPT = 90° (Theorem 10.1). So ∠OPQ = ∠OPT − ∠TPQ = 90° − (90° − θ/2) = θ/2.</div>
+  <div class="st">Hence ∠PTQ = θ = 2∠OPQ. ∎</div>
+</div>
+
+<h2>4. Parallel tangents cut by a third tangent (NCERT Ex 10.2, Q9)</h2>
+<p><b>XY and X′Y′ are two parallel tangents to a circle with centre O, and another tangent AB, touching at C, meets XY at A and X′Y′ at B. Prove that ∠AOB = 90°.</b></p>
+<div id="g-q9" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">Let XY touch at P and X′Y′ touch at Q. Join OP, OQ, OC. (P, O, Q lie on one diameter, because tangents at the ends of a diameter are the parallel pair.)</div>
+  <div class="st">From A, the tangents AP and AC are equal, so ΔOPA ≅ ΔOCA (SSS: OP = OC, AP = AC, OA common). Hence <b>∠POA = ∠COA</b>.</div>
+  <div class="st">From B similarly: ΔOQB ≅ ΔOCB, so <b>∠QOB = ∠COB</b>.</div>
+  <div class="st">POQ is a straight line, so ∠POA + ∠COA + ∠COB + ∠QOB = 180°, i.e. 2∠COA + 2∠COB = 180°.</div>
+  <div class="st">∠COA + ∠COB = 90°, that is <b>∠AOB = 90°</b>. ∎</div>
+</div>
+
+<h2>5. NCERT Ex 10.2, Q13</h2>
+<p><b>Prove that opposite sides of a quadrilateral circumscribing a circle subtend supplementary angles at the centre.</b></p>
+<div id="g-q13" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">Let ABCD circumscribe a circle with centre O, touching AB, BC, CD, DA at P, Q, R, S. Join O to A, B, C, D and to P, Q, R, S.</div>
+  <div class="st">At each vertex the two tangents are equal and give a pair of congruent triangles (as in Q9). So OA bisects ∠SOP, OB bisects ∠POQ, OC bisects ∠QOR, OD bisects ∠ROS. The eight small angles at O pair up:</div>
+  <div class="st">∠1 = ∠2 (around A), ∠3 = ∠4 (B), ∠5 = ∠6 (C), ∠7 = ∠8 (D), where ∠1, ∠2 lie on either side of OA, and so on.</div>
+  <div class="st">All eight add to 360°: 2(∠2 + ∠3 + ∠6 + ∠7) = 360°, so ∠2 + ∠3 + ∠6 + ∠7 = 180°.</div>
+  <div class="st">But ∠2 + ∠3 = ∠AOB and ∠6 + ∠7 = ∠COD. So <b>∠AOB + ∠COD = 180°</b>. In the same way ∠BOC + ∠AOD = 180°. ∎</div>
+</div>
+<p>(Number the angles going round: ∠1 between OS and OA, ∠2 between OA and OP, ∠3 between OP and OB, ∠4 between OB and OQ, ∠5 between OQ and OC, ∠6 between OC and OR, ∠7 between OR and OD, ∠8 between OD and OS.)</p>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="d" data-why="∠PTQ + ∠POQ = 180°, so ∠POQ = 180° − 50° = 130°.">
+  <p>1. The tangents from T make ∠PTQ = 50°. The angle ∠POQ at the centre is</p>
+  <button data-k="a">(a) 50°</button>
+  <button data-k="b">(b) 100°</button>
+  <button data-k="c">(c) 40°</button>
+  <button data-k="d">(d) 130°</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="∠PTQ = 2∠OPQ = 2 × 25° = 50° (Example 2).">
+  <p>2. If ∠OPQ = 25° in the tangent figure, then ∠PTQ =</p>
+  <button data-k="a">(a) 65°</button>
+  <button data-k="b">(b) 50°</button>
+  <button data-k="c">(c) 130°</button>
+  <button data-k="d">(d) 25°</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="∠TPQ = 90° − θ/2 = 90° − 30° = 60°. With ∠PTQ = 60° all three angles are 60°: equilateral.">
+  <p>3. If the tangents from T make ∠PTQ = 60°, the triangle TPQ is</p>
+  <button data-k="a">(a) equilateral</button>
+  <button data-k="b">(b) right-angled</button>
+  <button data-k="c">(c) scalene</button>
+  <button data-k="d">(d) obtuse-angled</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Taking ∠POQ = ∠PTQ.</b> They are supplementary, not equal.</p>
+<p><b>Forgetting to halve</b> when the question asks for ∠POT or ∠OTP (Q3): OT cuts the angles in half.</p>
+<p><b>Mixing ∠TPQ and ∠OPQ.</b> ∠TPQ is between the tangent and the chord PQ; ∠OPQ is between the radius and the chord. They add to 90°.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>∠PTQ + ∠POQ = 180°.</li>
+  <li>OT bisects both ∠PTQ and ∠POQ.</li>
+  <li>∠PTQ = 2∠OPQ.</li>
+  <li>Between two parallel tangents, any third tangent subtends 90° at the centre.</li>
+  <li>Opposite sides of a circumscribed quadrilateral subtend supplementary angles at the centre.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Tangents from T touch a circle with centre O at P and Q, and ∠POQ = 120°. Find ∠PTQ and ∠TPQ.</summary>
+<div class="ans">∠PTQ = 60°; ∠TPQ = 90° − 30° = 60° (ΔTPQ is equilateral).</div></details>
+<details><summary><span class="q-num">Q2.</span>In the tangent figure, ∠OTP = 35°. Find ∠POQ.</summary>
+<div class="ans">∠PTQ = 70°, so ∠POQ = <b>110°</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>If the angle between two tangents from a point is 90° and the radius is 5 cm, find the length of each tangent.</summary>
+<div class="ans">∠POQ = 90° and all four angles of OPTQ are 90°, with OP = OQ: OPTQ is a square. Each tangent = <b>5 cm</b>.</div></details>

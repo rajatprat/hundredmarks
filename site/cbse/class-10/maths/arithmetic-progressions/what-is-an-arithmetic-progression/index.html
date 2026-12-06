@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is an Arithmetic Progression (AP)? Class 10 Maths · CBSE | hundredmarks</title>
+<meta name="description" content="What an arithmetic progression is, with real-life patterns, first term a, common difference d (positive, negative or zero) and the general form.">
+<link rel="canonical" href="https://hundredmarks.com/cbse/class-10/maths/arithmetic-progressions/what-is-an-arithmetic-progression">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What is an Arithmetic Progression (AP)? Class 10 Maths · CBSE | hundredmarks">
+<meta property="og:description" content="What an arithmetic progression is, with real-life patterns, first term a, common difference d (positive, negative or zero) and the general form.">
+<meta property="og:url" content="https://hundredmarks.com/cbse/class-10/maths/arithmetic-progressions/what-is-an-arithmetic-progression">
+<meta property="og:site_name" content="hundredmarks">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "What is an Arithmetic Progression?", "description": "What an arithmetic progression is, with real-life patterns, first term a, common difference d (positive, negative or zero) and the general form.", "educationalLevel": "CBSE Class 10", "learningResourceType": "Study notes", "inLanguage": "en-IN", "teaches": ["Patterns in daily life: adding, multiplying, squaring", "Definition of an AP and its common difference d", "d can be positive, negative or zero", "General form a, a + d, a + 2d, …", "Finite and infinite APs", "Writing an AP from a and d (NCERT Ex 5.1 Q1, Q2)"], "url": "https://hundredmarks.com/cbse/class-10/maths/arithmetic-progressions/what-is-an-arithmetic-progression", "isPartOf": {"@type": "Course", "name": "Class 10 Maths – Arithmetic Progressions"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hundredmarks.com/"}, {"@type": "ListItem", "position": 2, "name": "CBSE", "item": "https://hundredmarks.com/cbse"}, {"@type": "ListItem", "position": 3, "name": "Class 10", "item": "https://hundredmarks.com/cbse/class-10"}, {"@type": "ListItem", "position": 4, "name": "Maths", "item": "https://hundredmarks.com/cbse/class-10/maths"}, {"@type": "ListItem", "position": 5, "name": "Arithmetic Progressions", "item": "https://hundredmarks.com/cbse/class-10/maths/arithmetic-progressions"}, {"@type": "ListItem", "position": 6, "name": "What is an Arithmetic Progression?", "item": "https://hundredmarks.com/cbse/class-10/maths/arithmetic-progressions/what-is-an-arithmetic-progression"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is an arithmetic progression?", "acceptedAnswer": {"@type": "Answer", "text": "A list of numbers in which every term after the first is obtained by adding the same fixed number to the term before it. That fixed number is called the common difference d."}}, {"@type": "Question", "name": "Can the common difference of an AP be negative or zero?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If d is negative the terms decrease (100, 70, 40, …); if d is 0 all terms are equal (3, 3, 3, …). Both are APs."}}, {"@type": "Question", "name": "What is the general form of an AP?", "acceptedAnswer": {"@type": "Answer", "text": "a, a + d, a + 2d, a + 3d, …, where a is the first term and d is the common difference."}}]}]}</script>
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=cee9438dd849"></script></head>
+<body>
+
+<header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a class="nav-cta" href="/cbse/class-10">Class 10</a></nav></header>
+
+<div class="wrap">
+
+<aside>
+  <nav aria-label="Chapter sections">
+    <h2><a href="/cbse/class-10/maths/arithmetic-progressions" style="color:inherit;text-decoration:none">Chapter 5 · Arithmetic Progressions</a></h2>
+    <ol>
+      <li><a class="here" aria-current="page" href="/cbse/class-10/maths/arithmetic-progressions/what-is-an-arithmetic-progression">What is an AP?</a></li>
+      <li><a href="/cbse/class-10/maths/arithmetic-progressions/how-to-check-an-ap-common-difference">Checking an AP</a></li>
+      <li><a href="/cbse/class-10/maths/arithmetic-progressions/nth-term-of-an-ap">nth term: aₙ = a + (n − 1)d</a></li>
+      <li><a href="/cbse/class-10/maths/arithmetic-progressions/nth-term-problems-ap">nth-term problem types</a></li>
+      <li><a href="/cbse/class-10/maths/arithmetic-progressions/sum-of-first-n-terms-of-an-ap">Sum of n terms: Sₙ</a></li>
+      <li><a href="/cbse/class-10/maths/arithmetic-progressions/sum-of-ap-problems">Sum problem types</a></li>
+      <li><a href="/cbse/class-10/maths/arithmetic-progressions/ap-word-problems">Word problems (real life)</a></li>
+      <li><a href="/cbse/class-10/maths/arithmetic-progressions/ncert-solutions">NCERT solutions</a></li>
+      <li><a href="/cbse/class-10/maths/arithmetic-progressions/chapter-test">Chapter test (with marking scheme)</a></li>
+    </ol>
+    <h2 class="other-h">Other chapters</h2>
+    <ul class="other-ch"><li><a href="/cbse/class-10/maths/real-numbers">Chapter 1: Real Numbers</a></li><li><a href="/cbse/class-10/maths/polynomials">Chapter 2: Polynomials</a></li><li><a href="/cbse/class-10/maths/pair-of-linear-equations-in-two-variables">Chapter 3: Pair of Linear Equations in Two Variables</a></li><li><a href="/cbse/class-10/maths/quadratic-equations">Chapter 4: Quadratic Equations</a></li><li><a href="/cbse/class-10/maths/triangles">Chapter 6: Triangles</a></li><li><a href="/cbse/class-10/maths/coordinate-geometry">Chapter 7: Coordinate Geometry</a></li><li><a href="/cbse/class-10/maths/introduction-to-trigonometry">Chapter 8: Introduction to Trigonometry</a></li><li><a href="/cbse/class-10/maths/some-applications-of-trigonometry">Chapter 9: Some Applications of Trigonometry</a></li><li><a href="/cbse/class-10/maths/circles">Chapter 10: Circles</a></li></ul>
+  </nav>
+</aside>
+
+<main>
+<article data-equation-kind="maths"><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-10">Class 10</a> / <a href="/cbse/class-10/maths">Maths</a> · Chapter 5</div>
+
+<div class="crumbs"><a href="/cbse/class-10/maths">Class 10 Maths</a> › <a href="/cbse/class-10/maths/arithmetic-progressions">Chapter 5: Arithmetic Progressions</a> › What is an AP?</div>
+
+<h1>What is an Arithmetic Progression?</h1>
+<p class="sub">Class 10 Maths · Chapter 5 · Section 1 of 9 · about 14 minutes to read</p>
+
+<p>Look around and you will find numbers that follow a rule: a salary that rises by the same amount every year, the rungs of a ladder that get shorter by the same length, savings that grow by a fixed amount each month. This chapter studies the simplest such rule: <b>add the same number every time</b>.</p>
+
+<h2>1. Patterns in daily life</h2>
+<p>Read each list and ask: <b>how do I get the next number from the one before?</b></p>
+<div class="tscroll"><table>
+  <thead><tr><th>Situation</th><th>Numbers</th><th>Rule</th></tr></thead>
+  <tbody>
+    <tr><td>Reena's salary: starts at ₹8000, rises by ₹500 every year</td><td>8000, 8500, 9000, …</td><td><b>add 500</b></td></tr>
+    <tr><td>Ladder rungs: bottom rung 45 cm, each one 2 cm shorter</td><td>45, 43, 41, …, 31</td><td><b>add −2</b></td></tr>
+    <tr><td>Shakila's money box: ₹100 at age 1, then ₹50 more each birthday</td><td>100, 150, 200, 250, …</td><td><b>add 50</b></td></tr>
+    <tr><td>Savings that become <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>5</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{5}{4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">5</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span> of themselves every 3 years</td><td>10000, 12500, 15625, …</td><td>multiply by <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>5</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{5}{4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">5</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></td></tr>
+    <tr><td>Unit squares in squares of side 1, 2, 3, …</td><td>1, 4, 9, 16, …</td><td>squares of 1, 2, 3, …</td></tr>
+    <tr><td>Pairs of rabbits each month</td><td>1, 1, 2, 3, 5, 8, …</td><td>add the two before</td></tr>
+  </tbody>
+</table></div>
+<p>Only the first three follow the rule "<b>add a fixed number</b>". Those are the lists this chapter is about.</p>
+
+<h2>2. The definition</h2>
+<div class="box def"><span class="label">Arithmetic progression (AP)</span>
+<p>An <b>arithmetic progression</b> is a list of numbers in which each term (except the first) is obtained by <b>adding a fixed number</b> to the term before it.</p>
+<p>The fixed number is called the <b>common difference</b>, written <b>d</b>. Each number in the list is called a <b>term</b>.</p></div>
+<p>Why "common difference"? Because the <b>difference</b> between any term and the one before it is the same, it is <b>common</b> to every pair:</p>
+<div class="big-eq typeset-equation"><span class="math-line"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>d</mi><mo>=</mo><msub><mi>a</mi><mn>2</mn></msub><mo>−</mo><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><msub><mi>a</mi><mn>3</mn></msub><mo>−</mo><msub><mi>a</mi><mn>2</mn></msub><mo>=</mo><msub><mi>a</mi><mn>4</mn></msub><mo>−</mo><msub><mi>a</mi><mn>3</mn></msub><mo>=</mo><mo>…</mo></mrow><annotation encoding="application/x-tex">d = a_{2} - a_{1} = a_{3} - a_{2} = a_{4} - a_{3} = \ldots </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.123em;"></span><span class="minner">…</span></span></span></span></span></span></div>
+<p>Here <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">a_{1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> means the 1st term, <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">a_{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> the 2nd term, and so on; <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">a_{n}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> is the nth term.</p>
+
+<h3>d can be positive, negative or zero</h3>
+<div class="tscroll"><table>
+  <thead><tr><th>AP</th><th>d</th><th>What happens</th></tr></thead>
+  <tbody>
+    <tr><td>1, 2, 3, 4, …</td><td>1</td><td>terms increase</td></tr>
+    <tr><td>100, 70, 40, 10, …</td><td>−30</td><td>terms decrease</td></tr>
+    <tr><td>−3, −2, −1, 0, …</td><td>1</td><td>negative terms are fine</td></tr>
+    <tr><td>3, 3, 3, 3, …</td><td>0</td><td>all terms equal: still an AP</td></tr>
+    <tr><td>−1.0, −1.5, −2.0, −2.5, …</td><td>−0.5</td><td>decimals are fine</td></tr>
+  </tbody>
+</table></div>
+
+<h2>3. The general form</h2>
+<p>If the first term is a and the common difference is d, then each term is d more than the one before:</p>
+<div class="reveal">
+  <div class="st">1st term: <b>a</b></div>
+  <div class="st">2nd term: a + d</div>
+  <div class="st">3rd term: (a + d) + d = <b>a + 2d</b></div>
+  <div class="st">4th term: (a + 2d) + d = <b>a + 3d</b></div>
+  <div class="st">So every AP looks like <b>a, a + d, a + 2d, a + 3d, …</b> This is the <b>general form</b> of an AP.</div>
+</div>
+<p>To know an AP completely you need <b>both</b> a and d. With a = 6 alone you can't tell 6, 9, 12, … (d = 3) from 6, 3, 0, … (d = −3). With d = 3 alone you can't tell 6, 9, 12, … from 1, 4, 7, …</p>
+
+<div class="tool" id="bd">
+  <div class="lab-tag">AP builder · choose a and d (fractions and decimals allowed)</div>
+  <div class="inrow" style="gap:8px;align-items:center">a = <input id="bd-a" value="6" style="width:70px"> d = <input id="bd-d" value="3" style="width:70px"> terms: <input id="bd-n" value="8" style="width:56px">
+    <button class="tbtn" id="bd-go" style="font-size:16px;padding:8px 16px">Build</button><div class="err" id="bd-e"></div></div>
+  <div class="pick" id="bd-q"></div>
+  <div class="obs" id="bd-o" aria-live="polite" style="line-height:1.9"></div>
+  <div id="bd-g" style="margin-top:8px"></div>
+</div>
+<p>Notice in the picture: the tops of the bars always rise (or fall) by the <b>same step</b>. They lie on a straight line. That is the visual signature of an AP.</p>
+
+<h2>4. Finite and infinite APs</h2>
+<div class="tscroll"><table>
+  <thead><tr><th></th><th>Finite AP</th><th>Infinite AP</th></tr></thead>
+  <tbody>
+    <tr><td>Number of terms</td><td>limited; there is a <b>last term</b> (written l)</td><td>goes on forever; no last term</td></tr>
+    <tr><td>Example</td><td>Prizes for Classes I to XII: 200, 250, …, 750</td><td>1, 2, 3, 4, …</td></tr>
+    <tr><td>Written as</td><td>ends with a number: …, 750</td><td>ends with dots: …</td></tr>
+  </tbody>
+</table></div>
+<p>More finite APs from real life: heights in a queue 147, 148, …, 157 cm; a loan balance 950, 900, 850, …, 50 (paying ₹50 each month); savings 50, 100, …, 500 (₹50 a month for 10 months).</p>
+
+<h2>5. NCERT Exercise 5.1, Q1 and Q2</h2>
+<p><b>Q1. Does each list form an AP? Why?</b></p>
+<p><b>(i) Taxi fare after each km: ₹15 for the first km, ₹8 for each additional km.</b></p>
+<div class="reveal"><div class="st">Fares: 15, 23, 31, 39, … Each is 8 more than the one before: <b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>P</mi><mo separator="true">,</mo><mi>d</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">AP, d = 8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span></span></b>.</div></div>
+<p><b>(ii) Air left in a cylinder when a pump removes <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span> of the remaining air each time.</b></p>
+<div class="reveal"><div class="st">Start with x. Each time <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{3}{4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span> of the air is left: x, <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>3</mn><mi>x</mi></mrow><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{3x}{4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span><span class="mord mathnormal mtight">x</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>9</mn><mi>x</mi></mrow><mn>16</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{9x}{16}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">16</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">9</span><span class="mord mathnormal mtight">x</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, …</div><div class="st">Differences: <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>3</mn><mi>x</mi></mrow><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{3x}{4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span><span class="mord mathnormal mtight">x</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span> − x = −<span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>x</mi><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{x}{4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0404em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6954em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">x</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, but <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>9</mn><mi>x</mi></mrow><mn>16</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{9x}{16}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">16</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">9</span><span class="mord mathnormal mtight">x</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span> − <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>3</mn><mi>x</mi></mrow><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{3x}{4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span><span class="mord mathnormal mtight">x</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span> = −<span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>3</mn><mi>x</mi></mrow><mn>16</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{3x}{16}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">16</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span><span class="mord mathnormal mtight">x</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>. Not equal: <b>not an AP</b> (each term is multiplied by <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{3}{4}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, not increased by a fixed amount).</div></div>
+<p><b>(iii) Cost of digging a well after every metre: ₹150 for the first metre, rising by ₹50 for each further metre.</b></p>
+<div class="reveal"><div class="st">Cost after 1 m, 2 m, 3 m: 150, 200, 250, … <b><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>P</mi><mo separator="true">,</mo><mi>d</mi><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">AP, d = 50</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">50</span></span></span></span></span></b>.</div></div>
+<p><b>(iv) Money in an account each year when ₹10000 is deposited at 8% compound interest.</b></p>
+<div class="reveal"><div class="st">10000, 10000(1.08), 10000(1.08)², …, i.e. 10800, 11664, … Differences 800, 864, … are not equal: <b>not an AP</b> (compound interest multiplies).</div></div>
+<p><b>Q2. Write the first four terms of the AP.</b></p>
+<div class="tscroll"><table>
+  <thead><tr><th></th><th>a, d</th><th>First four terms</th></tr></thead>
+  <tbody>
+    <tr><td>(i)</td><td><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>10</mn><mo separator="true">,</mo><mi>d</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">a = 10, d = 10</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">10</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span></span></td><td>10, 20, 30, 40</td></tr>
+    <tr><td>(ii)</td><td><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mo>−</mo><mn>2</mn><mo separator="true">,</mo><mi>d</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a = -2, d = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">−</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span></span></td><td>−2, −2, −2, −2</td></tr>
+    <tr><td>(iii)</td><td><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>4</mn><mo separator="true">,</mo><mi>d</mi><mo>=</mo><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">a = 4, d = -3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">3</span></span></span></span></span></td><td>4, 1, −2, −5</td></tr>
+    <tr><td>(iv)</td><td><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mo>−</mo><mn>1</mn><mo separator="true">,</mo><mi>d</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">a = -1, d = \frac{1}{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">−</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></td><td><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>1</mn><mo separator="true">,</mo><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo separator="true">,</mo><mn>0</mn><mo separator="true">,</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">-1, -\frac{1}{2}, 0, \frac{1}{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord">−</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">−</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></td></tr>
+    <tr><td>(v)</td><td><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mo>−</mo><mn>1.25</mn><mo separator="true">,</mo><mi>d</mi><mo>=</mo><mo>−</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">a = -1.25, d = -0.25</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">−</span><span class="mord">1.25</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">0.25</span></span></span></span></span></td><td>−1.25, −1.50, −1.75, −2.00</td></tr>
+  </tbody>
+</table></div>
+<p>Use the AP builder above to check each row.</p>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="Each term is 4 less than the one before: 11 − 15 = 7 − 11 = 3 − 7 = −4.">
+  <p>1. Which list is an AP?</p>
+  <button data-k="a">(a) 2, 4, 8, 16, …</button>
+  <button data-k="b">(b) 1, 4, 9, 16, …</button>
+  <button data-k="c">(c) 15, 11, 7, 3, …</button>
+  <button data-k="d">(d) 1, 1, 2, 3, 5, …</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="a = −5, d = 4: −5, −1, 3, 7. Each step adds 4.">
+  <p>2. The first four terms of the AP with a = −5, d = 4 are</p>
+  <button data-k="a">(a) −5, −9, −13, −17</button>
+  <button data-k="b">(b) −5, −1, 3, 7</button>
+  <button data-k="c">(c) 4, −1, −6, −11</button>
+  <button data-k="d">(d) −5, −20, −80, −320</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="A constant list such as 7, 7, 7, … has d = 0 and is an AP.">
+  <p>3. The list 7, 7, 7, 7, … is</p>
+  <button data-k="a">(a) an AP with d = 0</button>
+  <button data-k="b">(b) not an AP, as nothing is added</button>
+  <button data-k="c">(c) an AP with d = 7</button>
+  <button data-k="d">(d) an AP with d = 1</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Thinking d must be positive.</b> d can be negative (terms fall) or zero (all terms equal).</p>
+<p><b>Calling any pattern an AP.</b> Doubling (2, 4, 8, …) and squaring (1, 4, 9, …) are patterns, but not APs: the differences are not equal.</p>
+<p><b>Compound interest is not an AP</b>; simple interest is (you will see why on the nth-term page).</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>AP: each term = previous term + d (a fixed number).</li>
+  <li>d = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">a_{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> − <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">a_{1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">a_{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> − <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">a_{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> = …; it can be positive, negative or zero.</li>
+  <li>General form: a, a + d, a + 2d, a + 3d, …</li>
+  <li>You need both a and d to know an AP.</li>
+  <li>Finite AP: has a last term l. Infinite AP: no last term.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Write the first five terms of the AP with a = 7 and d = −4.</summary>
+<div class="ans"><b>7, 3, −1, −5, −9</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>Write the first four terms of the AP with a = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, d = <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>.</summary>
+<div class="ans"><span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{2}{3}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>5</mn><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{5}{6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">5</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span> (that is <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>2</mn><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{2}{6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>3</mn><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{3}{6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">3</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>4</mn><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{4}{6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">4</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>, <span class="inline-math"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>5</mn><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{5}{6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1901em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">5</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span>).</div></details>
+<details><summary><span class="q-num">Q3.</span>A plant is 12 cm tall and grows 1.5 cm every week. Write its heights for the first four weeks. Is it an AP?</summary>
+<div class="ans">13.5, 15, 16.5, 18 cm (after weeks 1–4). Each is 1.5 more: <b>yes, AP with d = 1.5</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>A ball bounces to half its previous height each time, starting from 8 m. Do the heights form an AP?</summary>
+<div class="ans">8, 4, 2, 1, … Differences −4, −2, −1 are not equal: <b>not an AP</b>.</div></details>
+<details><summary><span class="q-num">Q5.</span>The first term of an AP is p and the common difference is −q. Write its first three terms.</summary>
+<div class="ans"><b>p, p − q, p − 2q</b>.</div></details>
+
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>What is an arithmetic progression?</summary><div class="ans">A list of numbers in which every term after the first is obtained by adding the same fixed number to the term before it. That fixed number is called the common difference d.</div></details>
+<details><summary>Can the common difference of an AP be negative or zero?</summary><div class="ans">Yes. If d is negative the terms decrease (100, 70, 40, …); if d is 0 all terms are equal (3, 3, 3, …). Both are APs.</div></details>
+<details><summary>What is the general form of an AP?</summary><div class="ans">a, a + d, a + 2d, a + 3d, …, where a is the first term and d is the common difference.</div></details>
+</div>
+
+<nav class="next" aria-label="Section navigation">
+  <a href="/cbse/class-10/maths/arithmetic-progressions"><small>Back to</small><b>Chapter 5 overview</b></a>
+  <a class="right" href="/cbse/class-10/maths/arithmetic-progressions/how-to-check-an-ap-common-difference"><small>Next section</small><b>Checking an AP →</b></a>
+</nav>
+
+</article>
+</main>
+</div>
+<script>
+/* hundredmarks – maths helpers. Everything responds to the student; nothing moves on its own. */
+function $(id){return document.getElementById(id);}
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t;}return a;}
+function lcm(a,b){return a/gcd(a,b)*b;}
+function isPrime(n){if(n<2||n%1)return false;for(var d=2;d*d<=n;d++)if(n%d===0)return false;return true;}
+/* {2:3,3:2,5:1} for 360 */
+function factorize(n){var f={},d=2;while(n>1&&d*d<=n){while(n%d===0){f[d]=(f[d]||0)+1;n/=d;}d++;}if(n>1)f[n]=(f[n]||0)+1;return f;}
+function primeList(n){var f=factorize(n),o=[];Object.keys(f).map(Number).sort(function(a,b){return a-b;}).forEach(function(p){for(var i=0;i<f[p];i++)o.push(p);});return o;}
+var SUP='⁰¹²³⁴⁵⁶⁷⁸⁹';
+function sup(k){return String(k).split('').map(function(c){return SUP[+c];}).join('');}
+/* "2³ × 3² × 5" */
+function powStr(f){var ks=Object.keys(f).map(Number).sort(function(a,b){return a-b;});if(!ks.length)return '1';return ks.map(function(p){return f[p]>1?p+sup(f[p]):String(p);}).join(' × ');}
+function fmtN(n){return n.toLocaleString('en-IN');}
+function readInt(id,lo,hi){var v=($(id).value||'').replace(/[, ]/g,'');if(!/^\d+$/.test(v))return null;v=+v;return(v>=lo&&v<=hi)?v:null;}
+
+/* Step-by-step reveal: <div class="reveal"><div class="st">…</div>…</div> */
+(function(){
+  document.querySelectorAll('.reveal').forEach(function(box){
+    var st=[].slice.call(box.querySelectorAll(':scope > .st'));if(!st.length)return;
+    var shown=1;
+    var bar=document.createElement('div');bar.className='rv-bar';
+    var b1=document.createElement('button');b1.className='tbtn';b1.type='button';
+    var b2=document.createElement('button');b2.className='tbtn';b2.type='button';b2.textContent='Show all steps';
+    var b3=document.createElement('button');b3.className='tbtn';b3.type='button';b3.textContent='Start again';
+    bar.appendChild(b1);bar.appendChild(b2);bar.appendChild(b3);box.appendChild(bar);
+    function upd(){st.forEach(function(e,i){e.hidden=i>=shown;});var left=st.length-shown;
+      b1.textContent=left?'Show next step ('+left+' left)':'All steps shown';b1.disabled=!left;b2.hidden=!left;b3.hidden=shown<2;}
+    b1.onclick=function(){if(shown<st.length){shown++;upd();}};
+    b2.onclick=function(){shown=st.length;upd();};
+    b3.onclick=function(){shown=1;upd();};
+    upd();
+  });
+})();
+
+/* Quick-check multiple choice: <div class="mcq" data-ans="b"><p>Q</p><button data-k="a">…</button>…<div class="fb"></div></div> */
+(function(){
+  document.querySelectorAll('.mcq').forEach(function(q){
+    var fb=q.querySelector('.fb'),ans=q.getAttribute('data-ans');
+    q.querySelectorAll('button[data-k]').forEach(function(b){
+      b.type='button';
+      b.onclick=function(){
+        q.querySelectorAll('button[data-k]').forEach(function(x){x.classList.remove('right','wrong');});
+        var ok=b.getAttribute('data-k')===ans;b.classList.add(ok?'right':'wrong');
+        if(ok)q.querySelector('button[data-k="'+ans+'"]').classList.add('right');
+        fb.innerHTML=(ok?'<span class="ok">Correct.</span> ':'<span class="bad">Not quite. Try again.</span> ')+(ok?(q.getAttribute('data-why')||''):'');
+      };
+    });
+  });
+})();
+
+/* Factor tree SVG. Splits by the smallest prime each time (left leaf = prime). */
+function factorTreeSVG(n,maxDepth){
+  var nodes=[],x0=40,dx=56,dy=58,depth=0,cur=n,y=28;
+  var s='',x=x0+40;
+  var steps=[];while(cur>1&&!isPrime(cur)&&steps.length<(maxDepth||99)){var p=primeList(cur)[0];steps.push([cur,p,cur/p]);cur=cur/p;}
+  var W=Math.max(260,x0+80+dx*(steps.length+1)),H=y+dy*(steps.length)+40;
+  var cx=x0+20;
+  function circ(cx,cy,v,prime){var w=Math.max(30,String(v).length*10+14);
+    return '<rect x="'+(cx-w/2)+'" y="'+(cy-15)+'" width="'+w+'" height="30" rx="15" fill="'+(prime?'#e8f5e9':'#fff')+'" stroke="'+(prime?'#2e7d32':'#9aa0ad')+'" stroke-width="1.6"/><text x="'+cx+'" y="'+(cy+5)+'" text-anchor="middle" font-size="15" font-weight="800" fill="'+(prime?'#2e7d32':'#1f2430')+'">'+fmtN(v)+'</text>';}
+  var px=cx+60,py=y;
+  s+=circ(px,py,n,isPrime(n));
+  steps.forEach(function(t,i){var ly=py+dy,lx=px-50,rx=px+50;
+    s+='<line x1="'+px+'" y1="'+(py+15)+'" x2="'+lx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/><line x1="'+px+'" y1="'+(py+15)+'" x2="'+rx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/>';
+    s+=circ(lx,ly,t[1],true)+circ(rx,ly,t[2],isPrime(t[2])||t[2]===1);
+    px=rx;py=ly;});
+  W=Math.max(W,px+60);
+  return {svg:'<svg viewBox="0 0 '+W+' '+(py+30)+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif" role="img" aria-label="Factor tree of '+n+'">'+s+'</svg>',steps:steps};
+}
+
+/* Graph of y = f(x). o: {xmin,xmax,ymin,ymax,W,H,marks:[[x,y,label]],color,label,grid:true} */
+function plotSVG(fns,o){
+  o=o||{};var xmin=o.xmin==null?-5:o.xmin,xmax=o.xmax==null?5:o.xmax,ymin=o.ymin==null?-5:o.ymin,ymax=o.ymax==null?5:o.ymax;
+  var W=o.W||420,H=o.H||300,pad=18;
+  function X(x){return pad+(x-xmin)/(xmax-xmin)*(W-2*pad);}
+  function Y(y){return H-pad-(y-ymin)/(ymax-ymin)*(H-2*pad);}
+  var s='<rect x="0" y="0" width="'+W+'" height="'+H+'" fill="#fff"/>';
+  if(o.grid!==false){for(var gx=Math.ceil(xmin);gx<=xmax;gx++)s+='<line x1="'+X(gx)+'" y1="'+Y(ymin)+'" x2="'+X(gx)+'" y2="'+Y(ymax)+'" stroke="#eef0f4"/>';
+    var st=(ymax-ymin)>24?5:1;for(var gy=Math.ceil(ymin/st)*st;gy<=ymax;gy+=st)s+='<line x1="'+X(xmin)+'" y1="'+Y(gy)+'" x2="'+X(xmax)+'" y2="'+Y(gy)+'" stroke="#eef0f4"/>';}
+  s+='<line x1="'+X(xmin)+'" y1="'+Y(0)+'" x2="'+X(xmax)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.4"/><line x1="'+X(0)+'" y1="'+Y(ymin)+'" x2="'+X(0)+'" y2="'+Y(ymax)+'" stroke="#1f2430" stroke-width="1.4"/>';
+  s+='<text x="'+(X(xmax)-4)+'" y="'+(Y(0)-6)+'" text-anchor="end" font-size="13" font-weight="800">x</text><text x="'+(X(0)+6)+'" y="'+(Y(ymax)+12)+'" font-size="13" font-weight="800">y</text>';
+  if(o.ticks){for(var tx=Math.ceil(xmin);tx<=xmax;tx++){if(!tx)continue;s+='<text x="'+X(tx)+'" y="'+(Y(0)+14)+'" text-anchor="middle" font-size="10" fill="#5b6272">'+String(tx).replace('-','−')+'</text>';}}
+  (Array.isArray(fns)?fns:[fns]).forEach(function(f,i){
+    var d='',pen=false,N=400;for(var k=0;k<=N;k++){var x=xmin+(xmax-xmin)*k/N,y=f(x);
+      if(!isFinite(y)||y>ymax+50||y<ymin-50){pen=false;continue;}
+      y=Math.max(ymin-1,Math.min(ymax+1,y));d+=(pen?'L':'M')+X(x).toFixed(1)+','+Y(y).toFixed(1);pen=true;}
+    s+='<path d="'+d+'" fill="none" stroke="'+((o.colors&&o.colors[i])||'#1d6fd6')+'" stroke-width="2.6" clip-path="url(#pc'+(o.id||'')+')"/>';});
+  (o.vlines||[]).forEach(function(v,i){if(v[0]<xmin||v[0]>xmax)return;s+='<line x1="'+X(v[0])+'" y1="'+Y(ymin)+'" x2="'+X(v[0])+'" y2="'+Y(ymax)+'" stroke="'+(v[1]||'#1d6fd6')+'" stroke-width="2.6"/>';});
+  (o.polys||[]).forEach(function(pg){s+='<polygon points="'+pg[0].map(function(p){return X(p[0])+','+Y(p[1]);}).join(' ')+'" fill="'+(pg[1]||'rgba(29,111,214,.18)')+'"/>';});
+  (o.marks||[]).forEach(function(m){s+='<circle cx="'+X(m[0])+'" cy="'+Y(m[1])+'" r="5.5" fill="#c62828" stroke="#fff" stroke-width="1.5"/>'+(m[2]?'<text x="'+X(m[0])+'" y="'+(Y(m[1])+(m[3]||-10))+'" text-anchor="middle" font-size="12" font-weight="800" fill="#c62828">'+m[2]+'</text>':'');});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(o.label||'graph')+'"><defs><clipPath id="pc'+(o.id||'')+'"><rect x="'+pad+'" y="'+pad+'" width="'+(W-2*pad)+'" height="'+(H-2*pad)+'"/></clipPath></defs>'+s+'</svg>';
+}
+/* real roots of ax^2+bx+c */
+function quadRoots(a,b,c){var D=b*b-4*a*c;if(Math.abs(D)<1e-9)return[-b/(2*a)];if(D<0)return[];var r=Math.sqrt(D);return[(-b-r)/(2*a),(-b+r)/(2*a)].sort(function(p,q){return p-q;});}
+/* nice number formatting: 1.5, −2, 0.333… */
+function nf(x){if(Math.abs(x)<1e-9)x=0;var r=Math.round(x*1000)/1000;var s=(Math.abs(r-x)>1e-9?'≈ ':'')+String(r);return s.replace('-','−');}
+/* fraction from decimal (small denominators) */
+function frac(x){if(Math.abs(x-Math.round(x))<1e-9)return String(Math.round(x)).replace('-','−');for(var q=2;q<=24;q++){var p=x*q;if(Math.abs(p-Math.round(p))<1e-9){return (p<0?'−':'')+Math.abs(Math.round(p))+'/'+q;}}return nf(x);}
+
+/* "x² − 3x − 4" from coefficients (numbers), variable v */
+function polyStr(cs,v){v=v||'x';var n=cs.length-1,out='';cs.forEach(function(c,i){var p=n-i;if(Math.abs(c)<1e-12)return;var a=Math.abs(c),s=out?(c<0?' − ':' + '):(c<0?'−':'');var num=(a===1&&p>0)?'':nf(a).replace('≈ ','');out+=s+num+(p>1?v+SUP_(p):p===1?v:'');});return out||'0';}
+function SUP_(p){return p===2?'²':p===3?'³':sup(p);}
+
+/* Exact fractions: Q(n,d) -> {n,d}; operations return reduced fractions */
+function Q(n,d){d=d==null?1:d;if(d<0){n=-n;d=-d;}var g=gcd(n,d)||1;return {n:n/g,d:d/g};}
+function Qp(t){t=String(t).trim().replace(/−/g,'-');var m=t.match(/^(-?\d+)(?:\.(\d+))?(?:\/(\d+))?$/);if(!m)return null;var n,d;if(m[2]){d=Math.pow(10,m[2].length);n=parseInt(m[1]+m[2],10);if(m[1][0]==='-'&&n>0)n=-n;}else{n=+m[1];d=1;}if(m[3])d*=+m[3];if(!d)return null;return Q(n,d);}
+function Qadd(a,b){return Q(a.n*b.d+b.n*a.d,a.d*b.d);}
+function Qsub(a,b){return Q(a.n*b.d-b.n*a.d,a.d*b.d);}
+function Qmul(a,b){return Q(a.n*b.n,a.d*b.d);}
+function Qdiv(a,b){return Q(a.n*b.d,a.d*b.n);}
+function Qz(a){return a.n===0;}
+function Qs(a){return (a.n<0?'−':'')+Math.abs(a.n)+(a.d===1?'':'/'+a.d);}
+/* term "3x", "−y", "(2/3)x" with sign handling; first=true omits leading + */
+function Qterm(c,v,first){if(Qz(c))return '';var neg=c.n<0,ab=Q(Math.abs(c.n),c.d),m=(ab.n===1&&ab.d===1&&v)?'':(ab.d===1?String(ab.n):'('+ab.n+'/'+ab.d+')');return (first?(neg?'−':''):(neg?' − ':' + '))+m+(v||'');}
+function Qeq(a,b,c,vx,vy){vx=vx||'x';vy=vy||'y';var s=Qterm(a,vx,true);s+=Qterm(b,vy,!s);return (s||'0')+' = '+Qs(c);}
+/* ---- exact quadratic helpers (Ch4) ---- */
+function sqf(n){var k=1,m=n;for(var d=2;d*d<=m;d++){while(m%(d*d)===0){m/=d*d;k*=d;}}return[k,m];}
+function surdStr(k,m){return m===1?String(k):(k===1?'':k)+'√'+m;}
+function mn(x){return String(x).replace('-','−');}
+/* integer a,b,c (a≠0) -> {D,type:'two'|'equal'|'none',exact:[str],v:[num],surd:[k,m]|null} */
+function quadExact(a,b,c){
+  var D=b*b-4*a*c,o={D:D,v:quadRoots(a,b,c),surd:null};
+  if(D<0){o.type='none';o.exact=[];return o;}
+  if(D===0){o.type='equal';var r=Q(-b,2*a);o.exact=[Qs(r),Qs(r)];return o;}
+  o.type='two';var s=Math.round(Math.sqrt(D));
+  if(s*s===D){var r1=Q(-b+s,2*a),r2=Q(-b-s,2*a);o.exact=a>0?[Qs(r1),Qs(r2)]:[Qs(r2),Qs(r1)];o.rational=true;return o;}
+  var km=sqf(D),k=km[0],m=km[1];o.surd=km;var g=gcd(gcd(Math.abs(b),k),Math.abs(2*a));
+  var bb=-b/g,kk=k/g,den=2*a/g;if(den<0){bb=-bb;den=-den;}
+  function one(sg){var t=(bb?mn(bb)+(sg>0?' + ':' − '):(sg>0?'':'−'))+surdStr(kk,m);return den===1?t:'('+t+')/'+den;}
+  o.exact=[one(1),one(-1)];o.pm=(den===1?'':'(')+(bb?mn(bb)+' ± ':'±')+surdStr(kk,m)+(den===1?'':')/'+den);return o;}
+/* ---- bar chart for sequences (Ch5) ---- vals: numbers, labels: strings */
+function barsSVG(vals,o){o=o||{};var n=vals.length,bw=Math.max(18,Math.min(44,520/n)),W=50+n*bw,H=o.H||210,pt=22,pb=34;
+  var vmin=Math.min(0,Math.min.apply(null,vals)),vmax=Math.max(0,Math.max.apply(null,vals));if(vmax===vmin)vmax=vmin+1;
+  function Y(v){return pt+(vmax-v)/(vmax-vmin)*(H-pt-pb);}
+  var s='<line x1="30" y1="'+Y(0)+'" x2="'+(W-10)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.3"/>',pts=[];
+  vals.forEach(function(v,i){var x=34+i*bw,y=Math.min(Y(v),Y(0)),h=Math.abs(Y(v)-Y(0));
+    s+='<rect x="'+x+'" y="'+y+'" width="'+(bw-6)+'" height="'+Math.max(h,1)+'" rx="3" fill="'+(o.colors&&o.colors[i]||(v<0?'#e57373':'#64a0e8'))+'"/>';
+    if(o.labels&&n<=16)s+='<text x="'+(x+(bw-6)/2)+'" y="'+(v<0?Y(v)+13:Y(v)-5)+'" text-anchor="middle" font-size="'+(bw<30?9:11)+'" font-weight="800">'+o.labels[i]+'</text>';
+    if(n<=20||i%5===0)s+='<text x="'+(x+(bw-6)/2)+'" y="'+(H-10)+'" text-anchor="middle" font-size="10" fill="#5b6272">'+(o.idx?o.idx(i):'a'+(i+1))+'</text>';
+    pts.push((x+(bw-6)/2)+','+Y(v));});
+  if(o.line!==false&&n>1)s+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="#c62828" stroke-width="1.6" stroke-dasharray="5 4"/>';
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px;background:#fff" role="img" aria-label="'+(o.label||'bar chart of terms')+'">'+s+'</svg>';}
+/* ---- geometry diagrams (Ch6+) ----
+ spec: {pts:{A:[x,y],...} (maths coords, y up), circ:[['O',r,{color,dash,w,fill}]], segs:[['A','B',opts?]], lens:[['A','B','3 cm',side±1]], ang:[['B','A','C','60°',n]], right:[['A','D','B']], par:[['D','E',k]], fill:[['A','B','C','rgba()']], hide:['X'], W, label}
+ opts: {dash:true,color:'#…',w:2} */
+function geoSVG(S){
+  var P=S.pts,ks=Object.keys(P),W=S.W||360,pad=S.pad||(S.lens&&S.lens.length?46:30),xs=ks.map(function(k){return P[k][0];}),ys=ks.map(function(k){return P[k][1];});
+  (S.circ||[]).forEach(function(c){var o=P[c[0]];xs.push(o[0]-c[1],o[0]+c[1]);ys.push(o[1]-c[1],o[1]+c[1]);});
+  var x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs),y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys),sc=(W-2*pad)/Math.max(x1-x0,1e-9);
+  var H=S.H||Math.round((y1-y0)*sc+2*pad);if(S.H)sc=Math.min(sc,(H-2*pad)/Math.max(y1-y0,1e-9));
+  function X(p){return pad+(p[0]-x0)*sc;}function Y(p){return H-pad-(p[1]-y0)*sc;}
+  var cx=xs.reduce(function(a,b){return a+b;},0)/ks.length,cy=ys.reduce(function(a,b){return a+b;},0)/ks.length,s='';
+  (S.circ||[]).forEach(function(c){var o=c[2]||{};s+='<circle cx="'+X(P[c[0]])+'" cy="'+Y(P[c[0]])+'" r="'+c[1]*sc+'" fill="'+(o.fill||'none')+'" stroke="'+(o.color||'#6d28d9')+'" stroke-width="'+(o.w||2.2)+'"'+(o.dash?' stroke-dasharray="6 5"':'')+'/>';});
+  (S.fill||[]).forEach(function(f){var pts=f.slice(0,-1),col=f[f.length-1];s+='<polygon points="'+pts.map(function(k){return X(P[k])+','+Y(P[k]);}).join(' ')+'" fill="'+col+'"/>';});
+  (S.segs||[]).forEach(function(g){var a=P[g[0]],b=P[g[1]],o=g[2]||{};s+='<line x1="'+X(a)+'" y1="'+Y(a)+'" x2="'+X(b)+'" y2="'+Y(b)+'" stroke="'+(o.color||'#1d6fd6')+'" stroke-width="'+(o.w||2.2)+'"'+(o.dash?' stroke-dasharray="6 5"':'')+' stroke-linecap="round"/>';});
+  (S.par||[]).forEach(function(g){var a=P[g[0]],b=P[g[1]],n=g[2]||1,mx=(X(a)+X(b))/2,my=(Y(a)+Y(b))/2,ang=Math.atan2(Y(b)-Y(a),X(b)-X(a));
+    for(var i=0;i<n;i++){var ox=mx+Math.cos(ang)*(i*7-(n-1)*3.5),oy=my+Math.sin(ang)*(i*7-(n-1)*3.5);
+      s+='<path d="M'+(ox-7*Math.cos(ang-0.5))+','+(oy-7*Math.sin(ang-0.5))+' L'+ox+','+oy+' L'+(ox-7*Math.cos(ang+0.5))+','+(oy-7*Math.sin(ang+0.5))+'" fill="none" stroke="#c62828" stroke-width="2"/>';}});
+  (S.right||[]).forEach(function(r){var a=P[r[0]],v=P[r[1]],b=P[r[2]],ux=X(a)-X(v),uy=Y(a)-Y(v),wx=X(b)-X(v),wy=Y(b)-Y(v),lu=Math.hypot(ux,uy),lw=Math.hypot(wx,wy),k=11;
+    ux*=k/lu;uy*=k/lu;wx*=k/lw;wy*=k/lw;s+='<path d="M'+(X(v)+ux)+','+(Y(v)+uy)+' L'+(X(v)+ux+wx)+','+(Y(v)+uy+wy)+' L'+(X(v)+wx)+','+(Y(v)+wy)+'" fill="none" stroke="#5b6272" stroke-width="1.5"/>';});
+  (S.ang||[]).forEach(function(r){var a=P[r[0]],v=P[r[1]],b=P[r[2]],n=r[4]||1,a1=Math.atan2(Y(a)-Y(v),X(a)-X(v)),a2=Math.atan2(Y(b)-Y(v),X(b)-X(v)),d=a2-a1;
+    while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;
+    var R0=r[5]||16;for(var i=0;i<n;i++){var R=R0+i*4,sx=X(v)+R*Math.cos(a1),sy=Y(v)+R*Math.sin(a1),ex=X(v)+R*Math.cos(a1+d),ey=Y(v)+R*Math.sin(a1+d);
+      s+='<path d="M'+sx+','+sy+' A'+R+','+R+' 0 0,'+(d>0?1:0)+' '+ex+','+ey+'" fill="none" stroke="#e08a00" stroke-width="1.8"/>';}
+    if(r[3]){var m=a1+d*(r[7]||0.5),R2=r[6]||(R0+18);s+='<text x="'+(X(v)+R2*Math.cos(m))+'" y="'+(Y(v)+R2*Math.sin(m)+4)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#b26a00">'+r[3]+'</text>';}});
+  (S.lens||[]).forEach(function(l){var a=P[l[0]],b=P[l[1]],mx=(X(a)+X(b))/2,my=(Y(a)+Y(b))/2,dx=X(b)-X(a),dy=Y(b)-Y(a),L=Math.hypot(dx,dy),nx=-dy/L,ny=dx/L;
+    var sg=l[3]||(((mx-X([cx,cy]))*nx+(my-Y([cx,cy]))*ny)>=0?1:-1),hx=nx*sg,anc=hx>0.6?'start':hx<-0.6?'end':'middle',off=anc==='middle'?13:8;s+='<text x="'+(mx+nx*off*sg)+'" y="'+(my+ny*off*sg+4)+'" text-anchor="'+anc+'" font-size="12" font-weight="700" fill="#1f2430">'+l[2]+'</text>';});
+  ks.forEach(function(k){if((S.hide||[]).indexOf(k)>=0)return;var p=P[k],dx=p[0]-cx,dy=p[1]-cy,L=Math.hypot(dx,dy)||1,o=(S.off&&S.off[k])||[dx/L,dy/L];
+    s+='<circle cx="'+X(p)+'" cy="'+Y(p)+'" r="2.6" fill="#1f2430"/><text x="'+(X(p)+o[0]*14)+'" y="'+(Y(p)-o[1]*14+5)+'" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2430">'+k+'</text>';});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;background:#fff;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(S.label||'geometry figure')+'">'+s+'</svg>';
+}
+function drawFigs(F){Object.keys(F).forEach(function(id){var el=$(id);if(el)el.innerHTML=geoSVG(F[id]);});}
+/* ---- coordinate-plane diagrams (Ch7) ----
+ o: {xmin,xmax,ymin,ymax,W, pts:[[x,y,'A(1, 2)',dx,dy,color]], segs:[[x1,y1,x2,y2,color,dash]], polys:[[[x,y]...],fill], step, label} */
+function gridSVG(o){
+  var xmin=o.xmin,xmax=o.xmax,ymin=o.ymin,ymax=o.ymax,W=o.W||380,pad=26,sc=(W-2*pad)/(xmax-xmin),H=Math.round((ymax-ymin)*sc+2*pad),st=o.step||1;
+  function X(x){return pad+(x-xmin)*sc;}function Y(y){return H-pad-(y-ymin)*sc;}
+  var s='<rect width="'+W+'" height="'+H+'" fill="#fff"/>',lab=sc*st>=16;
+  for(var gx=Math.ceil(xmin/st)*st;gx<=xmax+1e-9;gx+=st)s+='<line x1="'+X(gx)+'" y1="'+Y(ymin)+'" x2="'+X(gx)+'" y2="'+Y(ymax)+'" stroke="#e8ecf2"/>';
+  for(var gy=Math.ceil(ymin/st)*st;gy<=ymax+1e-9;gy+=st)s+='<line x1="'+X(xmin)+'" y1="'+Y(gy)+'" x2="'+X(xmax)+'" y2="'+Y(gy)+'" stroke="#e8ecf2"/>';
+  if(ymin<=0&&ymax>=0)s+='<line x1="'+X(xmin)+'" y1="'+Y(0)+'" x2="'+X(xmax)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.4"/><text x="'+(X(xmax)-4)+'" y="'+(Y(0)-6)+'" text-anchor="end" font-size="13" font-weight="800">x</text>';
+  if(xmin<=0&&xmax>=0)s+='<line x1="'+X(0)+'" y1="'+Y(ymin)+'" x2="'+X(0)+'" y2="'+Y(ymax)+'" stroke="#1f2430" stroke-width="1.4"/><text x="'+(X(0)+6)+'" y="'+(Y(ymax)+12)+'" font-size="13" font-weight="800">y</text>';
+  if(lab&&ymin<=0&&ymax>=0)for(gx=Math.ceil(xmin/st)*st;gx<=xmax+1e-9;gx+=st){if(Math.abs(gx)<1e-9)continue;s+='<text x="'+X(gx)+'" y="'+(Y(0)+13)+'" text-anchor="middle" font-size="9.5" fill="#6b7280">'+mn(+gx.toFixed(2))+'</text>';}
+  if(lab&&xmin<=0&&xmax>=0)for(gy=Math.ceil(ymin/st)*st;gy<=ymax+1e-9;gy+=st){if(Math.abs(gy)<1e-9)continue;s+='<text x="'+(X(0)-4)+'" y="'+(Y(gy)+3)+'" text-anchor="end" font-size="9.5" fill="#6b7280">'+mn(+gy.toFixed(2))+'</text>';}
+  (o.polys||[]).forEach(function(p){s+='<polygon points="'+p[0].map(function(q){return X(q[0])+','+Y(q[1]);}).join(' ')+'" fill="'+(p[1]||'rgba(29,111,214,.12)')+'"/>';});
+  (o.segs||[]).forEach(function(g){s+='<line x1="'+X(g[0])+'" y1="'+Y(g[1])+'" x2="'+X(g[2])+'" y2="'+Y(g[3])+'" stroke="'+(g[4]||'#1d6fd6')+'" stroke-width="2.2"'+(g[5]?' stroke-dasharray="6 5"':'')+' stroke-linecap="round"/>';});
+  (o.pts||[]).forEach(function(p){var dx=p[3]==null?0:p[3],dy=p[4]==null?-10:p[4];s+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="4.2" fill="'+(p[5]||'#c62828')+'" stroke="#fff" stroke-width="1.3"/>'+(p[2]?'<text x="'+(X(p[0])+dx)+'" y="'+(Y(p[1])+dy)+'" text-anchor="middle" font-size="12" font-weight="800" fill="'+(p[5]||'#c62828')+'">'+p[2]+'</text>':'');});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(o.label||'coordinate plane')+'">'+s+'</svg>';}
+/* bounds helper: pts [[x,y]...] -> {xmin..} with margin, square-ish */
+function gridBounds(P,m){m=m==null?1:m;var xs=P.map(function(p){return p[0];}).concat([0]),ys=P.map(function(p){return p[1];}).concat([0]);
+  return{xmin:Math.floor(Math.min.apply(null,xs))-m,xmax:Math.ceil(Math.max.apply(null,xs))+m,ymin:Math.floor(Math.min.apply(null,ys))-m,ymax:Math.ceil(Math.max.apply(null,ys))+m};}
+/* exact distance string from squared integer-or-rational distance (Q) */
+function rootStr(q){if(q.n===0)return '0';if(q.d===1){var km=sqf(q.n);return km[1]===1?String(km[0]):surdStr(km[0],km[1]);}var km1=sqf(q.n*q.d);return km1[1]===1?Qs(Q(km1[0],q.d)):'('+surdStr(km1[0],km1[1])+')/'+q.d;}
+
+(function(){
+var Pk=$('bd-q');
+[['6, 9, 12, …',['6','3','8']],['6, 3, 0, …',['6','-3','8']],['−7, −9, …',['-7','-2','8']],['1.0, 1.1, …',['1.0','0.1','8']],['0, 1½, 3, …',['0','3/2','8']],['2, 2, 2, …',['2','0','8']],['Ladder',['45','-2','8']]].forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t[0];b.onclick=function(){$('bd-a').value=t[1][0];$('bd-d').value=t[1][1];$('bd-n').value=t[1][2];run();};Pk.appendChild(b);});
+function dec(q,orig){/* show as decimal if user typed decimals */return orig.indexOf('.')>=0?String(+(q.n/q.d).toFixed(6)).replace('-','−'):Qs(q);}
+function run(){
+  var A=$('bd-a').value,D=$('bd-d').value,a=Qp(A),d=Qp(D),n=parseInt($('bd-n').value,10),O=$('bd-o'),G=$('bd-g');$('bd-e').textContent='';
+  if(!a||!d){$('bd-e').textContent='Use numbers, fractions (3/2) or decimals (0.1).';O.innerHTML='';G.innerHTML='';return;}
+  if(!(n>=2&&n<=20)){$('bd-e').textContent='Number of terms: 2 to 20.';O.innerHTML='';G.innerHTML='';return;}
+  var useDec=(A+D).indexOf('.')>=0,t=[],L=[];
+  for(var i=0;i<n;i++){t.push(Qadd(a,Qmul(Q(i),d)));}
+  function f(q){return useDec?dec(q,'.'):Qs(q);}
+  L.push('a = '+f(a)+', d = '+f(d)+(Qz(d)?' (d = 0: every term is the same)':d.n<0?' (d negative: terms decrease)':' (d positive: terms increase)'));
+  L.push('<b>'+t.map(f).join(', ')+', …</b>');
+  L.push('How each term is made: '+t.slice(0,4).map(function(q,i){return i===0?'a₁ = '+f(a):'a'+String.fromCharCode(8321+i)+' = '+f(t[i-1])+(d.n<0?' − '+f(Q(-d.n,d.d)):' + '+f(d))+' = '+f(q);}).join('; ')+' …');
+  O.innerHTML=L.join('<br>');
+  G.innerHTML=barsSVG(t.map(function(q){return q.n/q.d;}),{labels:t.map(f),label:'Bars showing the terms of the AP'});
+}
+$('bd-go').onclick=run;['bd-a','bd-d','bd-n'].forEach(function(k){$(k).addEventListener('keydown',function(ev){if(ev.key==='Enter')run();});});run();
+})();
+
+</script>
+<footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 10 Science Chapters 1–4 and 9–12, and Maths Chapters 1–10.</p></div></footer></body>
+</html>

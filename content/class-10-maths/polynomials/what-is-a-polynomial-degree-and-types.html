@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is a Polynomial? Degree, Types, Value p(k) | Class 10 Maths</title>
+<meta name="description" content="Polynomials from scratch: terms, coefficients, degree, linear, quadratic and cubic polynomials, which expressions are not polynomials, and the value p(k).">
+<link rel="canonical" href="https://hundredmarks.com/class-10-maths/polynomials/what-is-a-polynomial-degree-and-types">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What is a Polynomial? Degree, Types, Value p(k) | Class 10 Maths">
+<meta property="og:description" content="Polynomials from scratch: terms, coefficients, degree, linear, quadratic and cubic polynomials, which expressions are not polynomials, and the value p(k).">
+<meta property="og:url" content="https://hundredmarks.com/class-10-maths/polynomials/what-is-a-polynomial-degree-and-types">
+<meta property="og:site_name" content="Hundred Marks">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LearningResource",
+   "name": "What is a Polynomial? Terms, Degree and Types",
+   "description": "Polynomials from scratch: terms, coefficients, degree, linear, quadratic and cubic polynomials, which expressions are not polynomials, and the value p(k).",
+   "educationalLevel": "Class 10",
+   "learningResourceType": "Study notes",
+   "inLanguage": "en",
+   "teaches": [
+    "Terms and coefficients",
+    "Degree of a polynomial",
+    "Linear, quadratic and cubic polynomials",
+    "Expressions that are not polynomials",
+    "Value of a polynomial p(k)"
+   ],
+   "url": "https://hundredmarks.com/class-10-maths/polynomials/what-is-a-polynomial-degree-and-types",
+   "isPartOf": {
+    "@type": "Course",
+    "name": "Class 10 Maths – Polynomials"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Class 10 Maths",
+     "item": "https://hundredmarks.com/class-10-maths"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Polynomials",
+     "item": "https://hundredmarks.com/class-10-maths/polynomials"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "What is a polynomial?"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the degree of a polynomial?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The highest power of the variable in it. For example, 5x³ − 4x² + x − 2 has degree 3."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is 1/x a polynomial?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. 1/x = x⁻¹ has a negative power. In a polynomial, every power of the variable must be a whole number (0, 1, 2, 3, …)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the general form of a quadratic polynomial?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ax² + bx + c, where a, b, c are real numbers and a ≠ 0."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="/">Hundred <span>Marks</span></a> <a class="brand-sub" href="/class-10-maths">Class 10 Maths</a>
+</header>
+
+<div class="wrap">
+
+<aside>
+  <nav aria-label="Chapter sections">
+    <h2><a href="/class-10-maths/polynomials" style="color:inherit;text-decoration:none">Chapter 2 · Polynomials</a></h2>
+    <ol>
+      <li><a class="here" aria-current="page" href="/class-10-maths/polynomials/what-is-a-polynomial-degree-and-types">What is a polynomial?</a></li>
+      <li><a href="/class-10-maths/polynomials/zeroes-of-a-polynomial-and-factorisation">Zeroes of a polynomial</a></li>
+      <li><a href="/class-10-maths/polynomials/geometrical-meaning-of-zeroes">Zeroes on a graph</a></li>
+      <li><a href="/class-10-maths/polynomials/relationship-between-zeroes-and-coefficients">Zeroes and coefficients</a></li>
+      <li><a href="/class-10-maths/polynomials/find-quadratic-polynomial-from-sum-and-product-of-zeroes">Quadratic from sum and product</a></li>
+      <li><a href="/class-10-maths/polynomials/using-sum-and-product-of-zeroes-alpha-beta-problems">α, β problems and finding k</a></li>
+      <li><a href="/class-10-maths/polynomials/ncert-solutions">NCERT solutions</a></li>
+      <li><a href="/class-10-maths/polynomials/chapter-test">Chapter test (with marking scheme)</a></li>
+    </ol>
+    <h2 class="other-h">Other chapters</h2>
+    <ul class="other-ch"><li><a href="/class-10-maths/real-numbers">Ch 1: Real Numbers</a></li><li><a href="/class-10-maths/pair-of-linear-equations-in-two-variables">Ch 3: Pair of Linear Equations in Two Variables</a></li><li><a href="/class-10-maths/quadratic-equations">Ch 4: Quadratic Equations</a></li><li><a href="/class-10-maths/arithmetic-progressions">Ch 5: Arithmetic Progressions</a></li><li><a href="/class-10-maths/triangles">Ch 6: Triangles</a></li><li><a href="/class-10-maths/coordinate-geometry">Ch 7: Coordinate Geometry</a></li><li><a href="/class-10-maths/introduction-to-trigonometry">Ch 8: Introduction to Trigonometry</a></li><li><a href="/class-10-maths/some-applications-of-trigonometry">Ch 9: Some Applications of Trigonometry</a></li><li><a href="/class-10-maths/circles">Ch 10: Circles</a></li></ul>
+  </nav>
+</aside>
+
+<main>
+<article>
+
+<div class="crumbs"><a href="/class-10-maths">Class 10 Maths</a> › <a href="/class-10-maths/polynomials">Chapter 2: Polynomials</a> › What is a polynomial?</div>
+
+<h1>What is a Polynomial? Terms, Degree and Types</h1>
+<p class="sub">Class 10 Maths · Chapter 2 · Section 1 of 8 · about 12 minutes to read</p>
+
+<p>You met polynomials in Class 9. This page rebuilds the words we need (term, coefficient, degree, value) because the rest of the chapter uses them in every line.</p>
+
+<h2>1. A story: the price of a phone recharge</h2>
+<p>A shop sells recharge coupons. If you buy <b>x</b> coupons at ₹50 each and pay a fixed ₹10 service charge, the bill is <b>50x + 10</b>. If a square garden has side <b>x</b> metres and a 1 m path is added all round, the outer square has area <b>(x + 2)² = x² + 4x + 4</b>.</p>
+<p>Expressions like 50x + 10 and x² + 4x + 4 are built from a variable x using only <b>adding, subtracting and multiplying</b>, with x raised to whole-number powers. Such expressions are called <b>polynomials</b>.</p>
+
+<h2>2. The parts of a polynomial</h2>
+<p>Take p(x) = <b>5x³ − 4x² + x − 2</b>.</p>
+<div class="tscroll"><table>
+  <thead><tr><th>Term</th><th>Coefficient</th><th>Power of x</th></tr></thead>
+  <tbody>
+    <tr><td>5x³</td><td>5</td><td>3</td></tr>
+    <tr><td>−4x²</td><td>−4 (the sign belongs to the coefficient)</td><td>2</td></tr>
+    <tr><td>x</td><td>1</td><td>1</td></tr>
+    <tr><td>−2</td><td>−2 (the <b>constant term</b>)</td><td>0 (since −2 = −2x⁰)</td></tr>
+  </tbody>
+</table></div>
+<div class="box def"><span class="label">Degree</span><p>The <b>degree</b> of a polynomial is the <b>highest power</b> of the variable in it. Here the degree is <b>3</b>.</p></div>
+<p>The letter does not matter: 2y² − 3y + 4 is a polynomial in y of degree 2; 7u⁶ − 3u⁴/2 + 4u² + u − 8 is a polynomial in u of degree 6.</p>
+
+<h2>3. What is NOT a polynomial</h2>
+<p>In a polynomial, every power of the variable must be a <b>whole number</b>: 0, 1, 2, 3, … No negative powers, no fractional powers, no variable under a root or in a denominator.</p>
+<div class="tscroll"><table>
+  <thead><tr><th>Expression</th><th>Polynomial?</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>3x² − √2 x + 1</td><td class="yes">Yes</td><td>√2 is just a coefficient (a number); powers of x are 2, 1, 0.</td></tr>
+    <tr><td>1/(x − 1)</td><td class="no">No</td><td>The variable is in the denominator.</td></tr>
+    <tr><td>√x + 2</td><td class="no">No</td><td>√x = x<sup>1/2</sup>: the power is not a whole number.</td></tr>
+    <tr><td>x² + 1/x</td><td class="no">No</td><td>1/x = x<sup>−1</sup>: negative power.</td></tr>
+    <tr><td>7</td><td class="yes">Yes</td><td>A constant polynomial (7 = 7x⁰), degree 0.</td></tr>
+  </tbody>
+</table></div>
+<div class="box mist"><span class="label">Common confusion</span><p>A square root on a <b>number</b> is fine (√3 x is a polynomial). A square root on the <b>variable</b> is not (√x is not).</p></div>
+
+<h2>4. Names by degree</h2>
+<div class="tscroll"><table>
+  <thead><tr><th>Degree</th><th>Name</th><th>General form</th><th>Examples</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td><b>Linear</b></td><td>ax + b, a ≠ 0</td><td>2x − 3, √3 x + 5, 3z + 4</td></tr>
+    <tr><td>2</td><td><b>Quadratic</b></td><td>ax² + bx + c, a ≠ 0</td><td>2x² + 3x − 2/5, y² − 2, 5v² − (2/3)v</td></tr>
+    <tr><td>3</td><td><b>Cubic</b></td><td>ax³ + bx² + cx + d, a ≠ 0</td><td>2 − x³, 3x³ − 2x² + x − 1</td></tr>
+  </tbody>
+</table></div>
+<p>Why must a ≠ 0? If a = 0 in ax² + bx + c, the x² term disappears and the polynomial is no longer quadratic. "Quadratic" comes from <i>quadrate</i>, meaning "square": the highest power is a square.</p>
+
+<div class="tool" id="ip">
+  <div class="lab-tag">Polynomial sorter · tap an expression</div>
+  <div class="pick" id="ip-p"></div>
+  <div class="obs" id="ip-o" aria-live="polite"></div>
+</div>
+
+<h2>5. The value of a polynomial: p(k)</h2>
+<p>Let p(x) = x² − 3x − 4. "p(2)" means: <b>put x = 2</b> everywhere and work it out.</p>
+<div class="reveal">
+  <div class="st">p(2) = 2² − 3 × 2 − 4</div>
+  <div class="st">= 4 − 6 − 4 = <b>−6</b></div>
+</div>
+<p>Similarly p(0) = 0 − 0 − 4 = −4. With negative numbers, use brackets so the signs come out right:</p>
+<div class="reveal">
+  <div class="st">p(−1) = (−1)² − 3 × (−1) − 4</div>
+  <div class="st">= 1 + 3 − 4 = <b>0</b></div>
+</div>
+<p>p(−1) came out as <b>0</b>. Numbers that make a polynomial zero are special. They are the subject of the next page.</p>
+<div class="box mist"><span class="label">Common mistake</span><p>Writing −1² instead of (−1)². (−1)² = +1, but −1² = −1. Always put brackets round a negative number before squaring.</p></div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Polynomial: only whole-number powers of the variable (no x in a denominator, no √x).</li>
+  <li>Degree = highest power. Degree 1 linear, 2 quadratic, 3 cubic.</li>
+  <li>Quadratic: ax² + bx + c with a ≠ 0. Cubic: ax³ + bx² + cx + d with a ≠ 0.</li>
+  <li>p(k) = the value of p(x) when x is replaced by k. Use brackets for negatives.</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="√x = x^(1/2) has a fractional power, and 1/x² has a negative power. 2x³ − √5 x is fine: √5 is only a coefficient. x² + 2/x has x in a denominator.">
+  <p>1. Which of these is a polynomial?</p>
+  <button data-k="a">(a) √x + 3</button>
+  <button data-k="b">(b) 1/x² + 1</button>
+  <button data-k="c">(c) 2x³ − √5 x</button>
+  <button data-k="d">(d) x² + 2/x</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="Write it in order: −x⁴ + 3x² + 7. The highest power is 4.">
+  <p>2. The degree of 7 + 3x² − x⁴ is</p>
+  <button data-k="a">(a) 7</button>
+  <button data-k="b">(b) 4</button>
+  <button data-k="c">(c) 2</button>
+  <button data-k="d">(d) −1</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>State the degree and type of: (a) 4 − 9x (b) x³ − 1 (c) 3t² + 2t (d) 12</summary>
+<div class="ans">(a) degree 1, linear. (b) degree 3, cubic. (c) degree 2, quadratic. (d) degree 0, constant.</div></details>
+<details><summary><span class="q-num">Q2.</span>If p(x) = 2x² − 5x + 3, find p(1), p(−2) and p(3/2).</summary>
+<div class="ans">p(1) = 2 − 5 + 3 = <b>0</b>. p(−2) = 2(4) − 5(−2) + 3 = 8 + 10 + 3 = <b>21</b>. p(3/2) = 2(9/4) − 5(3/2) + 3 = 9/2 − 15/2 + 6/2 = <b>0</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>For which value of k is (k − 2)x² + 3x + 1 <b>not</b> a quadratic polynomial?</summary>
+<div class="ans">When the x² coefficient is 0: k − 2 = 0, so <b>k = 2</b>. Then it becomes 3x + 1, a linear polynomial.</div></details>
+<details><summary><span class="q-num">Q4.</span>Write a cubic polynomial with exactly two terms, and a quadratic polynomial whose constant term is 0.</summary>
+<div class="ans">For example, x³ − 8 (cubic, two terms) and 4u² + 8u (quadratic, constant term 0). Many answers are possible.</div></details>
+
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details><summary>What is the degree of a polynomial?</summary><div class="ans">The highest power of the variable in it. For example, 5x³ − 4x² + x − 2 has degree 3.</div></details>
+<details><summary>Is 1/x a polynomial?</summary><div class="ans">No. 1/x = x⁻¹ has a negative power. In a polynomial, every power of the variable must be a whole number (0, 1, 2, 3, …).</div></details>
+<details><summary>What is the general form of a quadratic polynomial?</summary><div class="ans">ax² + bx + c, where a, b, c are real numbers and a ≠ 0.</div></details>
+</div>
+
+<nav class="next" aria-label="Section navigation">
+  <a href="/class-10-maths/polynomials"><small>Back to</small><b>Chapter 2 overview</b></a>
+  <a class="right" href="/class-10-maths/polynomials/zeroes-of-a-polynomial-and-factorisation"><small>Next section</small><b>Zeroes of a polynomial →</b></a>
+</nav>
+
+</article>
+</main>
+</div>
+<script>
+/* Hundred Marks – maths helpers. Everything responds to the student; nothing moves on its own. */
+function $(id){return document.getElementById(id);}
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t;}return a;}
+function lcm(a,b){return a/gcd(a,b)*b;}
+function isPrime(n){if(n<2||n%1)return false;for(var d=2;d*d<=n;d++)if(n%d===0)return false;return true;}
+/* {2:3,3:2,5:1} for 360 */
+function factorize(n){var f={},d=2;while(n>1&&d*d<=n){while(n%d===0){f[d]=(f[d]||0)+1;n/=d;}d++;}if(n>1)f[n]=(f[n]||0)+1;return f;}
+function primeList(n){var f=factorize(n),o=[];Object.keys(f).map(Number).sort(function(a,b){return a-b;}).forEach(function(p){for(var i=0;i<f[p];i++)o.push(p);});return o;}
+var SUP='⁰¹²³⁴⁵⁶⁷⁸⁹';
+function sup(k){return String(k).split('').map(function(c){return SUP[+c];}).join('');}
+/* "2³ × 3² × 5" */
+function powStr(f){var ks=Object.keys(f).map(Number).sort(function(a,b){return a-b;});if(!ks.length)return '1';return ks.map(function(p){return f[p]>1?p+sup(f[p]):String(p);}).join(' × ');}
+function fmtN(n){return n.toLocaleString('en-IN');}
+function readInt(id,lo,hi){var v=($(id).value||'').replace(/[, ]/g,'');if(!/^\d+$/.test(v))return null;v=+v;return(v>=lo&&v<=hi)?v:null;}
+
+/* Step-by-step reveal: <div class="reveal"><div class="st">…</div>…</div> */
+(function(){
+  document.querySelectorAll('.reveal').forEach(function(box){
+    var st=[].slice.call(box.querySelectorAll(':scope > .st'));if(!st.length)return;
+    var shown=1;
+    var bar=document.createElement('div');bar.className='rv-bar';
+    var b1=document.createElement('button');b1.className='tbtn';b1.type='button';
+    var b2=document.createElement('button');b2.className='tbtn';b2.type='button';b2.textContent='Show all steps';
+    var b3=document.createElement('button');b3.className='tbtn';b3.type='button';b3.textContent='Start again';
+    bar.appendChild(b1);bar.appendChild(b2);bar.appendChild(b3);box.appendChild(bar);
+    function upd(){st.forEach(function(e,i){e.hidden=i>=shown;});var left=st.length-shown;
+      b1.textContent=left?'Show next step ('+left+' left)':'All steps shown';b1.disabled=!left;b2.hidden=!left;b3.hidden=shown<2;}
+    b1.onclick=function(){if(shown<st.length){shown++;upd();}};
+    b2.onclick=function(){shown=st.length;upd();};
+    b3.onclick=function(){shown=1;upd();};
+    upd();
+  });
+})();
+
+/* Quick-check multiple choice: <div class="mcq" data-ans="b"><p>Q</p><button data-k="a">…</button>…<div class="fb"></div></div> */
+(function(){
+  document.querySelectorAll('.mcq').forEach(function(q){
+    var fb=q.querySelector('.fb'),ans=q.getAttribute('data-ans');
+    q.querySelectorAll('button[data-k]').forEach(function(b){
+      b.type='button';
+      b.onclick=function(){
+        q.querySelectorAll('button[data-k]').forEach(function(x){x.classList.remove('right','wrong');});
+        var ok=b.getAttribute('data-k')===ans;b.classList.add(ok?'right':'wrong');
+        if(ok)q.querySelector('button[data-k="'+ans+'"]').classList.add('right');
+        fb.innerHTML=(ok?'<span class="ok">Correct.</span> ':'<span class="bad">Not quite. Try again.</span> ')+(ok?(q.getAttribute('data-why')||''):'');
+      };
+    });
+  });
+})();
+
+/* Factor tree SVG. Splits by the smallest prime each time (left leaf = prime). */
+function factorTreeSVG(n,maxDepth){
+  var nodes=[],x0=40,dx=56,dy=58,depth=0,cur=n,y=28;
+  var s='',x=x0+40;
+  var steps=[];while(cur>1&&!isPrime(cur)&&steps.length<(maxDepth||99)){var p=primeList(cur)[0];steps.push([cur,p,cur/p]);cur=cur/p;}
+  var W=Math.max(260,x0+80+dx*(steps.length+1)),H=y+dy*(steps.length)+40;
+  var cx=x0+20;
+  function circ(cx,cy,v,prime){var w=Math.max(30,String(v).length*10+14);
+    return '<rect x="'+(cx-w/2)+'" y="'+(cy-15)+'" width="'+w+'" height="30" rx="15" fill="'+(prime?'#e8f5e9':'#fff')+'" stroke="'+(prime?'#2e7d32':'#9aa0ad')+'" stroke-width="1.6"/><text x="'+cx+'" y="'+(cy+5)+'" text-anchor="middle" font-size="15" font-weight="800" fill="'+(prime?'#2e7d32':'#1f2430')+'">'+fmtN(v)+'</text>';}
+  var px=cx+60,py=y;
+  s+=circ(px,py,n,isPrime(n));
+  steps.forEach(function(t,i){var ly=py+dy,lx=px-50,rx=px+50;
+    s+='<line x1="'+px+'" y1="'+(py+15)+'" x2="'+lx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/><line x1="'+px+'" y1="'+(py+15)+'" x2="'+rx+'" y2="'+(ly-15)+'" stroke="#9aa0ad" stroke-width="1.5"/>';
+    s+=circ(lx,ly,t[1],true)+circ(rx,ly,t[2],isPrime(t[2])||t[2]===1);
+    px=rx;py=ly;});
+  W=Math.max(W,px+60);
+  return {svg:'<svg viewBox="0 0 '+W+' '+(py+30)+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif" role="img" aria-label="Factor tree of '+n+'">'+s+'</svg>',steps:steps};
+}
+
+/* Graph of y = f(x). o: {xmin,xmax,ymin,ymax,W,H,marks:[[x,y,label]],color,label,grid:true} */
+function plotSVG(fns,o){
+  o=o||{};var xmin=o.xmin==null?-5:o.xmin,xmax=o.xmax==null?5:o.xmax,ymin=o.ymin==null?-5:o.ymin,ymax=o.ymax==null?5:o.ymax;
+  var W=o.W||420,H=o.H||300,pad=18;
+  function X(x){return pad+(x-xmin)/(xmax-xmin)*(W-2*pad);}
+  function Y(y){return H-pad-(y-ymin)/(ymax-ymin)*(H-2*pad);}
+  var s='<rect x="0" y="0" width="'+W+'" height="'+H+'" fill="#fff"/>';
+  if(o.grid!==false){for(var gx=Math.ceil(xmin);gx<=xmax;gx++)s+='<line x1="'+X(gx)+'" y1="'+Y(ymin)+'" x2="'+X(gx)+'" y2="'+Y(ymax)+'" stroke="#eef0f4"/>';
+    var st=(ymax-ymin)>24?5:1;for(var gy=Math.ceil(ymin/st)*st;gy<=ymax;gy+=st)s+='<line x1="'+X(xmin)+'" y1="'+Y(gy)+'" x2="'+X(xmax)+'" y2="'+Y(gy)+'" stroke="#eef0f4"/>';}
+  s+='<line x1="'+X(xmin)+'" y1="'+Y(0)+'" x2="'+X(xmax)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.4"/><line x1="'+X(0)+'" y1="'+Y(ymin)+'" x2="'+X(0)+'" y2="'+Y(ymax)+'" stroke="#1f2430" stroke-width="1.4"/>';
+  s+='<text x="'+(X(xmax)-4)+'" y="'+(Y(0)-6)+'" text-anchor="end" font-size="13" font-weight="800">x</text><text x="'+(X(0)+6)+'" y="'+(Y(ymax)+12)+'" font-size="13" font-weight="800">y</text>';
+  if(o.ticks){for(var tx=Math.ceil(xmin);tx<=xmax;tx++){if(!tx)continue;s+='<text x="'+X(tx)+'" y="'+(Y(0)+14)+'" text-anchor="middle" font-size="10" fill="#5b6272">'+String(tx).replace('-','−')+'</text>';}}
+  (Array.isArray(fns)?fns:[fns]).forEach(function(f,i){
+    var d='',pen=false,N=400;for(var k=0;k<=N;k++){var x=xmin+(xmax-xmin)*k/N,y=f(x);
+      if(!isFinite(y)||y>ymax+50||y<ymin-50){pen=false;continue;}
+      y=Math.max(ymin-1,Math.min(ymax+1,y));d+=(pen?'L':'M')+X(x).toFixed(1)+','+Y(y).toFixed(1);pen=true;}
+    s+='<path d="'+d+'" fill="none" stroke="'+((o.colors&&o.colors[i])||'#1d6fd6')+'" stroke-width="2.6" clip-path="url(#pc'+(o.id||'')+')"/>';});
+  (o.vlines||[]).forEach(function(v,i){if(v[0]<xmin||v[0]>xmax)return;s+='<line x1="'+X(v[0])+'" y1="'+Y(ymin)+'" x2="'+X(v[0])+'" y2="'+Y(ymax)+'" stroke="'+(v[1]||'#1d6fd6')+'" stroke-width="2.6"/>';});
+  (o.polys||[]).forEach(function(pg){s+='<polygon points="'+pg[0].map(function(p){return X(p[0])+','+Y(p[1]);}).join(' ')+'" fill="'+(pg[1]||'rgba(29,111,214,.18)')+'"/>';});
+  (o.marks||[]).forEach(function(m){s+='<circle cx="'+X(m[0])+'" cy="'+Y(m[1])+'" r="5.5" fill="#c62828" stroke="#fff" stroke-width="1.5"/>'+(m[2]?'<text x="'+X(m[0])+'" y="'+(Y(m[1])+(m[3]||-10))+'" text-anchor="middle" font-size="12" font-weight="800" fill="#c62828">'+m[2]+'</text>':'');});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(o.label||'graph')+'"><defs><clipPath id="pc'+(o.id||'')+'"><rect x="'+pad+'" y="'+pad+'" width="'+(W-2*pad)+'" height="'+(H-2*pad)+'"/></clipPath></defs>'+s+'</svg>';
+}
+/* real roots of ax^2+bx+c */
+function quadRoots(a,b,c){var D=b*b-4*a*c;if(Math.abs(D)<1e-9)return[-b/(2*a)];if(D<0)return[];var r=Math.sqrt(D);return[(-b-r)/(2*a),(-b+r)/(2*a)].sort(function(p,q){return p-q;});}
+/* nice number formatting: 1.5, −2, 0.333… */
+function nf(x){if(Math.abs(x)<1e-9)x=0;var r=Math.round(x*1000)/1000;var s=(Math.abs(r-x)>1e-9?'≈ ':'')+String(r);return s.replace('-','−');}
+/* fraction from decimal (small denominators) */
+function frac(x){if(Math.abs(x-Math.round(x))<1e-9)return String(Math.round(x)).replace('-','−');for(var q=2;q<=24;q++){var p=x*q;if(Math.abs(p-Math.round(p))<1e-9){return (p<0?'−':'')+Math.abs(Math.round(p))+'/'+q;}}return nf(x);}
+
+/* "x² − 3x − 4" from coefficients (numbers), variable v */
+function polyStr(cs,v){v=v||'x';var n=cs.length-1,out='';cs.forEach(function(c,i){var p=n-i;if(Math.abs(c)<1e-12)return;var a=Math.abs(c),s=out?(c<0?' − ':' + '):(c<0?'−':'');var num=(a===1&&p>0)?'':nf(a).replace('≈ ','');out+=s+num+(p>1?v+SUP_(p):p===1?v:'');});return out||'0';}
+function SUP_(p){return p===2?'²':p===3?'³':sup(p);}
+
+/* Exact fractions: Q(n,d) -> {n,d}; operations return reduced fractions */
+function Q(n,d){d=d==null?1:d;if(d<0){n=-n;d=-d;}var g=gcd(n,d)||1;return {n:n/g,d:d/g};}
+function Qp(t){t=String(t).trim().replace(/−/g,'-');var m=t.match(/^(-?\d+)(?:\.(\d+))?(?:\/(\d+))?$/);if(!m)return null;var n,d;if(m[2]){d=Math.pow(10,m[2].length);n=parseInt(m[1]+m[2],10);if(m[1][0]==='-'&&n>0)n=-n;}else{n=+m[1];d=1;}if(m[3])d*=+m[3];if(!d)return null;return Q(n,d);}
+function Qadd(a,b){return Q(a.n*b.d+b.n*a.d,a.d*b.d);}
+function Qsub(a,b){return Q(a.n*b.d-b.n*a.d,a.d*b.d);}
+function Qmul(a,b){return Q(a.n*b.n,a.d*b.d);}
+function Qdiv(a,b){return Q(a.n*b.d,a.d*b.n);}
+function Qz(a){return a.n===0;}
+function Qs(a){return (a.n<0?'−':'')+Math.abs(a.n)+(a.d===1?'':'/'+a.d);}
+/* term "3x", "−y", "(2/3)x" with sign handling; first=true omits leading + */
+function Qterm(c,v,first){if(Qz(c))return '';var neg=c.n<0,ab=Q(Math.abs(c.n),c.d),m=(ab.n===1&&ab.d===1&&v)?'':(ab.d===1?String(ab.n):'('+ab.n+'/'+ab.d+')');return (first?(neg?'−':''):(neg?' − ':' + '))+m+(v||'');}
+function Qeq(a,b,c,vx,vy){vx=vx||'x';vy=vy||'y';var s=Qterm(a,vx,true);s+=Qterm(b,vy,!s);return (s||'0')+' = '+Qs(c);}
+/* ---- exact quadratic helpers (Ch4) ---- */
+function sqf(n){var k=1,m=n;for(var d=2;d*d<=m;d++){while(m%(d*d)===0){m/=d*d;k*=d;}}return[k,m];}
+function surdStr(k,m){return m===1?String(k):(k===1?'':k)+'√'+m;}
+function mn(x){return String(x).replace('-','−');}
+/* integer a,b,c (a≠0) -> {D,type:'two'|'equal'|'none',exact:[str],v:[num],surd:[k,m]|null} */
+function quadExact(a,b,c){
+  var D=b*b-4*a*c,o={D:D,v:quadRoots(a,b,c),surd:null};
+  if(D<0){o.type='none';o.exact=[];return o;}
+  if(D===0){o.type='equal';var r=Q(-b,2*a);o.exact=[Qs(r),Qs(r)];return o;}
+  o.type='two';var s=Math.round(Math.sqrt(D));
+  if(s*s===D){var r1=Q(-b+s,2*a),r2=Q(-b-s,2*a);o.exact=a>0?[Qs(r1),Qs(r2)]:[Qs(r2),Qs(r1)];o.rational=true;return o;}
+  var km=sqf(D),k=km[0],m=km[1];o.surd=km;var g=gcd(gcd(Math.abs(b),k),Math.abs(2*a));
+  var bb=-b/g,kk=k/g,den=2*a/g;if(den<0){bb=-bb;den=-den;}
+  function one(sg){var t=(bb?mn(bb)+(sg>0?' + ':' − '):(sg>0?'':'−'))+surdStr(kk,m);return den===1?t:'('+t+')/'+den;}
+  o.exact=[one(1),one(-1)];o.pm=(den===1?'':'(')+(bb?mn(bb)+' ± ':'±')+surdStr(kk,m)+(den===1?'':')/'+den);return o;}
+/* ---- bar chart for sequences (Ch5) ---- vals: numbers, labels: strings */
+function barsSVG(vals,o){o=o||{};var n=vals.length,bw=Math.max(18,Math.min(44,520/n)),W=50+n*bw,H=o.H||210,pt=22,pb=34;
+  var vmin=Math.min(0,Math.min.apply(null,vals)),vmax=Math.max(0,Math.max.apply(null,vals));if(vmax===vmin)vmax=vmin+1;
+  function Y(v){return pt+(vmax-v)/(vmax-vmin)*(H-pt-pb);}
+  var s='<line x1="30" y1="'+Y(0)+'" x2="'+(W-10)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.3"/>',pts=[];
+  vals.forEach(function(v,i){var x=34+i*bw,y=Math.min(Y(v),Y(0)),h=Math.abs(Y(v)-Y(0));
+    s+='<rect x="'+x+'" y="'+y+'" width="'+(bw-6)+'" height="'+Math.max(h,1)+'" rx="3" fill="'+(o.colors&&o.colors[i]||(v<0?'#e57373':'#64a0e8'))+'"/>';
+    if(o.labels&&n<=16)s+='<text x="'+(x+(bw-6)/2)+'" y="'+(v<0?Y(v)+13:Y(v)-5)+'" text-anchor="middle" font-size="'+(bw<30?9:11)+'" font-weight="800">'+o.labels[i]+'</text>';
+    if(n<=20||i%5===0)s+='<text x="'+(x+(bw-6)/2)+'" y="'+(H-10)+'" text-anchor="middle" font-size="10" fill="#5b6272">'+(o.idx?o.idx(i):'a'+(i+1))+'</text>';
+    pts.push((x+(bw-6)/2)+','+Y(v));});
+  if(o.line!==false&&n>1)s+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="#c62828" stroke-width="1.6" stroke-dasharray="5 4"/>';
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px;background:#fff" role="img" aria-label="'+(o.label||'bar chart of terms')+'">'+s+'</svg>';}
+/* ---- geometry diagrams (Ch6+) ----
+ spec: {pts:{A:[x,y],...} (maths coords, y up), circ:[['O',r,{color,dash,w,fill}]], segs:[['A','B',opts?]], lens:[['A','B','3 cm',side±1]], ang:[['B','A','C','60°',n]], right:[['A','D','B']], par:[['D','E',k]], fill:[['A','B','C','rgba()']], hide:['X'], W, label}
+ opts: {dash:true,color:'#…',w:2} */
+function geoSVG(S){
+  var P=S.pts,ks=Object.keys(P),W=S.W||360,pad=S.pad||(S.lens&&S.lens.length?46:30),xs=ks.map(function(k){return P[k][0];}),ys=ks.map(function(k){return P[k][1];});
+  (S.circ||[]).forEach(function(c){var o=P[c[0]];xs.push(o[0]-c[1],o[0]+c[1]);ys.push(o[1]-c[1],o[1]+c[1]);});
+  var x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs),y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys),sc=(W-2*pad)/Math.max(x1-x0,1e-9);
+  var H=S.H||Math.round((y1-y0)*sc+2*pad);if(S.H)sc=Math.min(sc,(H-2*pad)/Math.max(y1-y0,1e-9));
+  function X(p){return pad+(p[0]-x0)*sc;}function Y(p){return H-pad-(p[1]-y0)*sc;}
+  var cx=xs.reduce(function(a,b){return a+b;},0)/ks.length,cy=ys.reduce(function(a,b){return a+b;},0)/ks.length,s='';
+  (S.circ||[]).forEach(function(c){var o=c[2]||{};s+='<circle cx="'+X(P[c[0]])+'" cy="'+Y(P[c[0]])+'" r="'+c[1]*sc+'" fill="'+(o.fill||'none')+'" stroke="'+(o.color||'#6d28d9')+'" stroke-width="'+(o.w||2.2)+'"'+(o.dash?' stroke-dasharray="6 5"':'')+'/>';});
+  (S.fill||[]).forEach(function(f){var pts=f.slice(0,-1),col=f[f.length-1];s+='<polygon points="'+pts.map(function(k){return X(P[k])+','+Y(P[k]);}).join(' ')+'" fill="'+col+'"/>';});
+  (S.segs||[]).forEach(function(g){var a=P[g[0]],b=P[g[1]],o=g[2]||{};s+='<line x1="'+X(a)+'" y1="'+Y(a)+'" x2="'+X(b)+'" y2="'+Y(b)+'" stroke="'+(o.color||'#1d6fd6')+'" stroke-width="'+(o.w||2.2)+'"'+(o.dash?' stroke-dasharray="6 5"':'')+' stroke-linecap="round"/>';});
+  (S.par||[]).forEach(function(g){var a=P[g[0]],b=P[g[1]],n=g[2]||1,mx=(X(a)+X(b))/2,my=(Y(a)+Y(b))/2,ang=Math.atan2(Y(b)-Y(a),X(b)-X(a));
+    for(var i=0;i<n;i++){var ox=mx+Math.cos(ang)*(i*7-(n-1)*3.5),oy=my+Math.sin(ang)*(i*7-(n-1)*3.5);
+      s+='<path d="M'+(ox-7*Math.cos(ang-0.5))+','+(oy-7*Math.sin(ang-0.5))+' L'+ox+','+oy+' L'+(ox-7*Math.cos(ang+0.5))+','+(oy-7*Math.sin(ang+0.5))+'" fill="none" stroke="#c62828" stroke-width="2"/>';}});
+  (S.right||[]).forEach(function(r){var a=P[r[0]],v=P[r[1]],b=P[r[2]],ux=X(a)-X(v),uy=Y(a)-Y(v),wx=X(b)-X(v),wy=Y(b)-Y(v),lu=Math.hypot(ux,uy),lw=Math.hypot(wx,wy),k=11;
+    ux*=k/lu;uy*=k/lu;wx*=k/lw;wy*=k/lw;s+='<path d="M'+(X(v)+ux)+','+(Y(v)+uy)+' L'+(X(v)+ux+wx)+','+(Y(v)+uy+wy)+' L'+(X(v)+wx)+','+(Y(v)+wy)+'" fill="none" stroke="#5b6272" stroke-width="1.5"/>';});
+  (S.ang||[]).forEach(function(r){var a=P[r[0]],v=P[r[1]],b=P[r[2]],n=r[4]||1,a1=Math.atan2(Y(a)-Y(v),X(a)-X(v)),a2=Math.atan2(Y(b)-Y(v),X(b)-X(v)),d=a2-a1;
+    while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;
+    var R0=r[5]||16;for(var i=0;i<n;i++){var R=R0+i*4,sx=X(v)+R*Math.cos(a1),sy=Y(v)+R*Math.sin(a1),ex=X(v)+R*Math.cos(a1+d),ey=Y(v)+R*Math.sin(a1+d);
+      s+='<path d="M'+sx+','+sy+' A'+R+','+R+' 0 0,'+(d>0?1:0)+' '+ex+','+ey+'" fill="none" stroke="#e08a00" stroke-width="1.8"/>';}
+    if(r[3]){var m=a1+d*(r[7]||0.5),R2=r[6]||(R0+18);s+='<text x="'+(X(v)+R2*Math.cos(m))+'" y="'+(Y(v)+R2*Math.sin(m)+4)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#b26a00">'+r[3]+'</text>';}});
+  (S.lens||[]).forEach(function(l){var a=P[l[0]],b=P[l[1]],mx=(X(a)+X(b))/2,my=(Y(a)+Y(b))/2,dx=X(b)-X(a),dy=Y(b)-Y(a),L=Math.hypot(dx,dy),nx=-dy/L,ny=dx/L;
+    var sg=l[3]||(((mx-X([cx,cy]))*nx+(my-Y([cx,cy]))*ny)>=0?1:-1),hx=nx*sg,anc=hx>0.6?'start':hx<-0.6?'end':'middle',off=anc==='middle'?13:8;s+='<text x="'+(mx+nx*off*sg)+'" y="'+(my+ny*off*sg+4)+'" text-anchor="'+anc+'" font-size="12" font-weight="700" fill="#1f2430">'+l[2]+'</text>';});
+  ks.forEach(function(k){if((S.hide||[]).indexOf(k)>=0)return;var p=P[k],dx=p[0]-cx,dy=p[1]-cy,L=Math.hypot(dx,dy)||1,o=(S.off&&S.off[k])||[dx/L,dy/L];
+    s+='<circle cx="'+X(p)+'" cy="'+Y(p)+'" r="2.6" fill="#1f2430"/><text x="'+(X(p)+o[0]*14)+'" y="'+(Y(p)-o[1]*14+5)+'" text-anchor="middle" font-size="14" font-weight="800" fill="#1f2430">'+k+'</text>';});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;background:#fff;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(S.label||'geometry figure')+'">'+s+'</svg>';
+}
+function drawFigs(F){Object.keys(F).forEach(function(id){var el=$(id);if(el)el.innerHTML=geoSVG(F[id]);});}
+/* ---- coordinate-plane diagrams (Ch7) ----
+ o: {xmin,xmax,ymin,ymax,W, pts:[[x,y,'A(1, 2)',dx,dy,color]], segs:[[x1,y1,x2,y2,color,dash]], polys:[[[x,y]...],fill], step, label} */
+function gridSVG(o){
+  var xmin=o.xmin,xmax=o.xmax,ymin=o.ymin,ymax=o.ymax,W=o.W||380,pad=26,sc=(W-2*pad)/(xmax-xmin),H=Math.round((ymax-ymin)*sc+2*pad),st=o.step||1;
+  function X(x){return pad+(x-xmin)*sc;}function Y(y){return H-pad-(y-ymin)*sc;}
+  var s='<rect width="'+W+'" height="'+H+'" fill="#fff"/>',lab=sc*st>=16;
+  for(var gx=Math.ceil(xmin/st)*st;gx<=xmax+1e-9;gx+=st)s+='<line x1="'+X(gx)+'" y1="'+Y(ymin)+'" x2="'+X(gx)+'" y2="'+Y(ymax)+'" stroke="#e8ecf2"/>';
+  for(var gy=Math.ceil(ymin/st)*st;gy<=ymax+1e-9;gy+=st)s+='<line x1="'+X(xmin)+'" y1="'+Y(gy)+'" x2="'+X(xmax)+'" y2="'+Y(gy)+'" stroke="#e8ecf2"/>';
+  if(ymin<=0&&ymax>=0)s+='<line x1="'+X(xmin)+'" y1="'+Y(0)+'" x2="'+X(xmax)+'" y2="'+Y(0)+'" stroke="#1f2430" stroke-width="1.4"/><text x="'+(X(xmax)-4)+'" y="'+(Y(0)-6)+'" text-anchor="end" font-size="13" font-weight="800">x</text>';
+  if(xmin<=0&&xmax>=0)s+='<line x1="'+X(0)+'" y1="'+Y(ymin)+'" x2="'+X(0)+'" y2="'+Y(ymax)+'" stroke="#1f2430" stroke-width="1.4"/><text x="'+(X(0)+6)+'" y="'+(Y(ymax)+12)+'" font-size="13" font-weight="800">y</text>';
+  if(lab&&ymin<=0&&ymax>=0)for(gx=Math.ceil(xmin/st)*st;gx<=xmax+1e-9;gx+=st){if(Math.abs(gx)<1e-9)continue;s+='<text x="'+X(gx)+'" y="'+(Y(0)+13)+'" text-anchor="middle" font-size="9.5" fill="#6b7280">'+mn(+gx.toFixed(2))+'</text>';}
+  if(lab&&xmin<=0&&xmax>=0)for(gy=Math.ceil(ymin/st)*st;gy<=ymax+1e-9;gy+=st){if(Math.abs(gy)<1e-9)continue;s+='<text x="'+(X(0)-4)+'" y="'+(Y(gy)+3)+'" text-anchor="end" font-size="9.5" fill="#6b7280">'+mn(+gy.toFixed(2))+'</text>';}
+  (o.polys||[]).forEach(function(p){s+='<polygon points="'+p[0].map(function(q){return X(q[0])+','+Y(q[1]);}).join(' ')+'" fill="'+(p[1]||'rgba(29,111,214,.12)')+'"/>';});
+  (o.segs||[]).forEach(function(g){s+='<line x1="'+X(g[0])+'" y1="'+Y(g[1])+'" x2="'+X(g[2])+'" y2="'+Y(g[3])+'" stroke="'+(g[4]||'#1d6fd6')+'" stroke-width="2.2"'+(g[5]?' stroke-dasharray="6 5"':'')+' stroke-linecap="round"/>';});
+  (o.pts||[]).forEach(function(p){var dx=p[3]==null?0:p[3],dy=p[4]==null?-10:p[4];s+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="4.2" fill="'+(p[5]||'#c62828')+'" stroke="#fff" stroke-width="1.3"/>'+(p[2]?'<text x="'+(X(p[0])+dx)+'" y="'+(Y(p[1])+dy)+'" text-anchor="middle" font-size="12" font-weight="800" fill="'+(p[5]||'#c62828')+'">'+p[2]+'</text>':'');});
+  return '<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;max-width:'+W+'px;font-family:Nunito,sans-serif;border:1px solid var(--line);border-radius:10px" role="img" aria-label="'+(o.label||'coordinate plane')+'">'+s+'</svg>';}
+/* bounds helper: pts [[x,y]...] -> {xmin..} with margin, square-ish */
+function gridBounds(P,m){m=m==null?1:m;var xs=P.map(function(p){return p[0];}).concat([0]),ys=P.map(function(p){return p[1];}).concat([0]);
+  return{xmin:Math.floor(Math.min.apply(null,xs))-m,xmax:Math.ceil(Math.max.apply(null,xs))+m,ymin:Math.floor(Math.min.apply(null,ys))-m,ymax:Math.ceil(Math.max.apply(null,ys))+m};}
+/* exact distance string from squared integer-or-rational distance (Q) */
+function rootStr(q){if(q.n===0)return '0';if(q.d===1){var km=sqf(q.n);return km[1]===1?String(km[0]):surdStr(km[0],km[1]);}var km1=sqf(q.n*q.d);return km1[1]===1?Qs(Q(km1[0],q.d)):'('+surdStr(km1[0],km1[1])+')/'+q.d;}
+
+(function(){
+var L=[
+ ['4x + 2',1,'Linear (degree 1). Powers of x: 1 and 0.'],
+ ['2y² − 3y + 4',2,'Quadratic in y (degree 2).'],
+ ['5x³ − 4x² + x − √2',3,'Cubic (degree 3). √2 is only a constant term, which is allowed.'],
+ ['x³',3,'Cubic: a single term is still a polynomial.'],
+ ['−7',0,'Constant polynomial, degree 0.'],
+ ['1/(x + 1)',-1,'x is in the denominator.'],
+ ['√x + 2',-1,'√x = x^(1/2), which is not a whole-number power.'],
+ ['x + 1/x',-1,'1/x = x^(−1), a negative power.'],
+ ['√3 x² + 5',2,'Quadratic: √3 is a coefficient, x has power 2.'],
+ ['(x + 1)(x − 2)',2,'Quadratic: multiply out to get x² − x − 2.'],
+ ['x⁴ − 1',4,'A polynomial of degree 4 (called biquadratic). Not linear, quadratic or cubic.']
+];
+var P=$('ip-p'),O=$('ip-o'),N={0:'constant',1:'linear',2:'quadratic',3:'cubic',4:'degree-4'};
+L.forEach(function(r,i){var b=document.createElement('button');b.type='button';b.textContent=r[0];b.onclick=function(){
+  [].forEach.call(P.children,function(x,j){x.classList.toggle('on',i===j);});
+  O.innerHTML='<b style="font-size:19px">'+r[0]+'</b><br>'+(r[1]<0?'<span class="bad">Not a polynomial.</span> ':'<span class="ok">Polynomial</span>, degree <b>'+r[1]+'</b> ('+N[r[1]]+'). ')+r[2];};P.appendChild(b);});
+P.children[0].click();
+})();
+
+</script>
+</body>
+</html>

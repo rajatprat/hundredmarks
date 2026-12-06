@@ -1,0 +1,156 @@
+<!--META
+{
+ "slug": "bpt-proof-questions",
+ "short": "BPT proof questions",
+ "minutes": 22,
+ "title": "BPT Proof Questions Solved: Trapezium, Parallel Lines | Class 10",
+ "description": "How to write BPT proofs: the 'chain of ratios' pattern, trapezium proofs and proving lines parallel. NCERT Example 2 and Exercise 6.2 Q3–Q6, Q9, Q10.",
+ "h1": "Proof Questions Using BPT and its Converse",
+ "teaches": [
+  "The 'chain of ratios' pattern behind most BPT proofs",
+  "Choosing the right triangle for each step",
+  "Trapezium proofs (NCERT Example 2, Ex 6.2 Q9, Q10)",
+  "Proving lines parallel with the converse (Ex 6.2 Q5, Q6)",
+  "Equal ratios in a quadrilateral (Ex 6.2 Q3, Q4)"
+ ],
+ "faqs": [
+  [
+   "How do you solve proof questions on the Basic Proportionality Theorem?",
+   "Find two triangles, each containing one of the parallel lines. Apply BPT in each to get two ratios that share a common ratio. Equate them. If the goal is a parallel line, finish with the converse of BPT."
+  ],
+  [
+   "How do you prove that the diagonals of a trapezium divide each other proportionally?",
+   "Draw a line through the intersection O parallel to the parallel sides. Apply BPT in the two triangles formed by a non-parallel side and each diagonal, and equate the two ratios. Alternatively, use similar triangles AOB and COD."
+  ]
+ ]
+}
+META-->
+<p>Almost every BPT proof question uses the same trick. Learn the trick once and the questions become routine.</p>
+
+<h2>1. The pattern: a chain of ratios</h2>
+<div class="box def"><span class="label">The chain-of-ratios method</span>
+<ol style="margin:6px 0 0">
+  <li>Find a triangle containing the first parallel line. Write BPT for it: ratio 1 = ratio <b>X</b>.</li>
+  <li>Find a second triangle containing the other parallel line, sharing a side with the first. BPT again: ratio 2 = the same ratio <b>X</b>.</li>
+  <li>So ratio 1 = ratio 2.</li>
+  <li>If the question asks for a parallel line, use the <b>converse of BPT</b> on the final equal ratios.</li>
+</ol></div>
+<p>The shared ratio X is the "link" in the chain. Spotting the triangle that contains each parallel line is the whole skill.</p>
+
+<h2>2. NCERT Example 2: a line in a trapezium</h2>
+<p><b>ABCD is a trapezium with AB ∥ DC. E and F are on AD and BC with EF ∥ AB. Show that AE/ED = BF/FC.</b></p>
+<div id="g-e2" style="margin:8px 0;max-width:360px"></div>
+<div class="reveal">
+  <div class="st">Construction: join AC, meeting EF at G.</div>
+  <div class="st">AB ∥ DC and EF ∥ AB, so EF ∥ DC (lines parallel to the same line are parallel).</div>
+  <div class="st">In ΔADC: EG ∥ DC, so <b>AE/ED = AG/GC</b> (BPT) … (1)</div>
+  <div class="st">In ΔCAB: GF ∥ AB, so CG/GA = CF/FB, i.e. <b>AG/GC = BF/FC</b> … (2)</div>
+  <div class="st">The link is AG/GC. From (1) and (2): <b>AE/ED = BF/FC</b>.</div>
+</div>
+
+<h2>3. Two parallels, one diagonal (Ex 6.2, Q3)</h2>
+<p><b>LM ∥ CB and LN ∥ CD. Prove AM/AB = AN/AD.</b></p>
+<div id="g-q3" style="margin:8px 0;max-width:360px"></div>
+<div class="reveal">
+  <div class="st">In ΔABC: LM ∥ CB, so <b>AM/AB = AL/AC</b> (BPT, part : whole form) … (1)</div>
+  <div class="st">In ΔADC: LN ∥ CD, so <b>AN/AD = AL/AC</b> … (2)</div>
+  <div class="st">Link AL/AC. Hence <b>AM/AB = AN/AD</b>.</div>
+</div>
+
+<h2>4. Ex 6.2, Q4</h2>
+<p><b>DE ∥ AC and DF ∥ AE. Prove BF/FE = BE/EC.</b></p>
+<div id="g-q4" style="margin:8px 0;max-width:360px"></div>
+<div class="reveal">
+  <div class="st">In ΔABC: DE ∥ AC, so <b>BD/DA = BE/EC</b> (BPT) … (1)</div>
+  <div class="st">In ΔABE: DF ∥ AE, so <b>BD/DA = BF/FE</b> (BPT) … (2)</div>
+  <div class="st">Link BD/DA. Hence <b>BF/FE = BE/EC</b>.</div>
+</div>
+
+<h2>5. Proving a line parallel (Ex 6.2, Q5 and Q6)</h2>
+<p><b>Q5. DE ∥ OQ and DF ∥ OR. Show that EF ∥ QR.</b></p>
+<div id="g-q5" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">In ΔPOQ: DE ∥ OQ, so <b>PE/EQ = PD/DO</b> (BPT) … (1)</div>
+  <div class="st">In ΔPOR: DF ∥ OR, so <b>PF/FR = PD/DO</b> (BPT) … (2)</div>
+  <div class="st">From (1) and (2): PE/EQ = PF/FR.</div>
+  <div class="st">In ΔPQR, EF divides PQ and PR in the same ratio, so <b>EF ∥ QR</b> (converse of BPT).</div>
+</div>
+<p><b>Q6. A, B, C are on OP, OQ, OR with AB ∥ PQ and AC ∥ PR. Show BC ∥ QR.</b></p>
+<div id="g-q6" style="margin:8px 0;max-width:340px"></div>
+<div class="reveal">
+  <div class="st">In ΔOPQ: AB ∥ PQ, so <b>OA/AP = OB/BQ</b> … (1)</div>
+  <div class="st">In ΔOPR: AC ∥ PR, so <b>OA/AP = OC/CR</b> … (2)</div>
+  <div class="st">So OB/BQ = OC/CR. In ΔOQR, BC divides OQ and OR in the same ratio, so <b>BC ∥ QR</b> (converse of BPT).</div>
+</div>
+
+<h2>6. Diagonals of a trapezium (Ex 6.2, Q9 and Q10)</h2>
+<p><b>Q9. ABCD is a trapezium with AB ∥ DC; its diagonals meet at O. Show AO/BO = CO/DO.</b></p>
+<div id="g-q9" style="margin:8px 0;max-width:360px"></div>
+<div class="reveal">
+  <div class="st">Construction: through O draw OE ∥ AB (so also OE ∥ DC), meeting AD at E.</div>
+  <div class="st">In ΔADC: OE ∥ DC, so <b>AE/ED = AO/OC</b> … (1)</div>
+  <div class="st">In ΔDAB: OE ∥ AB, so DE/EA = DO/OB, i.e. <b>AE/ED = BO/OD</b> … (2)</div>
+  <div class="st">From (1) and (2): AO/OC = BO/OD. Rearranging: <b>AO/BO = CO/DO</b>.</div>
+  <div class="st">(After the criteria page, you can also prove this with ΔAOB ~ ΔCOD. That is Ex 6.3 Q3.)</div>
+</div>
+<p><b>Q10. The diagonals of a quadrilateral ABCD meet at O with AO/BO = CO/DO. Show that ABCD is a trapezium.</b></p>
+<div class="reveal">
+  <div class="st">Construction: through O draw OE ∥ AB, meeting AD at E.</div>
+  <div class="st">In ΔDAB: OE ∥ AB, so DE/EA = DO/OB … (1)</div>
+  <div class="st">Given AO/BO = CO/DO, so AO/CO = BO/DO, i.e. DO/OB = CO/OA … (2)</div>
+  <div class="st">From (1) and (2): DE/EA = CO/OA. In ΔADC, EO divides DA and CA in the same ratio, so <b>EO ∥ DC</b> (converse of BPT).</div>
+  <div class="st">AB ∥ OE and OE ∥ DC, so AB ∥ DC. One pair of opposite sides is parallel: <b>ABCD is a trapezium</b>.</div>
+</div>
+
+<h2>7. A checklist for writing these proofs</h2>
+<table>
+  <thead><tr><th>Step</th><th>What to write</th></tr></thead>
+  <tbody>
+    <tr><td>Name the triangle</td><td>"In ΔABC, …"</td></tr>
+    <tr><td>State the parallel line</td><td>"LM ∥ CB (given)"</td></tr>
+    <tr><td>Write the ratio and the reason</td><td>"AM/AB = AL/AC (BPT)"</td></tr>
+    <tr><td>Number the result</td><td>"… (1)"</td></tr>
+    <tr><td>Combine</td><td>"From (1) and (2), …"</td></tr>
+    <tr><td>If proving parallel</td><td>"… (converse of BPT)"</td></tr>
+  </tbody>
+</table>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="BPT needs a line parallel to a side of the triangle. DE ∥ OQ, and OQ is a side of ΔPOQ.">
+  <p>1. In Q5 (DE ∥ OQ), which triangle do you apply BPT in first?</p>
+  <button data-k="a">(a) ΔPQR</button>
+  <button data-k="b">(b) ΔPOQ</button>
+  <button data-k="c">(c) ΔPOR</button>
+  <button data-k="d">(d) ΔDEF</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="When the conclusion is 'two lines are parallel' and you have equal ratios, the reason is the converse of BPT.">
+  <p>2. The last step of a proof says "PE/EQ = PF/FR, so EF ∥ QR". The reason is</p>
+  <button data-k="a">(a) BPT</button>
+  <button data-k="b">(b) alternate angles</button>
+  <button data-k="c">(c) converse of BPT</button>
+  <button data-k="d">(d) AA similarity</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Applying BPT in a triangle that does not contain the parallel line</b> as one of its sides' parallels.</p>
+<p><b>Using BPT to conclude parallel lines.</b> That is the converse.</p>
+<p><b>Forgetting the construction line</b> (e.g. joining AC in Example 2): without it there is no triangle to use.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Most BPT proofs: two triangles, two BPT ratios, one shared link ratio.</li>
+  <li>From ratios to parallel lines: converse of BPT.</li>
+  <li>In a trapezium, draw a line through the key point parallel to the parallel sides.</li>
+  <li>Write the triangle, the parallel line and the reason on every line.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>In ΔABC, DE ∥ BC with D on AB and E on AC. Also EF ∥ AB with F on BC. Prove AE/EC = BF/FC.</summary>
+<div class="ans">In ΔABC with DE ∥ BC: AD/DB = AE/EC. In ΔCAB with EF ∥ AB: CE/EA = CF/FB, i.e. AE/EC = BF/FC. (Only the line EF ∥ AB is needed; DE is extra information.)</div></details>
+<details><summary><span class="q-num">Q2.</span>ABCD is a quadrilateral and P, Q, R, S are points on AB, BC, CD, DA with AP/PB = AS/SD and CQ/QB = CR/RD. Prove PS ∥ QR.</summary>
+<div class="ans">In ΔABD: AP/PB = AS/SD ⟹ PS ∥ BD (converse of BPT). In ΔCBD: CQ/QB = CR/RD ⟹ QR ∥ BD. Both are parallel to BD, so <b>PS ∥ QR</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>In a trapezium ABCD (AB ∥ DC), AB = 2 × DC and the diagonals meet at O. Find AO : OC.</summary>
+<div class="ans">Q9 gives AO/OC = BO/OD, but not the value. For that, use similar triangles (next pages): ΔAOB ~ ΔCOD by AA (alternate angles, since AB ∥ DC), so AO/OC = AB/CD = <b>2 : 1</b>.</div></details>

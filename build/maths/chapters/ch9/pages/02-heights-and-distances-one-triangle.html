@@ -1,0 +1,131 @@
+<!--META
+{
+ "slug": "heights-and-distances-one-triangle",
+ "short": "One-triangle problems",
+ "minutes": 18,
+ "title": "Heights and Distances: Solving with One Right Triangle | Class 10",
+ "description": "How to choose sin, cos or tan in heights and distances problems, with the observer's height, broken trees, ladders and kites. NCERT Examples 1–3 and Ex 9.1 Q1–Q5.",
+ "h1": "Heights and Distances: One Right Triangle",
+ "teaches": [
+  "Choosing the right ratio from the two sides involved",
+  "Adding the observer's eye height",
+  "Ladders, ropes, kites and slides (hypotenuse problems)",
+  "A broken tree: two parts of one height",
+  "NCERT Examples 1–3 and Exercise 9.1 Q1–Q5"
+ ],
+ "faqs": [
+  [
+   "How do you choose which trigonometric ratio to use in heights and distances?",
+   "Name the side you know and the side you want, relative to the given angle. Opposite and adjacent: use tan. Opposite and hypotenuse: use sin. Adjacent and hypotenuse: use cos."
+  ],
+  [
+   "What is the answer to NCERT Exercise 9.1 Q2 (broken tree)?",
+   "8√3 m. The standing part is 8 tan 30° = 8/√3 m and the broken part is 8/cos 30° = 16/√3 m; together 24/√3 = 8√3 m."
+  ]
+ ]
+}
+META-->
+<p>The simplest problems need just <b>one</b> right triangle: one known length, one known angle, one unknown length. The whole skill is choosing the right ratio.</p>
+
+<h2>1. Which ratio? Ask "which two sides?"</h2>
+<table>
+  <thead><tr><th>Sides involved (relative to the angle)</th><th>Use</th><th>Typical situation</th></tr></thead>
+  <tbody>
+    <tr><td>opposite and adjacent</td><td><b>tan</b> (or cot)</td><td>height of a tower and distance on the ground</td></tr>
+    <tr><td>opposite and hypotenuse</td><td><b>sin</b> (or cosec)</td><td>height reached by a ladder, rope or kite string</td></tr>
+    <tr><td>adjacent and hypotenuse</td><td><b>cos</b> (or sec)</td><td>how far the ladder's foot is from the wall, using its length</td></tr>
+  </tbody>
+</table>
+<div class="box tip"><span class="label">Put the unknown on top</span><p>If possible choose the ratio with the <b>unknown in the numerator</b>: then you just multiply. For a height h with distance 15 m at 60°: h/15 = tan 60°, so h = 15√3. (With cot you would divide.)</p></div>
+<p>Values used again and again: tan 30° = 1/√3, tan 45° = 1, tan 60° = √3; sin 30° = 1/2, sin 60° = √3/2; cos 30° = √3/2, cos 60° = 1/2. Take √3 ≈ 1.732 when a decimal answer is needed.</p>
+
+<h2>2. NCERT examples</h2>
+<p><b>Example 1. A tower stands vertically. From a point 15 m from its foot, the angle of elevation of the top is 60°. Find the height.</b></p>
+<div id="g-e1" style="margin:8px 0;max-width:300px"></div>
+<div class="reveal">
+  <div class="st">Height AB (opposite) and distance BC = 15 m (adjacent): use tan.</div>
+  <div class="st">tan 60° = AB/BC, so √3 = AB/15, <b>AB = 15√3 m</b> (≈ 25.98 m).</div>
+</div>
+<p><b>Example 2. An electrician must reach a point 1.3 m below the top of a 5 m pole, using a ladder inclined at 60° to the horizontal. How long must the ladder be, and how far from the pole should its foot be? (√3 = 1.73)</b></p>
+<div id="g-e2" style="margin:8px 0;max-width:300px"></div>
+<div class="reveal">
+  <div class="st">She must reach BD = 5 − 1.3 = <b>3.7 m</b> above the ground.</div>
+  <div class="st">Ladder BC is the hypotenuse; BD is opposite the 60° angle: sin 60° = BD/BC, so √3/2 = 3.7/BC, BC = 7.4/√3 = 7.4/1.73 ≈ <b>4.28 m</b>.</div>
+  <div class="st">Foot distance DC is adjacent: cot 60° = DC/BD, so DC = 3.7/√3 ≈ <b>2.14 m</b>.</div>
+</div>
+<p><b>Example 3. An observer 1.5 m tall is 28.5 m from a chimney. The angle of elevation of the top from her eyes is 45°. Find the chimney's height.</b></p>
+<div id="g-e3" style="margin:8px 0;max-width:300px"></div>
+<div class="reveal">
+  <div class="st">Her eye is at D, 1.5 m up. The horizontal from her eye meets the chimney at E, with DE = 28.5 m.</div>
+  <div class="st">tan 45° = AE/DE, so AE = 28.5 m.</div>
+  <div class="st">Chimney AB = AE + EB = 28.5 + 1.5 = <b>30 m</b>. (Don't forget the eye height!)</div>
+</div>
+
+<div class="tool" id="rt">
+  <div class="lab-tag">Right-triangle solver · the angle is at the observer (on the ground)</div>
+  <div class="inrow" style="gap:8px;align-items:center;flex-wrap:wrap">angle <input id="rt-a" value="60" style="width:56px">° &nbsp; known: <select id="rt-k" style="font-size:16px;padding:5px"><option value="adj">ground distance</option><option value="opp">height</option><option value="hyp">slant length</option></select> = <input id="rt-v" value="15" style="width:70px"> m
+    <button class="tbtn" id="rt-go" style="font-size:16px;padding:8px 16px">Solve</button><div class="err" id="rt-e"></div></div>
+  <div class="pick" id="rt-q"></div>
+  <div id="rt-g" style="margin:8px 0"></div>
+  <div class="obs" id="rt-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>3. NCERT Exercise 9.1, Q1–Q5</h2>
+<p><b>Q1. A circus artist climbs a 20 m rope stretched from the top of a vertical pole to the ground. The rope makes 30° with the ground. Find the pole's height.</b></p>
+<div class="reveal"><div class="st">Rope = hypotenuse, pole = opposite: sin 30° = h/20, so <b>h = 10 m</b>.</div></div>
+<p><b>Q2. A tree breaks in a storm; the top touches the ground at 30°, 8 m from the foot. Find the tree's height.</b></p>
+<div id="g-q2" style="margin:8px 0;max-width:300px"></div>
+<div class="reveal">
+  <div class="st">The tree's height = standing part AB + broken part AC (the broken part is the slant side).</div>
+  <div class="st">Standing part: tan 30° = AB/8, so AB = 8/√3.</div>
+  <div class="st">Broken part: cos 30° = 8/AC, so AC = 16/√3.</div>
+  <div class="st">Height = 8/√3 + 16/√3 = 24/√3 = <b>8√3 m</b> (≈ 13.86 m).</div>
+</div>
+<p><b>Q3. A slide for small children has its top 1.5 m high at 30° to the ground; one for older children is 3 m high at 60°. Find the lengths.</b></p>
+<div class="reveal">
+  <div class="st">Slide = hypotenuse, height = opposite: sin 30° = 1.5/L, so L = <b>3 m</b>.</div>
+  <div class="st">sin 60° = 3/L, so L = 6/√3 = <b>2√3 m</b> (≈ 3.46 m).</div>
+</div>
+<p><b>Q4. From a point 30 m from a tower's foot, the angle of elevation of its top is 30°. Find the height.</b></p>
+<div class="reveal"><div class="st">tan 30° = h/30, so h = 30/√3 = <b>10√3 m</b>.</div></div>
+<p><b>Q5. A kite flies 60 m high; its string makes 60° with the ground. Find the string's length.</b></p>
+<div class="reveal"><div class="st">sin 60° = 60/L, so L = 120/√3 = <b>40√3 m</b> (≈ 69.28 m).</div></div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="Ladder = hypotenuse, wall height = opposite: sin 60° = h/10, h = 5√3.">
+  <p>1. A 10 m ladder leans against a wall at 60° to the ground. It reaches a height of</p>
+  <button data-k="a">(a) 5 m</button>
+  <button data-k="b">(b) 10√3 m</button>
+  <button data-k="c">(c) 5√3 m</button>
+  <button data-k="d">(d) 20 m</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="tan 45° = 1, so the height above the eye equals the distance, 20 m. Add the eye height 1.6 m.">
+  <p>2. A 1.6 m tall man 20 m from a tree sees its top at 45°. The tree is</p>
+  <button data-k="a">(a) 21.6 m</button>
+  <button data-k="b">(b) 20 m</button>
+  <button data-k="c">(c) 18.4 m</button>
+  <button data-k="d">(d) 20√2 m</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Using tan when a slant length is involved.</b> Ladders, ropes and strings are hypotenuses: use sin or cos.</p>
+<p><b>Forgetting the observer's height.</b></p>
+<p><b>Broken tree:</b> the height is standing part + broken part, not just the standing part.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>opposite + adjacent → tan; opposite + hypotenuse → sin; adjacent + hypotenuse → cos.</li>
+  <li>Put the unknown on top of the ratio to avoid dividing by surds.</li>
+  <li>Add the eye height when the observer is a person.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>The angle of elevation of the top of a 50 m tower from a point on the ground is 30°. How far is the point from the tower?</summary>
+<div class="ans">tan 30° = 50/d, so d = <b>50√3 m</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>A 6 m ladder makes 60° with the ground. How far is its foot from the wall?</summary>
+<div class="ans">cos 60° = d/6, so d = <b>3 m</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>A boy 1.5 m tall is 30 m from a building and sees its top at 30°. Find the building's height.</summary>
+<div class="ans">30 tan 30° = 10√3 ≈ 17.32; plus 1.5: <b>(10√3 + 1.5) m ≈ 18.82 m</b>.</div></details>

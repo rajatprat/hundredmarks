@@ -1,0 +1,123 @@
+<!--META
+{
+ "slug": "angle-of-elevation-and-depression",
+ "short": "Elevation and depression",
+ "minutes": 12,
+ "title": "Angle of Elevation and Angle of Depression Explained | Class 10",
+ "description": "Angle of elevation and angle of depression in simple English: line of sight, the horizontal, why the two angles are equal, and how to draw the figure.",
+ "h1": "Angles of Elevation and Depression",
+ "teaches": [
+  "Line of sight and the horizontal",
+  "Angle of elevation (looking up)",
+  "Angle of depression (looking down)",
+  "Why the angle of depression equals the angle of elevation from the other end",
+  "Drawing the right figure from a word problem"
+ ],
+ "faqs": [
+  [
+   "What is the angle of elevation?",
+   "The angle between the line of sight and the horizontal when you look up at an object above your eye level."
+  ],
+  [
+   "What is the angle of depression?",
+   "The angle between the line of sight and the horizontal when you look down at an object below your eye level. It is measured from the horizontal, not from the vertical."
+  ],
+  [
+   "Why is the angle of depression equal to the angle of elevation?",
+   "The horizontal line through the observer's eye and the ground are parallel, and the line of sight crosses both. So the angle of depression from the top and the angle of elevation from the bottom are alternate angles, which are equal."
+  ]
+ ]
+}
+META-->
+<p>In Chapter 8 you learnt the ratios. Now we use them to measure things you can't reach: the height of a tower, the width of a river, the distance to a ship. Almost every question in this chapter starts with one of two angles.</p>
+
+<h2>1. Line of sight</h2>
+<p>The <b>line of sight</b> is the straight line from the observer's eye to the point being looked at. The <b>horizontal</b> is the level line through the eye, parallel to the ground.</p>
+
+<h2>2. Angle of elevation: looking up</h2>
+<div class="box def"><span class="label">Angle of elevation</span><p>When the object is <b>above</b> the eye, the angle between the <b>line of sight</b> and the <b>horizontal</b> is the angle of elevation. You raise your head to see it.</p></div>
+<div id="g-elev" style="margin:8px 0;max-width:380px"></div>
+
+<h2>3. Angle of depression: looking down</h2>
+<div class="box def"><span class="label">Angle of depression</span><p>When the object is <b>below</b> the eye, the angle between the <b>line of sight</b> and the <b>horizontal</b> is the angle of depression. You lower your head to see it.</p></div>
+<div id="g-dep" style="margin:8px 0;max-width:380px"></div>
+<div class="box warn"><span class="label">Measured from the horizontal</span><p>The angle of depression is measured <b>down from the horizontal line through the eye</b>, not from the vertical wall or the building. This is the most common drawing mistake.</p></div>
+
+<h2>4. The key fact: depression = elevation</h2>
+<p>A girl on a balcony looks down at a pot on the ground at an angle of depression of 30°. What angle does the pot "see" her at?</p>
+<div class="reveal">
+  <div class="st">The horizontal through her eye is parallel to the ground.</div>
+  <div class="st">The line of sight is a transversal crossing both parallel lines.</div>
+  <div class="st">The angle of depression (at her eye) and the angle of elevation (at the pot) are <b>alternate angles</b>, so they are equal: both are <b>30°</b>.</div>
+  <div class="st">So in the triangle, you can mark the 30° at the <b>ground</b> end, where the right triangle has its acute angle. That makes the calculation the same as an elevation problem.</div>
+</div>
+
+<div class="tool" id="ed">
+  <div class="lab-tag">Elevation or depression? · move the observer and the object</div>
+  <div class="inrow" style="align-items:center;gap:14px;flex-wrap:wrap">
+    <label>observer's eye height <input type="range" id="ed-a" min="0" max="10" step="0.5" value="1.5" style="width:120px;border:0;padding:0"> <b id="ed-al"></b> m</label>
+    <label>object height <input type="range" id="ed-b" min="0" max="10" step="0.5" value="8" style="width:120px;border:0;padding:0"> <b id="ed-bl"></b> m</label>
+    <label>distance <input type="range" id="ed-d" min="2" max="15" step="0.5" value="8" style="width:120px;border:0;padding:0"> <b id="ed-dl"></b> m</label>
+  </div>
+  <div id="ed-g" style="margin:8px 0"></div>
+  <div class="obs" id="ed-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>5. Drawing the figure: a routine</h2>
+<div class="box tip"><span class="label">From words to a diagram</span>
+<ol style="margin:6px 0 0">
+  <li>Draw the ground as a horizontal line and every tower, pole or building as a <b>vertical</b> line (right angle at the ground).</li>
+  <li>Mark the observer's eye. If the observer has a height (a person 1.5 m tall), draw a horizontal line from the eye level.</li>
+  <li>Draw the line of sight and mark the angle <b>from the horizontal</b>.</li>
+  <li>Label the known lengths and call the unknown h or x.</li>
+  <li>Find the right triangle(s), then choose the ratio (next page).</li>
+</ol></div>
+<p>A good figure is half the answer, and it carries marks in the board exam.</p>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="Looking down from a height: the line of sight is below the horizontal, so it is an angle of depression.">
+  <p>1. From the top of a lighthouse, a sailor on a boat is seen at 30°. This is an angle of</p>
+  <button data-k="a">(a) elevation</button>
+  <button data-k="b">(b) depression</button>
+  <button data-k="c">(c) inclination of the tower</button>
+  <button data-k="d">(d) neither</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="c" data-why="Alternate angles between the parallel horizontal and ground: the angle of elevation from the boat is also 30°.">
+  <p>2. In Q1, the angle of elevation of the lighthouse top from the boat is</p>
+  <button data-k="a">(a) 60°</button>
+  <button data-k="b">(b) 90°</button>
+  <button data-k="c">(c) 30°</button>
+  <button data-k="d">(d) 120°</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="Moving closer to a tower makes the line of sight steeper, so the angle of elevation increases.">
+  <p>3. As you walk towards a tower, the angle of elevation of its top</p>
+  <button data-k="a">(a) increases</button>
+  <button data-k="b">(b) decreases</button>
+  <button data-k="c">(c) stays the same</button>
+  <button data-k="d">(d) becomes the angle of depression</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Measuring depression from the vertical.</b> Always from the horizontal.</p>
+<p><b>Ignoring the observer's height.</b> A 1.5 m person's line of sight starts 1.5 m above the ground.</p>
+<p><b>Drawing towers slanted.</b> They are vertical; the right angle is what makes trigonometry work.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Line of sight: eye to object. Horizontal: level line through the eye.</li>
+  <li>Elevation: looking up; depression: looking down; both measured from the horizontal.</li>
+  <li>Angle of depression from A to B = angle of elevation from B to A (alternate angles).</li>
+  <li>Towers are vertical; the observer's eye height matters.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>A man on a cliff sees a boat. Is the angle he measures an angle of elevation or depression?</summary>
+<div class="ans"><b>Depression</b>: the boat is below his eye level.</div></details>
+<details><summary><span class="q-num">Q2.</span>The Sun's elevation is 60°. What is the angle of elevation of the top of a vertical pole, seen from the tip of its shadow?</summary>
+<div class="ans"><b>60°</b>. The Sun's ray that just passes the pole's top reaches the ground at the shadow's tip, at the Sun's elevation.</div></details>
+<details><summary><span class="q-num">Q3.</span>Draw the figure: "From the top of a 20 m building, the angle of depression of a car is 45°."</summary>
+<div class="ans">Vertical building AB (A on top, 20 m), ground BC, car at C. Horizontal line from A; angle of 45° below it to C. Mark ∠ACB = 45° (alternate angle). Right angle at B.</div></details>

@@ -1,0 +1,141 @@
+<!--META
+{
+ "slug": "similar-triangles-meaning-and-notation",
+ "short": "Similar triangles and notation",
+ "minutes": 14,
+ "title": "Similar Triangles: Meaning, Notation ΔABC ~ ΔDEF, Corresponding Sides",
+ "description": "When two triangles are similar, how to read ΔABC ~ ΔDEF to get equal angles and proportional sides, and finding unknown sides with the scale factor.",
+ "h1": "Similar Triangles: Meaning and Notation",
+ "teaches": [
+  "Definition of similar triangles",
+  "Reading ΔABC ~ ΔDEF: which angles are equal and which sides pair up",
+  "Why the order of letters matters",
+  "Finding unknown sides with the scale factor",
+  "Equiangular triangles and Thales"
+ ],
+ "faqs": [
+  [
+   "What does ΔABC ~ ΔDEF mean?",
+   "Triangle ABC is similar to triangle DEF with A matching D, B matching E and C matching F. So ∠A = ∠D, ∠B = ∠E, ∠C = ∠F and AB/DE = BC/EF = CA/FD."
+  ],
+  [
+   "Does the order of letters matter in a similarity statement?",
+   "Yes. The letters in the same positions must match. If A corresponds to D, B to E and C to F, writing ΔABC ~ ΔEDF is wrong, but ΔBAC ~ ΔEDF is correct because the pairs are kept."
+  ]
+ ]
+}
+META-->
+<p>A triangle is a polygon, so the definition of similar polygons applies to it. But triangles have a special notation that tells you, in just six letters, exactly which parts match. Getting this notation right is the key to every proof in this chapter.</p>
+
+<h2>1. The definition</h2>
+<div class="box def"><span class="label">Similar triangles</span>
+<p>Two triangles are <b>similar</b> if</p>
+<ol style="margin:6px 0 0">
+  <li>their corresponding angles are equal, and</li>
+  <li>their corresponding sides are in the same ratio (proportional).</li>
+</ol>
+<p>We write <b>ΔABC ~ ΔDEF</b>, read "triangle ABC is similar to triangle DEF". The symbol ~ means "is similar to" (compare ≅ for "is congruent to").</p></div>
+<div id="g-def" style="margin:8px 0"></div>
+
+<h2>2. Reading the statement: letters in the same position match</h2>
+<p>In ΔABC ~ ΔDEF, the 1st letters match, the 2nd letters match and the 3rd letters match:</p>
+<table>
+  <thead><tr><th>Position</th><th>1st</th><th>2nd</th><th>3rd</th></tr></thead>
+  <tbody>
+    <tr><td>ΔABC</td><td>A</td><td>B</td><td>C</td></tr>
+    <tr><td>ΔDEF</td><td>D</td><td>E</td><td>F</td></tr>
+    <tr><td>So</td><td>∠A = ∠D</td><td>∠B = ∠E</td><td>∠C = ∠F</td></tr>
+  </tbody>
+</table>
+<p>Sides are pairs of letters. Take the same positions in both names:</p>
+<div class="reveal">
+  <div class="st">Positions 1–2: AB ↔ DE. Positions 2–3: BC ↔ EF. Positions 3–1: CA ↔ FD.</div>
+  <div class="st">So <b>AB/DE = BC/EF = CA/FD</b>.</div>
+</div>
+<div class="box warn"><span class="label">The order is information</span>
+<p>If A matches D, B matches E and C matches F, then:</p>
+<ul style="margin:6px 0 0">
+  <li>ΔABC ~ ΔDEF ✓</li>
+  <li>ΔBAC ~ ΔEDF ✓ (same pairs, just listed in a different order)</li>
+  <li>ΔABC ~ ΔEDF ✗ (this would claim A matches E)</li>
+</ul>
+<p>In the exam, a similarity statement with the wrong order is marked wrong, even if the triangles really are similar.</p></div>
+
+<div class="tool" id="cr">
+  <div class="lab-tag">Correspondence reader · type a similarity statement</div>
+  <div class="inrow" style="gap:8px;align-items:center">Δ<input id="cr-1" value="PQR" maxlength="3" style="width:70px;text-transform:uppercase"> ~ Δ<input id="cr-2" value="XYZ" maxlength="3" style="width:70px;text-transform:uppercase">
+    <button class="tbtn" id="cr-go" style="font-size:16px;padding:8px 16px">Read it</button><div class="err" id="cr-e"></div></div>
+  <div class="obs" id="cr-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>3. Finding unknown sides</h2>
+<p>If the triangles are similar, all three side ratios equal the <b>scale factor</b> k. Find k from one known pair, then use it for the rest.</p>
+<p><b>Example. ΔABC ~ ΔPQR with AB = 4 cm, BC = 6 cm, CA = 5 cm and PQ = 6 cm. Find QR and RP.</b></p>
+<div class="reveal">
+  <div class="st">Matching pairs: AB ↔ PQ, BC ↔ QR, CA ↔ RP.</div>
+  <div class="st">Scale factor from the known pair: PQ/AB = 6/4 = <b>1.5</b>. Every side of ΔPQR is 1.5 times the matching side of ΔABC.</div>
+  <div class="st">QR = 1.5 × BC = 1.5 × 6 = <b>9 cm</b>. RP = 1.5 × CA = 1.5 × 5 = <b>7.5 cm</b>.</div>
+  <div class="st">Check: 6/4 = 9/6 = 7.5/5 = 1.5 ✓</div>
+</div>
+<p><b>Example. ΔDEF ~ ΔLMN, ∠D = 50° and ∠M = 70°. Find ∠N and ∠E.</b></p>
+<div class="reveal">
+  <div class="st">D ↔ L, E ↔ M, F ↔ N. So ∠L = ∠D = 50° and ∠E = ∠M = <b>70°</b>.</div>
+  <div class="st">∠N = 180° − 50° − 70° = <b>60°</b> (angle sum in ΔLMN).</div>
+</div>
+<div class="box tip"><span class="label">Perimeters scale too</span><p>If every side is multiplied by k, the perimeter is multiplied by k as well. In the first example, the perimeters are 15 cm and 22.5 cm, and 22.5/15 = 1.5. So the <b>ratio of perimeters equals the ratio of corresponding sides</b>.</p></div>
+
+<h2>4. Equiangular triangles and Thales</h2>
+<p>Triangles whose corresponding angles are all equal are called <b>equiangular</b>. The Greek mathematician <b>Thales</b> (about 640–546 BCE) noticed something remarkable: in two equiangular triangles, the ratio of any two corresponding sides is <b>always the same</b>. So for triangles, equal angles alone force proportional sides. This is very different from the square and rectangle of the previous page.</p>
+<p>Thales is believed to have used a result now called the <b>Basic Proportionality Theorem</b> (or Thales Theorem). It is the subject of the next page, and it is the reason triangles behave this way.</p>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="In ΔPQR ~ ΔSTU, Q is in position 2 and so is T. So ∠Q = ∠T.">
+  <p>1. If ΔPQR ~ ΔSTU, then ∠Q equals</p>
+  <button data-k="a">(a) ∠S</button>
+  <button data-k="b">(b) ∠U</button>
+  <button data-k="c">(c) ∠T</button>
+  <button data-k="d">(d) ∠R</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="Positions 2–3: BC ↔ EF; positions 3–1: CA ↔ FD. So BC/EF = CA/FD.">
+  <p>2. If ΔABC ~ ΔDEF, which is correct?</p>
+  <button data-k="a">(a) BC/EF = CA/FD</button>
+  <button data-k="b">(b) AB/EF = BC/DE</button>
+  <button data-k="c">(c) AB/DF = BC/EF</button>
+  <button data-k="d">(d) AC/DE = AB/DF</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="Scale factor = 9/3 = 3. The side matching 5 cm is 5 × 3 = 15 cm.">
+  <p>3. Two similar triangles have corresponding sides 3 cm and 9 cm. A side of 5 cm in the smaller triangle matches a side of</p>
+  <button data-k="a">(a) 11 cm</button>
+  <button data-k="b">(b) 15 cm</button>
+  <button data-k="c">(c) 5/3 cm</button>
+  <button data-k="d">(d) 45 cm</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Pairing sides by length</b> instead of by position in the statement.</p>
+<p><b>Writing the similarity in the wrong order</b>, e.g. ΔABC ~ ΔEDF when A matches D.</p>
+<p><b>Flipping one ratio:</b> AB/DE = EF/BC is wrong; keep the same triangle on top in every ratio.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>ΔABC ~ ΔDEF: ∠A = ∠D, ∠B = ∠E, ∠C = ∠F and AB/DE = BC/EF = CA/FD.</li>
+  <li>Letters in the same position correspond; the order must be correct.</li>
+  <li>Find the scale factor from one known pair, then multiply.</li>
+  <li>Ratio of perimeters = ratio of corresponding sides.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>ΔLMN ~ ΔXYZ. Write the three pairs of equal angles and the equal ratios of sides.</summary>
+<div class="ans">∠L = ∠X, ∠M = ∠Y, ∠N = ∠Z; <b>LM/XY = MN/YZ = NL/ZX</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>ΔABC ~ ΔDEF, AB = 3 cm, DE = 5 cm, EF = 10 cm. Find BC.</summary>
+<div class="ans">AB/DE = BC/EF: 3/5 = BC/10, so <b>BC = 6 cm</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>ΔPQR ~ ΔKLM, ∠P = 45°, ∠R = 75°. Find ∠L.</summary>
+<div class="ans">∠Q = 180 − 45 − 75 = 60°, and ∠L = ∠Q = <b>60°</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>The sides of a triangle are 4, 5 and 6 cm. A similar triangle has perimeter 45 cm. Find its sides.</summary>
+<div class="ans">Perimeter 15 → 45: k = 3. Sides <b>12, 15, 18 cm</b>.</div></details>
+<details><summary><span class="q-num">Q5.</span>A matches Q, B matches R and C matches P. Which is correct: ΔABC ~ ΔPQR or ΔABC ~ ΔQRP?</summary>
+<div class="ans"><b>ΔABC ~ ΔQRP</b>: A in position 1 matches Q in position 1, and so on.</div></details>

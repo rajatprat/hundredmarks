@@ -1,0 +1,152 @@
+<!--META
+{
+ "slug": "similar-figures",
+ "short": "Similar figures",
+ "minutes": 14,
+ "title": "Similar Figures: Same Shape, Different Size | Class 10 Triangles",
+ "description": "What similar figures are, how they differ from congruent figures, scale factor, and why polygons need both equal angles and proportional sides. NCERT Exercise 6.1.",
+ "h1": "Similar Figures",
+ "teaches": [
+  "Similar vs congruent figures",
+  "Scale factor: photographs, maps and blueprints",
+  "Two conditions for similar polygons: equal angles AND proportional sides",
+  "Why one condition alone is not enough (square vs rectangle, square vs rhombus)",
+  "NCERT Exercise 6.1"
+ ],
+ "faqs": [
+  [
+   "What are similar figures?",
+   "Figures with the same shape but not necessarily the same size. One is an exact enlargement or reduction of the other."
+  ],
+  [
+   "When are two polygons similar?",
+   "Two polygons with the same number of sides are similar if (i) their corresponding angles are equal and (ii) their corresponding sides are in the same ratio. Both conditions are needed."
+  ],
+  [
+   "Are all congruent figures similar?",
+   "Yes. Congruent figures have the same shape and the same size, so they are similar with scale factor 1. But similar figures need not be congruent."
+  ]
+ ]
+}
+META-->
+<p>How did people measure the height of Mount Everest or the distance to the Moon? Not with a measuring tape. They used <b>similar figures</b>: a small triangle they could measure, with the same shape as a huge one they could not. This chapter builds that idea, starting with what "same shape" really means.</p>
+
+<h2>1. Same shape, different size</h2>
+<p>In Class 9 you studied <b>congruent</b> figures: same shape <b>and</b> same size (one fits exactly on the other). Now relax the size condition.</p>
+<div class="box def"><span class="label">Similar figures</span>
+<p>Two figures are <b>similar</b> if they have the <b>same shape</b>, but not necessarily the same size. One is an exact enlargement or reduction of the other.</p></div>
+<table>
+  <thead><tr><th>Figures</th><th>Always similar?</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Any two circles</td><td>Yes</td><td>A circle's shape never changes; only the radius does</td></tr>
+    <tr><td>Any two squares</td><td>Yes</td><td>All angles 90°, all sides equal</td></tr>
+    <tr><td>Any two equilateral triangles</td><td>Yes</td><td>All angles 60°, all sides equal</td></tr>
+    <tr><td>Two rectangles</td><td>Not always</td><td>A long thin rectangle and a square-ish one have different shapes</td></tr>
+    <tr><td>Two isosceles triangles</td><td>Not always</td><td>A tall thin one and a short wide one</td></tr>
+    <tr><td>A circle and a square</td><td>Never</td><td>Different shapes</td></tr>
+  </tbody>
+</table>
+<div class="box tip"><span class="label">Congruent vs similar</span><p><b>Every congruent pair is similar</b> (same shape, and the size happens to match). But <b>similar figures need not be congruent</b>: a passport photo and a poster of the same picture are similar, not congruent.</p></div>
+
+<h2>2. Photographs and the scale factor</h2>
+<p>A photographer prints the same picture in stamp, passport and postcard sizes. If a 35 mm picture is enlarged to 45 mm, <b>every</b> length in it grows by the same factor 45/35, and every angle stays the same. A photo of you at age 10 and one at age 40, even printed at the same size, are <b>not</b> similar: the shape of your face changed.</p>
+<div class="box def"><span class="label">Scale factor</span><p>The common ratio of corresponding sides of two similar figures is called the <b>scale factor</b> (or representative fraction). Maps and building blueprints are drawn to a scale factor, e.g. 1 cm on the map = 1 km on the ground.</p></div>
+<p>Try it below. Stretching both directions by the same factor keeps the shape. Stretching only one direction changes it.</p>
+<div class="tool" id="sc">
+  <div class="lab-tag">Enlarge a figure · stretch across and up</div>
+  <div class="inrow" style="align-items:center;gap:14px;flex-wrap:wrap">
+    <label>across × <input type="range" id="sc-x" min="0.5" max="2" step="0.25" value="1.5" style="width:130px;border:0;padding:0"> <b id="sc-xl"></b></label>
+    <label>up × <input type="range" id="sc-y" min="0.5" max="2" step="0.25" value="1.5" style="width:130px;border:0;padding:0"> <b id="sc-yl"></b></label>
+  </div>
+  <div class="inrow" style="gap:10px;flex-wrap:wrap;margin:6px 0"><div id="sc-g1" style="flex:1;min-width:200px"></div><div id="sc-g2" style="flex:1;min-width:200px"></div></div>
+  <div class="obs" id="sc-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>3. When are two polygons similar?</h2>
+<p>"Looks the same shape" is not good enough for maths. We need a precise test. In an enlargement, every angle stays the same and every length is multiplied by the same number. So:</p>
+<div class="box def"><span class="label">Similar polygons</span>
+<p>Two polygons with the <b>same number of sides</b> are similar if</p>
+<ol style="margin:6px 0 0">
+  <li>their <b>corresponding angles are equal</b>, <b>and</b></li>
+  <li>their <b>corresponding sides are in the same ratio</b> (proportional).</li>
+</ol></div>
+<p>You can see why with a lamp. Hold a cardboard quadrilateral ABCD under a bulb, parallel to the table. Its shadow A′B′C′D′ is an enlargement: A′ lies on the ray from the bulb through A, and so on. Measure them and you will find ∠A = ∠A′, ∠B = ∠B′, … and AB/A′B′ = BC/B′C′ = CD/C′D′ = DA/D′A′.</p>
+
+<h2>4. One condition alone is not enough</h2>
+<p><b>Equal angles but sides not proportional.</b> A square of side 2 cm and a rectangle 2 cm × 4 cm: all angles are 90° in both, but the sides are not in one ratio (2/2 = 1, but 2/4 = 1/2). <b>Not similar</b>.</p>
+<div class="inrow" style="gap:10px;flex-wrap:wrap"><div id="g-sqrect" style="flex:1;min-width:260px"></div></div>
+<p><b>Sides proportional but angles not equal.</b> A square of side 2.1 cm and a rhombus of side 4.2 cm: every side ratio is 2.1/4.2 = 1/2, but the square's angles are 90° and the rhombus's are not. <b>Not similar</b>.</p>
+<div class="inrow" style="gap:10px;flex-wrap:wrap"><div id="g-sqrh" style="flex:1;min-width:260px"></div></div>
+<p>So for polygons, <b>both</b> conditions must be checked. (Triangles turn out to be special: there, either condition forces the other. That is coming up on the criteria page.)</p>
+<p>One more fact: if figure 1 is similar to figure 2, and figure 2 is similar to figure 3, then figure 1 is similar to figure 3.</p>
+
+<h2>5. NCERT Exercise 6.1</h2>
+<p><b>Q1. Fill in the blanks.</b></p>
+<div class="reveal">
+  <div class="st">(i) All circles are <b>similar</b>. (ii) All squares are <b>similar</b>.</div>
+  <div class="st">(iii) All <b>equilateral</b> triangles are similar. (Isosceles triangles can have different shapes.)</div>
+  <div class="st">(iv) Two polygons of the same number of sides are similar if their corresponding angles are <b>equal</b> and their corresponding sides are <b>proportional</b>.</div>
+</div>
+<p><b>Q2. Give two examples each of (i) similar figures, (ii) non-similar figures.</b></p>
+<div class="reveal">
+  <div class="st">(i) Similar: two coins of different sizes (circles); a 1 rupee stamp and its enlarged poster; two equilateral triangles of sides 3 cm and 7 cm.</div>
+  <div class="st">(ii) Not similar: a square and a rectangle 2 cm × 5 cm; a circle and a triangle; a square and a non-square rhombus.</div>
+</div>
+<p><b>Q3. Are these quadrilaterals similar? A rhombus PQRS of side 1.5 cm (angles not 90°) and a square ABCD of side 3 cm.</b></p>
+<div class="reveal">
+  <div class="st">Sides: all ratios 1.5/3 = 1/2, so the sides are proportional.</div>
+  <div class="st">Angles: the square's are all 90°, the rhombus's are not. Corresponding angles are not equal, so they are <b>not similar</b>.</div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="b" data-why="Congruent figures are similar with scale factor 1, but similar figures can be different sizes.">
+  <p>1. Which statement is true?</p>
+  <button data-k="a">(a) All similar figures are congruent.</button>
+  <button data-k="b">(b) All congruent figures are similar.</button>
+  <button data-k="c">(c) No congruent figures are similar.</button>
+  <button data-k="d">(d) All rectangles are similar.</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="d" data-why="Two rectangles have equal angles (all 90°). They are similar only if length/breadth is the same: 6/4 = 9/6 = 1.5.">
+  <p>2. Which rectangle is similar to a 6 cm × 4 cm rectangle?</p>
+  <button data-k="a">(a) 8 cm × 4 cm</button>
+  <button data-k="b">(b) 7 cm × 5 cm</button>
+  <button data-k="c">(c) 6 cm × 6 cm</button>
+  <button data-k="d">(d) 9 cm × 6 cm</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="Scale factor = 2 cm : 500 m. Every length on the map is multiplied by the same number to get the real length.">
+  <p>3. On a map, a road 500 m long is shown as 2 cm. The map and the ground are</p>
+  <button data-k="a">(a) similar, with a fixed scale factor</button>
+  <button data-k="b">(b) congruent</button>
+  <button data-k="c">(c) neither similar nor congruent</button>
+  <button data-k="d">(d) similar only if the road is straight</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Checking only angles</b> for polygons (a square and a rectangle have equal angles but are not similar).</p>
+<p><b>Checking only sides</b> (a square and a rhombus have proportional sides but are not similar).</p>
+<p><b>Saying "all isosceles triangles are similar".</b> Only equilateral triangles always are.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Similar: same shape, size may differ. Congruent: same shape and size.</li>
+  <li>Congruent ⟹ similar, but similar does not imply congruent.</li>
+  <li>All circles, all squares and all equilateral triangles are similar.</li>
+  <li>Similar polygons: corresponding angles equal AND corresponding sides proportional.</li>
+  <li>The common ratio of sides is the scale factor.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Are all regular hexagons similar? Why?</summary>
+<div class="ans"><b>Yes.</b> Every angle of a regular hexagon is 120°, and all its sides are equal, so the ratio of corresponding sides is the same for all six pairs.</div></details>
+<details><summary><span class="q-num">Q2.</span>A rectangle is 12 cm × 8 cm. A similar rectangle has a shorter side of 6 cm. Find its longer side.</summary>
+<div class="ans">Scale factor 6/8 = 3/4. Longer side = 12 × 3/4 = <b>9 cm</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>Two right triangles have sides 3, 4, 5 cm and 6, 8, 12 cm. Are they similar?</summary>
+<div class="ans">Ratios 3/6 = 1/2, 4/8 = 1/2, 5/12 ≠ 1/2. <b>Not similar.</b> (In fact 6, 8, 12 is not even a right triangle: 36 + 64 ≠ 144.)</div></details>
+<details><summary><span class="q-num">Q4.</span>A map has scale 1 : 50000. Two towns are 7 cm apart on the map. How far apart are they really?</summary>
+<div class="ans">7 × 50000 = 350000 cm = <b>3.5 km</b>.</div></details>
+<details><summary><span class="q-num">Q5.</span>Give an example of two quadrilaterals with equal corresponding angles that are not similar.</summary>
+<div class="ans">A 3 cm square and a 3 cm × 6 cm rectangle: all angles 90°, but side ratios 3/3 and 3/6 differ.</div></details>

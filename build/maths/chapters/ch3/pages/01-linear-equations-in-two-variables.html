@@ -1,0 +1,113 @@
+<!--META
+{
+ "slug": "linear-equations-in-two-variables",
+ "short": "Linear equations in two variables",
+ "minutes": 14,
+ "title": "Linear Equations in Two Variables and Forming a Pair | Class 10",
+ "description": "What a linear equation in two variables is, why it has many solutions, what a pair of equations means, and how to turn word problems into equations step by step.",
+ "h1": "Linear Equations in Two Variables, and a Pair of Them",
+ "teaches": [
+  "Linear equation in two variables",
+  "Solutions as ordered pairs",
+  "The graph of a linear equation is a straight line",
+  "A pair of linear equations and its solution",
+  "Forming equations from word problems"
+ ],
+ "faqs": [
+  [
+   "What is a linear equation in two variables?",
+   "An equation that can be written as ax + by + c = 0, where a, b, c are real numbers and a and b are not both zero. Example: 2x + 3y = 12."
+  ],
+  [
+   "How many solutions does one linear equation in two variables have?",
+   "Infinitely many. Every point on its graph, which is a straight line, is a solution."
+  ],
+  [
+   "What is the solution of a pair of linear equations?",
+   "A pair of values (x, y) that satisfies both equations at the same time. On a graph, it is the point where the two lines meet."
+  ]
+ ]
+}
+META-->
+<p>This chapter is about solving <b>two</b> equations at the same time. To get there, we first need to be clear about <b>one</b> linear equation in two variables. You met it in Class 9; here we rebuild it quickly.</p>
+
+<h2>1. A story: Akhila at the fair</h2>
+<p>Akhila goes to a fair. A ride on the Giant Wheel costs ₹3 and a game of Hoopla costs ₹4. She plays Hoopla <b>half as many times</b> as she rides the Giant Wheel, and she spends <b>₹20</b> in all. How many rides and how many games?</p>
+<p>Let x = number of rides and y = number of Hoopla games. The two facts become two equations:</p>
+<table><tbody>
+  <tr><td>"Hoopla is half the number of rides"</td><td><b>y = x/2</b></td></tr>
+  <tr><td>"₹3 per ride, ₹4 per game, ₹20 in all"</td><td><b>3x + 4y = 20</b></td></tr>
+</tbody></table>
+<p>We need numbers x and y that make <b>both</b> true. Try them in the tool below.</p>
+
+<div class="tool" id="ak">
+  <div class="lab-tag">Guess and check · choose the number of rides and games</div>
+  <div class="inrow" style="align-items:center;gap:14px">
+    <label>Rides x <input type="range" id="ak-x" min="0" max="6" step="1" value="2" style="width:150px;border:0;padding:0"> <b id="ak-xl"></b></label>
+    <label>Games y <input type="range" id="ak-y" min="0" max="5" step="1" value="3" style="width:150px;border:0;padding:0"> <b id="ak-yl"></b></label>
+  </div>
+  <div class="obs" id="ak-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<h2>2. One linear equation in two variables</h2>
+<p>Look at the second equation alone, 3x + 4y = 20. It has two unknowns, x and y, and each appears only to the power 1. That makes it a <b>linear equation in two variables</b>.</p>
+<div class="box def"><span class="label">Linear equation in two variables</span><p>An equation that can be written as <b>ax + by + c = 0</b>, where a, b, c are real numbers and a and b are <b>not both zero</b>.</p></div>
+<p>Examples: 2x + 3y = 12 (that is, 2x + 3y − 12 = 0), y = 2x − 2, x = 4 (here b = 0). Not linear: xy = 6, x² + y = 4.</p>
+
+<h3>It has many solutions</h3>
+<p>A <b>solution</b> is a pair of numbers (x, y) that makes the equation true. Take x + y = 10:</p>
+<table><thead><tr><th>x</th><th>0</th><th>2</th><th>5</th><th>7</th><th>10</th><th>−1</th></tr></thead><tbody><tr><td>y</td><td>10</td><td>8</td><td>5</td><td>3</td><td>0</td><td>11</td></tr></tbody></table>
+<p>Choose any x and you get a y: infinitely many solutions. And if you plot them all, they lie on <b>one straight line</b>. That is why such equations are called "linear".</p>
+<div id="g-one" style="max-width:420px"></div>
+<div class="box def"><span class="label">Every point on the line is a solution</span><p>A point (x, y) lies on the line of an equation <b>exactly when</b> it satisfies the equation.</p></div>
+
+<h2>3. A pair of linear equations</h2>
+<p>When two such equations must be true <b>together</b>, they form a <b>pair of linear equations in two variables</b>:</p>
+<div class="big-eq">a₁x + b₁y + c₁ = 0 &nbsp;and&nbsp; a₂x + b₂y + c₂ = 0</div>
+<p>(The small 1 and 2 just label which equation a coefficient belongs to.)</p>
+<p>A <b>solution of the pair</b> is a pair (x, y) that satisfies <b>both</b>. On a graph, that is a point lying on <b>both</b> lines: where they meet. For Akhila, x = 4 and y = 2 works: 2 = 4/2 ✓ and 3(4) + 4(2) = 20 ✓. She had <b>4 rides</b> and played Hoopla <b>twice</b>.</p>
+
+<h2>4. Turning words into equations</h2>
+<p>Most marks in this chapter depend on forming the right equations. Follow three steps:</p>
+<ol>
+  <li><b>Name the unknowns.</b> Write "Let x = … and y = …" with units.</li>
+  <li><b>Translate each fact</b> into one equation.</li>
+  <li><b>Check</b> each equation with a sensible guess.</li>
+</ol>
+<table>
+  <thead><tr><th>Words</th><th>Equation</th></tr></thead>
+  <tbody>
+    <tr><td>"The sum of two numbers is 14"</td><td>x + y = 14</td></tr>
+    <tr><td>"One number is three times the other"</td><td>x = 3y</td></tr>
+    <tr><td>"Girls are 4 more than boys" (x girls, y boys)</td><td>x = y + 4, i.e. x − y = 4</td></tr>
+    <tr><td>"5 pencils and 7 pens cost ₹50"</td><td>5x + 7y = 50</td></tr>
+    <tr><td>"Seven years ago, A was seven times as old as B"</td><td>s − 7 = 7(t − 7)</td></tr>
+    <tr><td>"A two-digit number with tens digit x and units digit y"</td><td>10x + y (reversed: 10y + x)</td></tr>
+  </tbody>
+</table>
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>"4 more than" the wrong way round.</b> "Girls are 4 more than boys" means girls = boys + 4, not boys = girls + 4. Test it with numbers: 7 girls, 3 boys.</p>
+<p><b>Ages: changing only one person's age.</b> "Seven years ago" applies to <b>both</b> people: (s − 7) and (t − 7).</p>
+<p><b>Two-digit numbers: writing xy.</b> The number with digits x and y is 10x + y, not x × y.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Linear equation in two variables: ax + by + c = 0 (a, b not both 0).</li>
+  <li>One such equation has infinitely many solutions; its graph is a straight line.</li>
+  <li>A solution of a pair satisfies both equations: the meeting point of the two lines.</li>
+  <li>Forming equations: name the unknowns, translate each fact, check with numbers.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<p>Only <b>form</b> the equations here; you will solve them on the coming pages.</p>
+<details><summary><span class="q-num">Q1.</span>10 students took part in a quiz. The number of girls is 4 more than the number of boys.</summary>
+<div class="ans">Let x = girls, y = boys. <b>x + y = 10</b> and <b>x − y = 4</b>.</div></details>
+<details><summary><span class="q-num">Q2.</span>The cost of 2 kg of apples and 1 kg of grapes is ₹160. After a month, 4 kg of apples and 2 kg of grapes cost ₹300.</summary>
+<div class="ans">Let x = price of 1 kg apples, y = price of 1 kg grapes (₹). <b>2x + y = 160</b> and <b>4x + 2y = 300</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>A father is three times as old as his son. After 12 years, he will be twice as old as his son.</summary>
+<div class="ans">Let x = father's age, y = son's age (years). <b>x = 3y</b> and <b>x + 12 = 2(y + 12)</b>, i.e. x − 2y = 12.</div></details>
+<details><summary><span class="q-num">Q4.</span>The perimeter of a rectangle is 40 cm and its length is 4 cm more than its breadth.</summary>
+<div class="ans">Let l = length, b = breadth (cm). <b>2(l + b) = 40</b>, i.e. l + b = 20, and <b>l = b + 4</b>.</div></details>
+<details><summary><span class="q-num">Q5.</span>Is (2, 3) a solution of the pair 2x + y = 7 and x − y = 1?</summary>
+<div class="ans">First: 2(2) + 3 = 7 ✓. Second: 2 − 3 = −1, not 1 ✗. It satisfies only one equation, so it is <b>not</b> a solution of the pair.</div></details>

@@ -1,0 +1,154 @@
+<!--META
+{
+ "slug": "relationship-between-zeroes-and-coefficients",
+ "short": "Zeroes and coefficients",
+ "minutes": 16,
+ "title": "Relationship Between Zeroes and Coefficients | Class 10 Maths",
+ "description": "Discover and prove that for ax² + bx + c the sum of zeroes is −b/a and the product is c/a, with NCERT examples and Exercise 2.2 Q1 verified step by step.",
+ "h1": "Relationship Between the Zeroes and Coefficients of a Quadratic",
+ "teaches": [
+  "Sum of zeroes = −b/a",
+  "Product of zeroes = c/a",
+  "Proof of the relationship",
+  "Verifying the relationship (NCERT Examples 2, 3; Exercise 2.2 Q1)",
+  "Cubic polynomials (for interest)"
+ ],
+ "faqs": [
+  [
+   "What is the relationship between the zeroes and coefficients of a quadratic polynomial?",
+   "If α and β are the zeroes of ax² + bx + c, then α + β = −b/a and αβ = c/a."
+  ],
+  [
+   "What is the sum and product of zeroes of x² − 3?",
+   "The zeroes are √3 and −√3. Sum = 0 = −0/1 and product = −3 = −3/1."
+  ]
+ ]
+}
+META-->
+<p>For a linear polynomial ax + b, the zero is −b/a: it comes straight from the coefficients. Is there a similar link for a quadratic? Let us look at the numbers first, and only then prove the rule.</p>
+
+<h2>1. Spot the pattern</h2>
+<table>
+  <thead><tr><th>Polynomial</th><th>a, b, c</th><th>Zeroes</th><th>Sum</th><th>Product</th><th>−b/a</th><th>c/a</th></tr></thead>
+  <tbody>
+    <tr><td>2x² − 8x + 6</td><td>2, −8, 6</td><td>1, 3</td><td>4</td><td>3</td><td>8/2 = 4</td><td>6/2 = 3</td></tr>
+    <tr><td>3x² + 5x − 2</td><td>3, 5, −2</td><td>1/3, −2</td><td>−5/3</td><td>−2/3</td><td>−5/3</td><td>−2/3</td></tr>
+    <tr><td>x² − 3x − 4</td><td>1, −3, −4</td><td>−1, 4</td><td>3</td><td>−4</td><td>3</td><td>−4</td></tr>
+  </tbody>
+</table>
+<p>Every time, the <b>sum</b> of the zeroes equals <b>−b/a</b>, and the <b>product</b> equals <b>c/a</b>.</p>
+
+<h2>2. Why it is always true</h2>
+<p>We use two Greek letters for the zeroes: <b>α</b> (alpha) and <b>β</b> (beta).</p>
+<div class="reveal">
+  <div class="st">If α and β are zeroes of p(x) = ax² + bx + c, then (x − α) and (x − β) are factors of p(x). So p(x) = k(x − α)(x − β) for some constant k.</div>
+  <div class="st">Multiply out: k(x − α)(x − β) = k[x² − αx − βx + αβ] = kx² − k(α + β)x + kαβ.</div>
+  <div class="st">This must be the same as ax² + bx + c, so compare the coefficients:<br>x²: <b>a = k</b> &nbsp; · &nbsp; x: <b>b = −k(α + β)</b> &nbsp; · &nbsp; constant: <b>c = kαβ</b></div>
+  <div class="st">Since k = a: b = −a(α + β) gives <b>α + β = −b/a</b>, and c = aαβ gives <b>αβ = c/a</b>. ∎</div>
+</div>
+<div class="box def"><span class="label">The relationship</span>
+<p>If α, β are the zeroes of ax² + bx + c (a ≠ 0):</p>
+<p class="big" style="text-align:center">α + β = −b/a = −(coefficient of x) / (coefficient of x²)</p>
+<p class="big" style="text-align:center">αβ = c/a = (constant term) / (coefficient of x²)</p></div>
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Forgetting the minus in the sum.</b> Sum is <b>−</b>b/a; product is c/a with no minus.</p>
+<p><b>Reading a, b, c from a jumbled polynomial.</b> In 6x² − 3 − 7x, write it in order first: 6x² − 7x − 3, so a = 6, b = −7, c = −3.</p>
+<p><b>Missing a coefficient that is 0.</b> In t² − 15, b = 0.</p>
+</div>
+
+<h2>3. NCERT Example 2: x² + 7x + 10</h2>
+<div class="reveal">
+  <div class="st">Factorise: x² + 7x + 10 = (x + 2)(x + 5). Zeroes: <b>−2 and −5</b>.</div>
+  <div class="st">a = 1, b = 7, c = 10.</div>
+  <div class="st">Sum: −2 + (−5) = −7, and −b/a = −7/1 = −7 ✓</div>
+  <div class="st">Product: (−2)(−5) = 10, and c/a = 10/1 = 10 ✓</div>
+</div>
+
+<h2>4. NCERT Example 3: x² − 3</h2>
+<div class="reveal">
+  <div class="st">x² − 3 = (x − √3)(x + √3). Zeroes: <b>√3 and −√3</b>.</div>
+  <div class="st">a = 1, <b>b = 0</b> (there is no x term), c = −3.</div>
+  <div class="st">Sum: √3 + (−√3) = 0, and −b/a = −0/1 = 0 ✓</div>
+  <div class="st">Product: √3 × (−√3) = −3, and c/a = −3/1 = −3 ✓</div>
+</div>
+
+<h2>5. NCERT Exercise 2.2, Q1: find the zeroes and verify</h2>
+<p><b>(i) x² − 2x − 8</b></p>
+<div class="reveal">
+  <div class="st">Product −8, sum −2: −4 and 2. x² − 4x + 2x − 8 = (x − 4)(x + 2). Zeroes <b>4, −2</b>.</div>
+  <div class="st">Sum 4 + (−2) = 2 = −(−2)/1 ✓ &nbsp; Product 4 × (−2) = −8 = −8/1 ✓</div>
+</div>
+<p><b>(ii) 4s² − 4s + 1</b></p>
+<div class="reveal">
+  <div class="st">4s² − 4s + 1 = (2s − 1)². Zeroes <b>1/2, 1/2</b>.</div>
+  <div class="st">Sum 1/2 + 1/2 = 1 = −(−4)/4 ✓ &nbsp; Product 1/2 × 1/2 = 1/4 = 1/4 ✓</div>
+</div>
+<p><b>(iii) 6x² − 3 − 7x</b></p>
+<div class="reveal">
+  <div class="st">Rearrange: 6x² − 7x − 3, so a = 6, b = −7, c = −3. Product −18, sum −7: −9 and 2.</div>
+  <div class="st">6x² − 9x + 2x − 3 = 3x(2x − 3) + 1(2x − 3) = (3x + 1)(2x − 3). Zeroes <b>−1/3, 3/2</b>.</div>
+  <div class="st">Sum −1/3 + 3/2 = −2/6 + 9/6 = 7/6 = −(−7)/6 ✓ &nbsp; Product (−1/3)(3/2) = −1/2 = −3/6 ✓</div>
+</div>
+<p><b>(iv) 4u² + 8u</b></p>
+<div class="reveal">
+  <div class="st">4u² + 8u = 4u(u + 2). Zeroes <b>0, −2</b>. Here a = 4, b = 8, c = 0.</div>
+  <div class="st">Sum 0 + (−2) = −2 = −8/4 ✓ &nbsp; Product 0 × (−2) = 0 = 0/4 ✓</div>
+</div>
+<p><b>(v) t² − 15</b></p>
+<div class="reveal">
+  <div class="st">t² − 15 = (t − √15)(t + √15). Zeroes <b>√15, −√15</b>. a = 1, b = 0, c = −15.</div>
+  <div class="st">Sum 0 = −0/1 ✓ &nbsp; Product −15 = −15/1 ✓</div>
+</div>
+<p><b>(vi) 3x² − x − 4</b></p>
+<div class="reveal">
+  <div class="st">Product −12, sum −1: −4 and 3. 3x² − 4x + 3x − 4 = x(3x − 4) + 1(3x − 4) = (x + 1)(3x − 4). Zeroes <b>−1, 4/3</b>.</div>
+  <div class="st">Sum −1 + 4/3 = 1/3 = −(−1)/3 ✓ &nbsp; Product (−1)(4/3) = −4/3 ✓</div>
+</div>
+
+<div class="tool" id="zc">
+  <div class="lab-tag">Build from zeroes · choose α, β and a, and see b and c appear</div>
+  <div class="inrow" style="align-items:center;gap:12px">
+    <label>α <input type="range" id="zc-p" min="-6" max="6" step="0.5" value="1" style="width:120px;border:0;padding:0"> <b id="zc-pl"></b></label>
+    <label>β <input type="range" id="zc-q" min="-6" max="6" step="0.5" value="3" style="width:120px;border:0;padding:0"> <b id="zc-ql"></b></label>
+    <label>a <input type="range" id="zc-a" min="-4" max="4" step="1" value="2" style="width:100px;border:0;padding:0"> <b id="zc-al"></b></label>
+  </div>
+  <div class="obs" id="zc-o" aria-live="polite" style="line-height:1.9"></div>
+</div>
+
+<div class="box tip"><span class="label">For interest: cubic polynomials (not for the exam)</span>
+<p>If α, β, γ (gamma) are the zeroes of ax³ + bx² + cx + d, then α + β + γ = −b/a, αβ + βγ + γα = c/a and αβγ = −d/a. NCERT marks its cubic example "not from the examination point of view", and the CBSE syllabus asks only for quadratics.</p>
+<p>Example: 2x³ − 5x² − 14x + 8 has zeroes 4, −2 and 1/2. Sum = 5/2 = −(−5)/2 ✓; product = −4 = −8/2 ✓.</p></div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>α + β = −b/a and αβ = c/a for ax² + bx + c.</li>
+  <li>Write the polynomial in standard order before reading a, b, c.</li>
+  <li>A missing term means its coefficient is 0.</li>
+  <li>To "verify", find the zeroes, then compare their sum and product with −b/a and c/a.</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="d" data-why="a = 2, b = −5, c = −3. Sum = −b/a = 5/2; product = c/a = −3/2.">
+  <p>1. For 2x² − 5x − 3, the sum and product of the zeroes are</p>
+  <button data-k="a">(a) −5/2 and −3/2</button>
+  <button data-k="b">(b) 5/2 and 3/2</button>
+  <button data-k="c">(c) −5/2 and 3/2</button>
+  <button data-k="d">(d) 5/2 and −3/2</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="b" data-why="The product of the zeroes is c/a = 0/1 = 0, so one zero must be 0. (x² − 7x = x(x − 7).)">
+  <p>2. If the constant term of a quadratic is 0, then</p>
+  <button data-k="a">(a) both zeroes are 0</button>
+  <button data-k="b">(b) one zero is 0</button>
+  <button data-k="c">(c) the zeroes are equal</button>
+  <button data-k="d">(d) it has no zeroes</button>
+  <div class="fb"></div>
+</div>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Find the zeroes of 5x² − 8x − 4 and verify the relationship.</summary>
+<div class="ans">Product −20, sum −8: −10 and 2. 5x² − 10x + 2x − 4 = 5x(x − 2) + 2(x − 2) = (5x + 2)(x − 2). Zeroes <b>2, −2/5</b>. Sum 2 − 2/5 = 8/5 = −(−8)/5 ✓. Product 2 × (−2/5) = −4/5 ✓.</div></details>
+<details><summary><span class="q-num">Q2.</span>Without finding the zeroes, write the sum and product of the zeroes of 3x² − 6.</summary>
+<div class="ans">a = 3, b = 0, c = −6. Sum = 0; product = −6/3 = <b>−2</b>. (Check: the zeroes are ±√2, sum 0, product −2 ✓.)</div></details>
+<details><summary><span class="q-num">Q3.</span>Find the zeroes of x² + 2√2 x − 6 and verify the relationship.</summary>
+<div class="ans">Product −6, sum 2√2: try 3√2 and −√2 (3√2 × (−√2) = −6, 3√2 − √2 = 2√2 ✓). x² + 3√2x − √2x − 6 = x(x + 3√2) − √2(x + 3√2) = (x − √2)(x + 3√2). Zeroes <b>√2, −3√2</b>. Sum −2√2 = −b/a ✓. Product −6 = c/a ✓.</div></details>

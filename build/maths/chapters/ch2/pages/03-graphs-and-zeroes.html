@@ -1,0 +1,111 @@
+<!--META
+{
+ "slug": "geometrical-meaning-of-zeroes",
+ "short": "Zeroes on a graph",
+ "minutes": 15,
+ "title": "Geometrical Meaning of Zeroes of a Polynomial | Class 10 Maths",
+ "description": "Why the zeroes of a polynomial are where its graph meets the x-axis, the three cases for a parabola, cubic graphs, and how to count zeroes from any graph.",
+ "h1": "The Geometrical Meaning of the Zeroes of a Polynomial",
+ "teaches": [
+  "Graph of a linear polynomial",
+  "Graph of a quadratic polynomial (parabola)",
+  "Three cases: two, one or no zeroes",
+  "Graphs of cubic polynomials",
+  "A polynomial of degree n has at most n zeroes",
+  "Counting zeroes from a graph"
+ ],
+ "faqs": [
+  [
+   "What is the geometrical meaning of the zeroes of a polynomial?",
+   "The zeroes of p(x) are the x-coordinates of the points where the graph of y = p(x) meets the x-axis."
+  ],
+  [
+   "How many zeroes can a quadratic polynomial have?",
+   "At most two: two different zeroes (the parabola cuts the x-axis twice), two equal zeroes (it touches the x-axis once) or no zero (it does not meet the x-axis)."
+  ],
+  [
+   "How many zeroes can a polynomial of degree n have?",
+   "At most n, because its graph meets the x-axis at most n times."
+  ]
+ ]
+}
+META-->
+<p>A zero is a number that makes p(x) = 0. On a graph of y = p(x), the height y is 0 exactly on the <b>x-axis</b>. So the zeroes should show up where the graph <b>meets the x-axis</b>. Let us check this, one type of polynomial at a time.</p>
+
+<h2>1. Linear polynomial: a straight line</h2>
+<p>Plot y = 2x + 3. Two points are enough for a line:</p>
+<table><thead><tr><th>x</th><th>−2</th><th>2</th></tr></thead><tbody><tr><td>y = 2x + 3</td><td>−1</td><td>7</td></tr></tbody></table>
+<div id="g-lin" style="max-width:440px"></div>
+<p>The line crosses the x-axis at x = −3/2, halfway between −1 and −2. And the zero of 2x + 3 is exactly <b>−3/2</b>. In general, the line y = ax + b (a ≠ 0) crosses the x-axis at exactly one point, (−b/a, 0). So a linear polynomial has <b>exactly one zero</b>.</p>
+
+<h2>2. Quadratic polynomial: a parabola</h2>
+<p>Now plot y = x² − 3x − 4 using a table:</p>
+<table>
+  <thead><tr><th>x</th><th>−2</th><th>−1</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead>
+  <tbody><tr><td>y</td><td>6</td><td><b>0</b></td><td>−4</td><td>−6</td><td>−6</td><td>−4</td><td><b>0</b></td><td>6</td></tr></tbody>
+</table>
+<div id="g-par" style="max-width:440px"></div>
+<p>The curve is a <b>parabola</b>. It cuts the x-axis at x = −1 and x = 4, which are exactly the zeroes we found earlier. Every quadratic y = ax² + bx + c gives a parabola: it <b>opens upward</b> (∪) if a &gt; 0 and <b>downward</b> (∩) if a &lt; 0.</p>
+<p class="small" style="color:var(--muted)">(NCERT says you will not be asked to plot quadratic or cubic graphs yourself. You only need to read them.)</p>
+
+<h3>The three possible cases</h3>
+<div id="g-cases"></div>
+<table>
+  <thead><tr><th>Case</th><th>What the parabola does</th><th>Number of zeroes</th></tr></thead>
+  <tbody>
+    <tr><td>(i)</td><td>Cuts the x-axis at two different points</td><td>2 different zeroes</td></tr>
+    <tr><td>(ii)</td><td>Just touches the x-axis at one point</td><td>2 equal zeroes (one value)</td></tr>
+    <tr><td>(iii)</td><td>Stays completely above or below the x-axis</td><td>No zero</td></tr>
+  </tbody>
+</table>
+<p>So a quadratic has <b>at most two</b> zeroes.</p>
+
+<div class="tool" id="px">
+  <div class="lab-tag">Parabola explorer · move a, b, c and watch the zeroes</div>
+  <div class="inrow" style="align-items:center;gap:12px">
+    <label>a <input type="range" id="px-a" min="-3" max="3" step="0.5" value="1" style="width:120px;border:0;padding:0"> <b id="px-al"></b></label>
+    <label>b <input type="range" id="px-b" min="-6" max="6" step="1" value="-3" style="width:120px;border:0;padding:0"> <b id="px-bl"></b></label>
+    <label>c <input type="range" id="px-c" min="-8" max="8" step="1" value="-4" style="width:120px;border:0;padding:0"> <b id="px-cl"></b></label>
+  </div>
+  <div id="px-g" style="max-width:460px;margin-top:8px"></div>
+  <div class="obs" id="px-o" aria-live="polite"></div>
+</div>
+
+<h2>3. Cubic polynomials</h2>
+<p>Here are three cubics:</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin:12px 0">
+  <div><p style="margin:0 0 6px"><b>y = x³ − 4x</b> meets the x-axis at −2, 0 and 2. Check: x³ − 4x = x(x − 2)(x + 2). <b>3 zeroes.</b></p><div id="g-c1"></div></div>
+  <div><p style="margin:0 0 6px"><b>y = x³</b> meets the x-axis only at 0. <b>1 zero.</b></p><div id="g-c2"></div></div>
+  <div><p style="margin:0 0 6px"><b>y = x³ − x²</b> = x²(x − 1) meets the axis at 0 (just touching) and 1. <b>Zeroes 0 and 1.</b></p><div id="g-c3"></div></div>
+</div>
+<p>A cubic graph meets the x-axis <b>at most 3 times</b>, so a cubic polynomial has at most 3 zeroes.</p>
+<div class="box def"><span class="label">Remark</span><p>A polynomial of degree n has <b>at most n zeroes</b>, because the graph of y = p(x) meets the x-axis at most n times.</p></div>
+
+<h2>4. Reading zeroes from a graph</h2>
+<p>To count the zeroes of p(x) from the graph of y = p(x), <b>count the points where the graph meets the x-axis</b>, whether it crosses or just touches. Nothing else matters: not where it meets the y-axis, not how high it goes.</p>
+<p><b>NCERT Example 1.</b> Count the zeroes in each graph (redrawn here). Decide, then check.</p>
+<div id="g-ex" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px"></div>
+<details><summary>Answers to Example 1</summary>
+<div class="ans">(i) <b>1</b>: one crossing. (ii) <b>2</b>. (iii) <b>3</b>. (iv) <b>1</b>: a straight line crosses once. (v) <b>1</b>: the curve touches the axis at one point only. (vi) <b>4</b>.</div></details>
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Counting where the graph meets the y-axis.</b> That point gives p(0), the constant term, not a zero.</p>
+<p><b>Missing a touching point.</b> A graph that just touches the x-axis and turns back still has a zero there.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>Zeroes of p(x) = x-coordinates of the points where y = p(x) meets the x-axis.</li>
+  <li>Linear: a line, exactly 1 zero.</li>
+  <li>Quadratic: a parabola (∪ if a &gt; 0, ∩ if a &lt; 0), with 2, 1 (equal) or 0 zeroes.</li>
+  <li>Degree n: at most n zeroes.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>The graph of y = p(x) meets the x-axis at (−3, 0) and (5, 0) only. What are the zeroes of p(x)? Could p(x) be linear?</summary>
+<div class="ans">Zeroes: <b>−3 and 5</b>. It <b>cannot</b> be linear: a linear polynomial has exactly one zero.</div></details>
+<details><summary><span class="q-num">Q2.</span>A parabola opens downward and its highest point is (2, −1). How many zeroes does the quadratic have?</summary>
+<div class="ans">Its highest point is below the x-axis, so the whole parabola is below the axis: <b>no zeroes</b>.</div></details>
+<details><summary><span class="q-num">Q3.</span>The graph of a polynomial meets the x-axis at 5 points. What is the least possible degree of the polynomial?</summary>
+<div class="ans">A polynomial of degree n has at most n zeroes, so it needs degree at least <b>5</b>.</div></details>
+<details><summary><span class="q-num">Q4.</span>The graph of y = x² − 6x + 9 touches the x-axis at one point. Find it, and explain why there is only one.</summary>
+<div class="ans">x² − 6x + 9 = (x − 3)², which is 0 only at x = 3. The point is <b>(3, 0)</b>: two equal zeroes, so the parabola touches the axis instead of crossing it.</div></details>
