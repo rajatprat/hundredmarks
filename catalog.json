@@ -50,10 +50,13 @@
               "subjects": [
                 {
                   "slug": "political-science",
-                  "status": "partial",
+                  "status": "available",
                   "availableChapters": [
                     1,
-                    2
+                    2,
+                    3,
+                    4,
+                    5
                   ]
                 }
               ]

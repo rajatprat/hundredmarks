@@ -76,3 +76,24 @@ function timeline(id,ev){
 function bar100(parts,label){var s='<div class="b100" role="img" aria-label="'+label+'">';
   parts.forEach(function(p){s+='<div style="width:'+p[1]+'%;background:'+p[2]+'" title="'+p[0]+': '+p[1]+'%"><span>'+(p[1]>=8?p[1]+'%':'')+'</span></div>';});
   s+='</div><div class="b100-key">'+parts.map(function(p){return '<span><i style="background:'+p[2]+'"></i>'+p[0]+' '+p[1]+'%</span>';}).join('')+'</div>';return s;}
+/* mapTool: tappable SVG map. M={w,h,p:[x0,y1,kx,ky],s:{name:[d,cx,cy]}}
+ o: fill{name:col}, ghost[names], base, labels[[name|[lon,lat],text,dx,dy,col,size]], info{name:html}, legend[[col,txt]], hint, note, aria */
+function mapLL(M,lon,lat){return[(lon-M.p[0])*M.p[2],(M.p[1]-lat)*M.p[3]];}
+function mapTool(id,M,o){
+ o=o||{};var fill=o.fill||{},ghost=o.ghost||[],info=o.info||{},NS='http://www.w3.org/2000/svg';
+ var svg='<svg viewBox="0 0 '+M.w+' '+M.h+'" class="mapsvg" role="img" aria-label="'+(o.aria||'Map')+'">';
+ Object.keys(M.s).forEach(function(n){var g=ghost.indexOf(n)>=0;var f=fill[n]||(g?'#f1f5f9':(o.base||'#dfe7f1'));
+  svg+='<path d="'+M.s[n][0]+'" fill="'+f+'" stroke="'+(g?'#cbd5e1':'#94a3b8')+'" stroke-width="'+(o.sw||0.7)+'" data-n="'+n+'"'+(g?' data-g="1"':'')+'/>';});
+ (o.labels||[]).forEach(function(L){var c=typeof L[0]==='string'?M.s[L[0]].slice(1):mapLL(M,L[0][0],L[0][1]);var dx=L[2]||0,dy=L[3]||0,tx=c[0]+dx,ty=c[1]+dy,sz=L[5]||(M.w/30);
+  if(dx||dy)svg+='<line x1="'+c[0]+'" y1="'+c[1]+'" x2="'+tx+'" y2="'+ty+'" stroke="#334155" stroke-width="'+(M.w/450)+'"/><circle cx="'+c[0]+'" cy="'+c[1]+'" r="'+(M.w/220)+'" fill="#334155"/>';
+  var yy=ty+(dy<0?-sz*0.35:(dy>0?sz*0.95:sz*0.35));
+  svg+='<text x="'+tx+'" y="'+yy+'" text-anchor="'+(dx<0&&!dy?'end':(dx>0&&!dy?'start':'middle'))+'" font-size="'+sz+'" font-weight="800" fill="'+(L[4]||'#0f172a')+'" stroke="#fff" stroke-width="'+(sz/4)+'" paint-order="stroke" pointer-events="none">'+L[1]+'</text>';});
+ svg+='</svg>';
+ var el=$(id),h=svg;
+ if(o.legend)h+='<div class="map-key">'+o.legend.map(function(l){return '<span><i style="background:'+l[0]+'"></i>'+l[1]+'</span>';}).join('')+'</div>';
+ h+='<div class="obs" aria-live="polite" style="line-height:1.7">'+(o.hint||'Tap a place on the map.')+'</div>';
+ if(o.note)h+='<p class="map-note">'+o.note+'</p>';
+ el.innerHTML=h;var ob=el.querySelector('.obs'),last=null;
+ el.querySelectorAll('path').forEach(function(p){if(p.dataset.g&&!info[p.dataset.n])return;p.style.cursor='pointer';
+  p.addEventListener('click',function(){if(last)last.style.filter='';p.style.filter='brightness(0.82)';last=p;var n=p.dataset.n;ob.innerHTML='<b>'+n+'</b>'+(info[n]?'<br>'+info[n]:'');});});
+}
