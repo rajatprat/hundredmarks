@@ -20,3 +20,5 @@ Equations use KaTeX and mhchem, including accessible HTML/MathML and locally hos
 See `README.txt` for source organisation and `SEO-AND-BRAND-PLAN.txt` for launch notes.
 
 The brand is **hundredmarks**, always spelled out as one word.
+
+Production uses Cloudflare Workers Static Assets from `site/`, configured explicitly in `wrangler.jsonc`. Canonical HTML URLs have no trailing slash; generated `site/_redirects` provides permanent redirects for alternate and legacy URLs. The generated one-file Worker is not the public serving entry point.

@@ -115,6 +115,9 @@ for url in list(meta_pages):
  if url!='/':redirects[url+'/']=url;redirects[url+'/index.html']=url
 (SITE/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+DOMAIN+u+'</loc></url>' for u,m in meta_pages.items() if not m['noindex'])+'</urlset>')
 (SITE/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+DOMAIN+'/sitemap.xml\n')
+# Static Assets must receive the same permanent aliases as the optional Worker.
+assert len(redirects)<=2000, 'Cloudflare static redirect limit exceeded'
+(SITE/'_redirects').write_text(''.join(source+' '+target+' 301\n' for source,target in redirects.items()))
 (BASE/'routes.json').write_text(json.dumps({'redirects':redirects,'pages':meta_pages},indent=2,ensure_ascii=False))
 (BASE/'catalog.json').write_text(json.dumps({'brand':'hundredmarks','baseUrl':DOMAIN,'urlPattern':'/{board}/class-{class}/{subject}/{chapter}/{topic}','boards':[{'slug':'cbse','status':'available','classes':[{'number':10,'subjects':[{'slug':'science','status':'partial','availableChapters':[c[0] for c in chapters]},{'slug':'maths','status':'available','availableChapters':[c[0] for c in maths_chapters]},{'slug':'social-science','status':'partial','subjects':[{'slug':'political-science','status':'partial','availableChapters':[c[0] for c in polsci_chapters]}]}]}]},{'slug':'icse','status':'planned','classes':[]}]},indent=2))
 print('Generated',len(meta_pages),'pages,',len(topics),'topics and',len(redirects),'redirect aliases')
