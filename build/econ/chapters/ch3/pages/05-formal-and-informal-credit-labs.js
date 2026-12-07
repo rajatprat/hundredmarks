@@ -1,0 +1,13 @@
+(function(){
+var F='#1d6fd6',I='#e08a00';
+var G=[['Commercial banks',51,F],['Cooperative banks and societies',10,'#3b82f6'],['Other formal agencies',5,'#93c5fd'],['Moneylenders',23,I],['Relatives and friends',7,'#f59e0b'],['Landlords',1,'#fbbf24'],['Other informal agencies',3,'#fcd34d']];
+function bars(rows){var mx=Math.max.apply(null,rows.map(function(r){return r[1];})),h='';rows.forEach(function(r){h+='<div style="display:flex;align-items:center;gap:8px;margin:5px 0;font-size:13px"><span style="width:42%;min-width:120px">'+r[0]+'</span><div style="flex:1;background:#f1f5f9;border-radius:4px;height:20px"><div style="width:'+(r[1]/mx*100)+'%;background:'+r[2]+';height:20px;border-radius:4px"></div></div><b style="width:40px;text-align:right">'+r[1]+'%</b></div>';});return h;}
+var V=[['All seven sources',function(){$('g1-g').innerHTML=bars(G);$('g1-o').innerHTML='Commercial banks are the biggest source (<b>51%</b>), but <b>moneylenders</b> are second at <b>23%</b>, more than twice the cooperatives (10%).';}],
+ ['Formal vs informal',function(){$('g1-g').innerHTML=bar100([['Formal',66,F],['Informal',34,I]],'Rural credit: formal 66%, informal 34%');$('g1-o').innerHTML='Formal = 51 + 10 + 5 = <b>66%</b>.<br>Informal = 23 + 7 + 1 + 3 = <b>34%</b>.<br>Check: 66 + 34 = 100 ✓. So about <b>one rupee in every three</b> borrowed by rural households still comes from informal lenders.';}],
+ ['Hide the numbers (test yourself)',function(){$('g1-g').innerHTML=G.map(function(g){return '<div style="font-size:13px;margin:4px 0">'+g[0]+': <span style="display:inline-block;width:40px;border-bottom:1px solid #94a3b8">&nbsp;</span></div>';}).join('');$('g1-o').innerHTML='Write the seven percentages from memory, then tap <b>All seven sources</b> to check. Hint: the largest is just over half; the smallest is 1%.';}]];
+var q=$('g1-q');V.forEach(function(v){var b=document.createElement('button');b.type='button';b.textContent=v[0];b.onclick=v[1];q.appendChild(b);});V[0][1]();
+var H=[['Poor households',46],['Households with a few assets',62],['Well-off households',73],['Rich households',83]],h='';
+H.forEach(function(x){h+='<div style="font-size:13px;margin:10px 0 2px;font-weight:700">'+x[0]+'</div>'+bar100([['Formal',x[1],F],['Informal',100-x[1],I]],x[0]+': formal '+x[1]+'%, informal '+(100-x[1])+'%');});
+$('g2-g').innerHTML=h;
+$('g2-o').innerHTML='Read down the bars: the <b>informal</b> share falls <b>54% → 38% → 27% → 17%</b> as households get richer, and the <b>formal</b> share rises <b>46% → 62% → 73% → 83%</b>. The poorer you are, the more you depend on costly informal loans.';
+})();

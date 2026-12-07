@@ -1,0 +1,21 @@
+(function(){
+function bar(rows,mx,unit,fmt){var h='';rows.forEach(function(r){h+='<div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:13px"><span style="width:72px;text-align:right;font-weight:700">'+r[0]+'</span><div style="flex:1;background:#f1f5f9;border-radius:4px;height:20px"><div style="width:'+(r[1]/mx*100)+'%;background:'+r[2]+';height:20px;border-radius:4px"></div></div><span style="width:86px">'+(fmt?fmt(r[1]):r[1])+unit+'</span></div>';});return h;}
+var C={Haryana:'#1d6fd6',Kerala:'#16a34a',Bihar:'#e08a00'};
+$('ps-g').innerHTML=bar([['Haryana',325759,C.Haryana],['Kerala',281001,C.Kerala],['Bihar',60337,C.Bihar]],340000,'',function(v){return '₹'+v.toLocaleString('en-IN');});
+var I=[['Infant mortality (2020)',[['Haryana',28],['Kerala',6],['Bihar',27]],30,' per 1,000','Lower is better. Kerala loses <b>6</b> babies per 1,000 born; Haryana <b>28</b>, about 28 ÷ 6 ≈ <b>4.7 times</b> as many, despite higher income.'],
+ ['Literacy rate (2017–18)',[['Haryana',82],['Kerala',94],['Bihar',62]],100,'%','Kerala <b>94%</b> beats Haryana <b>82%</b>, even with lower income. Bihar is far behind at 62%.'],
+ ['Net attendance, age 15–17 (2017–18)',[['Haryana',73],['Kerala',94],['Bihar',69]],100,'','In Bihar only <b>69</b> of every 100 children aged 15–17 attend school: about <b>one-third</b> are missing. Kerala: 94.']];
+var Q=$('hk-q');I.forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x[0];b.onclick=function(){$('hk-g').innerHTML=bar(x[1].map(function(r){return [r[0],r[1],C[r[0]]];}),x[2],x[3]);$('hk-o').innerHTML=x[4];};Q.appendChild(b);});
+Q.firstChild.click();
+var U=[['(a) blanks','Literacy for all ages is <b>76%</b> for rural males and <b>54%</b> for rural females. However, it is not just that these many adults could not attend school, but that there are <b>children (aged 10–14)</b> who are currently not in school.'],
+ ['(b) blanks','<b>18%</b> of rural girls (100 − 82) and <b>15%</b> of rural boys (100 − 85) are not attending school. Illiteracy among children aged 10–14 is as high as <b>13%</b> for rural females (100 − 87) and <b>10%</b> for rural males (100 − 90).'],
+ ['(c) blank','This high level of illiteracy among the <b>10–14</b> age group, even after more than 75 years of independence, is most disturbing. The constitutional goal of free and compulsory education for all children up to 14 was expected to be achieved by <b>1960</b>.']];
+var R=$('up-q');U.forEach(function(u){var b=document.createElement('button');b.type='button';b.textContent=u[0];b.onclick=function(){$('up-o').innerHTML=u[1];};R.appendChild(b);});
+$('up-o').innerHTML='Try filling the blanks yourself first. Hint: "not attending" = 100 − attending; "illiterate" = 100 − literate.';
+function bm(){var w=+$('bm-w').value,h=+$('bm-h').value/100;if(!(w>0&&h>0)){$('bm-o').innerHTML='Enter weight and height.';return;}
+ h=Math.round(h*100)/100;var b=w/(h*h);$('bm-o').innerHTML='Height = '+$('bm-h').value+' cm = <b>'+h.toFixed(2)+' m</b>.<br>Height² = '+h.toFixed(2)+' × '+h.toFixed(2)+' = <b>'+(h*h).toFixed(4)+'</b>.<br>BMI = '+w+' ÷ '+(h*h).toFixed(4)+' = <b>'+b.toFixed(1)+'</b>.<br>Now compare with the BMI-for-age table for your age and sex.';}
+['bm-w','bm-h'].forEach(function(i){$(i).addEventListener('input',bm);});bm();
+var N=[['Kerala',8.5,10],['Karnataka',17,21],['M.P.',28,28],['All States',20,23]],h='<div style="display:flex;gap:14px;font-size:13px;margin-bottom:6px"><span><i style="display:inline-block;width:12px;height:12px;background:#1d6fd6;border-radius:2px"></i> Male</span><span><i style="display:inline-block;width:12px;height:12px;background:#e08a00;border-radius:2px"></i> Female</span></div>';
+N.forEach(function(n){h+='<div style="display:flex;align-items:center;gap:8px;margin:6px 0;font-size:13px"><span style="width:72px;text-align:right">'+n[0]+'</span><div style="flex:1"><div style="width:'+(n[1]/30*100)+'%;background:#1d6fd6;height:9px;border-radius:3px"></div><div style="width:'+(n[2]/30*100)+'%;background:#e08a00;height:9px;border-radius:3px;margin-top:2px"></div></div><span style="width:70px">'+n[1]+'% / '+n[2]+'%</span></div>';});
+$('nf-g').innerHTML=h+'<div style="font-size:12px;color:#64748b">Source: National Family Health Survey-5, 2019–21 (as in NCERT).</div>';
+})();

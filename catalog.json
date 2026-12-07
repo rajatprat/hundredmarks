@@ -58,6 +58,17 @@
                     4,
                     5
                   ]
+                },
+                {
+                  "slug": "economics",
+                  "status": "available",
+                  "availableChapters": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ]
                 }
               ]
             }

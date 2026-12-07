@@ -1,0 +1,126 @@
+<!--META
+{
+ "slug": "per-capita-income-and-averages",
+ "short": "Comparing countries: per capita income",
+ "minutes": 16,
+ "title": "Per Capita Income and Averages: How to Compare Countries",
+ "description": "How countries are compared by per capita (average) income, how the World Bank classifies countries, and why averages hide inequality, with calculators.",
+ "h1": "How to Compare Countries: Per Capita Income",
+ "teaches": [
+  "Why we need a common basis to compare",
+  "Total income vs per capita (average) income",
+  "World Bank classification of countries by income",
+  "Why averages hide disparities (Table 1.2)",
+  "Solving average-income problems step by step"
+ ],
+ "faqs": [
+  [
+   "What is per capita income?",
+   "Per capita income, also called average income, is the total income of a country divided by its total population. It tells us what an average person earns, so countries with different populations can be compared."
+  ],
+  [
+   "What is the main criterion used by the World Bank to classify countries, and what are its limitations?",
+   "The World Bank uses per capita income (gross national income per person). Its limitation: an average hides how income is distributed. Two countries with the same average can be very different: one equal, the other with a few very rich and most people poor. It also says nothing about health, education or other non-material goals."
+  ],
+  [
+   "Why do we use averages and what are their limitations?",
+   "Averages let us compare things of different sizes, such as countries with different populations. But an average does not show how income is distributed among people, so it can hide large inequalities."
+  ]
+ ]
+}
+META-->
+<p>If development means different things to different people, how can anyone call some countries "developed" and others "underdeveloped"? First, think about how we compare <b>anything</b>.</p>
+
+<h2>1. How do we compare?</h2>
+<p>How would you compare the students in your class? They differ in height, health, talents and interests. The healthiest student may not be the most studious; the cleverest may not be the friendliest. The criterion depends on the <b>purpose</b>: you pick a sports team, a debate team and a music team on different bases.</p>
+<p>Usually we take <b>one or more important characteristics</b> and compare on those. For countries, <b>income</b> is considered one of the most important. The idea: more income means more of all the things people need. Whatever people like, and should have, they can get with greater income.</p>
+
+<h2>2. Total income or average income?</h2>
+<p>The income of a country is, roughly, the income of all its residents: the <b>total income</b>. But to compare countries, total income is not very useful, because countries have <b>different populations</b>. A big country can have a big total income while each person is poor.</p>
+<div class="box def"><span class="label">Per capita income (average income)</span><p class="big-eq">Per capita income = Total income of the country ÷ Total population</p><p>It tells us what an <b>average person</b> is likely to earn.</p></div>
+<div class="tool" id="pc">
+  <div class="lab-tag">Per capita income calculator · try two countries</div>
+  <div class="inrow"><label>Country X total income (₹ crore) <input id="pc-a" type="number" min="1" step="1" value="5000"></label></div>
+  <div class="inrow"><label>Country X population (crore) <input id="pc-b" type="number" min="0.01" step="0.01" value="50"></label></div>
+  <div class="inrow"><label>Country Y total income (₹ crore) <input id="pc-c" type="number" min="1" step="1" value="1000"></label></div>
+  <div class="inrow"><label>Country Y population (crore) <input id="pc-d" type="number" min="0.01" step="0.01" value="5"></label></div>
+  <div class="obs" id="pc-o" aria-live="polite" style="line-height:1.8"></div>
+</div>
+
+<h2>3. How the World Bank classifies countries</h2>
+<p>The <b>World Bank</b>, in its World Development Reports, uses <b>per capita income</b> to classify countries. Countries with high per capita income are called <b>high-income</b> or rich countries; those with low per capita income are <b>low-income</b> countries. The rich countries, excluding countries of the Middle East and certain other small countries, are generally called <b>developed countries</b>. <b>India</b> is in the <b>lower-middle-income</b> group.</p>
+<div class="tool" id="wb">
+  <div class="lab-tag">World Bank income groups (FY2027, from 1 July 2026, based on 2025 GNI per capita, Atlas method) · enter a per capita income in US$</div>
+  <div class="inrow"><label>GNI per capita (US$) <input id="wb-a" type="number" min="0" step="10" value="3000"></label></div>
+  <div class="pick" id="wb-q"></div>
+  <div id="wb-g" style="margin:8px 0"></div>
+  <div class="obs" id="wb-o" aria-live="polite" style="line-height:1.8"></div>
+</div>
+<div class="box warn"><span class="label">About NCERT's figures</span><p>The 2026-27 NCERT reprint says high-income countries have per capita income of <b>US$ 66,500 and above</b> in 2024, low-income about <b>US$ 2,300 or less</b>, and India about <b>US$ 11,000</b>. These numbers do not match the World Bank's official thresholds, which use the "Atlas method" and are much lower: the latest thresholds (FY2027, based on 2025 incomes) are: low income <b>$1,175 or less</b>, lower-middle <b>$1,176–$4,635</b>, upper-middle <b>$4,636–$14,375</b>, and high income <b>above $14,375</b>. India's 2025 figure on this method is about <b>$2,760</b>. NCERT's figure of about $11,000 for India is close to its income measured in "purchasing power parity" dollars, a different method. The conclusion is the same either way: <b>India is a lower-middle-income country</b>. In the exam, write NCERT's figures if asked for them; the World Bank updates its thresholds every July.</p></div>
+
+<h2>4. Averages hide disparities</h2>
+<p>Averages are useful for comparison, but they have a big weakness. NCERT's Table 1.2 imagines two countries with just five citizens each:</p>
+<div class="tool" id="av">
+  <div class="lab-tag">Table 1.2 · monthly incomes of citizens (₹) · calculate the average step by step</div>
+  <div class="pick" id="av-q"></div>
+  <div id="av-g" style="margin:8px 0"></div>
+  <div class="obs" id="av-o" aria-live="polite" style="line-height:1.8"></div>
+</div>
+<p>Both countries have the <b>same average</b>. Would you be equally happy in both? If a <b>lottery</b> decided which citizen you became, most people would choose <b>Country A</b>: there, people are neither very rich nor extremely poor (more <b>equitable distribution</b>). In Country B, most citizens are poor and one person is extremely rich.</p>
+<div class="box def"><span class="label">The lesson</span><p>While average income is useful for comparison, <b>it does not tell us how income is distributed among people</b>.</p></div>
+<div class="box tip"><span class="label">NCERT's cartoon: "We made the chairs and we use them" vs "We made the chairs and he took them"</span><p>Both societies made the same number of chairs (same total, same average). The difference is <b>who gets them</b>: that is distribution.</p></div>
+
+<h2>5. Solving average-income questions</h2>
+<p>NCERT Exercise Q3: four families have an average income of ₹5,000. Three earn ₹4,000, ₹7,000 and ₹3,000. What does the fourth earn?</p>
+<div class="reveal">
+  <div class="st"><b>Step 1: total from the average.</b> Total = average × number of families = 5,000 × 4 = <b>₹20,000</b>.</div>
+  <div class="st"><b>Step 2: add the known incomes.</b> 4,000 + 7,000 + 3,000 = <b>₹14,000</b>.</div>
+  <div class="st"><b>Step 3: subtract.</b> Fourth family = 20,000 − 14,000 = <b>₹6,000</b>. Answer: option (iv).</div>
+  <div class="st"><b>Check:</b> (4,000 + 7,000 + 3,000 + 6,000) ÷ 4 = 20,000 ÷ 4 = 5,000 ✓</div>
+</div>
+<div class="tool" id="mf">
+  <div class="lab-tag">Missing income solver · make your own question</div>
+  <div class="inrow"><label>Average income (₹) <input id="mf-a" type="number" min="0" step="100" value="5000"></label></div>
+  <div class="inrow"><label>Known incomes, separated by commas <input id="mf-b" type="text" value="4000, 7000, 3000"></label></div>
+  <div class="obs" id="mf-o" aria-live="polite" style="line-height:1.8"></div>
+</div>
+
+<h2>Quick check</h2>
+<div class="mcq" data-ans="c" data-why="Per capita income = total income ÷ total population.">
+  <p>1. Per capita income is calculated as</p>
+  <button data-k="a">(a) total income × population</button>
+  <button data-k="b">(b) total population ÷ total income</button>
+  <button data-k="c">(c) total income ÷ total population</button>
+  <button data-k="d">(d) total income of the richest 20%</button>
+  <div class="fb"></div>
+</div>
+<div class="mcq" data-ans="a" data-why="Total = 6,000 × 3 = 18,000. Known incomes: 5,000 + 8,000 = 13,000. Third = 18,000 − 13,000 = 5,000.">
+  <p>2. Three people have an average income of ₹6,000. Two of them earn ₹5,000 and ₹8,000. What does the third earn?</p>
+  <button data-k="a">(a) ₹5,000</button>
+  <button data-k="b">(b) ₹6,000</button>
+  <button data-k="c">(c) ₹7,000</button>
+  <button data-k="d">(d) ₹4,000</button>
+  <div class="fb"></div>
+</div>
+
+<div class="box mist"><span class="label">Common mistakes</span>
+<p><b>Comparing total income</b> of countries with different populations. Use per capita income.</p>
+<p><b>"Same average = same development."</b> Averages hide distribution (Table 1.2).</p>
+<p><b>"Rising average income means everyone is better off."</b> A few very rich people can raise the average while most stay poor.</p>
+</div>
+
+<h2>Key points to remember</h2>
+<ul class="keys">
+  <li>For comparing countries, income is one of the most important attributes; per capita income = total income ÷ population.</li>
+  <li>The World Bank classifies countries by per capita income; India is lower-middle income.</li>
+  <li>Averages are useful for comparison but hide how income is distributed (Country A vs B).</li>
+  <li>Missing-value questions: total = average × number; subtract the known values.</li>
+</ul>
+
+<h2>Try it yourself: practice questions</h2>
+<details><summary><span class="q-num">Q1.</span>Why do we use averages? Are there limitations to their use? Illustrate with your own examples. (NCERT Q6, 3 marks)</summary>
+<div class="ans">We use averages to compare things of different sizes: countries have different populations, so we compare average (per capita) income rather than total income. Limitation: averages hide disparities. Example: in a class where four students score 90 and one scores 10, the average is 74, which hides that one student is failing badly. Similarly, a country with a few very rich people and many poor people can have the same average income as a country where everyone earns about the same.</div></details>
+<details><summary><span class="q-num">Q2.</span>Suppose the average income in a country has been increasing over time. Can we conclude that all sections have become better off? (3 marks)</summary>
+<div class="ans">No. The average can rise even if only a few people get richer. Example: five people earn ₹500, ₹500, ₹500, ₹500 and ₹48,000 (average ₹10,000). If only the richest person's income rises to ₹53,000, the average becomes ₹11,000, but the other four are no better off.</div></details>
+<details><summary><span class="q-num">Q3.</span>Besides the size of per capita income, what other property of income is important in comparing societies? (1 mark)</summary>
+<div class="ans">Its <b>distribution</b>: how equally the income is shared among the people.</div></details>
