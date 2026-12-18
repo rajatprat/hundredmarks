@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "hundredmarks",
+  "account_id": "1857a39031702da71dd4c91858ca3bd1",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "site",
