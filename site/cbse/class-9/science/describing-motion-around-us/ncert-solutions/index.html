@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCERT Questions and Answers | Class 9 Science Ch 4 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn ncert questions and answers in Class 9 Science Chapter 4 (Describing Motion Around Us). Study worked answers to textbook questions, with explanations and…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/describing-motion-around-us/ncert-solutions"><meta property="og:type" content="article"><meta property="og:title" content="NCERT Questions and Answers | Class 9 Science Ch 4 | hundredmarks"><meta property="og:description" content="Learn ncert questions and answers in Class 9 Science Chapter 4 (Describing Motion Around Us). Study worked answers to textbook questions, with explanations and…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/describing-motion-around-us/ncert-solutions"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="NCERT Questions and Answers | Class 9 Science Ch 4 | hundredmarks"><meta name="twitter:description" content="Learn ncert questions and answers in Class 9 Science Chapter 4 (Describing Motion Around Us). Study worked answers to textbook questions, with explanations and…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"NCERT Questions and Answers","headline":"NCERT Questions and Answers","description":"Learn ncert questions and answers in Class 9 Science Chapter 4 (Describing Motion Around Us). Study worked answers to textbook questions, with explanations and…","url":"https://hundredmarks.com/cbse/class-9/science/describing-motion-around-us/ncert-solutions","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Describing Motion Around Us","url":"https://hundredmarks.com/cbse/class-9/science/describing-motion-around-us"},"teaches":["NCERT Questions and Answers"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Describing Motion Around Us","item":"https://hundredmarks.com/cbse/class-9/science/describing-motion-around-us"},{"@type":"ListItem","position":6,"name":"NCERT Questions and Answers","item":"https://hundredmarks.com/cbse/class-9/science/describing-motion-around-us/ncert-solutions"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/describing-motion-around-us/ncert-solutions"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></h2><ol><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter overview</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/introduction-motion-is-everywhere">Introduction: motion is everywhere</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/describing-position">Describing position</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/distance-travelled-and-displacement">Distance travelled and displacement</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/average-speed-and-average-velocity">Average speed and average velocity</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/average-acceleration">Average acceleration</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/graphical-representation-of-motion">Graphical Representation of Motion</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/plotting-graph">Plotting graph</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/position-time-graphs">Position-time graphs</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/velocity-time-graphs">Velocity-time graphs</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/kinematic-equations-for-motion-in-a-straight-line-with-constant-acceleration">Kinematic Equations for Motion in a Straight Line with Constant Acceleration</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/uniform-circular-motion">Uniform circular motion</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/ncert-s-at-a-glance-8-points">NCERT's At a Glance (8 points)</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/activities">Activities and Investigations</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/describing-motion-around-us/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 4</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/describing-motion-around-us">Describing Motion Around Us</a> / <a href="/cbse/class-9/science/describing-motion-around-us/ncert-solutions">NCERT Questions and Answers</a></div><h1>NCERT Questions and Answers</h1><p class="sub">Class 9 Science · Section 18 of 20 · about 17 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="exam">
+ 
+
+ <h3>NCERT in-text questions: answers</h3>
+ <details><summary>Distance and magnitude of displacement are not equal between 0 s and 16 s (Fig. 4.4). Can these quantities ever be equal? (p. 51)</summary><p>Yes. In straight-line motion they are equal when the object moves in one direction without turning back, e.g. from 0 s to 10 s (O to A): both 100 m.</p></details>
+ <details><summary>How do we associate direction with velocity when the motion is in a straight line? (p. 53)</summary><p>Velocity has the same direction as displacement, shown by a + or − sign (right of O positive, left negative, or as chosen).</p></details>
+ <details><summary>Now, what information can you obtain from position-time graphs? (p. 59)</summary><p>The position at every instant, whether velocity is constant (straight line) or changing (curve), whether the object is at rest (line parallel to time axis), and the velocity itself (slope).</p></details>
+ <details><summary>Apart from velocity at each instant, what other quantities can be calculated from a velocity-time graph? Does the area of the shaded part represent some physical quantity? (p. 62)</summary><p>Acceleration (slope) and displacement (area between the line and the time axis). Yes, the shaded area = displacement.</p></details>
+ <details><summary>Merry-go-round: what is the distance travelled by the child from A to C? What is their displacement? Distance in one revolution? (p. 66)</summary><p>Distance = length of arc ABC; displacement = straight line AC (shorter). One revolution: distance = 2πR, displacement = 0.</p></details>
+ <details><summary>In uniform circular motion the speed is constant, but is the direction of velocity at an instant changing? What happens if we go on increasing the number of sides of the track? (pp. 66 to 67)</summary><p>Yes, it changes continuously. As sides increase, the athlete turns more often; in the limit the track becomes a circle and the velocity direction changes at every point (along the tangent).</p></details>
+ <details><summary>Bridging Science and Society: can you now understand why it is important to keep a safe distance, and how to adjust it for your initial velocity? (p. 65)</summary><p>A vehicle needs reaction distance + braking distance to stop. Both grow with speed (braking distance ∝ u²), so the gap to the vehicle ahead must be at least the stopping distance and must be larger at higher speed, on wet roads, with poor brakes or a slow reaction.</p></details>
+
+ <h3 id="pp">Pause and Ponder: model answers</h3>
+ <details id="pp1"><summary>1. In the example of an athlete running back and forth on a straight track (Fig. 4.4), when will the displacement of the athlete be zero? What will be the total distance travelled in that case? (p. 51)</summary><p>When she comes back to the starting point O. If she runs O → A → O, distance = 100 m + 100 m = <b>200 m</b>, displacement = 0.</p></details>
+ <details id="pp2"><summary>2. Fuel used up in a vehicle depends on which of the following? Justify your answer. (i) Total distance travelled (ii) Displacement (p. 51)</summary><p><b>(i) Total distance travelled.</b> The engine burns fuel for every metre the vehicle actually moves. A round trip has zero displacement but still uses fuel.</p></details>
+ <details id="pp3"><summary>3. A ball rolls down an inclined track as shown in Fig. 4.6. Is its motion, a straight line motion? Assuming the starting point of the ball (O) to be the origin, can its motion from O to D be depicted using a horizontal line as shown in Fig. 4.3? Are the values of total distance travelled and magnitude of displacement from O equal or different at positions A, B, C and D? (p. 51)</summary><p>Yes, it moves along one straight (sloping) line. Yes: lay the number line along the track (or straighten it out) with O at 0; a straight line need not be horizontal. Positions: A = 40 cm, B = 50 cm, C = 70 cm, D = 100 cm. Distance and magnitude of displacement are <b>equal</b> at each point because the ball moves in one direction without turning back.</p></details>
+ <details id="pp4"><summary>4. During a family road trip, you drive 200 km north in three hours. Afterwards, you drive 200 km south in two hours. Find the average speed and average velocity for your entire trip. (p. 53)</summary><div class="calc eq">Total distance = 200 + 200 = 400 km; total time = 3 + 2 = 5 h
+average speed = 400 km ÷ 5 h = 80 km h⁻¹
+Displacement = 200 km N − 200 km S = 0
+average velocity = 0 ÷ 5 h = 0 km h⁻¹</div></details>
+ <details id="pp5"><summary>5. Under what condition(s) is the (i) magnitude of average velocity of an object equal to its average speed? (ii) magnitude of average velocity of an object zero while its average speed is not zero? (p. 53)</summary><p>(i) When it moves along a straight line in one direction only (no turning back), so distance = magnitude of displacement. (ii) When it returns to its starting point (round trip, one full circle), so displacement = 0 but distance ≠ 0.</p></details>
+
+ <h3>Revise, Reflect, Refine: model answers <span class="pg">pp. 68 to 70</span></h3>
+ <details><summary>1. My father went to a shop from home which is located at a distance of 250 m on a straight road. On reaching there, he discovered that he forgot to carry a cloth bag. He came home to take it, went to the shop again, bought provisions and came back home. How much was the total distance travelled by him? What was his displacement from home?</summary><p>He covered 250 m four times: distance = 4 × 250 = <b>1000 m (1 km)</b>. He ends at home: displacement = <b>0</b>.</p></details>
+ <details><summary>2. A student runs from the ground floor to the fourth floor of a school building to collect a book and then comes down to their classroom on the second floor. If the height of each floor is 3 m, find: (i) the total vertical distance travelled, and (ii) their displacement from the starting point.</summary><div class="calc eq">Up: ground → 4th floor = 4 × 3 = 12 m
+Down: 4th → 2nd floor = 2 × 3 = 6 m
+(i) distance = 12 + 6 = 18 m
+(ii) displacement = 2 × 3 = 6 m upward</div></details>
+ <details><summary>3. A girl is riding her scooter and finds that its speedometer reading is constant. Is it possible for her scooter to be accelerating and if so, how?</summary><p>Yes. The speedometer shows only speed. If she goes round a bend or a circular path, the <b>direction</b> of velocity changes, so velocity changes and the scooter is accelerating even at constant speed (as in uniform circular motion).</p></details>
+ <details><summary>4. A car starts from rest and its velocity reaches 24 m s<sup>−1</sup> in 6 s. Find the average acceleration and the distance travelled in these 6 s.</summary><div class="calc eq">u = 0, v = 24 m s⁻¹, t = 6 s
+a = (24 − 0)/6 = 4 m s⁻²
+s = ut + ½at² = 0 + ½ × 4 × 6² = 72 m</div></details>
+ <details><summary>5. A motorbike moving with initial velocity 28 m s<sup>−1</sup> and constant acceleration stops after travelling 98 m. Find the acceleration of the motorbike and the time taken to come to a stop.</summary><div class="calc eq">u = 28 m s⁻¹, v = 0, s = 98 m
+v² = u² + 2as ⇒ 0 = 784 + 196a ⇒ a = −4 m s⁻²
+v = u + at ⇒ 0 = 28 − 4t ⇒ t = 7 s</div><p>Acceleration 4 m s<sup>−2</sup> opposite to the motion; stops in 7 s.</p></details>
+ <details><summary>6. Fig. 4.27 shows a position-time graph of two objects A and B that are moving along the parallel tracks in the same direction. Do objects A and B ever have equal velocity? Justify your answer.</summary><p><b>No.</b> Both graphs are straight lines, so each moves with constant velocity equal to its slope. A's line is steeper than B's throughout, so A's velocity is always greater. At t = 5 s the lines cross: there they have the <b>same position</b> (A catches up and overtakes B), not the same velocity.</p></details>
+ <details><summary>7. A graph in Fig. 4.28 shows the change in position with time for two objects A and B moving in a straight line from 0 to 10 seconds. Choose the correct option(s). (i) The average velocity of both over the 10 s time interval is equal since they have the same initial and final positions. (ii) The average speeds of both over the 10 s time interval are equal since both cover equal distance in equal time. (iii) The average speed of A over the 10 s time interval is lower than that of B since it covers a shorter distance than B in 10 seconds. (iv) The average speed of A over the 10 s time interval is greater than that of B since B's speed is lower than A's in some segments.</summary><p><b>(i) and (ii).</b> Same start and end positions → same displacement in 10 s → same average velocity. Both graphs always rise (one direction only), so distance = displacement for each: equal distances in 10 s → equal average speeds. (iii) is wrong (distances are equal). (iv) is wrong: B is slower in some parts but faster in others; the average is the same.</p></details>
+ <details><summary>8. A truck driver driving at the speed of 54 km h<sup>−1</sup> notices a road sign with a speed limit of 40 km h<sup>−1</sup> (Fig. 4.29) for trucks. He slows down to 36 km h<sup>−1</sup> in 36 s. What was the distance travelled by him during this time? Assume the acceleration to be constant while slowing down.</summary><div class="calc eq">u = 54 km h⁻¹ = 15 m s⁻¹, v = 36 km h⁻¹ = 10 m s⁻¹, t = 36 s
+a = (10 − 15)/36 = −5/36 m s⁻²
+s = ½(u + v)t = ½ × (15 + 10) × 36 = 450 m
+(check: s = ut + ½at² = 540 − ½ × 5/36 × 1296 = 540 − 90 = 450 m)</div></details>
+ <details><summary>9. A car starts from rest and accelerates uniformly to 20 m s<sup>−1</sup> in 5 seconds. It then travels at 20 m s<sup>−1</sup> for 10 seconds and finally applies the brake (with uniform acceleration) to stop in 6 seconds. Find the total distance travelled.</summary><div class="calc eq">Stage 1: s₁ = ½ × (0 + 20) × 5 = 50 m
+Stage 2: s₂ = 20 × 10 = 200 m
+Stage 3: s₃ = ½ × (20 + 0) × 6 = 60 m
+Total = 50 + 200 + 60 = 310 m</div><p>(Same as the area of the trapezium-shaped velocity-time graph.)</p></details>
+ <details id="q10"><summary>10. A bus is travelling at 36 km h<sup>−1</sup> when the driver sees an obstacle 30 m ahead. The driver takes 0.5 seconds to react before pressing the brake. Once the brake is applied, the velocity of the bus reduces with constant acceleration of 2.5 m s<sup>−2</sup>. Will the bus be able to stop before reaching the obstacle?</summary><div class="calc eq">u = 36 km h⁻¹ = 10 m s⁻¹
+Reaction distance = 10 × 0.5 = 5 m (no braking yet)
+Braking: v² = u² + 2as, a = −2.5 m s⁻²
+0 = 100 − 5s ⇒ s = 20 m
+Stopping distance = 5 + 20 = 25 m &lt; 30 m</div><p><b>Yes</b>, it stops 5 m before the obstacle.</p></details>
+ <details><summary>11. A student said, "The Earth moves around the Sun". In this context, discuss whether an object kept on the Earth can be considered to be at rest.</summary><p>Rest and motion depend on the reference point. With a reference point on the Earth, the object's position does not change with time, so it is <b>at rest</b>. With the Sun as the reference point, the object moves along with the Earth, so it is <b>in motion</b>. So yes, it can be considered at rest relative to the Earth, but not relative to the Sun.</p></details>
+ <details><summary>12. The velocity-time graph from 0 s to 120 s for a cyclist is shown in Fig. 4.30. Shade the areas (in different colours) representing the displacement of the cyclist (i) while cyclist is moving with constant velocity. (ii) when the velocity of cyclist is decreasing. Also, calculate the displacement and average acceleration in the 120 s time interval.</summary><div class="calc eq">Readings: 0 → 3 m s⁻¹ in 0–20 s; 3 m s⁻¹ in 20–100 s; 3 → 2 m s⁻¹ in 100–120 s
+(i) shade rectangle 20–100 s (colour 1): 3 × 80 = 240 m
+(ii) shade trapezium 100–120 s (colour 2): ½ × (3 + 2) × 20 = 50 m
+0–20 s triangle: ½ × 20 × 3 = 30 m
+Total displacement = 30 + 240 + 50 = 320 m
+Average acceleration = (2 − 0) m s⁻¹ / 120 s = 1/60 ≈ 0.017 m s⁻²</div></details>
+ <details><summary>13. A girl is preparing for her first marathon by running on a straight road. She uses a smartwatch to calculate her running speed at different intervals. The graph (Fig. 4.31) depicts her velocity versus time. Estimate the distance she ran based on the graph.</summary><div class="calc eq">Distance = area under the graph (km h⁻¹ × h = km); values read from Fig. 4.31
+0–0.6 h:   7.0 × 0.6                = 4.2 km
+0.6–1.6 h: ½(7.0 + 7.5) × 1.0       = 7.25 km
+1.6–3.0 h: 7.5 × 1.4                = 10.5 km
+3.0–4.6 h: ½(7.5 + 7.0) × 1.6       = 11.6 km
+4.6–5.6 h: ½(7.0 + 6.5) × 1.0       = 6.75 km
+5.6–6.6 h: 6.5 × 1.0                = 6.5 km
+Total ≈ 46.8 km ≈ 47 km</div><p>Quick estimate: average velocity about 7 km h<sup>−1</sup> × about 6.6 h ≈ 46 km. Any answer near 46 to 47 km is right, since values are read off the graph.</p></details>
+ <details><summary>14. On entering a state highway, a car continues to move with a constant velocity of 6 m s<sup>−1</sup> for 2 minutes and then accelerates with a constant acceleration 1 m s<sup>−2</sup> for 6 seconds. Find the displacement of the car on the state highway in the 2 min 6 s time interval by drawing a velocity-time graph for its motion.</summary><div class="calc eq">Graph: horizontal line at 6 m s⁻¹ from 0 to 120 s,
+then a straight line rising to v = 6 + 1 × 6 = 12 m s⁻¹ at 126 s.
+Area 1 (rectangle) = 6 × 120 = 720 m
+Area 2 (trapezium) = ½ × (6 + 12) × 6 = 54 m
+Displacement = 720 + 54 = 774 m</div></details>
+ <details><summary>15. Two cars A and B start moving with a constant acceleration from rest, in a straight line. Car A attains a velocity of 5 m s<sup>−1</sup> in 5 s. Car B attains a velocity of 3 m s<sup>−1</sup> in 10 s. Plot the velocity-time graphs for both the cars in the same graph. Using the graph, calculate the displacement in the two time intervals mentioned (Hint: Calculate the acceleration in both cases. Then calculate their velocities at five instants of time to plot the graph).</summary><div class="calc eq">a_A = 5/5 = 1 m s⁻²;  a_B = 3/10 = 0.3 m s⁻²
+Car A: t = 1, 2, 3, 4, 5 s → v = 1, 2, 3, 4, 5 m s⁻¹
+Car B: t = 2, 4, 6, 8, 10 s → v = 0.6, 1.2, 1.8, 2.4, 3.0 m s⁻¹
+Both lines start at the origin; A is steeper.
+Displacement A (0–5 s)  = area = ½ × 5 × 5  = 12.5 m
+Displacement B (0–10 s) = area = ½ × 10 × 3 = 15 m</div></details>
+ <details><summary>16. Rohan studies science from 6 PM to 7:30 PM at home. Consider the tip of the minute's hand of the wall clock. During the given time interval, what is its: (i) distance travelled, (ii) displacement, (iii) speed, and (iv) velocity. The length of the minute's hand is 7 cm (Fig. 4.32).</summary><div class="calc eq">Time = 90 min = 5400 s = 1.5 revolutions of the minute hand
+Circumference = 2πR = 2 × 22/7 × 7 = 44 cm
+(i) distance = 1.5 × 44 = 66 cm
+(ii) at 6:00 tip at "12", at 7:30 tip at "6":
+     displacement = diameter = 14 cm, from 12 towards 6 (downward)
+(iii) speed = 66 cm ÷ 90 min ≈ 0.73 cm min⁻¹ (≈ 0.012 cm s⁻¹)
+     (same as 44 cm per 60 min: speed is constant)
+(iv) average velocity = 14 cm ÷ 90 min ≈ 0.16 cm min⁻¹
+     (≈ 0.0026 cm s⁻¹), directed from 12 towards 6</div><p>At any instant the velocity has magnitude 0.73 cm min<sup>−1</sup>, directed along the tangent; its direction keeps changing (uniform circular motion).</p></details>
+
+ <h3 id="jb">The Journey Beyond: answers <span class="pg">p. 71</span></h3>
+ <details><summary>Spinning disc: why do the numbers fade while the letters stay visible? Are their speeds the same?</summary><p>All points of the disc make one revolution in the same time T. A number (r = 7 cm) covers 2π × 7 cm per turn; a letter (r = 4 cm) covers 2π × 4 cm. Speed = 2πr/T, so numbers move 7/4 = 1.75 times faster. The faster-moving numbers blur first. Speeds are <b>different</b>.</p></details>
+ <details><summary>Phone accelerometer: what differences do you observe on the palm and on the floor?</summary><p>On the floor the readings stay almost zero (small noise). On an outstretched palm they keep flickering, because the hand makes tiny involuntary movements. Real objects are seldom perfectly at rest; even small motions mean small accelerations.</p></details>
+ <details><summary>Derive s = vt − ½at² and s = ½(u + v)t.</summary><div class="calc eq">(1) From v = u + at: u = v − at
+    s = ut + ½at² = (v − at)t + ½at² = vt − at² + ½at²
+    s = vt − ½at²
+(2) Fig. 4.19: s = area of trapezium OABD
+    = ½ × (sum of parallel sides) × distance between them
+    = ½ × (AO + BD) × OD = ½ × (u + v) × t
+    s = ½(u + v)t</div></details>
+ <details><summary>Choice of scale for Table 4.4: which is better and why?</summary><p>The best scale makes the graph fill most of the paper and uses easy divisions (e.g. 5 divisions = 2 s, 5 divisions = 5 m). Too small a scale squashes the curve; too large a scale does not fit. A different scale changes how steep the graph looks, not the data.</p></details>
+ <details><summary>Factors affecting braking or stopping distance (for the poster).</summary><p>Wet roads and worn-out tyres: less grip, smaller deceleration → longer braking distance. Higher vehicle mass: harder to stop → longer. Night, fog, severe weather: hazards seen late and roads slippery → longer. Longer driver reaction time → more distance covered before braking even starts.</p></details>
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/describing-motion-around-us/common-mistakes"><small>Previous section</small><b>Common Mistakes and Points to Remember</b></a><a class="right" href="/cbse/class-9/science/describing-motion-around-us/quick-revision"><small>Next section</small><b>Quick Revision</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

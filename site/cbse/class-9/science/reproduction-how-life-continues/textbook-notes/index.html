@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textbook Notes and Questions | Class 9 Science Ch 11 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn textbook notes and questions in Class 9 Science Chapter 11 (Reproduction: How Life Continues). Clear notes, examples and links to reproduction: how life…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/reproduction-how-life-continues/textbook-notes"><meta property="og:type" content="article"><meta property="og:title" content="Textbook Notes and Questions | Class 9 Science Ch 11 | hundredmarks"><meta property="og:description" content="Learn textbook notes and questions in Class 9 Science Chapter 11 (Reproduction: How Life Continues). Clear notes, examples and links to reproduction: how life…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/reproduction-how-life-continues/textbook-notes"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Textbook Notes and Questions | Class 9 Science Ch 11 | hundredmarks"><meta name="twitter:description" content="Learn textbook notes and questions in Class 9 Science Chapter 11 (Reproduction: How Life Continues). Clear notes, examples and links to reproduction: how life…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"Textbook Notes and Questions","headline":"Textbook Notes and Questions","description":"Learn textbook notes and questions in Class 9 Science Chapter 11 (Reproduction: How Life Continues). Clear notes, examples and links to reproduction: how life…","url":"https://hundredmarks.com/cbse/class-9/science/reproduction-how-life-continues/textbook-notes","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Reproduction: How Life Continues","url":"https://hundredmarks.com/cbse/class-9/science/reproduction-how-life-continues"},"teaches":["Textbook Notes and Questions"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Reproduction: How Life Continues","item":"https://hundredmarks.com/cbse/class-9/science/reproduction-how-life-continues"},{"@type":"ListItem","position":6,"name":"Textbook Notes and Questions","item":"https://hundredmarks.com/cbse/class-9/science/reproduction-how-life-continues/textbook-notes"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/reproduction-how-life-continues/textbook-notes"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></h2><ol><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter overview</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/introduction-pp-208-209">Introduction pp. 208, 209</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/asexual-reproduction">Asexual Reproduction</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/activity-11-1-let-us-explore-pp-209-210">Activity 11.1: Let us explore pp. 209, 210</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/activity-11-2-let-us-explore-budding-in-yeast">Activity 11.2: Let us explore (budding in yeast)</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/where-do-microorganisms-come-from">Where do microorganisms come from?</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/activity-11-3-let-us-experiment-bread-mould-pp-211-212">Activity 11.3: Let us experiment (bread mould) pp. 211, 212</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/how-does-meiosis-help-create-variations-in-sexual-reproduction">How does meiosis help create variations in sexual reproduction?</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/activity-11-4-let-us-explore-bead-model-of-meiosis">Activity 11.4: Let us explore (bead model of meiosis)</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/sexual-reproduction-in-flowering-plants-pp-214-215">Sexual reproduction in flowering plants pp. 214, 215</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/activity-11-5-let-us-explore-parts-of-a-flower-pp-214-215">Activity 11.5: Let us explore (parts of a flower) pp. 214, 215</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/activity-11-6-let-us-investigate-is-pollination-needed-for-fruits-pp-215-216-grade-8-curiosity-ch-12">Activity 11.6: Let us investigate (is pollination needed for fruits?) pp. 215, 216 Grade 8 Curiosity, Ch 12</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/pollination-strategies-and-reproductive-success">Pollination strategies and reproductive success</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/fertilisation-and-seed-formation">Fertilisation and seed formation</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/activity-11-7-let-us-find-out-success-of-pollination-strategies">Activity 11.7: Let us find out (success of pollination strategies)</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/sexual-reproduction-in-animals-p-218-grade-6-curiosity-ch-10">Sexual Reproduction in Animals p. 218 Grade 6 Curiosity, Ch 10</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/variations-in-reproduction-in-animals-pp-218-219">Variations in Reproduction in Animals pp. 218, 219</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/reproduction-in-human-beings">Reproduction in Human Beings</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/reproduction-how-life-continues/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 11</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/reproduction-how-life-continues">Reproduction: How Life Continues</a> / <a href="/cbse/class-9/science/reproduction-how-life-continues/textbook-notes">Textbook Notes and Questions</a></div><h1>Textbook Notes and Questions</h1><p class="sub">Class 9 Science · Section 18 of 24 · about 10 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="boxes">
+ 
+ <p>Every box and margin note in the chapter, in page order. Pause and Ponder and Revise, Reflect, Refine answers are in <a href="/cbse/class-9/science/reproduction-how-life-continues/ncert-solutions#exam">Exam corner</a>.</p>
+
+ <h3 id="bx-think">Think It Over <span class="pg">p. 208</span></h3>
+ <ol>
+  <li><b>When does a farmer prefer asexual or sexual methods of reproduction for crops production?</b> <b>Asexual</b> (vegetative propagation, tissue culture) when the farmer wants to keep a <b>good variety exactly the same</b> (same taste, yield), get plants <b>faster</b>, or grow plants that make few or no seeds (banana, sugarcane, potato, rose, grapes). <b>Sexual</b> (seeds) when the farmer wants <b>new varieties or hybrids</b> with new combinations of characters (disease resistance, high yield), for crops grown from seed (wheat, rice, maize, pulses), and because seeds are easy to <b>store and transport</b>.</li>
+  <li><b>Why do you think most complex animals and flowering plants use sexual reproduction, while many simple organisms, like yeast and hydra mainly reproduce asexually?</b> Sexual reproduction creates <b>variation</b>, which helps long-lived, slowly reproducing organisms <b>adapt to changing environments</b> and survive diseases. Simple organisms gain more from <b>speed</b>: asexual reproduction needs <b>no partner</b> and rapidly increases numbers when conditions are favourable.</li>
+ </ol>
+
+ <h3 id="bx-links">Cross-reference tags in the margin</h3>
+ <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Page</th><th>Tag</th><th>Topic it links to</th></tr></thead><tbody>
+  <tr><td>208</td><td>Grade 8 <i>Curiosity</i>, Chapter 13</td><td>Reproduction as a characteristic of living beings</td></tr>
+  <tr><td>209</td><td>Grade 8 <i>Curiosity</i>, Chapter 13</td><td>Asexual reproduction in unicellular organisms and plants</td></tr>
+  <tr><td>212</td><td>Grade 8 <i>Curiosity</i>, Chapter 2</td><td>Microorganisms, fungi and moulds</td></tr>
+  <tr><td>213</td><td>Grade 8 <i>Curiosity</i>, Chapter 13</td><td>Chromosomes</td></tr>
+  <tr><td>215</td><td>Grade 8 <i>Curiosity</i>, Chapter 12</td><td>Pollination and fruit formation (Activity 11.6)</td></tr>
+  <tr><td>218</td><td>Grade 6 <i>Curiosity</i>, Chapter 10</td><td>Reproduction in aquatic animals, external fertilisation</td></tr>
+  <tr><td>219</td><td>Grade 7 <i>Curiosity</i>, Chapter 6 (twice)</td><td>Changes at puberty; male reproductive system</td></tr>
+  <tr><td>221</td><td>Grade 7 <i>Curiosity</i>, Chapter 8</td><td>Menstruation</td></tr>
+  <tr><td>223</td><td>Grade 7 <i>Curiosity</i>, Chapter 6</td><td>Contraceptive methods</td></tr>
+ </tbody></table></div></div>
+
+ <h3 id="bx-kvk">Bridging Science and Society: Krishi Vigyan Kendras <span class="pg">p. 210</span></h3>
+ <p>Various <b>Krishi Vigyan Kendras (KVKs)</b> under the <b>Indian Council of Agricultural Research (ICAR)</b> help farmers gain <b>vocational skills in modern grafting</b>, which help them <b>grow high-yield fruits</b> and <b>boost their income</b>, by learning various <b>marketing strategies and government programmes</b>.</p>
+
+ <h3 id="bx-tc">Bridging Science and Society: Tissue culture in banana farming <span class="pg">p. 210</span></h3>
+ <p>Covered in <a href="/cbse/class-9/science/reproduction-how-life-continues/activity-11-1-let-us-explore-pp-209-210#tissue">Concepts</a>: plantlets from the <b>shoot tip (apical meristem)</b>, virus-free, high yields, an example of asexual reproduction (Fig. 11.5).</p>
+
+ <h3 id="bx-fungi">Bridging Science and Society: Useful fungi <span class="pg">p. 212</span></h3>
+ <ul>
+  <li>Moulds on bread may look unpleasant, but <b>fungi benefit society greatly</b>.</li>
+  <li>Fungi <b>grow very fast by spore formation</b> and <b>degrade organic wastes and pollutants</b>.</li>
+  <li>They help <b>remove heavy metals from industrial wastes</b>.</li>
+  <li>Many <b>antibiotics</b> are derived from fungi (<b>penicillin and amoxicillin</b>), saving countless lives from <b>bacterial infections</b>. (Amoxicillin is made by chemically modifying penicillin; see <a href="/cbse/class-9/science/reproduction-how-life-continues/common-mistakes#w-amox">Watch out</a>.)</li>
+  <li><b>Do you know any fungus that can degrade plastic?</b> <span class="extra">Beyond NCERT</span> Yes: <i>Aspergillus tubingensis</i> (breaks down polyurethane), <i>Pestalotiopsis microspora</i> (can live on polyurethane), and some <i>Fusarium</i> and <i>Penicillium</i> species studied for polythene.</li>
+ </ul>
+
+ <h3 id="bx-toc1">Threads of Curiosity: Why the moist chamber is kept warm <span class="pg">p. 212</span></h3>
+ <ul>
+  <li>The chamber is kept <b>warm (25 to 35 °C)</b> because mould spores in the air need <b>warmth and moisture</b> to grow on bread or roti.</li>
+  <li><b>Lower temperatures slow or stop their reproduction</b>; this is why we <b>refrigerate perishable food</b>.</li>
+  <li>Before refrigerators became common (about <b>100 years ago</b>), fresh food lasted <b>only 1 to 2 days</b>.</li>
+  <li><b>Refrigeration (including deep freezing)</b> revolutionised food habits: <b>year-round availability</b> of fruits, vegetables and dairy products, and preventing spoilage from <b>moulds and bacteria</b>.</li>
+ </ul>
+
+ <h3 id="bx-mahesh">Meet a Scientist: P. Maheshwari <span class="pg">p. 217</span></h3>
+ <ul>
+  <li><b>P. Maheshwari</b> (Panchanan Maheshwari), known as the <b>'Father of Indian Embryology'</b>, was a leading scientist in <b>embryology</b>, which NCERT describes as the study of plant reproductive organs. (Embryology is, more exactly, the study of how embryos form and develop.)</li>
+  <li>He developed the technique of <b><i>in-vitro</i> fertilisation in flowering plants</b>, fertilising an egg with a male gamete <b>in a test tube</b> to create <b>new hybrid plants</b>. (His team placed pollen on ovules growing in a test tube; see <a href="/cbse/class-9/science/reproduction-how-life-continues/common-mistakes#w-mahesh">Watch out</a>.)</li>
+  <li>He was one of the first to <b>grow plant embryos on artificial nutrient media</b>.</li>
+  <li>His book <b><i>An Introduction to the Embryology of Angiosperms</i> (1950)</b> became a <b>classic</b> and is still widely used.</li>
+ </ul>
+
+ <h3 id="bx-bss-breed">Bridging Science and Society: Plant breeding <span class="pg">p. 217</span></h3>
+ <p>Covered in <a href="/cbse/class-9/science/reproduction-how-life-continues/activity-11-7-let-us-find-out-success-of-pollination-strategies#breeding">Concepts</a>: selective breeding, artificial hybridisation (stamen removal, bagging, manual pollen transfer), genetic engineering; high yielding and disease resistant varieties.</p>
+
+ <h3 id="bx-ivf">Meet a Scientist: In-vitro Fertilisation (Subhash Mukhopadhyay) <span class="pg">p. 220</span></h3>
+ <div class="box def"><b>Definition: IVF</b><p><b>In-vitro Fertilisation (IVF)</b>: a medical technique in which an <b>egg and a sperm are combined outside the female body</b>, usually in a <b>laboratory dish</b>. The fertilised egg is then <b>implanted in the uterus</b> to begin a possible pregnancy.</p></div>
+ <ul>
+  <li>A baby born this way is commonly called a <b>test tube baby</b>, though the process happens in a <b>culture dish, not a test tube</b>.</li>
+  <li><b>India holds a significant place in the history of IVF.</b> In <b>1978</b>, <b>Subhash Mukhopadhyay of Kolkata</b> pioneered <b>India's first test tube baby</b>, <b>Kanupriya Agarwal</b> (nicknamed <b>Durga</b>), through experimental IVF work. <span class="extra">Beyond NCERT</span> Durga was born on 3 October 1978, only about two months after the world's first IVF baby (Louise Brown, UK, July 1978). His work was officially recognised only after his death.</li>
+ </ul>
+
+ <h3 id="bx-sex">Threads of Curiosity: What determines a baby's biological sex? <span class="pg">p. 221</span></h3>
+ <ul>
+  <li>Every person has <b>two sex chromosomes</b>: <b>females XX</b>, <b>males XY</b>.</li>
+  <li>The <b>mother always gives an X</b>. The <b>father gives either X</b> (baby female, XX) <b>or Y</b> (baby male, XY).</li>
+  <li><b>Who determines the sex of a baby?</b> <b>The father</b>, through the sperm (X-carrying or Y-carrying) that fertilises the egg. The mother has no role in deciding it.</li>
+ </ul>
+
+ <h3 id="bx-hyg">Bridging Science and Society: Hygiene during menstruation <span class="pg">p. 221</span></h3>
+ <ul>
+  <li><b>Use menstrual products</b>: sanitary pads (preferably <b>biodegradable</b>), tampons, menstrual cups, etc.</li>
+  <li><b>Wash regularly</b>: clean the genital area with water. <b>Avoid soap</b>, as it can disrupt the <b>natural bacterial balance</b>.</li>
+  <li><b>Hand washing is the key</b>: wash hands with soap and water <b>before and after</b> changing a pad.</li>
+  <li><b>Proper disposal</b>: wrap used pads in <b>newspaper or their wrapper</b> before putting them in a bin. <b>Do not flush them down the toilet</b>.</li>
+  <li><b>Care for reusable products</b>: follow the manufacturer's cleaning instructions; make sure reusable pads are <b>completely dry</b> before next use.</li>
+  <li><b>Change regularly</b>: change pads every <b>4 to 6 hours</b>, or more often if the flow is heavy.</li>
+ </ul>
+
+ <h3 id="bx-pride">Period is your pride <span class="pg">p. 222</span></h3>
+ <p>Menstruation is a <b>sign of a healthy reproductive system</b>, not something to be ashamed of. Using <b>clean menstrual products</b>, <b>changing them as often as required</b> and <b>disposing them responsibly</b> helps in <b>staying healthy</b> and keeps your surroundings clean.</p>
+
+ <h3 id="bx-ppd">Threads of Curiosity: Post-partum depression <span class="pg">p. 223</span></h3>
+ <p>Some mothers feel a form of <b>anxiety and fatigue after delivery</b>. This is <b>post-partum depression</b>, a <b>recognised condition that can be treated</b>. Mothers should be encouraged to talk to a <b>healthcare worker</b> (doctor, nurse, or <b>ASHA worker</b>) if they feel low or overwhelmed, to get proper help and support.</p>
+
+ <h3 id="bx-asha">Bridging Science and Society: ASHA workers <span class="pg">p. 223</span></h3>
+ <p>More than <b>10 lakh Accredited Social Health Activist (ASHA)</b> workers are <b>health heroes</b> across India. These <b>community health workers</b> are <b>women</b> trained to promote <b>hygiene, immunisation and family planning</b> under the <b>National Health Mission</b>, especially in <b>rural areas</b>. They advise on <b>maternal care, safe deliveries and contraceptive methods</b>.</p>
+
+ <h3 id="bx-cdri">Bridging Science and Society: CDRI contraceptive pill <span class="pg">p. 224</span></h3>
+ <ul>
+  <li>Scientists at the <b>Central Drug Research Institute (CDRI), Lucknow</b>, developed the <b>world's first non-steroidal and non-hormonal oral contraceptive pill</b>.</li>
+  <li>Taken <b>once weekly</b>, it avoids side effects like <b>weight gain, nausea or headaches</b>. <b>Safe, convenient and effective</b>; given <b>free</b> through the <b>National Family Planning Programme</b>.</li>
+  <li><span class="extra">Beyond NCERT</span> The drug is <b>centchroman (ormeloxifene)</b>, sold as Saheli and supplied free as <b>Chhaya</b>. It is taken <b>twice a week for the first three months, then once a week</b> (see <a href="/cbse/class-9/science/reproduction-how-life-continues/common-mistakes#w-cdri">Watch out</a>).</li>
+ </ul>
+
+ <h3 id="bx-glance">At a Glance (NCERT's own summary) <span class="pg">pp. 224, 225</span></h3>
+ <ol>
+  <li>Reproduction is the biological process by which living organisms produce new individuals of the <b>same species</b>. It ensures <b>continuity of life</b> and <b>transfer of genetic information</b>.</li>
+  <li>Two main types: <b>asexual and sexual</b>.</li>
+  <li>Asexual reproduction occurs in different ways: <b>budding, spore formation</b> and <b>vegetative propagation</b> in plants.</li>
+  <li>A <b>flower</b> is the reproductive organ of a plant, with male <b>stamen</b> and female <b>pistil</b>.</li>
+  <li><b>Pollination</b> is pollen transfer from anther to stigma, through <b>self- or cross-pollination</b>.</li>
+  <li>During fertilisation, the <b>pollen tube carries the sperm cells</b> (male gametes) to the ovule, where one fuses with the egg to form a <b>zygote</b>. After fertilisation, the <b>ovule becomes the seed</b> and the <b>ovary becomes the fruit</b>.</li>
+  <li>In humans, the <b>testes produce sperm</b>. NCERT adds "Glands like testes, seminal vesicles and prostate produce male hormones"; only the testes make the male hormone (see <a href="/cbse/class-9/science/reproduction-how-life-continues/common-mistakes#w-glance">Watch out</a>).</li>
+  <li><b>Ovaries produce eggs and female hormones</b>. Ovulation takes place <b>around the 14th day</b> of the menstrual cycle.</li>
+  <li><b>Birth control</b> methods include <b>condoms, pills, IUDs (Copper-T)</b>, etc.</li>
+  <li>If fertilisation occurs, the zygote becomes an embryo and <b>pregnancy begins</b>. In human females pregnancy lasts <b>about nine months</b>, during which the mother's body undergoes many changes to support the baby.</li>
+  <li>The mother needs <b>proper nutrition, check-ups and rest</b>, and must <b>avoid harmful substances</b> for the baby's healthy growth and her own body.</li>
+ </ol>
+
+ <h3 id="bx-journey">The Journey Beyond <span class="pg">p. 227</span></h3>
+ <ul>
+  <li>Read about the <b>'Seed Village Programme' (Beej Gram Yojana)</b> of the Government of India. <b>Why save indigenous seeds?</b> They are adapted to local soil, climate and pests, keep genetic diversity (a store of useful traits for breeding), can be saved and re-sown by farmers (cheaper), and preserve traditional varieties.</li>
+  <li>Prepare a report on <b>IVF</b>, its uses and drawbacks, and discuss it in class. (Uses: helps couples with blocked tubes or low sperm counts. Drawbacks: costly, often several attempts, risk of multiple births, physical and emotional strain.)</li>
+  <li>Survey crop fields; ask farmers: (i) which crops they grow by <b>vegetative propagation</b> (sugarcane, potato, banana, ginger, turmeric); (ii) which they grow from <b>seeds</b> (wheat, rice, maize, pulses, mustard); (iii) whether they use <b>indigenous or hybrid seeds</b>, why, and how they develop hybrids; (iv) list <b>indigenous and hybrid breeds of farm animals</b> they use and how they differ (e.g., Gir, Sahiwal cows: hardy, disease resistant; crossbred Holstein Friesian or Jersey: more milk, need more care); (v) discuss and report how asexual and sexual reproduction are useful in agriculture.</li>
+  <li>Explore crop fields near school for <b>pollination strategies</b> of cereal and vegetable crops. Ask farmers about (i) <b>pollinators of different crops</b>, (ii) <b>reasons for declining pollinators and solutions</b> (pesticides, habitat loss, climate change; solutions: less pesticide, flowering hedges, beekeeping). Observe pollinators in the school garden; each student photographs <b>at least five types of pollinators</b> and the plants they visit; compile and showcase the data.</li>
+  <li>Help elders cut fruits (<b>lady finger, tomato, brinjal, capsicum, papaya, orange, muskmelon</b>). Observe and draw (i) when you cut a fruit <b>longitudinally</b> (<b>Longitudinal Section: L.S.</b>), (ii) when you cut it <b>transversely</b> (<b>Transverse Section: T.S.</b>), (iii) the <b>attachment of seeds</b>. Link these to the <b>internal structure of the ovary</b> of the same species. Pictures: (a) L.S. of tomato fruit, (b) T.S. of tomato fruit, (c) L.S. of tomato flower.</li>
+ </ul>
+
+ <h3 id="bx-quest">The Quest Continues… <span class="pg">p. 227</span></h3>
+ <p><b>Does a unicellular organism like amoeba or yeast ever 'grow old'? When it divides, it produces almost two identical copies. So, does aging happen at all?</b> Think it through: when amoeba splits in two, the parent does not die; it becomes the two daughters, so there is no old body left behind. <span class="extra">Beyond NCERT</span> Yeast, which buds, does age: a mother yeast cell can bud only a limited number of times (about 20 to 30), and each bud leaves a scar. So aging can happen even in single cells, depending on how they divide.</p>
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/reproduction-how-life-continues/reproduction-in-human-beings"><small>Previous section</small><b>Reproduction in Human Beings</b></a><a class="right" href="/cbse/class-9/science/reproduction-how-life-continues/diagrams"><small>Next section</small><b>Diagrams and Visual Guide</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

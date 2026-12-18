@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "python3 scripts/restructure.py && node scripts/render-equations.mjs && python3 scripts/build-worker.py",
-    "check": "node scripts/check-site.mjs && node scripts/check-analytics.mjs && node scripts/check-maths.mjs",
+    "build": "python3 scripts/clean-grades.py && python3 scripts/restructure.py && node scripts/render-equations.mjs && node scripts/add-grades.mjs && node scripts/section-grades.mjs && python3 scripts/build-worker.py",
+    "check": "node scripts/check-static.mjs && node scripts/check-analytics.mjs && node scripts/check-maths.mjs && node scripts/check-new-grades.mjs",
     "preview": "node scripts/preview.mjs"
   },
   "dependencies": {

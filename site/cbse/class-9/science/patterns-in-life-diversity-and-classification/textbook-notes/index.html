@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textbook Notes and Questions | Class 9 Science Ch 12 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn textbook notes and questions in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Clear notes, examples and links to patterns in…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/textbook-notes"><meta property="og:type" content="article"><meta property="og:title" content="Textbook Notes and Questions | Class 9 Science Ch 12 | hundredmarks"><meta property="og:description" content="Learn textbook notes and questions in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Clear notes, examples and links to patterns in…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/textbook-notes"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Textbook Notes and Questions | Class 9 Science Ch 12 | hundredmarks"><meta name="twitter:description" content="Learn textbook notes and questions in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Clear notes, examples and links to patterns in…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"Textbook Notes and Questions","headline":"Textbook Notes and Questions","description":"Learn textbook notes and questions in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Clear notes, examples and links to patterns in…","url":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/textbook-notes","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Patterns in Life: Diversity and Classification","url":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification"},"teaches":["Textbook Notes and Questions"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Patterns in Life: Diversity and Classification","item":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification"},{"@type":"ListItem","position":6,"name":"Textbook Notes and Questions","item":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/textbook-notes"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/patterns-in-life-diversity-and-classification/textbook-notes"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></h2><ol><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter overview</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/introduction-pp-228-229">Introduction pp. 228, 229</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/india-as-a-biodiversity-hotspot">India as a Biodiversity Hotspot</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/how-to-classify-organisms-pp-230-231">How to Classify Organisms? pp. 230, 231</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/the-need-for-classification-pp-232-233">The Need for Classification pp. 232, 233</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/biological-classification-systems-over-time">Biological Classification Systems Over Time</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/five-kingdom-classification">Five Kingdom Classification</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-monera-unicellular-prokaryotes">Kingdom Monera: Unicellular prokaryotes</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-protista-unicellular-eukaryotes-pp-235-236">Kingdom Protista: Unicellular eukaryotes pp. 235, 236</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-fungi-multicellular-heterotrophic-eukaryotes-with-a-cell-wall">Kingdom Fungi: Multicellular, heterotrophic eukaryotes with a cell wall</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-plantae-multicellular-autotrophic-eukaryotes-with-a-cell-wall-pp-237-to-240-grade-7-curiosity-ch-10">Kingdom Plantae: Multicellular, autotrophic eukaryotes with a cell wall pp. 237 to 240 Grade 7 Curiosity, Ch 10</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-animalia-multicellular-heterotrophic-eukaryotes">Kingdom Animalia: Multicellular, heterotrophic eukaryotes</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/adaptations-as-outcomes-of-structural-change">Adaptations as Outcomes of Structural Change</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/scientific-naming-the-binomial-system-pp-245-246">Scientific Naming: The Binomial System pp. 245, 246</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 12</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Patterns in Life: Diversity and Classification</a> / <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/textbook-notes">Textbook Notes and Questions</a></div><h1>Textbook Notes and Questions</h1><p class="sub">Class 9 Science · Section 14 of 20 · about 10 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="boxes">
+ 
+ <p>Every box and margin note in the chapter, in page order. Pause and Ponder and Revise, Reflect, Refine answers are in <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/ncert-solutions#exam">Exam corner</a>.</p>
+
+ <h3 id="bx-think">Think It Over <span class="pg">p. 228</span></h3>
+ <ol>
+  <li><b>What do you understand by biodiversity?</b> The immense <b>variety of living organisms</b> on the Earth: different species, the differences within a species (like crop varieties), and the variety of habitats and ecosystems they live in.</li>
+  <li><b>How does the grouping of organisms help us understand diversity?</b> Grouping by shared features turns millions of organisms into a manageable order: we learn a whole group's features at once, see how organisms are related, identify and name new ones, and know which are threatened.</li>
+  <li><b>On what basis are plants and animals classified?</b> Cell type, cell wall, level of organisation, mode of nutrition (five kingdom criteria); then body organisation, transport tissue, seeds and flowers (plants), notochord, symmetry, openings, segmentation, skeleton and backbone (animals); and DNA similarity.</li>
+  <li><b>How does classification help address problems in farming?</b> It helps identify <b>pests vs useful insects</b> (pollinators, predators of pests), disease-causing fungi and bacteria, useful microbes (<i>Rhizobium</i>), and crop relatives with <b>drought tolerance or pest resistance</b> for breeding; it guides correct use of pesticides and biological control.</li>
+ </ol>
+
+ <h3 id="bx-links">Cross-reference tags in the margin</h3>
+ <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Page</th><th>Tag</th><th>Topic it links to</th></tr></thead><tbody>
+  <tr><td>237</td><td>Grade 7 <i>Curiosity</i>, Chapter 10</td><td>Plants, photosynthesis, Kingdom Plantae</td></tr>
+  <tr><td>239</td><td>Grade 6 <i>Curiosity</i>, Chapter 2</td><td>Diversity of plants, flowering plants, leaf venation</td></tr>
+  <tr><td>246</td><td>Next Level Up</td><td>Ready to Go Beyond: three domains of life</td></tr>
+ </tbody></table></div></div>
+
+ <h3 id="bx-isc1">India's Scientific Contributions: Sangam Tinai and sacred groves <span class="pg">p. 230</span></h3>
+ <p>Ancient Indian traditions such as the <b><i>Sangam Tinai</i> classification of landscapes</b> and the <b>protection of sacred groves</b> show a sophisticated <b>literary and cultural understanding</b> of landscapes and their <b>biota</b> (living organisms). These customs <b>preserved locally diverse habitats</b>, in line with <b>modern ecological principles</b>, even though they were not stated as a formal ecological theory. <span class="extra">Beyond NCERT</span> Tamil Sangam poetry divides land into five <i>tinai</i>: <i>kurinji</i> (mountains), <i>mullai</i> (forests), <i>marutam</i> (farmland), <i>neytal</i> (coast) and <i>palai</i> (dry land), each with its own plants, animals and people. Sacred groves are patches of forest protected for a deity (e.g. <i>devrai</i> in Maharashtra, <i>kavu</i> in Kerala).</p>
+
+ <h3 id="bx-isc2">India's Scientific Contributions: Rigveda and Brihat Samhita <span class="pg">p. 233</span></h3>
+ <p>The <b><i>Rigveda</i></b> and the <b><i>Brihat Samhita</i></b> classify animals on the basis of their <b>habitat (terrestrial, aquatic and aerial)</b>, <b>behaviour patterns</b> and <b>ecological roles</b>.</p>
+
+ <h3 id="bx-cyano">Threads of Curiosity: Cyanobacteria and stromatolites <span class="pg">p. 235</span></h3>
+ <ul>
+  <li><b>Cyanobacteria (blue-green algae)</b> were among the <b>first organisms to produce oxygen</b> through photosynthesis.</li>
+  <li>About <b>2.5 billion years ago</b>, oxygen <b>accumulated in the atmosphere</b> and made the Earth suitable for other forms of life.</li>
+  <li><b>Fossils of ancient cyanobacteria</b> are found in structures called <b>stromatolites</b> (layered rock mounds built by bacterial mats), found in <b>Rajasthan and Madhya Pradesh</b>. They provide some of the <b>earliest evidence of life</b> on the Earth.</li>
+ </ul>
+
+ <h3 id="bx-rbs">Bridging Science and Society: Ram Bux Singh <span class="pg">p. 235</span></h3>
+ <p><b>Ram Bux Singh</b> is popularly known as the <b>"Father of Modern Biogas"</b>. A pioneering Indian scientist in biogas technology, in <b>1957</b> he set up <b>India's first scientifically designed biogas plant</b> at <b>Ramnagar, Sitapur, Uttar Pradesh</b>, the start of systematic modern biogas research in India. He later developed <b>low-cost, efficient biogas plants for rural areas</b>, served as an <b>international consultant</b>, and helped set up plants in <b>several countries</b>. His work promoted <b>renewable energy, waste management and sustainable development</b>. (Link to the chapter: biogas is made by microbes of Kingdom Monera breaking down dung.)</p>
+
+ <h3 id="bx-mush">Bridging Science and Society: Wild edible mushrooms <span class="pg">p. 236</span></h3>
+ <ul>
+  <li>Wild edible mushrooms are valuable food with <b>high nutritional and medicinal value</b>; important <b>forest resources</b> used and conserved by many communities, including <b>tribal communities</b> in India.</li>
+  <li>These communities have <b>traditional knowledge</b> of <b>edible and poisonous</b> mushrooms based on <b>folk taxonomy</b> (their own classification). Some wild mushrooms are food, some medicine.</li>
+  <li><b>Mushroom cultivation</b> is a promising livelihood: <b>minimal space</b>, <b>low investment</b> and a <b>fast life cycle (30–45 days)</b>.</li>
+ </ul>
+
+ <h3 id="bx-lichen">Bridging Science and Society: Lichens <span class="pg">p. 237</span></h3>
+ <ul>
+  <li><b>White-green patches</b> on tree trunks, damp walls or stones are <b>lichens</b>. Elderly villagers recognise them as an <b>indicator of a pollution-free environment</b>.</li>
+  <li>Lichens <b>change colour with air pollutants</b>; from their colour researchers can estimate pollutant concentration. So they are <b>natural bioindicators</b> of <b>air quality</b>.</li>
+  <li>Villagers collect them as <b>forest produce</b>. Some, called <b><i>patthar ke phool</i></b>, are used as a <b>spice</b>; some as <b>medicines</b>; and since ancient times for <b>dyes</b> giving <b>maroon, violet or burgundy</b> colour to <b>woollen and silk</b> fabrics.</li>
+  <li>Biologically, lichens are <b>symbiotic</b> (mutual associations of two organisms): an <b>autotrophic alga</b> and a <b>heterotrophic fungus</b>. The <b>fungus gives protection</b>; the <b>alga photosynthesises and provides food</b>.</li>
+  <li><b>Some lichens are poisonous</b>, so proper <b>classification and identification</b> are needed for safe use.</li>
+ </ul>
+
+ <h3 id="bx-hortus">Bridging Science and Society: Hortus Malabaricus <span class="pg">p. 239</span></h3>
+ <p>One of the earliest scientific books on Indian plants, <b><i>Hortus Malabaricus</i></b>, was compiled in the <b>17th century</b> by <b>Hendrik van Rheede</b> (Dutch governor of Malabar) with the help of <b>Itty Achudan</b> (an Indian herbalist, botanist and physician) and other local experts. It describes <b>hundreds of plant species</b> and their <b>medicinal uses</b>, showing how <b>traditional knowledge and science</b> can work together. <span class="extra">Beyond NCERT</span> 12 volumes in Latin, published 1678–1693 in Amsterdam, with about 740 plants of Kerala.</p>
+
+ <h3 id="bx-sponge">Threads of Curiosity: Sponges as filters <span class="pg">p. 241</span></h3>
+ <p>Research studies show that <b>one kilogram of sponge can filter up to 24,000 litres of sea water per day</b> (about 1,000 litres every hour).</p>
+
+ <h3 id="bx-worms">Bridging Science and Society: Parasitic worms <span class="pg">p. 241</span></h3>
+ <p>Some infectious diseases are caused by <b>parasitic worms</b>, which enter through <b>contaminated water and food</b> and live in the body, especially in the <b>alimentary canal</b>, taking our nutrients. (A <b>parasite</b> lives in or on another organism, the <b>host</b>; NCERT's bracket wrongly calls the parasite "the host", see <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes#w-typo">Watch out</a>.) So: <b>wash hands properly</b>, keep <b>personal hygiene</b> and <b>good sanitary habits</b>, eat <b>properly cooked food</b> and drink <b>boiled or filtered water</b>.</p>
+
+ <h3 id="bx-disaster">Bridging Science and Society: Forests as barriers against disasters <span class="pg">p. 244</span></h3>
+ <p>Question: How do forests with rich flora and fauna act as a <b>barrier</b> and reduce the impact of disasters? Forests rich in biodiversity create <b>physical, biological and chemical barriers</b>:</p>
+ <ul>
+  <li><b>Physical</b>: the large diversity of trees in <b>mangrove forests</b> helped during the <b>super cyclone that hit Orissa (now Odisha) in 1999</b>; villages with <b>more mangroves</b> had <b>less destruction</b>.</li>
+  <li><b>Biological</b>: rich biodiversity generally goes with <b>lower tick-borne disease risk</b>. In the <b>Western Ghats</b>, forest diversity acts as a barrier against <b>Monkey Fever (Kyasanur Forest Disease, KFD)</b>, since many animals are hosts in which the <b>virus cannot replicate</b> (ticks feeding on them do not pick up the virus).</li>
+  <li><b>Chemical</b>: diverse <b>microorganisms</b> in forest soils and plant roots <b>absorb, transform or break down pollutants</b>, improving water quality. <b>Mangrove soils trap sediments and heavy metals</b>, stopping pollution spreading into oceans and rivers.</li>
+ </ul>
+
+ <h3 id="bx-toc2">Threads of Curiosity: Why do classification systems keep changing? <span class="pg">p. 247</span></h3>
+ <p>Does it show how science works? <b>Yes</b>: science <b>evolves and progresses</b> as we learn new things. Aristotle's system worked for his time, but with <b>new tools (microscopes)</b> and <b>technology (staining techniques)</b> scientists discovered <b>microorganisms</b>, and classification changed. Biological classification (and science) is an <b>ongoing process of reasoning and change</b>.</p>
+
+ <h3 id="bx-sahni">Meet a Scientist: Birbal Sahni <span class="pg">p. 247</span></h3>
+ <p><b>Birbal Sahni</b> was an eminent scientist who studied <b>fossil plants</b> (palaeobotany). He founded the <b>Birbal Sahni Institute of Palaeosciences (BSIP), Lucknow</b>, which continues his work on <b>ancient plants and past environments</b>. His studies <b>linked present-day plants with their ancestors</b> and showed that life on the Earth has a <b>long, connected history</b>. He continues to inspire young scientists to explore how fossils reveal the story of our planet.</p>
+
+ <h3 id="bx-frog">Threads of Curiosity: The Purple Frog <span class="pg">p. 247</span></h3>
+ <ul>
+  <li>When scientists discover a <b>new organism</b>, they <b>compare it with known species</b>. Sometimes the species name reflects the <b>place of discovery</b> or <b>honours a scientist</b>.</li>
+  <li>The <b>Purple Frog (<i>Nasikabatrachus sahyadrensis</i>)</b> from <b>Kerala</b>: species name after the <b>Sahyadri Hills</b> (Western Ghats) (Fig. 12.20).</li>
+  <li>It lives <b>underground for most of the year</b> and comes out only during the <b>monsoon to breed</b>. It belongs to an <b>ancient family of frogs</b> (known from fossils). Its discovery in <b>2003</b> helped scientists understand <b>ancient amphibian groups</b> and highlighted the need for <b>conservation in the Western Ghats</b>.</li>
+ </ul>
+
+ <h3 id="bx-sangai">Bridging Science and Society: Phumdis and the Sangai deer <span class="pg">p. 248</span></h3>
+ <ul>
+  <li><b>Floating grasslands</b>, locally called <b><i>phumdis</i></b>, are one of the <b>unique habitats</b> of the world, in <b>Loktak lake</b>, in the <b>Keibul Lamjao National Park</b> (NCERT spells it "Lamjo"), <b>Manipur</b>.</li>
+  <li>These <b>floating beds of soil</b> carry rooted vegetation and rich organic matter. Thickness: <b>a few centimetres to two metres</b>.</li>
+  <li>Home to an <b>endangered</b> variety of <b>Sangai, the dancing deer</b>, <b>endemic to Manipur</b>, which spends much time on <i>phumdis</i> in this small area.</li>
+  <li>Declared <b>extinct in 1951</b>; <b>rediscovered in 1953</b> by naturalists, using its unique characteristics ("hooves and elongated patterns" in NCERT; see <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes#w-sangai">Watch out</a>).</li>
+  <li>The <i>phumdis</i> are <b>degenerating</b>, and the Sangai is listed in the <b>IUCN Red Data list</b> (IUCN Red List). <b>Habitat loss</b> will significantly affect its population; conservation efforts are in progress.</li>
+  <li><b>Provide your suggestions</b> (model): stop over-harvesting and burning of <i>phumdis</i>; control pollution and the dam-raised water level in Loktak; remove invasive plants; strict anti-poaching protection; create a second population elsewhere as a back-up; involve local fishing communities and promote eco-tourism; awareness programmes.</li>
+ </ul>
+
+ <h3 id="bx-glance">At a Glance (NCERT's own summary) <span class="pg">p. 248</span></h3>
+ <ul>
+  <li>Life exists in many forms, from <b>simple bacteria to complex animals</b>.</li>
+  <li>Organisms are classified by <b>cell structure, number of cells, mode of nutrition and ecological role</b>.</li>
+  <li><b>Whittaker's five kingdoms</b> (Monera, Protista, Fungi, Plantae, Animalia) are a simple, useful system.</li>
+  <li>Plantae: five classes: <b>Thallophyta, Bryophyta, Pteridophyta, Gymnosperm, Angiosperm</b>.</li>
+  <li>Animalia: <b>non-chordata (invertebrates)</b> and <b>chordata</b> ("vertebrates" in NCERT; see <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes#w-glance">Watch out</a>) on the basis of the notochord. Non-chordate phyla: <b>Porifera, Cnidaria, Platyhelminthes, Nematoda, Annelida, Arthropoda, Mollusca, Echinodermata</b>.</li>
+  <li><b>Protochordates</b>: transition from invertebrates to vertebrates (notochord at least once in life; NCERT prints "atleast"). Vertebrates: <b>fish, amphibians, reptiles, birds, mammals</b>.</li>
+  <li>Classification is not just naming: it shows <b>relationships</b>, traces the <b>history of life</b> and helps <b>conserve biodiversity</b>.</li>
+ </ul>
+
+ <h3 id="bx-journey">The Journey Beyond <span class="pg">p. 251</span></h3>
+ <ul>
+  <li>Visit a nearby park or water body; identify <b>ten organisms</b> and <b>classify them into kingdoms</b>. (Tip: include grass/trees → Plantae, mushroom or bread mould → Fungi, pond water drop → Protista, curd → Monera.)</li>
+  <li>Interview a gardener or forest worker on how they identify species; <b>compare traditional and scientific methods</b> of identification.</li>
+  <li>If studying the <b>Pakke Tiger Reserve</b> or another bird sanctuary, how would you organise information on bird species? (By family, then species; with habitat, food, nesting tree, season, numbers.)</li>
+  <li>Survey a forest near a village to identify <b>edible and poisonous mushrooms</b> with the <b>indigenous knowledge</b> of community resource persons (never taste unknown mushrooms).</li>
+  <li>Collect <b>postage stamps</b> of India and the world on flora and fauna; make your own criteria, classify them; hold a <b>philately</b> (collection of postage stamps) exhibition in school.</li>
+  <li>Investigate an <b>extinct species</b> and how its loss affected organisms that depended on it and the ecosystem's balance.</li>
+  <li>Study the <b>diversity of farm animals</b> used in different farming practices across the country.</li>
+ </ul>
+
+ <h3 id="bx-quest">The Quest Continues… <span class="pg">p. 251</span></h3>
+ <p>What knowledge might scientists find next, and how would it affect classification? (Ideas: DNA sequencing of every species, new microbes from deep sea and soil, better understanding of viruses; groups may be split or merged and trees of life redrawn.)</p>
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/scientific-naming-the-binomial-system-pp-245-246"><small>Previous section</small><b>Scientific Naming: The Binomial System pp. 245, 246</b></a><a class="right" href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/diagrams"><small>Next section</small><b>Diagrams and Visual Guide</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

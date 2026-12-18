@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCERT Questions and Answers | Class 9 Science Ch 5 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn ncert questions and answers in Class 9 Science Chapter 5 (Exploring Mixtures and their Separation). Study worked answers to textbook questions, with…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation/ncert-solutions"><meta property="og:type" content="article"><meta property="og:title" content="NCERT Questions and Answers | Class 9 Science Ch 5 | hundredmarks"><meta property="og:description" content="Learn ncert questions and answers in Class 9 Science Chapter 5 (Exploring Mixtures and their Separation). Study worked answers to textbook questions, with…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation/ncert-solutions"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="NCERT Questions and Answers | Class 9 Science Ch 5 | hundredmarks"><meta name="twitter:description" content="Learn ncert questions and answers in Class 9 Science Chapter 5 (Exploring Mixtures and their Separation). Study worked answers to textbook questions, with…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"NCERT Questions and Answers","headline":"NCERT Questions and Answers","description":"Learn ncert questions and answers in Class 9 Science Chapter 5 (Exploring Mixtures and their Separation). Study worked answers to textbook questions, with…","url":"https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation/ncert-solutions","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Exploring Mixtures and their Separation","url":"https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation"},"teaches":["NCERT Questions and Answers"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Exploring Mixtures and their Separation","item":"https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation"},{"@type":"ListItem","position":6,"name":"NCERT Questions and Answers","item":"https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation/ncert-solutions"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/exploring-mixtures-and-their-separation/ncert-solutions"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></h2><ol><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter overview</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/introduction-why-separate-mixtures">Introduction: why separate mixtures?</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/how-can-we-classify-mixtures">How Can We Classify Mixtures?</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/concentration-of-a-solution">Concentration of a solution</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/how-do-we-express-concentration">How do we express concentration?</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/solubility-of-substances">Solubility of substances</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/methods-of-separation-of-homogeneous-mixtures">Methods of Separation of Homogeneous Mixtures</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/how-can-we-separate-the-components-of-heterogeneous-mixtures">How Can We Separate the Components of Heterogeneous Mixtures?</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/tyndall-effect">Tyndall Effect</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/separation-in-nature-in-our-bodies-and-in-society">Separation in nature, in our bodies and in society</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/ncert-s-at-a-glance-10-points">NCERT's At a Glance (10 points)</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/activities">Activities and Investigations</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/exploring-mixtures-and-their-separation/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 5</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Exploring Mixtures and their Separation</a> / <a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/ncert-solutions">NCERT Questions and Answers</a></div><h1>NCERT Questions and Answers</h1><p class="sub">Class 9 Science · Section 16 of 18 · about 20 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="exam">
+ 
+
+ <h3>NCERT in-text questions: answers</h3>
+ <details><summary>Is the mixture of oil and water homogeneous or heterogeneous? Can you think of some other heterogeneous mixtures? (p. 73)</summary><p>Heterogeneous (two layers). Others: sand and water, chalk in water, muddy water, iron filings and sulfur, salt and sand, smoke, fog.</p></details>
+ <details><summary>Based on your observations, do you think these (Activity 5.1) are the same types of mixtures or are they different? (p. 74)</summary><p>Different: salt water is a solution, chalk water a suspension, milk water a colloid. See <a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/activities#act51">Activity 5.1</a>.</p></details>
+ <details><summary>In what proportion are a solute and a solvent present in a solution? Can these be expressed quantitatively? (p. 74)</summary><p>Any proportion up to saturation; yes, as concentration, e.g. % m/m, % m/v, % v/v.</p></details>
+ <details><summary>Farmers: if they do not mix the right amount of pesticide, what is likely to happen? Can you think of other such examples? (p. 74)</summary><p>Too little may not protect crops; too much damages crops, soil and environment. Other examples: ORS, medicine doses, fertiliser sprays, phenyl for mopping, sugar syrup in sweets, tea.</p></details>
+ <details><summary>Activity 5.2: Which of 'A' or 'B' dissolves more? What if you make a saturated solution at a higher temperature and cool it slowly? (p. 77)</summary><p>B. On slow cooling, the extra solute separates out as crystals. See <a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/activities#act52">Activity 5.2</a>.</p></details>
+ <details><summary>Saturated solution of B (287 g in 100 g water at 60 °C) cooled to 40 °C: what will happen? (p. 77)</summary><p>Only 241 g can stay dissolved, so 287 − 241 = <b>46 g</b> of B separates out as pure crystals.</p></details>
+ <details><summary>We may want to recover the solvent too. What should we do then? Can acetone and water be separated by evaporation and both obtained? (p. 80)</summary><p>Use distillation. Evaporation cannot give both: the vapour escapes into the air. Distillation condenses the vapour and collects it.</p></details>
+ <details><summary>What happens when a drop of water falls on sketch-pen writing? (p. 82)</summary><p>The colour spreads; black ink may split into different colours, showing it is a mixture of dyes.</p></details>
+ <details><summary>Will water work as a solvent in every case (chromatography)? (p. 82)</summary><p>No. Pigments that do not dissolve in water (like chlorophyll) need alcohol, acetone or a mixture of solvents.</p></details>
+ <details><summary>Mustard oil forms the upper layer and water the lower layer. Can you explain why? (p. 83)</summary><p>The liquids are immiscible and mustard oil is <b>less dense</b> than water, so it floats.</p></details>
+ <details><summary>Can you think of any heterogeneous mixtures with a gas as one of the components? (p. 83)</summary><p>Smoke, fog, dust in air, clouds, mist, aerated drink with bubbles visible before they dissolve.</p></details>
+ <details><summary>Can you think of any other mixtures where sublimation can be used? (p. 84)</summary><p>Naphthalene + sand, ammonium chloride + common salt, iodine + sand, camphor + salt.</p></details>
+ <details><summary>Is it possible to dissolve one metal in another? (p. 84)</summary><p>Not at room temperature; yes when molten. Cooling gives an alloy.</p></details>
+ <details><summary>How can we separate mud from water? (p. 85)</summary><p>Let it settle and decant, then filter; for fine particles, use centrifugation and/or coagulation with alum.</p></details>
+ <details><summary>Do you feel as if you are being pulled outwards in the spinning game? (p. 85)</summary><p>Yes. That outward pull is what pushes heavier particles to the bottom of a spinning centrifuge tube.</p></details>
+ <details><summary>Can you think of any other coagulation processes used in everyday life? (p. 86)</summary><p>Paneer making, curd setting, blood clotting at a cut, alum in water treatment, tofu making.</p></details>
+ <details><summary>Blood: is it a suspension? Is it a solution? (p. 86)</summary><p>Neither, per NCERT: it is a colloid (but see <a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/common-mistakes#w-blood">Watch out</a>).</p></details>
+ <details><summary>Can you think of some other substances that could be colloids? (p. 87)</summary><p>Butter, cheese, jelly, fog, smoke, clouds, shaving foam, mayonnaise, paint, ink, face cream.</p></details>
+ <details><summary>Have you observed light scattering by particles in your surroundings? Think of some more examples. (pp. 87 to 88)</summary><p>Sunlight through gaps in leaves or a window into a dusty room, car headlights in fog, a torch beam at night, a projector beam in a cinema hall.</p></details>
+ <details><summary>Imagine trying to separate all the ingredients of lemonade once mixed. Can you do it? (p. 89)</summary><p>Not completely. Water can be removed by distillation, but the dissolved sugar, salt and lemon juice solids stay mixed together; separating them needs advanced methods.</p></details>
+
+ <h3 id="pp">Pause and Ponder: model answers</h3>
+ <details id="pp1"><summary>1. A common talcum powder contains 4 % m/m zinc oxide, which acts as an antiseptic. How much zinc oxide is present in 300 g of the talcum powder? (p. 76)</summary><div class="calc eq">Mass of zinc oxide = (4 × 300) ÷ 100 = 12 g</div></details>
+ <details id="pp2"><summary>2. Your mother gives you a bottle of orange juice concentrate to mix with water and serve it to your visiting friends. She asks you to mix two tablespoons of the concentrate with water in a glass tumbler. If each tablespoon measures 15 mL and you make 150 mL of juice per person, what is the % v/v of orange juice concentrate in the mixture you prepared? (p. 76)</summary><div class="calc eq">Volume of concentrate = 2 × 15 mL = 30 mL
+Volume of juice (solution) = 150 mL
+% v/v = (30 ÷ 150) × 100 = 20% v/v</div></details>
+ <details id="pp3"><summary>3. Vinegar, used as a food preservative and additive, contains 5 % v/v acetic acid. Glacial acetic acid is a liquid, i.e., 100% acetic acid. If you want to make vinegar from glacial acetic acid, how would you proceed? (p. 76)</summary><p>Measure <b>5 mL of glacial acetic acid</b> and add it slowly to water, then make up the total volume to <b>100 mL</b> with water (or 50 mL made up to 1 L). This gives 5 mL acid in 100 mL solution = 5% v/v. Add acid to water, not water to acid.</p></details>
+ <details id="pp4"><summary>4. Refer to the solubility curves given in Activity 5.2. If equal masses of hot, saturated solutions of compounds 'A' and 'B' are cooled from 80 °C to 60 °C, which solution is likely to deposit more solid? (p. 79)</summary><div class="calc eq">B: 360 → 287 g per 100 g water: drop ≈ 73 g (from 460 g solution)
+A:  66 →  56 g per 100 g water: drop ≈ 10 g (from 166 g solution)
+Per 100 g of solution: B ≈ 73/460 × 100 ≈ 16 g;  A ≈ 10/166 × 100 ≈ 6 g</div><p><b>Compound B's solution</b> deposits more solid, because its solubility falls much more steeply with temperature.</p></details>
+ <details id="pp5"><summary>5. Will there be any change in the size of common salt crystals if the rate of evaporation is increased or decreased? Explain. (p. 79)</summary><p>Yes. <b>Slow</b> evaporation gives particles time to arrange in order, so crystals are <b>larger and well-shaped</b>. <b>Fast</b> evaporation forms many crystals at once, so they are <b>small</b>. (This is why panga and karkatch salts had different crystal sizes.)</p></details>
+ <details id="pp6"><summary>6. State whether the following statements are True or False. Also, correct the False statements. (i) Salt can be separated from a salt solution by evaporation or distillation. (ii) Distillation can be used for separation of two liquids even when these have the same boiling point. (iii) In paper chromatography, the solvent level should be above the sample spot at the beginning of the experiment. (iv) Evaporation and crystallization are the same processes. (p. 82)</summary><ol type="i"><li><b>True.</b> Evaporation leaves the salt; distillation leaves the salt in the flask and also recovers the water.</li><li><b>False.</b> Distillation needs a boiling-point difference (about 25 °C or more for simple distillation); liquids with the same boiling point cannot be separated by it.</li><li><b>False.</b> The solvent level should be <b>below</b> the sample spot.</li><li><b>False.</b> Evaporation removes all the solvent and leaves the solid with its impurities; crystallization gets <b>pure crystals</b> from a saturated solution, usually by cooling, leaving impurities in the solution.</li></ol></details>
+ <details id="pp7"><summary>7. Why do immiscible liquids form two separate layers in a separating funnel? (p. 84)</summary><p>They do not mix, and they have different densities: the less dense liquid floats on top of the denser one.</p></details>
+ <details id="pp8"><summary>8. Is sublimation different from evaporation? Justify. (p. 84)</summary><p>Yes. Sublimation is <b>solid → vapour</b> directly (camphor, dry ice). Evaporation is <b>liquid → vapour</b> at the surface below the boiling point (water drying from clothes).</p></details>
+ <details id="pp9"><summary>9. Clouds are made up of tiny water droplets or ice crystals floating in the air. Based on what you know about solutions, suspensions and colloids, what type of mixture do you think clouds are and why? (p. 88)</summary><p>A <b>colloid</b>: tiny droplets (dispersed phase) spread through air (dispersion medium); they stay floating instead of settling quickly, and they scatter light (Tyndall effect), so clouds look white and are not transparent. When droplets grow large they fall as rain, like a suspension settling.</p></details>
+ <details id="pp10"><summary>10. Why do cities with a lot of smoke and dust in the air often look hazy? (p. 88)</summary><p>Smoke and dust particles scatter light (Tyndall effect) in all directions, so less light reaches us directly from distant objects and the air looks hazy.</p></details>
+
+ <h3>Revise, Reflect, Refine: model answers <span class="pg">pp. 90 to 93</span></h3>
+ <details><summary>1. Which of the following mixtures are correctly classified as homogeneous (Hm) and heterogeneous (Ht)? Choose the correct option. (i) Air — Hm, Milk — Ht, Sugar solution — Hm, Smoke — Hm (ii) Brass — Ht, Fog — Ht, Vinegar — Ht, Muddy water — Hm (iii) Copper sulfate solution — Hm, Salt solution — Hm, Milk — Hm, Bronze — Hm (iv) Muddy water — Ht, Milk — Ht, Blood — Ht, Brass — Hm</summary><p><b>(iv).</b> (i) is wrong: smoke is Ht. (ii) is wrong: brass and vinegar are Hm, muddy water is Ht. (iii) is wrong: milk is Ht (colloid).</p></details>
+ <details><summary>2. Choose the correct options, and explain the reason for the correct and incorrect options. Which among the following mixtures show the Tyndall Effect? A mixture of: (a) air and dust particles (b) copper sulfate and water (c) starch and water (d) acetone and water. (i) a and b (ii) b and d (iii) a and c (iv) c and d</summary><p><b>(iii) a and c.</b> Dust in air and starch in water have particles large enough to scatter light (colloids). Copper sulfate in water and acetone in water are true solutions (particles &lt; 1 nm), so they do not scatter light. So (i), (ii) and (iv) each include a solution and are wrong.</p></details>
+ <details><summary>3. A mixture can be categorised as a solution, a suspension, or a colloid, each possessing distinct properties. Utilise the words or phrases provided in the box to fill in the Table 5.2. Words and phrases may be used more than once. Words and Phrases: Large-sized particles; Particles remain evenly distributed; Small-sized particles (less than 1 nm diameter); Moderate-sized particles (1 – 1000 nm); Settles down when left undisturbed (more than 1000 nm in diameter); Does not settle down; Scatters light; Separates by filtration; Transparent; Salt solution; Milk; Sand in water; Smoke; Heterogeneous mixture; Cannot be separated by filtration; Mud; Butter; Brass.</summary>
+  <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th></th><th>Solution</th><th>Suspension</th><th>Colloid</th></tr></thead><tbody>
+   <tr><td>Properties</td><td>Small-sized particles (less than 1 nm diameter); Particles remain evenly distributed; Does not settle down; Transparent; Cannot be separated by filtration</td><td>Large-sized particles; Settles down when left undisturbed (more than 1000 nm in diameter); Scatters light; Separates by filtration; Heterogeneous mixture</td><td>Moderate-sized particles (1 – 1000 nm); Particles remain evenly distributed; Does not settle down; Scatters light; Cannot be separated by filtration; Heterogeneous mixture</td></tr>
+   <tr><td>Examples</td><td>Salt solution; Brass</td><td>Sand in water; Mud</td><td>Milk; Smoke; Butter</td></tr>
+  </tbody></table></div></div></details>
+ <details><summary>4. Solve the following problems: (i) A cake recipe uses dry ingredients, namely 75 g of sugar for 420 g of all-purpose flour and 5 g of sodium hydrogencarbonate. Express the concentration of each component in the mixture using an appropriate method. (ii) A brass alloy contains 70% copper by mass. Calculate the quantities of copper and zinc present in 120 g of brass.</summary><div class="calc eq">(i) All are solids weighed in grams, so use % m/m.
+    Total mass = 75 + 420 + 5 = 500 g
+    Sugar  = 75/500 × 100  = 15% m/m
+    Flour  = 420/500 × 100 = 84% m/m
+    NaHCO3 = 5/500 × 100   = 1% m/m   (check: 15 + 84 + 1 = 100)
+(ii) Copper = 70/100 × 120 = 84 g
+     Zinc   = 120 − 84     = 36 g  (30%)</div></details>
+ <details><summary>5. The label on a cooking oil pack says one litre (910 g). If this oil is mixed with water, will it form a separate layer? If so, which substance will be on top? How will you separate the two layers? Also, draw the diagram of the apparatus used.</summary><p>Density of oil = 910 g ÷ 1000 mL = <b>0.91 g/mL</b>, less than water (1 g/mL). Oil and water are immiscible, so <b>yes, a separate layer forms, with oil on top</b>. Separate with a <b>separating funnel</b>: drain the lower water layer through the stopcock, discard the small mixed portion, then collect the oil. Diagram: <a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams#f516">Fig. 5.16</a> (label laboratory stand, separating funnel, oil, water, stopcock, conical flask).</p></details>
+ <details><summary>6. Assertion (A): Solutions do not exhibit the Tyndall effect. Reason (R): The particles in solutions are larger than 100 nm, so they cannot scatter light. Choose the correct option: (i) Both A and R are true, and R is the correct explanation of A. (ii) Both A and R are true, but R is not the correct explanation of A. (iii) A is true, but R is false. (iv) A is false, but R is true.</summary><p><b>(iii).</b> A is true. R is false: particles in a solution are <b>smaller than 1 nm</b>, and it is because they are so small that they cannot scatter light.</p></details>
+ <details><summary>7. How would you separate the mixtures given in Table 5.3? Mention the reason for choosing your method. If a mixture cannot be separated, explain why.</summary>
+  <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Mixture</th><th>Method of separation</th><th>Reason for selection</th></tr></thead><tbody>
+   <tr><td>Mud from muddy water</td><td>Sedimentation and decantation, then filtration; coagulation with alum (or centrifugation) for fine particles</td><td>Mud is insoluble and heavier than water; alum clumps fine particles so they settle</td></tr>
+   <tr><td>Plasma from other components in the blood sample</td><td>Centrifugation</td><td>Blood cells are denser and move to the bottom on fast spinning; plasma stays on top</td></tr>
+   <tr><td>Naphthalene and sand</td><td>Sublimation</td><td>Naphthalene sublimes on heating; sand does not</td></tr>
+   <tr><td>Chalk powder and common salt</td><td>Dissolve in water, filter, then evaporate (or crystallize) the filtrate</td><td>Salt is soluble, chalk is insoluble (stays on filter paper)</td></tr>
+   <tr><td>Common salt and water</td><td>Evaporation (to get salt) or distillation (to get both)</td><td>Water evaporates/boils off; salt does not</td></tr>
+   <tr><td>Oil from water</td><td>Separating funnel</td><td>Immiscible liquids with different densities form layers</td></tr>
+   <tr><td>Pigments of the flower</td><td>Paper chromatography (alcohol as solvent if needed)</td><td>Pigments move up the paper at different rates</td></tr>
+  </tbody></table></div></div><p>All seven can be separated. (An alloy such as brass would be the example that cannot be separated by physical methods.)</p></details>
+ <details><summary>8. Two miscible liquids, A and B, are present in a mixture. The boiling point of A is 60 °C and the boiling point of B is 90 °C. Suggest a method to separate them. Also, draw a labelled diagram of the method suggested.</summary><p>Difference = 90 − 60 = <b>30 °C</b>, more than about 25 °C, so use <b>simple distillation</b>. A (lower boiling point) vaporises first, condenses in the water condenser and collects in the conical flask; B stays in the distillation flask. Diagram: <a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams#f512">Fig. 5.12</a> (replace "acetone" with A).</p></details>
+ <details><summary>9. Compare evaporation, crystallization and distillation. In which situation, would you prefer each of these over the others?</summary>
+  <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Point</th><th>Evaporation</th><th>Crystallization</th><th>Distillation</th></tr></thead><tbody>
+   <tr><td>What happens</td><td>Solvent removed as vapour by heating/sun; solid left</td><td>Hot saturated solution cooled; pure crystals form</td><td>Liquid boiled, vapour condensed and collected</td></tr>
+   <tr><td>Solvent recovered?</td><td>No</td><td>Partly (stays as solution)</td><td>Yes</td></tr>
+   <tr><td>Purity of solid</td><td>Impurities stay in the solid</td><td>Pure; impurities stay in solution</td><td>Solid left in flask (not purified)</td></tr>
+   <tr><td>Prefer when</td><td>Only the dissolved solid is needed, purity not critical (salt from seawater in salt pans)</td><td>A <b>pure</b> solid is needed, or a substance decomposes on strong heating (copper sulfate, sugar)</td><td>The <b>liquid</b> is needed (pure water), or two miscible liquids must be separated (acetone + water)</td></tr>
+  </tbody></table></div></div></details>
+ <details><summary>10. Blood is an example of a colloidal mixture. (i) What would happen if blood behaved like a true suspension inside the body? (ii) In a blood sample, identify the dispersed phase and the dispersion medium.</summary><p>(i) The blood cells would <b>settle</b> out under gravity, collecting in lower parts of vessels and the body. Blood would not carry oxygen, nutrients and hormones evenly, and settled cells could block vessels. (ii) <b>Dispersed phase:</b> blood cells (red blood cells, white blood cells, platelets) and proteins. <b>Dispersion medium:</b> plasma (mostly water).</p></details>
+ <details><summary>11. You are given a mixture of sand, common salt and naphthalene (Fig. 5.25a). The Fig. 5.25b depicts various steps used to separate the components of this mixture. Identify and write down the correct sequence of separation techniques.</summary><p>Picture 1 = sublimation, 2 = evaporation, 3 = filtration. Correct order: <b>1 → 3 → 2</b>.</p><ol><li><b>Sublimation (1):</b> heat under an inverted funnel; naphthalene sublimes and deposits on the funnel. Sand + salt remain.</li><li>Add water to the remainder and stir; salt dissolves. <b>Filtration (3):</b> sand stays on the filter paper.</li><li><b>Evaporation (2):</b> heat the filtrate in a china dish; salt is left behind.</li></ol></details>
+ <details><summary>12. Why is distillation an effective method for separating a mixture of water and acetone?</summary><p>They are miscible, so a separating funnel cannot work, but their boiling points differ a lot: acetone about 56 °C, water 100 °C (difference 44 °C, more than 25 °C). Acetone vaporises first, is condensed and collected, while water stays in the flask; both liquids are recovered.</p></details>
+ <details><summary>13. Answer the following questions with the help of the data given in Table 5.4 (Solubility of various salts in g per 100 g of water at 10, 20, 30, 40, 60, 80 °C — Potassium nitrate 21, 32, 45, 62, 106, 167; Sodium chloride 36, 36, 36.3, 36.5, 37, 37; Potassium chloride 35, 35, 37.4, 40, 46, 54; Ammonium chloride 24, 37, 41, 41, 55, 66). (i) What mass of potassium nitrate would be needed to prepare its saturated solution in 50 g of water at 40 °C? (ii) A student makes a saturated solution of potassium chloride in water at 80 °C and leaves the solution to cool at room temperature (25 °C). What would she observe as the solution cools? Explain. (iii) What is the effect of a change in temperature on the solubility of salts? Also, compare the changes in the solubility of the four given salts with increasing temperature from 10 °C to 80 °C.</summary>
+  <div class="calc eq">(i) At 40 °C: 62 g per 100 g water
+    In 50 g water: 62 × 50/100 = 31 g of potassium nitrate
+(ii) KCl at 80 °C = 54 g; at 25 °C ≈ 36 g (between 35 at 20 °C and 37.4 at 30 °C)
+    About 54 − 36 = 18 g per 100 g water comes out</div>
+  <p>(ii) As it cools, <b>crystals of potassium chloride appear</b> at the bottom, because KCl's solubility falls with temperature, so the extra salt can no longer stay dissolved.</p>
+  <p>(iii) For these salts, <b>solubility increases with temperature</b>. Change from 10 °C to 80 °C: <b>potassium nitrate +146 g</b> (21 → 167, the largest rise), <b>ammonium chloride +42 g</b> (24 → 66), <b>potassium chloride +19 g</b> (35 → 54), <b>sodium chloride +1 g</b> (36 → 37, almost unchanged). Order of increase: KNO<sub>3</sub> &gt; NH<sub>4</sub>Cl &gt; KCl &gt; NaCl. (That is why salt is not purified by cooling but potassium nitrate is.)</p></details>
+ <details><summary>14. Three students, A, B and C, are preparing sugar solutions for an experiment: Student A dissolves 20 g of sugar in 80 g of water. Student B dissolves 20 g of sugar in 100 g of water. Student C dissolves 30 g of sugar in 80 g of water. (i) Calculate the mass percentage (% m/m) concentration of sugar in each student's solution. (ii) Whose solution is the most concentrated? Explain why.</summary><div class="calc eq">A: 20/(20 + 80)  × 100 = 20/100 × 100 = 20%
+B: 20/(20 + 100) × 100 = 20/120 × 100 ≈ 16.7%
+C: 30/(30 + 80)  × 100 = 30/110 × 100 ≈ 27.3%</div><p>(ii) <b>C</b> is most concentrated: it has the most sugar per 100 g of solution (more solute and less water than A or B).</p></details>
+ <details><summary>15. Examine Fig. 5.26. (i) Identify the separation technique marked as 'S'. (ii) Label the apparatus A, B and C. (iii) Which of the following mixtures can be separated by the technique identified above? Use the data given in Table 5.5 (boiling points: Water 100 °C, Acetone 56 °C, Alcohol 78 °C, Chloroform 61 °C, Benzene 80 °C). Mixtures: (a) water — acetone (b) water — salt (c) acetone — alcohol (d) sand — salt (e) alcohol — chloroform (f) alcohol — benzene</summary><p>(i) S = <b>distillation</b>. (ii) A = <b>distillation flask</b>, B = <b>water condenser</b>, C = <b>conical flask</b> (receiver). (iii)</p>
+  <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Mixture</th><th>Difference</th><th>By distillation?</th></tr></thead><tbody>
+   <tr><td>(a) water — acetone</td><td>100 − 56 = 44 °C</td><td><b>Yes</b></td></tr>
+   <tr><td>(b) water — salt</td><td>solid dissolved in liquid</td><td><b>Yes</b> (water distils, salt stays)</td></tr>
+   <tr><td>(c) acetone — alcohol</td><td>78 − 56 = 22 °C</td><td>No (&lt; 25 °C; fractional distillation)</td></tr>
+   <tr><td>(d) sand — salt</td><td>two solids</td><td>No (dissolve, filter, evaporate)</td></tr>
+   <tr><td>(e) alcohol — chloroform</td><td>78 − 61 = 17 °C</td><td>No (fractional distillation)</td></tr>
+   <tr><td>(f) alcohol — benzene</td><td>80 − 78 = 2 °C</td><td>No</td></tr>
+  </tbody></table></div></div><p>Answer: <b>(a) and (b)</b>.</p></details>
+
+ <h3 id="jb">The Journey Beyond: answers <span class="pg">p. 93</span></h3>
+ <details><summary>Demonstrate the Tyndall effect with different colloids.</summary><p>Shine a laser or torch through glasses of milk-water, starch water, soap water, and salt water (control). The beam shows in the colloids, not in salt water. Use the laser only under adult supervision.</p></details>
+ <details><summary>Make crystals of different compounds; note colours and shapes.</summary><p>Common salt: colourless cubes. Sugar and epsom salt: colourless, longer prisms or needles. Borax: colourless/white prisms. Nickel sulfate: green crystals. (Copper sulfate from Activity 5.3: blue.)</p></details>
+ <details><summary>Do red leaves also contain green pigments?</summary><p>Usually yes. Chromatography of a red-leaf extract (with alcohol as solvent) often shows a green chlorophyll band as well as red/purple pigments; the red pigment masks the green.</p></details>
+ <details><summary>Chromatography of food colours or coloured fennel seeds.</summary><p>Many green food colours split into blue and yellow; orange into red and yellow. Count the spots to find the number of components.</p></details>
+ <details><summary>Camping: obtain clean water by distillation with available items.</summary><p>Heat dirty water in a covered pot with a slanted lid or a tube leading out; cool the tube with a wet cloth so steam condenses, and collect the drops in a clean bottle. A solar still (water in a pit under plastic sheet with a stone in the centre over a cup) also works.</p></details>
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/common-mistakes"><small>Previous section</small><b>Common Mistakes and Points to Remember</b></a><a class="right" href="/cbse/class-9/science/exploring-mixtures-and-their-separation/quick-revision"><small>Next section</small><b>Quick Revision</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

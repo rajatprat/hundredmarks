@@ -8,6 +8,88 @@
       "status": "available",
       "classes": [
         {
+          "number": 8,
+          "subjects": [
+            {
+              "slug": "science",
+              "status": "available",
+              "textbook": "Curiosity",
+              "availableChapters": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "subjects": [
+            {
+              "slug": "science",
+              "status": "available",
+              "textbook": "Exploration",
+              "availableChapters": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            },
+            {
+              "slug": "social-science",
+              "status": "available",
+              "textbook": "Understanding Society: India and Beyond",
+              "parts": [
+                {
+                  "number": 1,
+                  "availableChapters": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "number": 2,
+                  "availableChapters": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "number": 10,
           "subjects": [
             {

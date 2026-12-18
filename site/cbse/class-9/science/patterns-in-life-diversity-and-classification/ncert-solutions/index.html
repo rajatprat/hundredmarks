@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCERT Questions and Answers | Class 9 Science Ch 12 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn ncert questions and answers in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Study worked answers to textbook questions, with…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/ncert-solutions"><meta property="og:type" content="article"><meta property="og:title" content="NCERT Questions and Answers | Class 9 Science Ch 12 | hundredmarks"><meta property="og:description" content="Learn ncert questions and answers in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Study worked answers to textbook questions, with…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/ncert-solutions"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="NCERT Questions and Answers | Class 9 Science Ch 12 | hundredmarks"><meta name="twitter:description" content="Learn ncert questions and answers in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Study worked answers to textbook questions, with…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"NCERT Questions and Answers","headline":"NCERT Questions and Answers","description":"Learn ncert questions and answers in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Study worked answers to textbook questions, with…","url":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/ncert-solutions","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Patterns in Life: Diversity and Classification","url":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification"},"teaches":["NCERT Questions and Answers"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Patterns in Life: Diversity and Classification","item":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification"},{"@type":"ListItem","position":6,"name":"NCERT Questions and Answers","item":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/ncert-solutions"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/patterns-in-life-diversity-and-classification/ncert-solutions"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></h2><ol><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter overview</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/introduction-pp-228-229">Introduction pp. 228, 229</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/india-as-a-biodiversity-hotspot">India as a Biodiversity Hotspot</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/how-to-classify-organisms-pp-230-231">How to Classify Organisms? pp. 230, 231</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/the-need-for-classification-pp-232-233">The Need for Classification pp. 232, 233</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/biological-classification-systems-over-time">Biological Classification Systems Over Time</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/five-kingdom-classification">Five Kingdom Classification</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-monera-unicellular-prokaryotes">Kingdom Monera: Unicellular prokaryotes</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-protista-unicellular-eukaryotes-pp-235-236">Kingdom Protista: Unicellular eukaryotes pp. 235, 236</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-fungi-multicellular-heterotrophic-eukaryotes-with-a-cell-wall">Kingdom Fungi: Multicellular, heterotrophic eukaryotes with a cell wall</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-plantae-multicellular-autotrophic-eukaryotes-with-a-cell-wall-pp-237-to-240-grade-7-curiosity-ch-10">Kingdom Plantae: Multicellular, autotrophic eukaryotes with a cell wall pp. 237 to 240 Grade 7 Curiosity, Ch 10</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-animalia-multicellular-heterotrophic-eukaryotes">Kingdom Animalia: Multicellular, heterotrophic eukaryotes</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/adaptations-as-outcomes-of-structural-change">Adaptations as Outcomes of Structural Change</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/scientific-naming-the-binomial-system-pp-245-246">Scientific Naming: The Binomial System pp. 245, 246</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 12</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Patterns in Life: Diversity and Classification</a> / <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/ncert-solutions">NCERT Questions and Answers</a></div><h1>NCERT Questions and Answers</h1><p class="sub">Class 9 Science · Section 18 of 20 · about 17 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="exam">
+ 
+
+ <h3>NCERT in-text questions: answers</h3>
+ <details><summary>Activity 12.1: Can you guess how the organisms are grouped in the image? Which animals can you identify? Where are they seen? Which animals seem active (i) during the day? (ii) during the night? (iii) both during the day and the night? (pp. 230, 231)</summary><p>They are grouped by <b>time of activity</b>: day (left) and night (right). Animals and places: see the <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/how-to-classify-organisms-pp-230-231#act121">model Table 12.1</a>. (i) Day: peacock, eagle, tiger, leopard, deer, sloth bear, macaque, langur, rabbit, myna, butterflies, dragonfly. (ii) Night: owl, bats, slow loris, porcupine, civets, fireflies. (iii) Both or unsure: tiger, leopard and sloth bear can be active at both times; frog and crocodile too.</p></details>
+ <details><summary>p. 231: How do scientists decide which features to use while grouping the living organisms?</summary><p>They start with <b>broad, easily visible</b> features, then use <b>more detailed, basic</b> features that do not change with habit or habitat: cell type, cell wall, level of organisation, nutrition, internal structure, reproduction and <b>DNA</b>. Features shared because of <b>common ancestry</b> are preferred.</p></details>
+ <details><summary>Activity 12.2: (i) How can scientists keep track of so many species? (ii) What features can help scientists distinguish the four hornbills? (iii) What would happen if the large, old trees disappeared from the forest? (p. 232)</summary><p>See the <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/the-need-for-classification-pp-232-233#act122">model answers</a> under Activity 12.2.</p></details>
+ <details><summary>Activity 12.3: List the criteria which form the basis of five kingdom classification. (p. 234)</summary><p><b>Cell type</b> (prokaryote or eukaryote), <b>level of organisation</b> (unicellular or multicellular), <b>cell structure</b> (cell wall present or absent, and of chitin or cellulose), <b>mode of nutrition</b> (autotrophic or heterotrophic) and <b>ecological role</b> (producer, consumer, decomposer).</p></details>
+ <details><summary>Activity 12.4: What do you observe? (p. 235)</summary><p>Very small single cells without a visible nucleus, in shapes like rods, spheres, commas and spirals (bacteria); cyanobacteria look bluish-green, often in chains or filaments. Both are <b>unicellular prokaryotes (Monera)</b>.</p></details>
+ <details><summary>Activity 12.5: Do you notice moving organisms in the drop of water under the microscope? Can you identify them by comparing them with Fig. 12.7? (p. 236)</summary><p>Yes. <i>Paramecium</i> (slipper-shaped, swims with cilia), <i>Amoeba</i> (changes shape, crawls with pseudopodia), <i>Euglena</i> (green, spindle-shaped, flagellum).</p></details>
+ <details><summary>Activity 12.6: How do they (bryophytes) differ from the leaves that you usually observe in plants in your surroundings? (p. 238)</summary><p>Their leaf-like parts are tiny and very thin, with <b>no veins (no vascular tissue)</b>, no stalk, and are not true leaves; the plant is anchored by rhizoids, not roots.</p></details>
+ <details><summary>p. 238: Look at Fig. 12.11a. What changes do you observe in the plant structure as compared to thallophytes and bryophytes? How do you think the transport of water and food takes place? How can you test this explanation?</summary><p>Ferns have <b>true roots, stems and large divided leaves</b>, and grow bigger. Water and food move through <b>specialised vascular tissue</b>. Test: cut a <b>cross section of the fern stem</b> (or use a permanent slide) and look for xylem and phloem under a microscope.</p></details>
+ <details><summary>Activity 12.7: What difference do you observe in the vascular tissue of the fern stem and of the stem of higher plants? (p. 238)</summary><p>Sunflower: <b>many separate vascular bundles in a ring</b>. Fern: a <b>single curved strand</b> with xylem in the centre surrounded by phloem. See <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-plantae-multicellular-autotrophic-eukaryotes-with-a-cell-wall-pp-237-to-240-grade-7-curiosity-ch-10#act127">Activity 12.7</a>.</p></details>
+ <details><summary>Activity 12.8: Group leaves as monocots or dicots and discuss how their structures help them adapt. (p. 239)</summary><p>Parallel venation, narrow leaves → monocots (grass, maize); net venation, broad leaves → dicots (mango, hibiscus). See the <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-plantae-multicellular-autotrophic-eukaryotes-with-a-cell-wall-pp-237-to-240-grade-7-curiosity-ch-10#act128">table</a>.</p></details>
+ <details><summary>Activity 12.9: Write the advantages for survival and exceptions or challenges for each plant group. (p. 239)</summary><p>See the completed <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-plantae-multicellular-autotrophic-eukaryotes-with-a-cell-wall-pp-237-to-240-grade-7-curiosity-ch-10#act129">Table 12.3</a>.</p></details>
+ <details><summary>Porifera: Do you think they would be able to survive on land? Why or why not? Cnidaria: Can you hypothesise what limitations this body structure might have? Annelida: What advantages segmentation might offer? Arthropoda: What advantages can the outer covering provide? (pp. 241, 242)</summary><p>See the answers in <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-animalia-multicellular-heterotrophic-eukaryotes#porifera">Porifera</a>, <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-animalia-multicellular-heterotrophic-eukaryotes#cnidaria">Cnidaria</a>, <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-animalia-multicellular-heterotrophic-eukaryotes#annelida">Annelida</a> and <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-animalia-multicellular-heterotrophic-eukaryotes#arthro">Arthropoda</a>.</p></details>
+ <details><summary>12.7.1: Observe and analyse Fig. 12.17. What do you infer? (p. 244)</summary><p>Classification is <b>hierarchical</b>: kingdom is the largest, most varied group; each lower level holds fewer organisms sharing more features; species is the smallest. Every lower group is part of the one above.</p></details>
+
+ <h3 id="pp">Pause and Ponder: answers</h3>
+ <details><summary>1. If many organisms share common features, could they also share a common ancestry? (p. 231)</summary><p><b>Yes, likely.</b> Shared features (especially internal and DNA features) are usually inherited from a <b>common ancestor</b>; the more features shared, the more closely related (e.g. tiger and lion share a recent ancestor). Some look-alike features (wings of birds and insects) arise separately, so scientists check many features and DNA.</p></details>
+ <details><summary>2. How can a single-celled organism carry out all its life processes when billions of cells are required to perform similar functions in multicellular organisms like us? (p. 236)</summary><p>Its one cell does everything: it takes in food (food vacuole), <b>exchanges gases by diffusion</b> through its membrane, removes extra water with a <b>contractile vacuole</b>, moves with cilia, flagella or pseudopodia, and divides to reproduce. Being <b>tiny</b>, it has a large surface compared to its volume, so diffusion is enough. Specialised parts inside the cell (organelles) do the jobs that organs do in us.</p></details>
+ <details><summary>3. Which plant features reduce their dependence on water but still require moist conditions? (p. 238)</summary><p>In <b>bryophytes and pteridophytes</b>: rhizoids or true roots, a more differentiated body, and (in ferns) <b>vascular tissue</b> to carry water from the soil let them live on land, but their <b>male gametes must swim</b> to the egg, so they still need moisture to reproduce.</p></details>
+ <details><summary>4. Why do taller plants need specialised transport tissues? (p. 238)</summary><p>In a tall plant, the roots and leaves are far apart. <b>Diffusion</b> from cell to cell is far too slow over such distances, so <b>xylem</b> carries water and minerals up and <b>phloem</b> carries food to all parts; xylem also gives mechanical support.</p></details>
+ <details><summary>5. How do seeds and fruits affect, where and how plants can survive? (p. 238)</summary><p>Seeds <b>protect the embryo</b>, carry <b>stored food</b> and can <b>wait (stay dormant)</b> through dry or cold periods, so plants survive harsh conditions and need no water for fertilisation. Fruits help <b>disperse seeds</b> by animals, wind and water to <b>new places</b>, so seed plants (especially angiosperms) spread to almost every habitat.</p></details>
+ <details><summary>6. An earthworm (annelida) and a beetle (arthropoda), both have segmented bodies but the beetle has a hard external skeleton. How does the beetle's external skeleton help it survive? (p. 242)</summary><p>It <b>protects</b> the beetle from injury and predators, <b>reduces water loss</b> so it can live in dry, exposed places (the earthworm must stay in moist soil), and <b>supports powerful muscles</b> for walking, digging and flying.</p></details>
+ <details><summary>7. Does the term 'biodiversity' relate only to the variety of organisms, or does it encompass other elements? (p. 247)</summary><p>It encompasses more: the <b>variety within a species</b> (genetic diversity, e.g. crop varieties, p. 228), the variety of <b>species</b>, and the variety of <b>habitats and ecosystems</b> (mountains, deserts, coral reefs), along with the interactions among them.</p></details>
+ <details><summary>8. If you find a new organism in a pond, what features will you observe to classify it and why? (p. 247)</summary><p>In order: <b>cell type</b> (true nucleus or not) and <b>unicellular or multicellular</b> (under a microscope); <b>cell wall</b> and its type; <b>mode of nutrition</b> (green, photosynthetic or not); then body organisation, symmetry, openings, segmentation, skeleton, notochord/backbone for animals, or thallus, vascular tissue, seeds, flowers for plants; finally <b>DNA</b>. These go from basic to detailed features that reflect relationships, so the organism lands in the right kingdom and then the right group.</p></details>
+ <details><summary>9. Why do genetic studies provide deep information about living beings? (p. 247)</summary><p><b>DNA</b> carries the instructions for every feature and is <b>inherited</b> from ancestors. Comparing DNA shows <b>how closely organisms are related</b>, even when they look alike or very different, and even for microbes with few visible features (this is how Archaea were found).</p></details>
+ <details><summary>10. How can changes in climate affect the biodiversity? (p. 247)</summary><p>Rising temperatures, changed rainfall, droughts, floods and melting ice alter habitats faster than many species can adapt or move. Endemic and specialist species (polar bear, coral reefs, high-mountain plants) may decline or go extinct; flowering and pollinator timing can mismatch; pests and diseases spread to new areas; when one species disappears, others depending on it also decline.</p></details>
+
+ <h3 id="rrr">Revise, Reflect, Refine: model answers</h3>
+ <details><summary>1. Meena and Hari observed an animal in their garden. Hari called it an insect while Meena said it was an earthworm. Choose the correct option which confirms that it is an insect. (i) Bilateral symmetrical body (ii) Body with jointed legs (iii) Cylindrical body (iv) Body with little segmentation (p. 249)</summary><p><b>(ii) Body with jointed legs.</b> Jointed appendages are found in arthropods (insects); earthworms have no legs. Both are bilaterally symmetrical and segmented, so (i) and (iv) do not decide; (iii) fits the earthworm.</p></details>
+ <details><summary>2. Sponges represent one of the simplest animal body plans. Their bodies lack true tissues and organs. Which feature of sponge cells supports its classification under the animal kingdom? (i) Absence of mitochondria (ii) Ability to photosynthesise (iii) Presence of a cell membrane (iv) Presence of a cell wall (p. 249)</summary><p><b>(iii) Presence of a cell membrane</b>, i.e., the cells are bounded only by a membrane with <b>no cell wall</b>, like all animal cells (see <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes#w-q2">Watch out</a>). (i) is false (sponge cells have mitochondria); (ii) and (iv) are plant features.</p></details>
+ <details><summary>3. Observe two different animals in your immediate environment. What features help you distinguish between them? How do these features help place them into different groups? (p. 249)</summary><p>Example: <b>sparrow and ant</b>. Sparrow: backbone, feathers, beak, two legs, wings, lays hard-shelled eggs → <b>Chordata, Vertebrata, birds</b>. Ant: no backbone, hard exoskeleton, segmented body in three parts, six jointed legs, antennae → <b>non-chordate, Arthropoda (insect)</b>. The backbone/notochord splits them at the first level; body covering, legs and skeleton place them in their groups.</p></details>
+ <details><summary>4. How would a scientist justify choosing cellular organisation as a more fundamental characteristic for the basis of classification rather than the presence of xylem and phloem? (p. 249)</summary><p>Cellular organisation (prokaryotic or eukaryotic, unicellular or multicellular, cell wall) is found in and applies to <b>every living organism</b>, and reflects the <b>earliest, deepest splits</b> in the history of life. Xylem and phloem exist <b>only in some plants</b> (pteridophytes, gymnosperms, angiosperms), so they can only separate groups <b>within</b> Plantae, a lower level of classification.</p></details>
+ <details><summary>5. You find an unlabelled slide of a single-celled organism that has a well-defined nucleus and multiple cilia. Which group would it most likely belong to? Give reasons. (p. 249)</summary><p><b>Kingdom Protista</b> (most likely <i>Paramecium</i>). Single-celled + well-defined (membrane-bound) nucleus = <b>unicellular eukaryote</b>; cilia for movement; not Monera (they lack a true nucleus) and not Fungi (yeast has no cilia).</p></details>
+ <details><summary>6. How does the diversity of organisms contribute to the balance and stability of an ecosystem? (p. 249)</summary><p>Each organism has a role: <b>producers</b> (plants, algae) make food and oxygen, <b>consumers</b> keep populations in check, <b>decomposers</b> (fungi, bacteria) recycle nutrients, <b>pollinators</b> and seed dispersers help plants reproduce. With many species, food webs have many links, so if one species declines others can fill its role, and the ecosystem resists pests, diseases and disasters (e.g. mangroves in the 1999 cyclone, KFD in the Western Ghats).</p></details>
+ <details><summary>7. If all unicellular organisms were grouped into a single kingdom, what problems would arise? (p. 249)</summary><p>Very different organisms would be lumped together: <b>prokaryotes</b> (bacteria, no true nucleus) with <b>eukaryotes</b> (<i>Amoeba</i>, <i>Euglena</i>); autotrophs with heterotrophs; <b>yeast</b> (a fungus) with protists. The kingdom would not reflect real relationships, would be too large to study usefully, and would hide the basic prokaryote-eukaryote difference. This is exactly why Monera was separated from Protista.</p></details>
+ <details><summary>8. Viruses were studied in earlier classes. Why are they not placed in any of the five kingdoms? Give reasons. (p. 249)</summary><p>The five kingdoms are built on <b>cell</b> features, and viruses are <b>acellular</b> (not made of cells): no cytoplasm, no cell membrane or wall, no nucleus. They have only <b>genetic material in a protein coat</b>, show no metabolism of their own, and <b>reproduce only inside a living host cell</b>; outside it they are inactive like non-living particles.</p></details>
+ <details><summary>9. If you were asked to revise the five kingdom classification, would you create a separate category for viruses or keep them outside the system? Justify your answer and explain what this indicates about the evolving nature of scientific classification. (p. 249)</summary><p>Either can be argued. <b>Model answer: keep them outside</b> the kingdoms (as a separate group of acellular infectious agents), because the kingdoms are defined by cell features which viruses lack, and viruses may not share one common ancestor with cells. (Arguing for a new category: they have genetic material, mutate and evolve, cause major diseases and need to be studied and named systematically.) Either way, it shows that classification is <b>not final</b>: it is revised as <b>new knowledge and tools</b> appear, as happened from two kingdoms to five and then three domains.</p></details>
+ <details><summary>10. Viruses contain genetic material like living organisms but lack cellular organisation. Which features prevent them from fitting into the five kingdom system? What does this tell us about the limitations of classification systems? (p. 249)</summary><p>Features: <b>no cell</b> (so no prokaryotic/eukaryotic cell type), no cell wall or membrane of their own, no unicellular/multicellular level, <b>no nutrition or metabolism</b> of their own (neither autotrophic nor heterotrophic), reproduction only inside a host cell. Limitation: every system is built on <b>chosen criteria</b>; things that do not have those features (borderline forms) cannot be placed, so systems are human-made tools that must be <b>revised</b> as we learn more.</p></details>
+ <details><summary>11. Both pteridophytes and bryophytes lack flowers and seeds, yet they are placed in different groups. Explain this classification using their key features. (p. 249)</summary><p><b>Bryophytes</b>: no true roots, stems or leaves (rhizoids only), <b>no vascular tissue</b>, small, need moist shady places (mosses, <i>Marchantia</i>). <b>Pteridophytes</b>: <b>true roots, stems and leaves</b> and <b>vascular tissue (xylem and phloem)</b>, so they grow larger and live better on land (ferns). Both still need water for reproduction, but the presence of vascular tissue and true organs separates them.</p></details>
+ <details><summary>12. In the classification hierarchy, which group — class or genus — has fewer members but more features in common? Explain your answer. (p. 250)</summary><p><b>Genus.</b> The hierarchy goes Class → Order → Family → Genus; each lower level is a part of the one above, so a genus holds far fewer organisms, and they are very closely related with many common features (e.g. genus <i>Panthera</i>: tiger, lion, leopard) while class Mammalia includes cows, dolphins, bats and humans.</p></details>
+ <details><summary>13. A scientist discovers a new organism with the characteristic features of locomotion and autotrophic nutrition. Which character(s) would help the scientist identify the organism belonging to Protista according to the five kingdom classification? (p. 250)</summary><p>Check that it is <b>unicellular</b> and <b>eukaryotic</b> (has a <b>membrane-bound nucleus</b>), with no cell wall or a cellulose wall. Unicellular + eukaryotic = Protista (like <i>Euglena</i> or <i>Chlamydomonas</i>). If it lacked a true nucleus it would be Monera; if multicellular with a cellulose wall it would be a plant.</p></details>
+ <details><summary>14. A researcher identified a unicellular eukaryotic organism as fungi. What identification key would you suggest according to the five kingdom classification to keep a unicellular organism in the Kingdom Fungi? (p. 250)</summary><p>Key: <b>1.</b> True nucleus? Yes → eukaryote. <b>2.</b> Cell wall present? Yes. <b>3.</b> Wall made of <b>chitin</b> (not cellulose)? Yes → <b>Fungi</b> (if cellulose or no wall → Protista). <b>4.</b> Supporting checks: <b>no chlorophyll</b>, <b>heterotrophic by absorption</b> (saprophytic), reproduces by budding or spores, no cilia or flagella. Example: <b>yeast</b>.</p></details>
+ <details><summary>15. During a long-term ecological study, students examined organisms collected from three different environments — a freshwater pond, damp soil near decaying logs and the digestive tract of animals. Instead of naming organisms directly, scientists recorded only structural, cellular and nutritional features as given in the table below. [P: Microscopic; no true nucleus; rigid cell covering; survives high salinity and temperature. Q: Multicellular; filamentous body; cell wall present; no chlorophyll; grows on dead organic matter. R: Unicellular; true nucleus; contractile vacuole present; moves using flagella; shows photosynthesis in light but heterotrophic in the absence of light. S: Multicellular; well-differentiated tissues; backbone present; aquatic respiration during early life stage. T: Acellular; contains genetic material; remains inactive outside a host cell.] The students realised that some organisms fit neatly into Whittaker's five kingdom classification, while others challenged the very basis of this classification. Based on the case study, answer the following questions — (i) Identify one organism that clearly belongs to the Kingdom Fungi. State one observation that supports your answer. (ii) Which organism would be placed in the Kingdom Monera? Mention one characteristic that justifies this placement. (iii) Organisms R and Q are both eukaryotic, yet they are placed in different kingdoms. Analyse the criteria that separate them. (iv) Explain why organism S cannot be classified using the mode of nutrition alone. (v) Organism T does not fit into any of the five kingdoms. Which fundamental characteristic used in classification does it lack and what does this reveal about the limitations of classification systems? (vi) If classification were based only on habitat, which organisms might be incorrectly grouped together? Explain the scientific consequences of such a classification. (vii) Imagine scientists discover a new organism that is multicellular, eukaryotic, lacks chlorophyll and absorbs nutrients from a host externally. Should it be placed under fungi or animalia? Justify your reasoning using classification criteria. (pp. 250, 251)</summary>
+  <p>(i) <b>Q</b>: multicellular, filamentous (hyphae), cell wall present, <b>no chlorophyll</b>, <b>grows on dead organic matter</b> (saprophyte) → Fungi (like bread mould).</p>
+  <p>(ii) <b>P</b>: <b>no true nucleus</b> → prokaryote → Monera (its tolerance of salt and heat suggests an archaeon).</p>
+  <p>(iii) <b>Level of organisation</b>: R unicellular (Protista), Q multicellular (Fungi). <b>Nutrition</b>: R can photosynthesise (autotroph in light), Q is always heterotrophic by absorption. <b>Cell structure</b>: Q has a cell wall (chitin); R is a wall-less flagellate (like <i>Euglena</i>). <b>Movement</b>: R moves with flagella; Q is fixed.</p>
+  <p>(iv) S is heterotrophic, but so are fungi, many protists, bacteria and all animals, so nutrition alone cannot place it. It needs other criteria: multicellular, tissues, <b>no cell wall</b>, and a <b>backbone</b> (vertebrate; gills when young suggest an <b>amphibian</b> like a frog).</p>
+  <p>(v) T lacks <b>cellular organisation</b> (it is acellular, like a virus), the most basic criterion of the five kingdoms. This shows classification systems are human-made, based on chosen criteria, and cannot fit organisms or particles that fall outside those criteria; they must be revised as knowledge grows.</p>
+  <p>(vi) Pond organisms (e.g. R, a frog tadpole S, bacteria, algae) would all be "aquatic"; soil organisms (Q, bacteria, earthworms) "terrestrial"; gut organisms (bacteria, parasitic worms) together. Prokaryotes, protists, fungi and vertebrates would be <b>mixed</b>, even though unrelated; the same organism (frog: water then land) would fit two groups. Consequence: groups would show <b>no real relationships</b>, predictions about structure, nutrition or disease control would fail, and it would repeat the limitation of Aristotle's artificial system.</p>
+  <p>(vii) <b>Fungi.</b> Multicellular, eukaryotic, no chlorophyll, and <b>absorbs</b> nutrients from the host <b>externally</b> (absorptive heterotrophy, like parasitic fungi). Animals <b>ingest</b> food and digest it inside the body and have no cell wall. To confirm, check for a <b>chitin cell wall</b>.</p></details>
+
+ 
+ 
+ 
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes"><small>Previous section</small><b>Common Mistakes and Points to Remember</b></a><a class="right" href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/quick-revision"><small>Next section</small><b>Quick Revision</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

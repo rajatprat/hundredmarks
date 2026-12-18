@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Activities and Investigations | Class 9 Science Ch 5 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn activities and investigations in Class 9 Science Chapter 5 (Exploring Mixtures and their Separation). Clear notes, examples and links to exploring mixtures…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation/activities"><meta property="og:type" content="article"><meta property="og:title" content="Activities and Investigations | Class 9 Science Ch 5 | hundredmarks"><meta property="og:description" content="Learn activities and investigations in Class 9 Science Chapter 5 (Exploring Mixtures and their Separation). Clear notes, examples and links to exploring mixtures…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation/activities"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Activities and Investigations | Class 9 Science Ch 5 | hundredmarks"><meta name="twitter:description" content="Learn activities and investigations in Class 9 Science Chapter 5 (Exploring Mixtures and their Separation). Clear notes, examples and links to exploring mixtures…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"Activities and Investigations","headline":"Activities and Investigations","description":"Learn activities and investigations in Class 9 Science Chapter 5 (Exploring Mixtures and their Separation). Clear notes, examples and links to exploring mixtures…","url":"https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation/activities","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Exploring Mixtures and their Separation","url":"https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation"},"teaches":["Activities and Investigations"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Exploring Mixtures and their Separation","item":"https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation"},{"@type":"ListItem","position":6,"name":"Activities and Investigations","item":"https://hundredmarks.com/cbse/class-9/science/exploring-mixtures-and-their-separation/activities"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/exploring-mixtures-and-their-separation/activities"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></h2><ol><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter overview</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/introduction-why-separate-mixtures">Introduction: why separate mixtures?</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/how-can-we-classify-mixtures">How Can We Classify Mixtures?</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/concentration-of-a-solution">Concentration of a solution</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/how-do-we-express-concentration">How do we express concentration?</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/solubility-of-substances">Solubility of substances</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/methods-of-separation-of-homogeneous-mixtures">Methods of Separation of Homogeneous Mixtures</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/how-can-we-separate-the-components-of-heterogeneous-mixtures">How Can We Separate the Components of Heterogeneous Mixtures?</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/tyndall-effect">Tyndall Effect</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/separation-in-nature-in-our-bodies-and-in-society">Separation in nature, in our bodies and in society</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/ncert-s-at-a-glance-10-points">NCERT's At a Glance (10 points)</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/textbook-notes">Textbook Notes and Questions</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/exploring-mixtures-and-their-separation/activities">Activities and Investigations</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 5</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Exploring Mixtures and their Separation</a> / <a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/activities">Activities and Investigations</a></div><h1>Activities and Investigations</h1><p class="sub">Class 9 Science · Section 12 of 18 · about 9 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="activities">
+ 
+ <p>Nine NCERT activities (5.1 to 5.9).</p>
+
+ <h3 id="act51">Activity 5.1: Let us experiment (Group activity) <span class="pg">pp. 73 to 74</span></h3>
+ <p><b>Aim:</b> To compare three mixtures by visibility of particles, the path of a laser beam, settling and filtration.</p>
+ <p><b>Materials:</b> three colourless, transparent glass tumblers or 100 mL beakers, water, common salt, chalk powder, milk, spatula, stirrer, laser pointer, filtration set-up (funnel, filter paper, stand).</p>
+ <p><b>Procedure:</b> The class forms groups A, B and C.</p>
+ <ol>
+  <li>Group A: one spatula of <b>common salt</b> in 50 mL water, stir well. Label A.</li>
+  <li>Group B: one spatula of <b>chalk powder</b> in 50 mL water, stir well. Label B.</li>
+  <li>Group C: a <b>few drops of milk</b> in 50 mL water, stir well. Label C.</li>
+  <li>Are the particles visible in each mixture? Record.</li>
+  <li>Direct a <b>laser pointer</b> through each beaker (<a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams#f53">Fig. 5.3</a>) and observe from the <b>side, perpendicular to the beam</b>. Record.</li>
+  <li>Predict what you would see if you leave them <b>undisturbed for a few minutes</b>.</li>
+  <li>Filter each mixture separately. Any <b>residue</b> on the filter paper?</li>
+  <li>Are these the same type of mixture or different?</li>
+ </ol>
+ <div class="box warn"><b>Safety first</b><p>Do not look directly into the laser beam. It can cause <b>irreversible eye damage</b>.</p></div>
+ <p><b>Observations:</b></p>
+ <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Test</th><th>A: salt + water</th><th>B: chalk + water</th><th>C: milk + water</th></tr></thead><tbody>
+  <tr><td>Particles visible?</td><td>No (clear)</td><td>Yes (white, cloudy)</td><td>No (looks uniform, slightly milky)</td></tr>
+  <tr><td>Laser path seen from side?</td><td>No</td><td>Yes (bright, scattered)</td><td>Yes (a clear line)</td></tr>
+  <tr><td>After a few minutes</td><td>No change</td><td>Chalk settles at bottom</td><td>No settling</td></tr>
+  <tr><td>Residue on filter paper?</td><td>No</td><td>Yes (chalk)</td><td>No</td></tr>
+  <tr><td>Type</td><td><b>Solution</b></td><td><b>Suspension</b></td><td><b>Colloid</b></td></tr>
+ </tbody></table></div></div>
+ <p><b>Conclusion:</b> These are <b>different types of mixtures</b>: a solution, a suspension and a colloid. (Explained in 5.4.3, 5.4.4 and 5.5.)</p>
+
+ <h3 id="act52">Activity 5.2: Let us represent solubility graphically <span class="pg">p. 77</span></h3>
+ <p><b>Aim:</b> To read solubility curves. Water is the solvent; compounds 'A' and 'B' are solutes. x-axis: temperature (°C); y-axis: solubility in <b>g per 100 g of water</b> (<a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams#f56">Fig. 5.6</a>).</p>
+ <p><b>Which dissolves more in a given amount of water at a given temperature?</b> <b>Compound 'B'</b>: its curve is far above A's at every temperature (e.g. at 40 °C, B ≈ 241 g, A ≈ 47 g per 100 g water).</p>
+ <p><b>Fill in the blanks:</b></p>
+ <ol type="i">
+  <li>The solubility of compound 'A' in water at 20 °C is <b>less than</b> its solubility at 60 °C. (≈ 38 g vs ≈ 56 g)</li>
+  <li>The solubility of compound 'B' at 20 °C is <b>less than</b> its solubility at 60 °C. (≈ 205 g vs 287 g)</li>
+  <li>The solubility of <b>compound 'B'</b> increases more than that of <b>compound 'A'</b> with an increase in the temperature. (B's curve is much steeper.)</li>
+ </ol>
+ <p><b>What happens if you make a saturated solution at a higher temperature and cool it slowly?</b> The solubility falls, so the extra solute comes out as <b>crystals</b>. This is crystallization (5.3.1).</p>
+
+ <h3 id="act53">Activity 5.3: Let us prepare (copper sulfate crystals) <span class="pg">p. 78</span></h3>
+ <p><b>Aim:</b> To obtain pure crystals of copper sulfate by crystallization.</p>
+ <p><b>Materials:</b> copper sulfate (<b>blue vitriol</b>) (or common salt as an alternative), 100 mL beaker, water, dilute sulfuric acid, water bath, tripod stand, burner, glass rod, conical funnel, filter paper, laboratory stand, clean beaker, watch glass.</p>
+ <div class="box warn"><b>Safety first</b><ul><li>Copper sulfate is <b>toxic</b>. Work under <b>adult supervision</b>; do not touch it with bare hands.</li><li>The <b>teacher</b> should add the drop of sulfuric acid. Handle sulfuric acid very carefully!</li></ul></div>
+ <p><b>Procedure (<a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams#f58">Fig. 5.8</a>):</b></p>
+ <ol>
+  <li>Collect a sample of copper sulfate.</li>
+  <li>Put <b>1 g</b> in a 100 mL beaker, add <b>25 mL water</b> and a <b>drop of dilute sulfuric acid</b>. Heat gently in a <b>water bath</b>, stirring constantly. Sulfuric acid helps make <b>pure crystals by preventing unwanted reactions</b>.</li>
+  <li>Add more copper sulfate gradually until the solution is <b>saturated</b> (Fig. 5.8a).</li>
+  <li><b>Filter the hot solution</b> to remove <b>insoluble impurities</b> (Fig. 5.8b). Collect in a clean beaker; cover with a <b>watch glass</b>.</li>
+  <li>Let it <b>cool slowly without disturbing</b> (Fig. 5.8c). Particles get time to come together, forming <b>larger, shiny, well-shaped, blue crystals</b>.</li>
+  <li>Filter the crystals, <b>rinse with cold water</b>, and dry on a watch glass (Fig. 5.8d).</li>
+ </ol>
+ <p><b>Observation:</b> blue, shiny, well-shaped copper sulfate crystals form as the filtrate cools. <b>Conclusion:</b> slow cooling of a hot saturated solution gives pure crystals; soluble impurities stay in the solution.</p>
+ <p><b>You may also try:</b> put 1 to 2 mL of saturated copper sulfate solution on a small glass plate or lamination sheet and leave it. <b>What do you observe?</b> Small blue crystals appear, mostly at the edges, as water evaporates. <b>Is this a good way?</b> Not for pure crystals: the water evaporates fully, so <b>all dissolved impurities are left in the crystals too</b>, and fast, uneven evaporation gives small, irregular crystals. It is fine as a quick demo.</p>
+
+ <h3 id="act54">Activity 5.4: Let us describe a process <span class="pg">p. 79</span></h3>
+ <p><b>Aim:</b> Describe how salt crystals are obtained from seawater (<a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams#f59">Fig. 5.9</a>: Seawater → Saturated solution → Salt crystals).</p>
+ <p><b>Answer in your own words:</b> Seawater is let into shallow, flat <b>salt pans</b> near the coast. <b>Sun and wind evaporate</b> the water slowly, so the salt solution becomes more concentrated until it is <b>saturated</b>. As more water evaporates, the extra salt can no longer stay dissolved and <b>crystallizes out</b> at the bottom. Workers rake and collect the crystals, which are then washed and purified.</p>
+
+ <h3 id="act55">Activity 5.5: Let us investigate (paper chromatography) <span class="pg">p. 82</span></h3>
+ <p><b>Aim:</b> To separate the colours in black sketch-pen ink.</p>
+ <p><b>Materials:</b> 3 cm wide strip of chromatographic paper (or filter paper), pencil, scale, black sketch pen, water, gas jar or measuring cylinder or beaker, watch glass (cover).</p>
+ <p><b>Procedure (<a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams#f515">Fig. 5.15</a>):</b></p>
+ <ol>
+  <li>Draw a straight, horizontal <b>pencil line 2 cm from the bottom</b> of the strip (Fig. 5.15a).</li>
+  <li>Mark a spot with a <b>black sketch pen</b> at the centre of the line (Fig. 5.15b).</li>
+  <li>Put enough water to make a <b>thin layer</b> at the bottom of a gas jar, measuring cylinder or beaker.</li>
+  <li>Place the strip <b>vertically</b> so its lower end dips in water. The <b>water level must be below the spot</b> (Fig. 5.15c).</li>
+  <li>Watch as water rises up the paper. What do you notice?</li>
+  <li>As the water rises, the ink separates into <b>different colour spots</b>. What can you infer?</li>
+ </ol>
+ <p><b>Inference:</b> black ink is a <b>mixture of two or more dyes</b>. Each dye travels up the paper at its own speed, so they separate.</p>
+ <div class="box tip"><b>Why these steps?</b><ul><li><b>Pencil</b>, not pen, for the line: graphite does not dissolve and move with the solvent.</li><li><b>Water below the spot</b>: otherwise the ink would dissolve straight into the water in the jar.</li><li>Cover the jar so the solvent does not evaporate from the paper.</li></ul></div>
+
+ <h3 id="act56">Activity 5.6: Let us separate (mustard oil and water) <span class="pg">p. 83</span></h3>
+ <p><b>Aim:</b> To separate two immiscible liquids with a separating funnel.</p>
+ <p><b>Materials:</b> 5 mL mustard oil, 20 mL water, 50 mL separating funnel with stopcock and glass stopper, laboratory stand, conical flask/container.</p>
+ <p><b>Procedure (<a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams#f516">Fig. 5.16</a>):</b></p>
+ <ol>
+  <li>Pour the mixture into the separating funnel.</li>
+  <li>Let it stand undisturbed.</li>
+  <li>Two layers form: <b>yellow mustard oil on top, water below</b>. Why? Oil is <b>less dense</b> than water and they are immiscible.</li>
+  <li>Open the <b>stopcock</b> slowly and collect the lower water layer.</li>
+  <li>Close the stopcock when the water is <b>almost fully drained</b>.</li>
+  <li>Collect the next <b>small portion</b> that may contain both liquids and <b>discard it</b>.</li>
+  <li>Open the stopcock again and collect the oil separately.</li>
+ </ol>
+ <p><b>Conclusion:</b> immiscible liquids of different densities form layers and can be separated with a separating funnel. Tip: take the glass stopper off the top before draining (the figure shows it lying on the table), so air can enter and the liquid flows freely.</p>
+
+ <h3 id="act57">Activity 5.7: Let us explore (sublimation of camphor) <span class="pg">p. 84</span></h3>
+ <p><b>Aim:</b> To separate camphor from sand by sublimation.</p>
+ <p><b>Materials:</b> crushed camphor + sand mixture, clean dry china dish, tripod stand, wire gauze, clean dry glass funnel, cotton, burner.</p>
+ <p><b>Procedure (<a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams#f517">Fig. 5.17</a>):</b></p>
+ <ol>
+  <li>Put a spatula-full of the mixture in a china dish on a tripod stand with wire gauze.</li>
+  <li>Plug the <b>nozzle</b> of a clean, dry glass funnel with <b>cotton</b>.</li>
+  <li>Keep the funnel <b>inverted</b> on the china dish.</li>
+  <li>Light the burner under the wire gauze.</li>
+  <li>Heat <b>gently</b> for a few minutes.</li>
+  <li>Watch the <b>inner wall of the funnel</b>: any solid deposits?</li>
+  <li><b>White, solid camphor</b> deposits on the inner wall; <b>sand stays</b> in the dish.</li>
+ </ol>
+ <p><b>Conclusion:</b> camphor sublimes (solid → vapour) and the vapour deposits (vapour → solid) on the cool funnel wall; sand does not sublime. The cotton plug stops vapour escaping. Naphthalene works the same way.</p>
+
+ <h3 id="act58">Activity 5.8: Let us make a model (mini centrifuge) <span class="pg">p. 86</span></h3>
+ <p><b>Aim:</b> To make a simple centrifuge and see heavier particles move outwards.</p>
+ <p><b>Materials:</b> cardboard disc, thick thread (like the paperfuge, <a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams#f520">Fig. 5.20</a>), small sealed tube or straw piece, tape.</p>
+ <p><b>Procedure:</b> make two holes near the centre of the disc, pass a thread loop through them, tape a small sealed tube with the mixture near the edge of the disc, wind the thread by twisting and then pull the handles in and out so the disc spins fast.</p>
+ <p><b>Observation:</b> heavier particles collect at the end of the tube <b>farthest from the centre</b>. <b>Which mixture would you separate?</b> Muddy water, chalk in water or very dilute paint (do not use blood at home).</p>
+
+ <h3 id="act59">Activity 5.9: Complete Table 5.1 <span class="pg">p. 88</span></h3>
+ <p><b>Table 5.1: Properties of different types of mixtures (completed)</b></p>
+ <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>S. No.</th><th>Property</th><th>Solution</th><th>Suspension</th><th>Colloid</th></tr></thead><tbody>
+  <tr><td>1.</td><td>Nature (homogeneous/heterogeneous)</td><td>Homogeneous</td><td>Heterogeneous</td><td>Heterogeneous (but looks homogeneous)</td></tr>
+  <tr><td>2.</td><td>Particle size</td><td>Less than 1 nm</td><td>More than 1000 nm</td><td>1 to 1000 nm</td></tr>
+  <tr><td>3.</td><td>Visibility</td><td>Not visible even under a microscope</td><td>Visible to the naked eye</td><td>Not visible to the naked eye</td></tr>
+  <tr><td>4.</td><td>Separation by filtration</td><td>Not possible</td><td>Possible</td><td>Not possible</td></tr>
+  <tr><td>5.</td><td>Settling</td><td>Does not settle</td><td>Settles on standing</td><td>Does not settle</td></tr>
+  <tr><td>6.</td><td>Tyndall effect</td><td>Not shown</td><td>Shown</td><td>Shown</td></tr>
+ </tbody></table></div></div>
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation/textbook-notes"><small>Previous section</small><b>Textbook Notes and Questions</b></a><a class="right" href="/cbse/class-9/science/exploring-mixtures-and-their-separation/diagrams"><small>Next section</small><b>Diagrams and Visual Guide</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

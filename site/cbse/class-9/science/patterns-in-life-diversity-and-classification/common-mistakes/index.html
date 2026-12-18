@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common Mistakes and Points to Remember | Class 9 Science Ch 12 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn common mistakes and points to remember in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Clear notes, examples and links to…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes"><meta property="og:type" content="article"><meta property="og:title" content="Common Mistakes and Points to Remember | Class 9 Science Ch 12 | hundredmarks"><meta property="og:description" content="Learn common mistakes and points to remember in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Clear notes, examples and links to…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Common Mistakes and Points to Remember | Class 9 Science Ch 12 | hundredmarks"><meta name="twitter:description" content="Learn common mistakes and points to remember in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Clear notes, examples and links to…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"Common Mistakes and Points to Remember","headline":"Common Mistakes and Points to Remember","description":"Learn common mistakes and points to remember in Class 9 Science Chapter 12 (Patterns in Life: Diversity and Classification). Clear notes, examples and links to…","url":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Patterns in Life: Diversity and Classification","url":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification"},"teaches":["Common Mistakes and Points to Remember"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Patterns in Life: Diversity and Classification","item":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification"},{"@type":"ListItem","position":6,"name":"Common Mistakes and Points to Remember","item":"https://hundredmarks.com/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></h2><ol><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter overview</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/introduction-pp-228-229">Introduction pp. 228, 229</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/india-as-a-biodiversity-hotspot">India as a Biodiversity Hotspot</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/how-to-classify-organisms-pp-230-231">How to Classify Organisms? pp. 230, 231</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/the-need-for-classification-pp-232-233">The Need for Classification pp. 232, 233</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/biological-classification-systems-over-time">Biological Classification Systems Over Time</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/five-kingdom-classification">Five Kingdom Classification</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-monera-unicellular-prokaryotes">Kingdom Monera: Unicellular prokaryotes</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-protista-unicellular-eukaryotes-pp-235-236">Kingdom Protista: Unicellular eukaryotes pp. 235, 236</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-fungi-multicellular-heterotrophic-eukaryotes-with-a-cell-wall">Kingdom Fungi: Multicellular, heterotrophic eukaryotes with a cell wall</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-plantae-multicellular-autotrophic-eukaryotes-with-a-cell-wall-pp-237-to-240-grade-7-curiosity-ch-10">Kingdom Plantae: Multicellular, autotrophic eukaryotes with a cell wall pp. 237 to 240 Grade 7 Curiosity, Ch 10</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/kingdom-animalia-multicellular-heterotrophic-eukaryotes">Kingdom Animalia: Multicellular, heterotrophic eukaryotes</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/adaptations-as-outcomes-of-structural-change">Adaptations as Outcomes of Structural Change</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/scientific-naming-the-binomial-system-pp-245-246">Scientific Naming: The Binomial System pp. 245, 246</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 12</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Patterns in Life: Diversity and Classification</a> / <a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/common-mistakes">Common Mistakes and Points to Remember</a></div><h1>Common Mistakes and Points to Remember</h1><p class="sub">Class 9 Science · Section 17 of 20 · about 7 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="watch">
+ 
+ <div class="box warn"><b>NCERT errors and unclear points (each checked on the zoomed page image and re-checked)</b>
+ <ol>
+  <li id="w-mollusc"><b>p. 243, Mollusca: "Their body is segmented with a distinct head, a muscular foot and a hump."</b> Wrong: molluscs are <b>unsegmented</b> (non-segmented) soft-bodied animals. Write "Their body is <b>unsegmented</b>, with a distinct head, a muscular foot and a visceral hump."</li>
+  <li id="w-cyano"><b>p. 235: "Cyanobacteria are autotrophs and decomposers."</b> Cyanobacteria are <b>photosynthetic producers</b>, not decomposers. The decomposers are <b>other (heterotrophic) bacteria</b>. Write "Cyanobacteria are autotrophs; many other bacteria are decomposers."</li>
+  <li id="w-f1217"><b>p. 245, Fig. 12.17 (tiger fan): animals in the wrong bands.</b> Each band should contain every animal that belongs to that level. But the <b>fish, tortoise and bird</b> first appear in the <b>Phylum (Chordata)</b> band, as if they were not vertebrates; all three have backbones and belong in the <b>Sub-phylum (Vertebrata)</b> band. The <b>dolphin</b> first appears in the Vertebrata band, though it is a <b>mammal</b> (should be in the Class band). The <b>lion</b> first appears in the <b>Order</b> band, though p. 246 says <i>Panthera leo</i> is in genus <i>Panthera</i> (should be in the Genus band). The caption also says "pyramids … kingdom at the top to species at the base", but the drawings are <b>fans</b> with kingdom as the widest outer band and species at the narrow point.</li>
+  <li id="w-glance"><b>p. 248, At a Glance: "chordata (vertebrates)".</b> Chordata is <b>not the same</b> as vertebrates: p. 240 itself splits chordata into <b>protochordata and vertebrata</b>. Write "chordata (protochordates and vertebrates)". Also "atleast" should be "at least".</li>
+  <li id="w-arthro"><b>p. 242: "arthro means limbs and poda means appendages".</b> Greek <i>arthron</i> = <b>joint</b>, <i>pous, podos</i> = <b>foot/leg</b>. Arthropoda = "<b>jointed legs</b>" (which matches the section's own heading, "Jointed appendages").</li>
+  <li id="w-t123"><b>pp. 239, 246: two tables both numbered "Table 12.3".</b> The plant groups table (Activity 12.9) and the scientific names table are both "Table 12.3"; the second should be <b>Table 12.4</b>. The first is also misspelt "<b>Thallopyta</b>" (Thallophyta).</li>
+  <li id="w-woese"><b>p. 246: "Carl Woese (1977) proposed the three domain system".</b> In <b>1977</b> Woese and Fox showed from RNA data that <b>archaea (archaebacteria)</b> are a separate group. The <b>three domain system</b> (Bacteria, Archaea, Eukarya) was formally proposed in <b>1990</b> (Woese, Kandler and Wheelis). Write 1977 if asked from NCERT, but know the full story.</li>
+  <li id="w-class"><b>pp. 237, 245, 248: the five plant groups called "classes".</b> Thallophyta, Bryophyta and the rest are not "classes" in the hierarchy; Fig. 12.17 itself puts the angiosperms at the <b>phylum</b> level (<i>Magnoliophyta</i>) and the class <i>Magnoliopsida</i> below it. Older NCERT books call them <b>divisions</b> (plant phyla). Also, lichens (box on p. 237) and algae are no longer counted as true plants by most biologists; follow NCERT in exams.</li>
+  <li id="w-f125"><b>p. 234, Fig. 12.5: "Primitive nucleus (Unbounded membrane)".</b> Prokaryotes have <b>no true nucleus</b>: the DNA lies in the cytoplasm (nucleoid) and is <b>not bounded by a membrane</b>. "Unbounded membrane" is garbled; read it as "not bounded by a membrane". The map also puts <b>yeast</b> (unicellular) under the <b>Multicellular</b> branch with Fungi; p. 236 explains yeast is unicellular but placed in Fungi because of its chitin wall.</li>
+  <li id="w-yeast"><b>p. 236, Fungi text.</b> "They <b>either</b> absorb nutrients from dead or decaying matter through fine filaments" has no "or" (the second option, from living hosts as parasites or partners, comes in later sentences). "However, yeast is a unicellular organism, since its cell wall is made up of chitin, it has been put under fungi" is one broken sentence: read "Although yeast is unicellular, it is put under fungi because its cell wall is made of chitin." Fig. 12.8 labels (a) and (c) but the middle photo lacks "(b)", though the text cites "Fig. 12.8b".</li>
+  <li id="w-fungi233"><b>p. 233: "fungi like mushrooms, do not move like plants".</b> The meaning is "<b>like plants, fungi do not move</b>, but they are heterotrophic". Read the comma that way.</li>
+  <li id="w-nema"><b>p. 242, Nematoda: "The organ system level of body organisation is distinct in male and female worms."</b> Unclear. The intended points: roundworms have <b>organ system level</b> organisation (Fig. 12.16 says digestive system), and the <b>sexes are separate</b> (distinct male and female worms).</li>
+  <li id="w-sangai"><b>p. 248, Sangai box.</b> "Keibul <b>Lamjo</b>" should be <b>Keibul Lamjao</b>. "Rediscovered … based on their unique characteristics of having hooves and elongated patterns" is unclear: all deer have hooves. The Sangai (brow-antlered deer, a subspecies of Eld's deer) is known for its long <b>bow-shaped brow antlers</b> and its "dancing" gait on the floating <i>phumdis</i>. "IUCN Red Data list" is now the <b>IUCN Red List</b>.</li>
+  <li id="w-q2"><b>p. 249, RRR Q2: weak options.</b> Every living cell, plant or bacterium included, has a cell membrane, so "presence of a cell membrane" alone does not prove a sponge is an animal. The best option is still <b>(iii)</b>, read as "the cell is bounded only by a cell membrane, with <b>no cell wall</b>", which is the animal feature (options (i), (ii), (iv) are plant or wrong features).</li>
+  <li id="w-q15"><b>p. 250, RRR Q15: P vs the three environments.</b> Organism P "survives high salinity and temperature", yet the samples came from a <b>freshwater pond, damp soil and an animal gut</b>, none of which is salty or hot. Treat P simply as a prokaryote (Monera, an archaeon-like organism). Also "aquatic respiration during early life stage" for S means <b>gills in the tadpole stage</b> (a frog).</li>
+  <li id="w-f126"><b>p. 235, Activity 12.4 and Fig. 12.6.</b> You are asked to compare bacteria <b>and cyanobacteria</b> with Fig. 12.6, but it shows only bacterial shapes (cocci, bacilli, vibrio, spirilla); no cyanobacterium is drawn. The caption also lacks a colon ("Fig. 12.6 Members").</li>
+  <li id="w-f1218"><b>p. 246, Fig. 12.18.</b> Rule 3 says names are "underlined when handwritten (Fig. 12.18)", but the figure is a <b>printed</b> name board, not handwriting, and on it only "<i>Cinnamomum</i>" is in italics while "camphora" is not. Correct printed form: <i>Cinnamomum camphora</i>.</li>
+  <li id="w-f1216c"><b>p. 241, "Hooks and suckers … (Fig. 12.16c)".</b> The photo shows a free-living flatworm; no hooks or suckers are visible. Hooks and suckers belong to parasites like the tapeworm and liver fluke.</li>
+  <li id="w-protista"><b>p. 235: Protista = single-celled eukaryotes "without cell wall or with cell wall made up of cellulose".</b> A simplification: some protists (e.g. diatoms) have <b>silica</b> walls. Good enough for Class IX.</li>
+  <li id="w-porifera"><b>p. 242, Fig. 12.16: Porifera habitat "Water (Marine)".</b> Most sponges are marine, but a few live in <b>fresh water</b> (e.g. <i>Spongilla</i>). Write "mostly marine".</li>
+  <li id="w-thallos"><b>p. 237: "thallos means undifferentiated body".</b> Greek <i>thallos</i> literally means a "young shoot"; "thallus" is used for an undifferentiated plant body. Use NCERT's meaning in exams.</li>
+  <li id="w-typo"><b>Language slips.</b> p. 228: "prepare food that <b>support</b>" (supports). p. 229: "rainforests in <b>the</b> North East India". p. 233: "discuss <b>about</b> organisms" (discuss organisms); "Animalia — organisms that move … and <b>depends</b>" (depend). p. 235: "12.6.1<b>.</b>" (stray full stop). p. 237: "mosses and liverworts (Fig. 12.10), <b>which represents</b>" (broken sentence; read "represent"). p. 238: "Adaptation to land and having structural transport system" (heading grammar). p. 241: "introducing<b>  </b>exceptions" (double space); "which <b>helps</b> them" (help); "the organism that lives in or on another organism is called the host" (that defines a <b>parasite</b>; the host is the organism it lives on). p. 242: "Presence of muscles <b>help</b>" (helps); "What advantages segmentation might offer" (might segmentation offer); "Arthropods … <b>includes</b>" (include). p. 243: "snails (<b>12.16g</b>)" (Fig. 12.16g); "(Fig 12.16h)" (missing full stop). p. 244: "The diversity … <b>are</b> outcomes" (is). p. 246: "producing <b>offsprings</b>" (offspring). p. 248: "<b>atleast</b>".</li>
+ </ol></div>
+
+ <div class="box warn"><b>Common traps</b>
+ <ul>
+  <li><b>Monera = prokaryotes</b> (no membrane-bound nucleus). Protista, Fungi, Plantae, Animalia are all <b>eukaryotes</b>.</li>
+  <li><b>Yeast</b> is unicellular but in <b>Fungi</b> (chitin wall), not Protista. <b>Cyanobacteria</b> ("blue-green algae") are <b>Monera</b>, not algae/plants.</li>
+  <li>Fungal wall = <b>chitin</b>; plant wall = <b>cellulose</b>; animal cells = <b>no wall</b>.</li>
+  <li><b>Bryophytes</b>: rhizoids, <b>no vascular tissue</b>; <b>pteridophytes</b>: true roots, stems, leaves and <b>xylem/phloem</b>, but <b>no seeds</b>. Both need water for reproduction.</li>
+  <li><b>Gymnosperm</b> = naked seeds (on cones, no fruit); <b>angiosperm</b> = seeds inside fruits.</li>
+  <li>Cnidaria and Platyhelminthes: <b>one opening</b>; Nematoda: <b>two openings</b> (mouth and anus).</li>
+  <li><b>Echinoderms</b> have an <b>internal</b> skeleton (calcium carbonate) but <b>no notochord</b>; they are invertebrates.</li>
+  <li>Chordates ≠ vertebrates: <b>protochordates</b> (<i>Amphioxus</i>) have a notochord but no backbone.</li>
+  <li>Going down the hierarchy: <b>fewer</b> organisms, <b>more</b> common features. Species is the <b>smallest</b> group.</li>
+  <li>Binomial: <i>Genus</i> capital, <i>species</i> small; italics printed, underlined handwritten.</li>
+  <li>A hotspot needs <b>both</b> many endemic species and <b>significant habitat loss</b>.</li>
+ </ul></div>
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/formulas-and-numericals"><small>Previous section</small><b>Formulas, Units and Numericals</b></a><a class="right" href="/cbse/class-9/science/patterns-in-life-diversity-and-classification/ncert-solutions"><small>Next section</small><b>NCERT Questions and Answers</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

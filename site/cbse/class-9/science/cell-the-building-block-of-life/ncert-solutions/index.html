@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCERT Questions and Answers | Class 9 Science Ch 2 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn ncert questions and answers in Class 9 Science Chapter 2 (Cell: The Building Block of Life). Study worked answers to textbook questions, with explanations…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/cell-the-building-block-of-life/ncert-solutions"><meta property="og:type" content="article"><meta property="og:title" content="NCERT Questions and Answers | Class 9 Science Ch 2 | hundredmarks"><meta property="og:description" content="Learn ncert questions and answers in Class 9 Science Chapter 2 (Cell: The Building Block of Life). Study worked answers to textbook questions, with explanations…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/cell-the-building-block-of-life/ncert-solutions"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="NCERT Questions and Answers | Class 9 Science Ch 2 | hundredmarks"><meta name="twitter:description" content="Learn ncert questions and answers in Class 9 Science Chapter 2 (Cell: The Building Block of Life). Study worked answers to textbook questions, with explanations…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"NCERT Questions and Answers","headline":"NCERT Questions and Answers","description":"Learn ncert questions and answers in Class 9 Science Chapter 2 (Cell: The Building Block of Life). Study worked answers to textbook questions, with explanations…","url":"https://hundredmarks.com/cbse/class-9/science/cell-the-building-block-of-life/ncert-solutions","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Cell: The Building Block of Life","url":"https://hundredmarks.com/cbse/class-9/science/cell-the-building-block-of-life"},"teaches":["NCERT Questions and Answers"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Cell: The Building Block of Life","item":"https://hundredmarks.com/cbse/class-9/science/cell-the-building-block-of-life"},{"@type":"ListItem","position":6,"name":"NCERT Questions and Answers","item":"https://hundredmarks.com/cbse/class-9/science/cell-the-building-block-of-life/ncert-solutions"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/cell-the-building-block-of-life/ncert-solutions"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></h2><ol><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter overview</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/introduction-where-did-cells-begin">Introduction: Where did cells begin?</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/how-to-study-cells">How to Study Cells?</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/cell-membrane-the-universal-feature-of-a-cell">Cell membrane: the universal feature of a cell</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/cell-wall-the-outer-covering-of-cells">Cell wall: the outer covering of cells</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/the-cell-interior-a-coordinated-working-system">The Cell Interior: a coordinated working system</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/why-do-eukaryotic-cells-need-these-organelles">Why do eukaryotic cells need these organelles?</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/how-do-normal-cells-grow-and-divide">How do Normal Cells Grow and Divide?</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/cell-division">Cell division</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/do-cells-grow-and-reproduce-forever">Do cells grow and reproduce forever?</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/ncert-s-own-at-a-glance-summary-box">NCERT's own "At a Glance" (summary box)</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/activities">Activities and Investigations</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/cell-the-building-block-of-life/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 2</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/cell-the-building-block-of-life">Cell: The Building Block of Life</a> / <a href="/cbse/class-9/science/cell-the-building-block-of-life/ncert-solutions">NCERT Questions and Answers</a></div><h1>NCERT Questions and Answers</h1><p class="sub">Class 9 Science · Section 16 of 18 · about 13 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="exam">
+ 
+
+ <h3>NCERT in-text questions: answers</h3>
+ <details><summary>What do we call the ability of the eye to see two very close objects as separate? (p. 9)</summary><p>Limit of resolution (0.1 mm for the human eye at 25 cm).</p></details>
+ <details><summary>How do cells in our body communicate? Do cells live forever, or do they die? (p. 9)</summary><p>Through the cell membrane, which exchanges materials and signals with neighbours and surroundings. Cells do not live forever: each has a definite life span (RBC about 120 days), and they also die by programmed cell death; new cells replace them by division.</p></details>
+ <details><summary>Under the microscope you see a magnified image. Can you estimate its actual size? (p. 10)</summary><p>Yes: divide the field-of-view diameter (in µm) by the number of cells across it. See Activity 2.1 (about 200 µm for onion cells).</p></details>
+ <details><summary>How does the structure of the cell membrane in the cells of alveoli control the movement of substances across it? (p. 11)</summary><p>The membrane is a very thin (7 to 10 nm) lipid bilayer. Small molecules such as oxygen and carbon dioxide pass easily through the thin lipid layer by diffusion, from higher to lower concentration. Proteins in the membrane act as gatekeepers for other substances, and the membrane blocks many others. So it is selectively permeable.</p></details>
+ <details><summary>What do you infer? What changes in weight do you expect? (p. 12, Activity 2.2)</summary><p>Potato in water gains weight (water enters by osmosis); potato in salt/sugar solution loses weight (water leaves). The membrane lets water through but not salt or sugar.</p></details>
+ <details><summary>What do you think is the necessity of the cell wall in plant, fungal and bacterial cells? (p. 13)</summary><p>Rigidity, shape, support and protection: it lets plants stand upright against wind and rain, stops cells bursting when water enters, and protects fungi and bacteria.</p></details>
+ <details><summary>Why are onion cells box-shaped and regular, but cheek cells irregular? (p. 13)</summary><p>Onion cells have a rigid cell wall that fixes their shape; cheek cells have only a flexible membrane, so their shape varies.</p></details>
+ <details><summary>How does the cell prevent wastes from accumulating inside it? (p. 17)</summary><p>Lysosomes break down waste, worn-out organelles and unwanted molecules with their enzymes; useful products are reused.</p></details>
+ <details><summary>Where do plants synthesise their food? Are there plastids with non-green pigments? How do flowers and fruits get their colours? (pp. 18 to 19)</summary><p>In chloroplasts. Yes, chromoplasts, with yellow, orange or red pigments, give colour to flowers and fruits.</p></details>
+ <details><summary>Where are water, minerals and wastes stored? Why do plants wilt without water? (p. 19)</summary><p>In the vacuole (cell sap). Without water the vacuole loses water, pressure inside falls, cells become less firm, and the plant wilts.</p></details>
+ <details><summary>Are root tip cells similar? Why are there differences? Which stage comes first? (p. 21)</summary><p>No, they look different because they are at different stages of continuous cell division. First comes the stage where chromatin condenses into visible thread-like chromosomes (called prophase in higher classes).</p></details>
+ <details><summary>What happens if mitosis and meiosis do not happen properly? (p. 22)</summary><p>Mitosis errors: uncontrolled division, tumours, abnormal chromosome numbers. Meiosis errors: genetic disorders, developmental problems, early pregnancy loss, reduced fertility.</p></details>
+
+ <h3>Pause and Ponder: model answers</h3>
+ <details><summary>1. Argue for a cell wall in plants (fixed) versus animals (moving). (p. 14)</summary>
+  <p>Plants stay in one place, so they must stand up to wind, rain and their own weight; a rigid wall keeps cells firm, keeps leaves and flowers in shape, and holds the plant upright. It also stops cells bursting when they take in lots of water. Animals move from place to place, so their cells must be flexible to change shape (muscle, blood cells); a rigid wall would stop movement. Animals get support from skeletons instead.</p></details>
+ <details><summary>2. What if a plant cell wall became as flexible as a cell membrane? (p. 14)</summary>
+  <p>The cell would lose its fixed shape, could swell and burst in water (no wall to resist), and could not stay firm. Leaves and stems would droop, the plant could not stand upright, and wind or rain would damage it easily. Water uptake by roots might also be harder to control.</p></details>
+ <details><summary>3. Why cut potato pieces of roughly equal size and weigh them first? (p. 14)</summary>
+  <p>Equal size makes it a <b>fair test</b>: the only difference is the liquid, and both pieces have the same surface to take in or lose water. Weighing first gives a starting value, so the <b>change</b> (gain or loss) can be measured; without it you cannot say whether weight went up or down.</p></details>
+ <details><summary>4. Do white flowers contain any pigment? Give reasons. (p. 19)</summary>
+  <p>Usually <b>no coloured pigment</b>. Their plastids are mostly colourless leucoplasts and they lack coloured chromoplast pigments. They look white because air spaces between cells <b>scatter and reflect all colours</b> of light equally. <span class="extra">Beyond NCERT</span> Some may have pale, colourless pigments (flavonoids) that absorb UV light.</p></details>
+ <details><summary>5. Draw a labelled schematic plant or animal cell with the given clues. (p. 19)</summary>
+  <p>Draw: a dark round <b>nucleus</b>; <b>ER</b> as a network continuous with the nuclear envelope; <b>rod-shaped mitochondria</b> (and rod/oval chloroplasts for a plant cell); plus cell wall, membrane, vacuole, Golgi, ribosomes. Use <a href="/cbse/class-9/science/cell-the-building-block-of-life/diagrams#f210">Fig. 2.10</a> and the <a href="/cbse/class-9/science/cell-the-building-block-of-life/diagrams#f220">Fig. 2.20</a> prompt as a guide.</p></details>
+ <details><summary>6. Why many small mitochondria instead of one giant one? Link to surface area. (p. 22)</summary>
+  <p>Many small mitochondria have a much <b>larger total surface area</b> (and inner membrane/cristae area) than one big one of the same volume, so more energy-producing reactions happen. They can also be <b>spread throughout the cell</b>, close to where energy is needed, and substances move in and out faster. If one is damaged, others still work.</p></details>
+ <details><summary>7. If skin cells divided by meiosis instead of mitosis, what would happen to a cut? (p. 22)</summary>
+  <p>New cells would have <b>half the chromosomes</b> and be genetically different, so they would not work like normal skin cells. Each further division would halve the number again, which is impossible. So the cut would <b>not heal properly</b>; healing would fail or be abnormal.</p></details>
+
+ <h3>Revise, Reflect, Refine: NCERT exercises</h3>
+ <details><summary>1. Differentiate: (i) cell membrane and cell wall (permeability) (ii) RER and SER (structure) (iii) chloroplasts and chromoplasts (pigments)</summary>
+  <ul><li>(i) Cell membrane: <b>selectively permeable</b> (some substances only). Cell wall: <b>freely permeable</b> (water and dissolved minerals pass).</li>
+  <li>(ii) RER: <b>ribosomes on surface</b>, looks rough. SER: <b>no ribosomes</b>, looks smooth.</li>
+  <li>(iii) Chloroplasts: <b>green chlorophyll</b>. Chromoplasts: <b>yellow, orange or red</b> pigments, no chlorophyll.</li></ul></details>
+ <details><summary>2. Cell X in pure water swells; Cell Y in concentrated salt solution shrinks. Correct explanation?</summary>
+  <p>Options: (i) Salt molecules moved into Cell Y, causing it to shrink. (ii) Water moved into Cell X and more water moved out of Cell Y than the salt solution entered in it. (iii) Water moved into Cell X and moved out of Cell Y through the cell membrane. (iv) Solute movement caused osmosis in both cells.</p>
+  <p><b>(iii)</b> Water moved into Cell X and moved out of Cell Y through the cell membrane. (i) is wrong: salt does not move in. (iv) is wrong: osmosis is movement of water, not solute. (ii) is confusingly worded and implies salt entering.</p></details>
+ <details><summary>3. Fig. 2.20: identify (a) to (g) and match with functions.</summary>
+  <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Label</th><th>Part</th><th>Function</th></tr></thead><tbody>
+   <tr><td>(a)</td><td>Mitochondrion</td><td>(ii) Site of cellular respiration</td></tr>
+   <tr><td>(b)</td><td>Nucleus</td><td>(i) Controlling all the activities of a cell</td></tr>
+   <tr><td>(c)</td><td>Golgi apparatus</td><td>(vi) Packs and stores materials received from ER</td></tr>
+   <tr><td>(d)</td><td>Chloroplast</td><td>(vii) Helps in manufacturing food</td></tr>
+   <tr><td>(e)</td><td>Cell wall</td><td>(v) Provides structural rigidity to the cell</td></tr>
+   <tr><td>(f)</td><td>Cell membrane</td><td>(iv) Separates the cell contents from surroundings</td></tr>
+   <tr><td>(g)</td><td>Vacuole</td><td>(iii) Storage organelle that also provides rigidity</td></tr>
+  </tbody></table></div></div>
+  <p>Zoomed in, both (e) and (f) end on the outer orange layer; (e) touches its outer surface and (f) reaches a little deeper, so we read (e) = wall, (f) = membrane. Either way, write one as the wall (v) and the other as the membrane (iv). <span class="check">Textbook detail: confirm with your teacher</span> with your teacher.</p></details>
+ <details><summary>4. Which pair is correctly placed: present in plant cells / absent in animal cells?</summary>
+  <p><b>(i) Leucoplast / Cell wall.</b> Leucoplasts are in plant cells; cell walls are absent in animal cells. (ii) Ribosomes are present in animal cells. (iii) Golgi is present in animal cells. (iv) ER is present in animal cells.</p></details>
+ <details><summary>5. Renu: all plant parts, even roots, have plastids. Rohit: roots have none. Who is right?</summary>
+  <p><b>Renu.</b> Roots lack chloroplasts (no light underground) but have <b>leucoplasts</b>, colourless plastids that <b>store starch</b>, oils or proteins. Plastids are not only for photosynthesis. Example: potato (a stem) and carrot/radish roots store food; carrot roots even have chromoplasts (orange).</p></details>
+ <details><summary>6. How are mitochondria and chloroplasts similar and different?</summary>
+  <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th></th><th>Mitochondria</th><th>Chloroplasts</th></tr></thead><tbody>
+   <tr><td colspan="3"><b>Similar:</b> both double-membrane; both have own DNA and ribosomes and make some proteins; both deal with energy; both thought to come from bacteria-like ancestors.</td></tr>
+   <tr><td>Function</td><td>Release energy from food (respiration), make ATP</td><td>Make food using light (photosynthesis)</td></tr>
+   <tr><td>Inner structure</td><td>Inner membrane folded into cristae</td><td>Disc-shaped membranes with chlorophyll in stroma</td></tr>
+   <tr><td>Pigment</td><td>None</td><td>Chlorophyll (green)</td></tr>
+   <tr><td>Found in</td><td>Plant and animal cells</td><td>Only green plant cells (and algae)</td></tr>
+  </tbody></table></div></div></details>
+ <details><summary>7. Which pair of organelles contains DNA? (i) Chloroplasts, Ribosomes (ii) Mitochondria, Nucleus (iii) Golgi bodies, Ribosomes (iv) Nucleus, Lysosomes</summary><p><b>(ii) Mitochondria, Nucleus.</b> (Chloroplasts also have DNA, but ribosomes, Golgi and lysosomes do not.)</p></details>
+ <details><summary>8. Carrots in plain water and salt solution (Fig. 2.21). (i) Hypothesis? (ii) Improvement? (iii) Why stiff vs limp?</summary>
+  <ul><li>(i) "Water moves into or out of carrot cells by osmosis depending on the concentration of the surrounding solution", or "A concentrated salt solution makes carrot cells lose water."</li>
+  <li>(ii) Weigh (and measure length of) each carrot before and after; use carrots of the same mass; repeat with several carrots; try different salt concentrations; keep temperature and time the same.</li>
+  <li>(iii) In plain water, water enters cells by osmosis, vacuoles fill, cells push against their walls and become firm, so the carrot stays stiff and crunchy. In salt solution, water leaves the cells, vacuoles shrink, cells lose firmness, so the carrot becomes rubbery and limp.</li></ul></details>
+ <details><summary>9. Presence or absence in bacterial and animal cells.</summary>
+  <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Structure</th><th>Bacterial cell</th><th>Animal cell</th></tr></thead><tbody>
+   <tr><td>Chromosome</td><td>Present (single circular DNA in the nucleoid)</td><td>Present</td></tr>
+   <tr><td>Nucleus</td><td>Absent (nucleoid only)</td><td>Present</td></tr>
+   <tr><td>Mitochondria</td><td>Absent</td><td>Present</td></tr>
+   <tr><td>Golgi complex</td><td>Absent</td><td>Present</td></tr>
+   <tr><td>Chromoplasts</td><td>Absent</td><td>Absent</td></tr>
+  </tbody></table></div></div>
+  <p>Some books mark "chromosome" absent in bacteria as there is no true chromosome. NCERT says the DNA is "a single circular molecule associated with specific proteins", so "present (circular)" is safest. <span class="check">Textbook detail: confirm with your teacher</span> with your teacher.</p></details>
+ <details><summary>10. Potato cups (Fig. 2.22), observed for at least two hours. (i) Why does water gather in B and C? (ii) Why is A needed? (iii) Why no water in A and D?</summary>
+  <p><b>Set-up:</b> four peeled potato halves are scooped out into cups; one cup is from a boiled potato. Each sits in a beaker of water. A: empty; B: one teaspoon sugar; C: one teaspoon salt; D (boiled): one teaspoon sugar.</p>
+  <ul><li>(i) Sugar or salt in the cup dissolves to form a concentrated solution. Water from the beaker passes through the living potato cells (selectively permeable membranes) into the cup by <b>osmosis</b>.</li>
+  <li>(ii) Cup A is the <b>control</b>: it shows that water does not collect without sugar or salt, so the result in B and C is due to the solute.</li>
+  <li>(iii) A: no solute, so no concentration difference, no osmosis. D: boiling <b>kills the cells</b> and destroys their membranes, so there is no selectively permeable membrane and osmosis cannot happen.</li></ul></details>
+ <details><summary>11. Which pair incorrectly matches the organelle with its function? (i) Ribosome: protein synthesis (ii) SER: lipid and cellulose synthesis (iii) Lysosome: digestion of foreign agents</summary><p><b>(ii) SER: lipid and cellulose synthesis.</b> SER makes lipids (and some hormones), not cellulose. (i) is correct. (iii) is correct: lysosome enzymes also digest foreign agents such as germs taken into the cell.</p></details>
+ <details><summary>12. What if all mitochondria are removed from a eukaryotic cell?</summary><p>Cellular respiration would stop, so very little ATP (energy) would be made. The cell could not carry out most activities (making proteins, transport, division) and would soon die. New mitochondria cannot be made from scratch since they come only from existing ones.</p></details>
+ <details><summary>13. Which phenomenon inhibits tumours in humans? Can plants get tumours?</summary><p><b>Contact inhibition</b>: animal cells stop dividing when they touch neighbouring cells; cancer cells lose this. Plants do not show contact inhibition because of their rigid walls and grow in a different pattern, but they <b>can</b> develop tumour-like overgrowths (e.g. galls). <span class="extra">Beyond NCERT</span> Crown gall, caused by a bacterium, is a plant tumour. Plant tumours do not spread to other parts, because the cell walls hold cells in place.</p></details>
+ <details><summary>14. Which organelles help make the cell membrane? Show the path with a labelled diagram.</summary>
+  <p><b>Proteins</b> are made by ribosomes on the <b>RER</b>; <b>lipids</b> are made by the <b>SER</b>. Both go to the <b>Golgi apparatus</b> in vesicles, are modified and packed, and vesicles fuse with the <b>plasma membrane</b>.</p>
+  <div class="flow"><span>RER (proteins) + SER (lipids)</span><i>→</i><span>Vesicle</span><i>→</i><span>Golgi apparatus</span><i>→</i><span>Vesicle</span><i>→</i><span>Plasma membrane</span></div>
+  <p>Diagram: see <a href="/cbse/class-9/science/cell-the-building-block-of-life/diagrams#f213">Fig. 2.13</a> and the <a href="/cbse/class-9/science/cell-the-building-block-of-life/diagrams#fextra">extra pathway prompt</a>.</p></details>
+ <details><summary>15. What would happen if gametes were formed by mitosis?</summary><p>Gametes would have the <b>full</b> chromosome number. At fertilisation the number would <b>double</b> each generation (46 → 92 → 184 in humans), causing abnormal development, and there would be less variation.</p></details>
+ <details><summary>16. Case: Deepa preserves amla and lemons as pickles, murabba and sharbat. (i) Concept? (ii) How do salt and sugar stop microbes? (iii) A healthy recipe. (iv) Scientific values?</summary>
+  <p><b>The case in short:</b> farmer Deepa had a good harvest of amla (Indian gooseberry) and lemons but could sell only <b>one-fourth</b> in the local market. To avoid post-harvest loss she used a <b>traditional yet scientific</b> method: she added suitable amounts of <b>salt, sugar or jaggery</b> to fruit pieces and juices to make <b>pickles, murabbas and sharbat</b>, stored in small glass bottles for sale. This shift from farming to <b>agro-processing</b> cuts waste, raises her income, strengthens <b>food security</b> and boosts the local economy: a sustainable model.</p>
+  <ul><li>(i) <b>Osmosis</b> (preservation using hypertonic salt or sugar solutions).</li>
+  <li>(ii) High salt or sugar makes a <b>hypertonic</b> medium. Water moves <b>out</b> of bacterial and fungal cells by osmosis; they dry out (plasmolyse) and cannot grow or multiply. It also pulls water from the fruit, leaving little free water for microbes.</li>
+  <li>(iii) Example: <b>amla murabba with jaggery</b>: prick amla, steam lightly, cook in a thick jaggery syrup with a pinch of cardamom, store in clean dry glass jars. Or <b>lemon pickle</b> with salt, turmeric and little oil, sun-dried. Keep sugar and salt moderate for health, and use sterilised jars.</li>
+  <li>(iv) <b>Scientific values:</b> applying science (osmosis) to daily life; reducing food waste; using traditional knowledge with scientific understanding; entrepreneurship and self-reliance; sustainability and care for resources; food security; hygiene (clean, sealed bottles).</li></ul></details>
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/cell-the-building-block-of-life/common-mistakes"><small>Previous section</small><b>Common Mistakes and Points to Remember</b></a><a class="right" href="/cbse/class-9/science/cell-the-building-block-of-life/quick-revision"><small>Next section</small><b>Quick Revision</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

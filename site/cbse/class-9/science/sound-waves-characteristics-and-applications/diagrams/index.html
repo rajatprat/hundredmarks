@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagrams and Visual Guide | Class 9 Science Ch 10 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn diagrams and visual guide in Class 9 Science Chapter 10 (Sound Waves: Characteristics and Applications). Clear notes, examples and links to sound waves:…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications/diagrams"><meta property="og:type" content="article"><meta property="og:title" content="Diagrams and Visual Guide | Class 9 Science Ch 10 | hundredmarks"><meta property="og:description" content="Learn diagrams and visual guide in Class 9 Science Chapter 10 (Sound Waves: Characteristics and Applications). Clear notes, examples and links to sound waves:…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications/diagrams"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Diagrams and Visual Guide | Class 9 Science Ch 10 | hundredmarks"><meta name="twitter:description" content="Learn diagrams and visual guide in Class 9 Science Chapter 10 (Sound Waves: Characteristics and Applications). Clear notes, examples and links to sound waves:…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"Diagrams and Visual Guide","headline":"Diagrams and Visual Guide","description":"Learn diagrams and visual guide in Class 9 Science Chapter 10 (Sound Waves: Characteristics and Applications). Clear notes, examples and links to sound waves:…","url":"https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications/diagrams","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Sound Waves: Characteristics and Applications","url":"https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications"},"teaches":["Diagrams and Visual Guide"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Sound Waves: Characteristics and Applications","item":"https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications"},{"@type":"ListItem","position":6,"name":"Diagrams and Visual Guide","item":"https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications/diagrams"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/sound-waves-characteristics-and-applications/diagrams"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></h2><ol><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter overview</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/introduction">Introduction</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/activity-10-1-let-us-explore">Activity 10.1: Let us explore</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/activity-10-2-let-us-explore">Activity 10.2: Let us explore</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/propagation-of-sound-pp-186-187">Propagation of Sound pp. 186, 187</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/sound-needs-a-medium-to-propagate">Sound needs a medium to propagate</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/sound-waves">Sound Waves</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/energy-of-sound-waves-pp-191-192">Energy of Sound Waves pp. 191, 192</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/graphical-representation-of-a-sound-wave-pp-192-193">Graphical Representation of a Sound Wave pp. 192, 193</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/characteristics-of-a-sound-wave-10-6-1-wavelength-frequency-and-time-period-pp-194-195">Characteristics of a Sound Wave · 10.6.1 Wavelength, frequency and time period pp. 194, 195</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/amplitude-and-intensity-of-the-sound-waves-pp-195-196">Amplitude and intensity of the sound waves pp. 195, 196</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/speed-of-sound-pp-196-197">Speed of Sound pp. 196, 197</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/human-perception-of-sound-pp-198-199">Human perception of sound pp. 198, 199</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/echo">Echo</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/reverberation">Reverberation</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/ultrasonic-and-infrasonic-waves-and-their-applications">Ultrasonic and Infrasonic Waves, and their Applications</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/echolocation-pp-202-203">Echolocation pp. 202, 203</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/textbook-notes">Textbook Notes and Questions</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/sound-waves-characteristics-and-applications/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 10</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Sound Waves: Characteristics and Applications</a> / <a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/diagrams">Diagrams and Visual Guide</a></div><h1>Diagrams and Visual Guide</h1><p class="sub">Class 9 Science · Section 18 of 23 · about 12 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="figures">
+ 
+ <p>NCERT numbers 34 figures (10.1 to 10.34; several have parts a, b, c, d), plus the chapter-opening picture, the flow chart in 10.8, a portrait of C. V. Raman (in <a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/textbook-notes#bx-raman">Boxes</a>) and two decorative drawings. Graph values were read off the zoomed page images. <b>Must-draw for exams:</b> Fig. 10.7 (bell jar), 10.9 (compressions and rarefactions), 10.12 (longitudinal wave), 10.13 (transverse wave), 10.16 (density graph with crest and trough), 10.18 (wavelength), 10.20 (amplitude), 10.27 and 10.28 (echolocation, sonar).</p>
+
+ <h3 id="f0">Unnumbered: Chapter-opening picture <span class="pg">p. 184</span></h3>
+ <p><b>Shows:</b> an astronaut in a white spacesuit with a dark reflective visor, gripping a handle on a long metal robotic arm, with a power tool hanging from a tether of a space station, with the blue-and-white curve of the Earth below and black space behind. QR code <b>0906CH10</b>. It sets up Think It Over: can astronauts hear each other in space?</p>
+ 
+
+ <h3 id="f101">Fig. 10.1 Taal: a musical instrument <span class="pg">p. 184</span></h3>
+ <p><b>Shows:</b> photo of two hands holding a pair of small golden brass cymbals (taal) joined by a white cord, about to strike each other. <b>Lesson:</b> sonority: metals ring when struck.</p>
+ 
+
+ <h3 id="f102">Fig. 10.2 Vibrating rubber band produces sound <span class="pg">p. 185</span></h3>
+ <p><b>Shows:</b> a small cardboard box with pink-red edges and a white inside, its open side facing the viewer, held in one hand; a thin orange-red rubber band stretched across the open side; a finger plucking it.</p>
+ 
+
+ <h3 id="f103">Fig. 10.3 Vocal cords in humans <span class="pg">p. 185</span></h3>
+ <p><b>Shows:</b> side view (cut-away) of a human head and neck showing the mouth, nasal cavity and windpipe in pink; a box marks the <b>larynx</b> in the throat. Below, two small views from above: <b>Vocal cords open</b> (V-shaped gap) and <b>Vocal cords closed</b> (folds together). <b>Labels:</b> Larynx, Vocal cords, Vocal cords open, Vocal cords closed.</p>
+ 
+
+ <h3 id="f104">Fig. 10.4 (a) A tuning fork and a rubber pad; (b) Striking a tuning fork against a rubber pad; (c) A prong of vibrating tuning fork touching the surface of water <span class="pg">p. 186</span></h3>
+ <p><b>Shows:</b> (a) a steel U-shaped tuning fork beside a dark blue rectangular rubber pad; labels <b>Prongs</b>, <b>Rubber pad</b>, <b>Stem</b>. (b) a hand holding the fork by the stem and striking a prong on a black rubber pad held on the other palm. (c) top view of a shallow dish of water: a prong touches the surface, producing ripples and a splash pattern.</p>
+ 
+
+ <h3 id="f105">Fig. 10.5 Investigating if sound travels through solid objects <span class="pg">p. 187</span></h3>
+ <p><b>Shows:</b> a boy bent over a wooden table with his ear pressed on its top and a hand over his other ear; a girl at the other end of the table knocking on it.</p>
+ 
+
+ <h3 id="f106">Fig. 10.6 Tapping two spoons against each other in (a) air, and (b) water <span class="pg">p. 187</span></h3>
+ <p><b>Shows:</b> a glass tank of water on an orange-brown table. (a) Two hands, each holding a long-handled steel spoon, tap the spoons together above the tank. (b) One hand is in the water, tapping the two spoons together under the surface, away from the sides and bottom.</p>
+ 
+
+ <h3 id="f107">Fig. 10.7 Illustration of a vacuum bell jar <span class="pg">p. 187</span></h3>
+ <p><b>Shows:</b> a glass bell-jar dome on a round metal plate on a stand. Inside hangs an <b>electric bell</b> (gong and hammer) from wires through a red stopper at the top. Red and grey wires go up to the power supply; a red pipe joined by a side tap to the stand goes to the vacuum pump. <b>Labels:</b> Bell jar, To power supply, Electric bell, To vacuum pump.</p>
+ 
+
+ <h3 id="f108">Fig. 10.8 Disturbance travelling along a slinky <span class="pg">p. 188</span></h3>
+ <p><b>Shows:</b> a long metal slinky held horizontally between two hands. One turn, in the bunched-up region, is marked red. A double-headed arrow at the right hand shows the push-pull. <b>Labels:</b> Turns are closer together (arrow to a bunched region), Turns are more spread out (arrow to a stretched region).</p>
+ 
+
+ <h3 id="f109">Fig. 10.9 Density of air in a tube with a piston <span class="pg">p. 189</span></h3>
+ <p><b>Shows:</b> four horizontal tubes filled with blue dots (air particles), each with a piston (thick black line with a rod) at the left. (a) dots evenly spread: <i>Piston not oscillating (average air density in the entire tube)</i>. (b) piston moved right, crowded dots near it marked <b>C</b>: <i>Forward motion of piston produces a compression (region of air with a higher density)</i>. (c) piston moved left, sparse dots near it marked <b>R</b> with C further ahead: <i>Backward motion of piston produces a rarefaction (region of air with a lower density)</i>. (d) alternate dense and sparse regions marked <b>C R C R</b>: <i>Oscillating piston produces alternate compressions and rarefactions</i>.</p>
+ 
+
+ <h3 id="f1010">Fig. 10.10 Sound from a point source propagates in all directions as spherical waves <span class="pg">p. 190</span></h3>
+ <p><b>Shows:</b> a square of blue dots with a black dot at the centre (labelled <b>Point Source</b>); dense and sparse rings circle out from it like ripples.</p>
+ 
+
+ <h3 id="f1011">Fig. 10.11 A supersonic aircraft <span class="pg">p. 190</span></h3>
+ <p><b>Shows:</b> a dark grey delta-winged fighter jet with an Indian Air Force roundel and a tricolour tail flash, climbing to the right against a light blue sky with clouds.</p>
+ 
+
+ <h3 id="f1012">Fig. 10.12 A longitudinal wave <span class="pg">p. 190</span></h3>
+ <p><b>Shows:</b> a band of blue dots with alternating dense and sparse regions; a long black arrow along the middle points right (<b>Direction of wave propagation</b>); a short red double-headed arrow along the same line (<b>Direction of particle vibration</b>), showing the two are parallel.</p>
+ 
+
+ <h3 id="f1013">Fig. 10.13 Transverse Wave <span class="pg">p. 191</span></h3>
+ <p><b>Shows:</b> a blue wavy line (sine curve) along a horizontal arrow pointing right (<b>Direction of wave propagation</b>); a red double-headed vertical arrow through one point on the wave (<b>Direction of particle vibration</b>), perpendicular to the arrow.</p>
+ 
+
+ <h3 id="f1014">Fig. 10.14 Sound moving grains (coloured) <span class="pg">p. 191</span></h3>
+ <p><b>Shows:</b> a clear glass bowl covered with a stretched clear sheet with pink-red coloured grains scattered on it; above, hands strike a steel plate with a wooden rolling pin (the beater) near the bowl.</p>
+ 
+
+ <h3 id="f1015">Fig. 10.15 (a) A microphone, (b) a speaker <span class="pg">p. 192</span></h3>
+ <p><b>Shows:</b> (a) a silver handheld microphone with a mesh head; (b) a black round loudspeaker with a grey cone and a black centre dome.</p>
+ 
+
+ <h3 id="f1016">Fig. 10.16 For a sound wave (a) variation of density of medium, (b) graphical representation of variation of density with distance <span class="pg">p. 193</span></h3>
+ <p><b>Shows:</b> (a) a band of blue dots with dense and sparse regions labelled <b>C R C R C R</b> above. (b) directly below, on green graph paper, a blue wave: three <b>Crests</b> under the C regions and three <b>Troughs</b> under the R regions, about a dashed line. Vertical lines link each region to the graph. Axes: <b>Density</b> (y), <b>Distance</b> (x). Left labels: <b>Above average density</b>, <b>Average density</b>, <b>Below average density</b>.</p>
+ 
+
+ <h3 id="f1017">Fig. 10.17 Drawing graph to represent the variation of density of the medium for two sound waves <span class="pg">p. 193</span></h3>
+ <p><b>Shows:</b> two density bands of blue dots, (a) and (b), each above a blank green grid, (c) and (d), with a dashed average line and unlabelled axes. Vertical lines (solid and dashed alternately) divide each into 10 strips. Read off the zoomed image: in (a) the <b>densest</b> regions are at the <b>left edge</b>, at about the <b>4th</b> and the <b>8th</b> line, and the sparsest at about the 2nd, 6th and 10th; in (b) the band starts sparse at the left edge, densest near the <b>2nd</b>, <b>6th</b> and <b>10th</b> lines, sparsest near the <b>4th</b> and <b>8th</b>. Both have about the same wavelength (about 4 strips) but (b) is shifted by half a wavelength.</p>
+ 
+
+ <h3 id="f1018">Fig. 10.18 Sound waves: (a) Long wavelength, (b) Short wavelength <span class="pg">p. 194</span></h3>
+ <p><b>Shows:</b> (a) a dot band with <b>C R C R</b> and a density–distance graph with two wide cycles; arrows labelled <b>λ</b> show crest to crest and trough to trough. (b) a dot band with <b>C R C R C R C R C R C R</b> and a graph with six narrow cycles; <b>λ</b> arrows between neighbouring crests and troughs. Axes: Density, Distance.</p>
+ 
+
+ <h3 id="f1019">Fig. 10.19 Graphical representation of a sound wave <span class="pg">p. 195</span></h3>
+ <p><b>Shows:</b> a blue wave on green graph paper about a dashed line. y-axis <b>Density</b>; x-axis <b>Distance (cm)</b> marked <b>0, 1.5, 3.0, 4.5</b>. Read off zoomed image: starts at the average line at 0, crest at about 0.75 cm, back at the average at 1.5 cm, trough at about 2.25 cm, average at <b>3.0 cm</b>, crest at about 3.75 cm. So <b>λ = 3.0 cm</b> (half = 1.5 cm).</p>
+ 
+
+ <h3 id="f1020">Fig. 10.20 Sound waves: (a) Low amplitude, (b) High amplitude <span class="pg">p. 195</span></h3>
+ <p><b>Shows:</b> two panels, each with a dot band labelled <b>C R C R C R</b> and a density–distance graph with three cycles of the same wavelength. (a) the dot band has only mild contrast and the wave is short; (b) the dot band has strong contrast (very dense and very sparse) and the wave is tall. The label <b>Amplitude</b> has two arrows: one to a purple bar from the dashed average line up to a crest, one to a bar down to a trough (both are the amplitude).</p>
+ 
+
+ <h3 id="f1021">Fig. 10.21 Sound energy spreading over a larger area with distance <span class="pg">p. 196</span></h3>
+ <p><b>Shows:</b> a <b>Point source</b> at the left with straight arrows fanning out to the right; a small pink curved patch near the source and a much larger pink curved patch farther away, both catching the same set of arrows.</p>
+ 
+
+ <h3 id="f1022">Fig. 10.22 Graphical representation of a sound wave (Example 10.4) <span class="pg">p. 197</span></h3>
+ <p><b>Shows:</b> a blue wave on green graph paper about a dashed line. y-axis <b>Density</b>; x-axis <b>Distance (m)</b> marked <b>0, 25, 50, 75</b>. Read off zoomed image: rises from the line at 0, crest at about 12.5 m, line at 25 m, trough at about 37.5 m, line at <b>50 m</b>, crest at about 62.5 m, line at 75 m, trough at about 87.5 m, ends at about 100 m. <b>λ = 50 m.</b></p>
+ 
+
+ <h3 id="f1023">Fig. 10.23 Time difference between the sound reaching through air and steel <span class="pg">p. 198</span></h3>
+ <p><b>Shows:</b> a long horizontal steel pipe fence on two posts in grass. At the left a boy in a blue shirt knocks the rail with a spanner; at the right a girl (Gunjan) in a green kurta bends with her ear on the rail.</p>
+ 
+
+ <h3 id="f1024">Fig. 10.24 A schematic diagram of human ear <span class="pg">p. 199</span></h3>
+ <p><b>Shows:</b> a cut-away of the ear: outer ear and ear canal leading to the <b>Ear drum</b>, the tiny middle-ear bones, and the snail-shaped <b>Cochlea</b>, with nerves. <b>Labels:</b> Ear drum, Cochlea.</p>
+ 
+
+ <h3 id="f1025">Fig. 10.25 Schematic representation of the sound produced by (a) a vibrating tuning fork or a person whistling, and (b) a child singing <span class="pg">p. 200</span></h3>
+ <p><b>Shows:</b> (a) a tuning fork beside a graph with a <b>smooth, regular</b> sine wave about a dashed line (one frequency, a tone). (b) a girl singing beside a graph with an <b>irregular, jagged</b> but repeating wave (fundamental plus overtones, a note).</p>
+ 
+
+ <h3 id="f1026">Fig. 10.26 A tabla set <span class="pg">p. 200</span></h3>
+ <p><b>Shows:</b> a pair of tabla drums (the smaller wooden <i>dayan</i> with wooden tuning blocks, and the larger shiny metal <i>bayan</i>) laced with straps, sitting on blue-and-gold ring cushions; each head has a black <i>syaahi</i> in the centre.</p>
+ 
+
+ <h3 id="f1027">Fig. 10.27 Echolocation by bats <span class="pg">p. 202</span></h3>
+ <p><b>Shows:</b> a brown bat flying right with its mouth open; magenta arcs spread out towards a small moth at the far right (<b>Ultrasonic waves sent from the bat</b>); blue arcs come back from the moth towards the bat (<b>Ultrasonic waves reflected from the prey</b>).</p>
+ 
+
+ <h3 id="f1028">Fig. 10.28 Functioning of sonar <span class="pg">p. 203</span></h3>
+ <p><b>Shows:</b> a grey naval warship on the sea surface; yellow arcs travel down through blue water to a submarine near the bottom left (<b>Ultrasonic waves sent from the ship</b>); white dashed arcs come back up to the ship (<b>Ultrasonic waves reflected from the submarine</b>).</p>
+ 
+
+ <h3 id="f1029">Fig. 10.29 A drone <span class="pg">p. 203</span></h3>
+ <p><b>Shows:</b> a white four-rotor drone (quadcopter) with a camera hanging underneath, against a light blue background.</p>
+ 
+
+ <h3 id="f1030">Fig. 10.30 (Revise, Reflect, Refine Q5) <span class="pg">p. 205</span></h3>
+ <p><b>Shows:</b> two density–distance graphs on the same scale. (a) <b>3 cycles</b>, smaller height. (b) <b>6 cycles</b> (half the wavelength), taller. So (a) has the <b>greater wavelength</b> and the <b>smaller amplitude</b>.</p>
+ 
+
+ <h3 id="f1031">Fig. 10.31 (Revise, Reflect, Refine Q6) <span class="pg">p. 205</span></h3>
+ <p><b>Shows:</b> three waves on one density–distance graph, all starting on the dashed line at the left and meeting at the right end: a <b>green</b> wave with <b>4 cycles</b> (largest height), a <b>red</b> wave with <b>3 cycles</b>, and a <b>blue</b> wave with <b>2 cycles</b> (smallest height). Counted on the zoomed image.</p>
+ 
+
+ <h3 id="f1032">Fig. 10.32 (Revise, Reflect, Refine Q13) <span class="pg">p. 206</span></h3>
+ <p><b>Shows:</b> a band of blue dots split by thin vertical lines into six strips, with an arrow labelled <b>8 cm</b> above it. Read off the zoomed image (dot counts): the arrow runs from the centre of one dense region (compression), over a second compression, to the centre of a third. So <b>8 cm = 2 wavelengths</b>, <b>λ = 4 cm</b>.</p>
+ 
+
+ <h3 id="f1033">Fig. 10.33 (Revise, Reflect, Refine Q14) <span class="pg">p. 206</span></h3>
+ <p><b>Shows:</b> two waves on green graph paper; x-axis <b>Distance (cm)</b> marked <b>0, 2.5, 5.0</b>; y-axis Density. Read off zoomed image: wave <b>A</b> (magenta, taller) crosses the average line going up at 0, 2.5 and 5.0 cm, so <b>λ<sub>A</sub> = 2.5 cm</b> (3 cycles shown). Wave <b>B</b> (blue, shorter) crests near 1.25 cm, troughs near 3.75 cm, back at 5.0 cm: <b>λ<sub>B</sub> = 5.0 cm</b>.</p>
+ 
+
+ <h3 id="f1034">Fig. 10.34 (Revise, Reflect, Refine Q15) <span class="pg">p. 206</span></h3>
+ <p><b>Shows:</b> a stone wall (jetty) at the left at the water's edge with a small loudspeaker <b>A</b> fixed on top, in air, and an identical speaker <b>B</b> just below it under water. A tall green cliff with a vertical face rises from the water at the right.</p>
+ 
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/textbook-notes"><small>Previous section</small><b>Textbook Notes and Questions</b></a><a class="right" href="/cbse/class-9/science/sound-waves-characteristics-and-applications/formulas-and-numericals"><small>Next section</small><b>Formulas, Units and Numericals</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

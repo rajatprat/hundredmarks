@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCERT Questions and Answers | Class 9 Science Ch 10 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn ncert questions and answers in Class 9 Science Chapter 10 (Sound Waves: Characteristics and Applications). Study worked answers to textbook questions, with…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications/ncert-solutions"><meta property="og:type" content="article"><meta property="og:title" content="NCERT Questions and Answers | Class 9 Science Ch 10 | hundredmarks"><meta property="og:description" content="Learn ncert questions and answers in Class 9 Science Chapter 10 (Sound Waves: Characteristics and Applications). Study worked answers to textbook questions, with…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications/ncert-solutions"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="NCERT Questions and Answers | Class 9 Science Ch 10 | hundredmarks"><meta name="twitter:description" content="Learn ncert questions and answers in Class 9 Science Chapter 10 (Sound Waves: Characteristics and Applications). Study worked answers to textbook questions, with…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"NCERT Questions and Answers","headline":"NCERT Questions and Answers","description":"Learn ncert questions and answers in Class 9 Science Chapter 10 (Sound Waves: Characteristics and Applications). Study worked answers to textbook questions, with…","url":"https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications/ncert-solutions","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Sound Waves: Characteristics and Applications","url":"https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications"},"teaches":["NCERT Questions and Answers"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Sound Waves: Characteristics and Applications","item":"https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications"},{"@type":"ListItem","position":6,"name":"NCERT Questions and Answers","item":"https://hundredmarks.com/cbse/class-9/science/sound-waves-characteristics-and-applications/ncert-solutions"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/sound-waves-characteristics-and-applications/ncert-solutions"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></h2><ol><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter overview</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/introduction">Introduction</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/activity-10-1-let-us-explore">Activity 10.1: Let us explore</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/activity-10-2-let-us-explore">Activity 10.2: Let us explore</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/propagation-of-sound-pp-186-187">Propagation of Sound pp. 186, 187</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/sound-needs-a-medium-to-propagate">Sound needs a medium to propagate</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/sound-waves">Sound Waves</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/energy-of-sound-waves-pp-191-192">Energy of Sound Waves pp. 191, 192</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/graphical-representation-of-a-sound-wave-pp-192-193">Graphical Representation of a Sound Wave pp. 192, 193</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/characteristics-of-a-sound-wave-10-6-1-wavelength-frequency-and-time-period-pp-194-195">Characteristics of a Sound Wave · 10.6.1 Wavelength, frequency and time period pp. 194, 195</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/amplitude-and-intensity-of-the-sound-waves-pp-195-196">Amplitude and intensity of the sound waves pp. 195, 196</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/speed-of-sound-pp-196-197">Speed of Sound pp. 196, 197</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/human-perception-of-sound-pp-198-199">Human perception of sound pp. 198, 199</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/echo">Echo</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/reverberation">Reverberation</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/ultrasonic-and-infrasonic-waves-and-their-applications">Ultrasonic and Infrasonic Waves, and their Applications</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/echolocation-pp-202-203">Echolocation pp. 202, 203</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/sound-waves-characteristics-and-applications/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 10</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Sound Waves: Characteristics and Applications</a> / <a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/ncert-solutions">NCERT Questions and Answers</a></div><h1>NCERT Questions and Answers</h1><p class="sub">Class 9 Science · Section 21 of 23 · about 16 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="exam">
+ 
+
+ <h3>NCERT in-text questions: answers</h3>
+ <details><summary>Which form of energy gets converted to sound energy? How is sound produced and how does it reach our ears? (p. 184)</summary><p>The <b>mechanical energy</b> (kinetic and potential energy) of a vibrating object becomes sound energy. Sound is produced by <b>vibrations</b> and reaches our ears as a <b>longitudinal wave</b> of compressions and rarefactions through a <b>medium</b> such as air.</p></details>
+ <details><summary>Activity 10.1: Do you hear any sound? Is it vibrating? Do you still hear the sound (after it stops)? Does the sound change with tension? Is it as loud without the box? (p. 185)</summary><p>Yes; yes, it vibrates; no sound once vibration stops; yes, tighter band gives a higher (shriller) sound, looser band a lower sound; sound is still produced between the fingers but it is <b>much softer</b>, because the box was also vibrating and strengthening the sound.</p></details>
+ <details><summary>Activity 10.2: Do you hear a sound? Do you see waves forming on the water? Do you hear the sound in different orientations? (p. 186)</summary><p>Yes; yes, ripples and splashes form because the prongs vibrate; yes, in every orientation, because sound spreads in many directions.</p></details>
+ <details><summary>Activity 10.3: Are you able to hear the sound through the table? (p. 187)</summary><p>Yes, and more clearly than through air: sound travels through solids.</p></details>
+ <details><summary>Activity 10.4: Do you again hear the sound produced? If sound did not travel through liquids, would you have heard this sound? (p. 187)</summary><p>Yes, we hear it. No: we heard it only because sound travelled through the water (and then air) to us.</p></details>
+ <details><summary>Would you hear sound in vacuum? (p. 187)</summary><p>No. The bell jar experiment shows sound needs a medium; in a near vacuum almost no sound is heard although the bell is seen ringing.</p></details>
+ <details><summary>Activity 10.5: Do you observe a disturbance moving towards your friend? Are a series of disturbances produced? Do they move across the slinky? Does the mark move back and forth parallel to the disturbance? (p. 188)</summary><p>Yes to all: a compressed region (turns close together) followed by a stretched region (turns spread out) moves along the slinky. The marked turn only moves back and forth about its position, parallel to the direction of the disturbance; it does not travel along.</p></details>
+ <details><summary>If there is no medium (i.e., no particles), is the propagation of sound waves possible? (p. 190)</summary><p>No. Sound is a mechanical wave; it needs particles that can collide and pass on the disturbance.</p></details>
+ <details><summary>Activity 10.6: Does the sound have any effect on the grains? Why does this happen, though the source is not touching the sheet? (pp. 191, 192)</summary><p>Yes, the grains move or jump, and jump higher for louder sound. Sound travels through air, reaches the sheet and makes it vibrate; the vibrating sheet moves the grains. This shows sound carries energy.</p></details>
+ <details><summary>Activity 10.7: Do you observe any pattern? (p. 194)</summary><p>Yes. Frequency is lowest for 'Sa' and increases note by note; the ratios to Sa are roughly fixed simple fractions (about 1, 1.1, 1.25, 1.33, 1.5, 1.67, 1.9) and the upper Sa is double the lower Sa.</p></details>
+ <details><summary>Activity 10.8: Describe how the sound changes from 100 Hz to 1000 Hz; reduce from 50 Hz to about 20 Hz. (p. 198)</summary><p>As frequency rises, the pitch rises and the sound becomes shriller. Going down from 50 Hz the sound becomes a deep hum and fades near 20 Hz, the lower limit of human hearing.</p></details>
+ <details><summary>Can humans hear all sounds? (p. 199)</summary><p>No. Only 20 Hz to 20 kHz (varies from person to person and shrinks with age). Infrasound and ultrasound cannot be heard by humans.</p></details>
+
+ <h3 id="pp1">Pause and Ponder: answers</h3>
+ <details><summary>1. Explore various ways of producing sound. (p. 186)</summary><p>Plucking (sitar, guitar, rubber band), bowing (violin, sarangi), striking (tabla, bell, taal, tuning fork), blowing (bansuri, shehnai, whistle, conch), rubbing (crickets, a wet finger on a glass rim), shaking (rattle, ghungroo), and vocal cords (speaking, singing). In each, something vibrates.</p></details>
+ <details><summary>2. Make a list of different types of musical instruments and identify their vibrating parts which produce sound. (p. 186)</summary>
+  <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Type</th><th>Examples</th><th>Vibrating part</th></tr></thead><tbody>
+   <tr><td>String</td><td>Sitar, veena, tanpura, violin, ektara, sarangi</td><td>Stretched strings (and the wooden body/gourd)</td></tr>
+   <tr><td>Wind</td><td>Bansuri, shehnai, nadaswaram, harmonium</td><td>Air column (reeds in shehnai, harmonium)</td></tr>
+   <tr><td>Membrane (drums)</td><td>Tabla, mridangam, dholak, damru</td><td>Stretched membrane (and air inside)</td></tr>
+   <tr><td>Solid (metal, wood)</td><td>Taal/manjira, ghatam, jal tarang, bells, xylophone</td><td>The solid body (or bowls with water)</td></tr>
+  </tbody></table></div></div></details>
+ <details><summary>3. Assertion (A): We cannot hear the sound of a bell ringing in a closed jar after most of the air is pumped out. Reason (R): Sound requires a medium to travel. Choose the correct statement: (i) Both A and R are true, but R is not the correct explanation of A. (ii) Both A and R are true, and R is the correct explanation of A. (iii) A is true, but R is false. (iv) A is false, but R is true. (p. 188)</summary><p><b>(ii)</b>. Both true; with the air removed there is no medium to carry the sound, which is exactly why it is not heard.</p></details>
+ <details><summary>4. Assertion (A): Compressions and rarefactions move through the medium. Reason (R): Individual particles of the medium continuously move forward with the wave. Choose the correct statement: (i) Both A and R are true, but R is not the correct explanation of A. (ii) Both A and R are true, and R is the correct explanation of A. (iii) A is true, but R is false. (iv) A is false, but R is true. (p. 191)</summary><p><b>(iii)</b>. The compressions and rarefactions travel, but particles only oscillate about their mean positions; they do not move forward with the wave.</p></details>
+ <details><summary>5. When sound travels from a tuning fork to your ear, which of the following actually reaches your ear? (i) Air particles near the tuning fork (ii) Energy carried by sound waves (iii) The tuning fork material (iv) A continuous stream of compressed air (p. 192)</summary><p><b>(ii) Energy carried by sound waves.</b> The particles near the fork stay near the fork.</p></details>
+ <details><summary>6. The variation of density of the medium for two sound waves is shown in Fig. 10.17 (a) and (b). Label compression and rarefaction by C and R on it. In the graph given in Fig. 10.17 (c) and (d), label the axes and draw the curves corresponding to Fig. 10.17 (a) and (b). (p. 193)</summary><ul><li>Label dense regions <b>C</b> and sparse regions <b>R</b>. (a): C at the left edge, near the 4th and 8th vertical lines; R near the 2nd, 6th and 10th lines. (b): R at the left edge, C near the 2nd, 6th and 10th lines, R near the 4th and 8th.</li><li>Label the y-axis <b>Density</b> and the x-axis <b>Distance</b>; the dashed line is the average density.</li><li>(c): draw a smooth wave that is a <b>crest</b> under every C and a <b>trough</b> under every R (it starts at a crest at the left). (d): it starts low (near a trough), rises to crests under the C's of (b). Both waves have the same wavelength (about 4 strips); (d) is shifted half a wavelength from (c).</li></ul></details>
+ <details><summary>7. Conduct Activity 10.1 once again with a thick rubber band and then with a thin rubber band. Does the thin rubber band vibrate faster than the thick rubber band? If yes, how do the frequency and time period of the sound produced by the thin rubber band differ from that of the thick rubber band? (p. 195)</summary><p>Yes (for the same stretch and length). The thin band has a <b>higher frequency</b> (higher pitch) and therefore a <b>shorter time period</b>, since T = 1/<span class="nu">ν</span>. The thick band gives a lower frequency and longer time period.</p></details>
+ <details><summary>8. If the frequency of a sound wave produced by an oscillating piston of a long tube filled with air is 20 Hz, then how many oscillations does the piston complete per minute? (p. 195)</summary><p>20 oscillations per second × 60 s = <b>1200 oscillations</b> per minute.</p></details>
+ <details><summary>9. For the sound wave represented by the graph shown in Fig. 10.19, what is half of its wavelength? (p. 195)</summary><p>The curve crosses the average line going up at 0 and again at 3.0 cm, so λ = 3.0 cm. Half the wavelength = <b>1.5 cm</b> (the distance from a crest to the next trough).</p></details>
+ <details><summary>10. Table 10.1 shows the speed of sound in a few media at atmospheric pressure. Compare the speeds in different media by finding the ratio of (i) the speed of sound in water with respect to the speed in the air. (ii) the speed of sound in steel with respect to the speed in the water. (p. 197)</summary><p>(i) 1500 ÷ 340 = <b>75 : 17 ≈ 4.4</b>. (ii) 5000 ÷ 1500 = <b>10 : 3 ≈ 3.3</b>. Sound is about 4.4 times faster in water than in air, and about 3.3 times faster in steel than in water.</p></details>
+ <details><summary>11. Two friends are standing along a steel fence at a distance of 340 m from each other (Fig. 10.23). Gunjan places her ear over the fence and her friend knocks the fence with a metal object. Using the values of the speed of sound in steel and air given in Table 10.1, calculate the time difference between the sound that reached Gunjan through the air and the steel. Would it have been possible for her to distinguish between the two sounds? (The time interval between two sounds must be at least 0.1 s to be heard separately.) (p. 198)</summary><div class="calc eq">Through air:   t = 340 m ÷ 340 m s⁻¹ = 1 s
+Through steel: t = 340 m ÷ 5000 m s⁻¹ = 0.068 s
+Difference    = 1 − 0.068 = 0.932 s ≈ 0.93 s</div><p>0.93 s is more than 0.1 s, so <b>yes</b>, she hears two separate sounds: first through the steel, then through the air.</p></details>
+ <details><summary>12. An experiment is being set up that requires echoes to arrive at least 0.2 s after the emission of sound. What minimum distance should a reflecting surface be placed at? Assume the speed of sound to be 343 m s<sup>−1</sup>. (p. 201)</summary><div class="calc eq">d = (v × t) ÷ 2 = (343 m s⁻¹ × 0.2 s) ÷ 2 = 68.6 ÷ 2 = 34.3 m</div></details>
+ <details><summary>13. Sound travels much farther in water than light, and thus, is used for various underwater applications. A sonar signal sent to find the depth of ocean takes 4 s to return. What is the depth of the ocean at that location if the speed of sound in seawater is 1500 m s<sup>−1</sup>? (p. 203)</summary><div class="calc eq">depth = (1500 m s⁻¹ × 4 s) ÷ 2 = 3000 m = 3 km</div></details>
+
+ <h3 id="rrr">Revise, Reflect, Refine: model answers</h3>
+ <details><summary>1. Which observation best supports the idea that sound is a mechanical wave? (i) Sound shows reflection (ii) Sound needs a medium to propagate (iii) Sound has frequency (iv) Sound carries energy (p. 204)</summary><p><b>(ii)</b>. A mechanical wave is one that needs a material medium. Light also reflects, has frequency and carries energy, so (i), (iii), (iv) do not single out mechanical waves.</p></details>
+ <details><summary>2. For a sound wave propagating in a medium, increasing its frequency will increase its (i) wavelength (ii) speed (iii) number of compressions per second (iv) time period (p. 204)</summary><p><b>(iii)</b>. Frequency is the number of oscillations (compressions passing a point) per second. Speed stays the same (set by the medium); wavelength and time period decrease.</p></details>
+ <details><summary>3. If 20 compressions pass a point in 4 seconds, the frequency is (i) 80 Hz (ii) 5 Hz (iii) 10 Hz (iv) 0.2 Hz (p. 205)</summary><p><b>(ii) 5 Hz</b> (20 ÷ 4). (0.2 Hz would be 4 ÷ 20, the time period in seconds mistaken for frequency.)</p></details>
+ <details><summary>4. In a room, the reflected sound reaches the ear 0.05 s after its production. Will it produce an echo or reverberation? Justify your answer. (p. 205)</summary><p><b>Reverberation.</b> To hear an echo the reflected sound must arrive at least 0.1 s after the original. At 0.05 s the brain cannot separate it; it merges with the original and with other reflections, making the sound persist. (The reflector is only 340 × 0.05 ÷ 2 = 8.5 m away, less than 17 m.) See <a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/common-mistakes#w-rev">Watch out</a> for the 0.05 s boundary.</p></details>
+ <details><summary>5. Graphs representing two sound waves are given in Fig. 10.30. If the scales on the X and Y axes of the two graphs are the same, which of the two sound waves has (i) greater wavelength, and (ii) smaller amplitude? (p. 205)</summary><p>(i) <b>(a)</b>: it has 3 cycles in the same distance where (b) has 6, so its wavelength is double. (ii) <b>(a)</b>: its crests are lower above the average line.</p></details>
+ <details><summary>6. The sound waves emitted by three sources A, B and C are represented in Fig. 10.31. If the frequency of A is maximum and C is minimum, identify the corresponding curves, and mark A, B and C on them. (p. 205)</summary><p>In the same medium all have the same speed, so highest frequency = shortest wavelength = most cycles. <b>A = green</b> (4 cycles), <b>B = red</b> (3 cycles), <b>C = blue</b> (2 cycles).</p></details>
+ <details><summary>7. Draw a graph to represent a sound wave for which the density amplitude is 3 units and wavelength is 4 cm. (p. 205)</summary><div class="sk"><svg viewBox="0 0 520 220" role="img" aria-label="Graph of density against distance in centimetres from 0 to 12: a wave about a dashed average line, rising 3 units above it at 1, 5 and 9 cm and falling 3 units below at 3, 7 and 11 cm">
+   <line x1="50" y1="190" x2="500" y2="190" stroke="currentColor" /><line x1="50" y1="190" x2="50" y2="10" stroke="currentColor" />
+   <line x1="50" y1="100" x2="500" y2="100" stroke="#7d8691" stroke-dasharray="6 5" />
+   <path d="M50 100 C68 40,104 40,122 100 S176 160,194 100 S248 40,266 100 S320 160,338 100 S392 40,410 100 S464 160,482 100" fill="none" stroke="#2f74d0" stroke-width="3" />
+   <g font-family="Source Sans 3,sans-serif" font-size="12" fill="currentColor"><text x="46" y="206">0</text><text x="117" y="206">2</text><text x="189" y="206">4</text><text x="261" y="206">6</text><text x="333" y="206">8</text><text x="402" y="206">10</text><text x="474" y="206">12</text><text x="410" y="182">Distance (cm)</text><text x="4" y="14">Density</text><text x="20" y="58">+3</text><text x="20" y="104">avg</text><text x="22" y="148">−3</text></g>
+   <g stroke="#7d8691" stroke-dasharray="2 3"><line x1="50" y1="55" x2="500" y2="55" /><line x1="50" y1="145" x2="500" y2="145" /></g>
+   <g stroke="#2c9a55" stroke-width="2"><line x1="86" y1="30" x2="230" y2="30" /><line x1="86" y1="24" x2="86" y2="36" /><line x1="230" y1="24" x2="230" y2="36" /></g><text x="148" y="24" fill="#2c9a55" font-family="Lexend,sans-serif" font-size="14">λ = 4 cm</text>
+  </svg></div><p>Axes: Density (y), Distance in cm (x). Draw a dashed average line; mark +3 and −3 units. Crests 3 units above at 1, 5, 9 cm; troughs 3 units below at 3, 7, 11 cm; crosses the line at 0, 2, 4, 6 … cm. Crest to crest = 4 cm.</p></details>
+ <details><summary>8. In a movie, while showing the explosion of a spacecraft in space, a flash of light is shown along with sound at the same time. What are the errors in this depiction? (p. 205)</summary><ul><li>Space is a near vacuum, so <b>no sound</b> of the explosion could reach anyone: sound needs a medium.</li><li>Even where there is a medium (air), light travels far faster than sound, so the flash would be seen <b>before</b> the sound is heard, not at the same time (like lightning and thunder).</li></ul></details>
+ <details><summary>9. A source produces a sound wave of wavelength 3.44 m. If the wave travels with a speed of 344 m s<sup>−1</sup> find its time period. (p. 205)</summary><div class="calc eq"><span class="nu">ν</span> = v ÷ λ = 344 ÷ 3.44 = 100 Hz
+T = 1 ÷ <span class="nu">ν</span> = 0.01 s     (or directly T = λ ÷ v = 3.44 ÷ 344 = 0.01 s)</div></details>
+ <details><summary>10. A ship searching for a sunken ship sent a sonar signal and detected an echo after 5 s. If ultrasonic wave travels at 1525 m s<sup>−1</sup> in seawater, approximately how far down in the ocean is the wreckage of the sunken ship located? (p. 205)</summary><div class="calc eq">d = (1525 m s⁻¹ × 5 s) ÷ 2 = 7625 ÷ 2 = 3812.5 m ≈ 3.8 km</div></details>
+ <details><summary>11. A vehicle is fitted with an ultrasonic distance sensor as part of parking assistance system which provides echolocation, while the driver is reversing the vehicle. It emits ultrasonic wave (about 40 kHz) which is reflected by the obstacle. When the warning beep starts sounding at a distance of 1.2 m from the obstacle, how much time is taken by ultrasonic wave to travel to the obstacle and come back? Assume the speed of ultrasonic wave in air to be 345 m s<sup>−1</sup>. (p. 205)</summary><div class="calc eq">t = 2d ÷ v = (2 × 1.2 m) ÷ 345 m s⁻¹ = 2.4 ÷ 345 ≈ 0.00696 s ≈ 0.007 s (about 7 ms)</div><p>(The 40 kHz is not needed for the time; it just tells you the wave is ultrasonic. Its wavelength would be 345 ÷ 40000 ≈ 8.6 mm.)</p></details>
+ <details><summary>12. The speed of sound in air is about 331 m s<sup>−1</sup> at 0 ºC and nearly 344 m s<sup>−1</sup> at 22 ºC. Roughly how much extra time will the sound of thunder take to travel a distance of 1720 m, if the air temperature changes from 22 ºC to 0 ºC? Assume that all other conditions remain unchanged. (p. 206)</summary><div class="calc eq">At 22 °C: t = 1720 ÷ 344 = 5.00 s
+At 0 °C:  t = 1720 ÷ 331 ≈ 5.20 s
+Extra time ≈ 5.20 − 5.00 = 0.2 s</div></details>
+ <details><summary>13. The variation of density of medium for a sound wave propagating with a speed of 340 m s<sup>−1</sup> is shown in Fig. 10.32. Calculate the wavelength and frequency of the sound wave. (p. 206)</summary><div class="calc eq">8 cm covers 2 wavelengths (compression to compression twice), so
+λ = 8 cm ÷ 2 = 4 cm = 0.04 m
+<span class="nu">ν</span> = v ÷ λ = 340 ÷ 0.04 = 8500 Hz (8.5 kHz)</div></details>
+ <details><summary>14. The graphical representation of two sound waves A and B propagating at the same speed of 345 m s<sup>−1</sup> is shown in Fig. 10.33. What is the wavelength of each of them? Also, calculate their frequencies. (p. 206)</summary><div class="calc eq">A: one cycle every 2.5 cm → λA = 2.5 cm = 0.025 m
+   <span class="nu">ν</span>A = 345 ÷ 0.025 = 13800 Hz (13.8 kHz)
+B: one cycle in 5.0 cm   → λB = 5.0 cm = 0.05 m
+   <span class="nu">ν</span>B = 345 ÷ 0.05 = 6900 Hz (6.9 kHz)</div><p>Check: A has half the wavelength, so double the frequency.</p></details>
+ <details><summary>15. Two identical sound sources are placed at A and B, one in air and one submerged in water (Fig. 10.34). Both produce sounds at the same time, which travel horizontally to the vertical side of the cliff and come back. If the time taken by the sound to return to A is 4.5 times than that of B, what is the ratio between the speeds of sound in air and water? (p. 206)</summary><div class="calc eq">Same distance 2d for both:  v_air = 2d ÷ t_A,  v_water = 2d ÷ t_B
+v_air : v_water = t_B : t_A = 1 : 4.5 = 2 : 9</div><p>Sound is 4.5 times faster in water (A, in air, is the slower one). This matches Table 10.1 roughly (340 : 1500 ≈ 1 : 4.4).</p></details>
+
+ 
+ 
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications/common-mistakes"><small>Previous section</small><b>Common Mistakes and Points to Remember</b></a><a class="right" href="/cbse/class-9/science/sound-waves-characteristics-and-applications/quick-revision"><small>Next section</small><b>Quick Revision</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

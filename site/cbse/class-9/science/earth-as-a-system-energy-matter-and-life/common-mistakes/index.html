@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common Mistakes and Points to Remember | Class 9 Science Ch 13 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn common mistakes and points to remember in Class 9 Science Chapter 13 (Earth as a System: Energy, Matter, and Life). Clear notes, examples and links to earth…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/common-mistakes"><meta property="og:type" content="article"><meta property="og:title" content="Common Mistakes and Points to Remember | Class 9 Science Ch 13 | hundredmarks"><meta property="og:description" content="Learn common mistakes and points to remember in Class 9 Science Chapter 13 (Earth as a System: Energy, Matter, and Life). Clear notes, examples and links to earth…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/common-mistakes"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Common Mistakes and Points to Remember | Class 9 Science Ch 13 | hundredmarks"><meta name="twitter:description" content="Learn common mistakes and points to remember in Class 9 Science Chapter 13 (Earth as a System: Energy, Matter, and Life). Clear notes, examples and links to earth…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"Common Mistakes and Points to Remember","headline":"Common Mistakes and Points to Remember","description":"Learn common mistakes and points to remember in Class 9 Science Chapter 13 (Earth as a System: Energy, Matter, and Life). Clear notes, examples and links to earth…","url":"https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/common-mistakes","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Earth as a System: Energy, Matter, and Life","url":"https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life"},"teaches":["Common Mistakes and Points to Remember"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Earth as a System: Energy, Matter, and Life","item":"https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life"},{"@type":"ListItem","position":6,"name":"Common Mistakes and Points to Remember","item":"https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/common-mistakes"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/common-mistakes"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></h2><ol><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter overview</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/introduction-pp-252-253">Introduction pp. 252, 253</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/uneven-heating-of-the-earth">Uneven Heating of the Earth</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/interaction-of-solar-radiation-on-the-earth-s-surface-pp-256-257">Interaction of solar radiation on the Earth's surface pp. 256, 257</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/latitude-and-earth-s-shape">Latitude and Earth's shape</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/role-of-the-atmosphere">Role of the atmosphere</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/local-winds">Local winds</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/planetary-winds">Planetary winds</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ocean-currents-pp-260-261">Ocean currents pp. 260, 261</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/biogeochemical-cycles">Biogeochemical Cycles</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/water-cycle">Water cycle</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/carbon-cycle-pp-262-263">Carbon cycle pp. 262, 263</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/nitrogen-cycle">Nitrogen cycle</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/oxygen-cycle-pp-264-265">Oxygen cycle pp. 264, 265</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/human-impact-on-earth-s-processes-pp-265-266">Human Impact on Earth's Processes pp. 265, 266</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ready-for-new-horizons-end-of-the-book">Ready for New Horizons? (end of the book)</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 13</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Earth as a System: Energy, Matter, and Life</a> / <a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/common-mistakes">Common Mistakes and Points to Remember</a></div><h1>Common Mistakes and Points to Remember</h1><p class="sub">Class 9 Science · Section 19 of 22 · about 5 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="watch">
+ 
+ <div class="box warn"><b>NCERT errors and unclear points (each checked on the zoomed page image and re-checked)</b>
+ <ol>
+  <li id="w-energy"><b>p. 262 (13.3) and p. 266 (At a Glance): "cyclic movement of matter and energy" / "Matter and energy are continuously cycled".</b> Wrong in principle: <b>matter cycles, energy flows</b>. Energy enters ecosystems as sunlight and leaves as heat; it is <b>not reused</b>. NCERT's own Mission LiFE box (p. 266) says it correctly: "the <b>flow of energy</b> and the <b>cycling of matter</b>". Write: "A biogeochemical cycle is the cyclic movement of <b>chemical elements (matter)</b> between the biotic and abiotic components."</li>
+  <li id="w-carbon"><b>p. 263, Threads of Curiosity: "Out of the total quantity of global carbon, 71% carbon is found in oceans … the atmosphere holds about 1%".</b> Misleading. By far most of the Earth's carbon is locked in <b>rocks</b> (limestone, other carbonates, fossil fuels). The 71% and 1% figures (old NCERT Class XII numbers) refer only to the <b>exchangeable (active) carbon</b> in oceans, air, soil and living things. Write "of the <b>circulating</b> carbon".</li>
+  <li id="w-nfix"><b>p. 264, Ready to Go Beyond: "Today most of the nitrogen is fixed artificially via the Haber-Bosch process".</b> Overstated. Industrial fixation (about 120–150 million tonnes N a year) is now <b>about equal to or larger than natural fixation on land</b>, but adding ocean nitrogen fixation, <b>biological fixation is still larger worldwide</b>. "More than half the nitrogen atoms in the human body" is also a popular estimate (often quoted as "about half"). Follow NCERT in exams if asked directly.</li>
+  <li id="w-light"><b>p. 264: "Lightning also contributes to the fixation of nitrogen oxides."</b> Lightning fixes <b>nitrogen</b> (N<sub>2</sub>) <b>into</b> nitrogen oxides; it does not "fix nitrogen oxides". The Ready to Go Beyond box on the same page words it correctly.</li>
+  <li id="w-co2"><b>p. 263: "raised atmospheric CO<sub>2</sub> by about 35% since 1960 … (315 ppm to 420 ppm)".</b> 315 → 420 is a rise of <b>33%</b>, not 35%. 35% matches the graph's 2025 value (about 425–430 ppm). Minor; quote "about one third (33–35%)".</li>
+  <li id="w-f139b"><b>p. 260, Fig. 13.9 (b): "Ascending air" labels at the top and bottom.</b> They sit beside the polar loops, near the poles, but air <b>rises at about 60°</b> (sub-polar low) and <b>sinks at the poles</b> (polar high, as the text says). Read those two labels as belonging to the <b>60° N and 60° S</b> belts.</li>
+  <li id="w-ram"><b>p. 258, Meet a Scientist: K.R. Ramanathan "climbed to an altitude of 18,000 feet in the Himalayas in 1934 … Later on, he led early monsoon forecasting efforts".</b> <span class="check">Textbook detail: confirm with your teacher</span> We could not confirm the 1934 Himalayan climb or the monsoon-forecasting role in standard biographies (they describe his ozone work at IMD, the Indian Dobson ozone stations, and his directorship of PRL Ahmedabad from 1948). Learn NCERT's version for exams; treat the details as NCERT's claim.</li>
+  <li id="w-eutro"><b>p. 265: algal blooms "that deplete oxygen and kill fish".</b> Simplified. The algae make oxygen by day; the oxygen is used up mainly when the algae <b>die and bacteria decompose them</b> (and at night). Full answer: nutrients → algal bloom → algae die → decomposers use up dissolved oxygen → fish die.</li>
+  <li id="w-sink"><b>p. 265: "Burning of fossil fuels and deforestation saturate natural carbon sinks".</b> Fossil fuel CO<sub>2</sub> can overload (saturate) sinks, but deforestation <b>removes</b> a sink (and releases stored carbon). Better: "add more CO<sub>2</sub> than natural sinks can absorb, and deforestation destroys sinks".</li>
+  <li id="w-mud"><b>p. 257: traditional mud and wooden houses stay cool "due to less re-radiation".</b> Incomplete. The main reasons are that thick mud and wood are <b>poor conductors</b> of heat and the thick walls <b>delay</b> heat entering the room (plus shading and ventilation). Concrete conducts and stores more heat and releases it into the rooms at night.</li>
+  <li id="w-f137"><b>p. 258, Fig. 13.7: not to scale.</b> Mount Everest (8.8 km) is drawn reaching only about a third of the way to the 12 km line, and the mesosphere, thermosphere and exosphere have no heights. <span class="extra">Beyond NCERT</span> Mesosphere ~50–80/85 km, thermosphere ~85–600 km, exosphere above that.</li>
+  <li id="w-solc"><b>p. 254: solar constant "approximately 1.4 kW m<sup>−2</sup>".</b> Fine as a rounded value; the measured value is about <b>1.361 kW m<sup>−2</sup></b> (≈ 1360 J s<sup>−1</sup> m<sup>−2</sup>). Use 1.4 in NCERT questions.</li>
+  <li id="w-f1310a"><b>p. 261, Fig. 13.10 (a):</b> the southern edge of the South Atlantic gyre is coloured <b>red (warm)</b>; in reality the South Atlantic Current there is cool. Schematic only; the gyre directions (clockwise north, anticlockwise south) are correct.</li>
+  <li id="w-typo"><b>Language slips:</b> "warmer Arabian Sea water <b>lead</b>" (leads), p. 253; "Nearly<b>,</b> all weather phenomena", p. 258; "the start of the region<b>,</b> we call the outer space", p. 258; "Uneven heating … <b>create</b> belts" (creates), p. 260; "<b>Nothern</b> Hemisphere" (Northern), p. 260; "transports these nutrients to oceans, and <b>support</b> marine life", p. 262; "About 21% of the atmosphere <b>consist</b>" (consists), p. 264; "Organisms … use oxygen … and <b>releases</b> CO<sub>2</sub>" (release), p. 265; "break the organic matter" (break down), p. 264; "Interaction of solar radiation <b>on</b>" (with), heading 13.1.1.</li>
+ </ol>
+ </div>
+ <div class="box warn"><b>Exam traps</b>
+  <ul>
+   <li><b>Ice and snow</b> = cryosphere, not hydrosphere.</li>
+   <li><b>Higher frequency = shorter wavelength = higher energy</b> (gamma, X-rays). Radio waves are the opposite.</li>
+   <li><b>Solar constant</b> is measured at the <b>top of the atmosphere</b>; <b>insolation</b> is what reaches the <b>surface</b>.</li>
+   <li><b>High albedo = cooler</b> (reflects more). Snow has the highest albedo in Table 13.1.</li>
+   <li><b>Troposphere</b>: temperature <b>falls</b> with height; <b>stratosphere</b>: temperature <b>rises</b> with height (ozone absorbs UV).</li>
+   <li><b>Valley breeze = day, up the slope; mountain breeze = night, down the slope.</b></li>
+   <li>Deflection: <b>right in the north, left in the south</b>; gyres: <b>clockwise north, anticlockwise south</b>.</li>
+   <li><i>Nitrosomonas</i>: ammonia → <b>nitrite</b>; <i>Nitrobacter</i>: nitrite → <b>nitrate</b>; <i>Pseudomonas</i>: denitrification.</li>
+   <li>Montreal Protocol = <b>ozone (CFCs)</b>, successful. Kyoto Protocol and Paris Agreement = <b>CO<sub>2</sub></b>, less successful.</li>
+   <li><b>Ground-level ozone is a pollutant</b>; stratospheric ozone is protective.</li>
+  </ul>
+ </div>
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/formulas-and-numericals"><small>Previous section</small><b>Formulas, Units and Numericals</b></a><a class="right" href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ncert-solutions"><small>Next section</small><b>NCERT Questions and Answers</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagrams and Visual Guide | Class 9 Social Science P2 Ch 2 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn diagrams and visual guide in Class 9 Social Science Part 2 Chapter 2 (Life on Earth). Clear notes, examples and links to life on earth activities and…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/social-science/part-2/life-on-earth/diagrams"><meta property="og:type" content="article"><meta property="og:title" content="Diagrams and Visual Guide | Class 9 Social Science P2 Ch 2 | hundredmarks"><meta property="og:description" content="Learn diagrams and visual guide in Class 9 Social Science Part 2 Chapter 2 (Life on Earth). Clear notes, examples and links to life on earth activities and…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/social-science/part-2/life-on-earth/diagrams"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Diagrams and Visual Guide | Class 9 Social Science P2 Ch 2 | hundredmarks"><meta name="twitter:description" content="Learn diagrams and visual guide in Class 9 Social Science Part 2 Chapter 2 (Life on Earth). Clear notes, examples and links to life on earth activities and…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"Diagrams and Visual Guide","headline":"Diagrams and Visual Guide","description":"Learn diagrams and visual guide in Class 9 Social Science Part 2 Chapter 2 (Life on Earth). Clear notes, examples and links to life on earth activities and…","url":"https://hundredmarks.com/cbse/class-9/social-science/part-2/life-on-earth/diagrams","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Social Science: Life on Earth","url":"https://hundredmarks.com/cbse/class-9/social-science/part-2/life-on-earth"},"teaches":["Diagrams and Visual Guide"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Social Science","item":"https://hundredmarks.com/cbse/class-9/social-science"},{"@type":"ListItem","position":5,"name":"Part 2","item":"https://hundredmarks.com/cbse/class-9/social-science/part-2"},{"@type":"ListItem","position":6,"name":"Life on Earth","item":"https://hundredmarks.com/cbse/class-9/social-science/part-2/life-on-earth"},{"@type":"ListItem","position":7,"name":"Diagrams and Visual Guide","item":"https://hundredmarks.com/cbse/class-9/social-science/part-2/life-on-earth/diagrams"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/social-science/part-2/life-on-earth/diagrams"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/social-science/part-2/life-on-earth">Part 2 · Chapter 2 · Life on Earth</a></h2><ol><li><a href="/cbse/class-9/social-science/part-2/life-on-earth">Chapter overview</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/the-big-questions">The Big Questions</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/what-is-a-biome">What is a biome?</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/terrestrial-biomes">Terrestrial Biomes</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/biome-pyramid">Biome Pyramid</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/maintaining-ecological-balance-and-biodiversity-biodiversity">Maintaining Ecological Balance and Biodiversity: Biodiversity</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/forest-ecotourism">Forest Ecotourism</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/forests-and-livelihoods">Forests and Livelihoods</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/forest-dwellers">Forest Dwellers</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/geographical-indication-gi">Geographical Indication (GI)</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/challenges-faced-by-people-living-in-forests">Challenges Faced by People Living in Forests</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/government-efforts-to-support-forest-dwellers">Government Efforts to Support Forest Dwellers</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/ecological-commons-shared-resources">Ecological Commons: Shared Resources</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/before-we-move-on">Before we move on…</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/textbook-notes">Textbook Notes and Questions</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/social-science/part-2/life-on-earth/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/key-facts">Key Terms, Dates and People</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/map-work">Map Work</a></li><li><a href="/cbse/class-9/social-science/part-2/life-on-earth/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/social-science/part-1/understanding-social-science">Part 1 · Chapter 1 · Understanding Social Science</a></li><li><a href="/cbse/class-9/social-science/part-1/shaping-of-the-earth-s-surface">Part 1 · Chapter 2 · Shaping of the Earth’s Surface</a></li><li><a href="/cbse/class-9/social-science/part-1/atmosphere-and-climate">Part 1 · Chapter 3 · Atmosphere and Climate</a></li><li><a href="/cbse/class-9/social-science/part-1/early-humans-and-beginning-of-civilisation">Part 1 · Chapter 4 · Early Humans and Beginning of Civilisation</a></li><li><a href="/cbse/class-9/social-science/part-1/state-and-society-up-to-1000-ce">Part 1 · Chapter 5 · State and Society up to 1000 CE</a></li><li><a href="/cbse/class-9/social-science/part-1/democracy">Part 1 · Chapter 6 · Democracy</a></li><li><a href="/cbse/class-9/social-science/part-1/elections">Part 1 · Chapter 7 · Elections</a></li><li><a href="/cbse/class-9/social-science/part-1/building-blocks-in-economics-the-problem-of-choice">Part 1 · Chapter 8 · Building Blocks in Economics: The Problem of Choice</a></li><li><a href="/cbse/class-9/social-science/part-1/the-price-puzzle-what-drives-the-market">Part 1 · Chapter 9 · The Price Puzzle: What Drives the Market</a></li><li><a href="/cbse/class-9/social-science/part-2/oceans-and-life">Part 2 · Chapter 1 · Oceans and Life</a></li><li><a href="/cbse/class-9/social-science/part-2/resistance-and-resilience-1000-1700-ce">Part 2 · Chapter 3 · Resistance and Resilience (1000–1700 CE)</a></li><li><a href="/cbse/class-9/social-science/part-2/governance-and-public-policy">Part 2 · Chapter 4 · Governance and Public Policy</a></li><li><a href="/cbse/class-9/social-science/part-2/managing-your-personal-finances">Part 2 · Chapter 5 · Managing Your Personal Finances</a></li><li><a href="/cbse/class-9/social-science/part-2/from-ideas-to-startups">Part 2 · Chapter 6 · From Ideas to Startups</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/social-science">Social Science</a> · Part 2 · Chapter 2</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/social-science">Social Science</a> / <a href="/cbse/class-9/social-science/part-2">Part 2</a> / <a href="/cbse/class-9/social-science/part-2/life-on-earth">Life on Earth</a> / <a href="/cbse/class-9/social-science/part-2/life-on-earth/diagrams">Diagrams and Visual Guide</a></div><h1>Diagrams and Visual Guide</h1><p class="sub">Class 9 Social Science · Part 2 · Section 15 of 21 · about 10 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="figures">
+ 
+ <p>NCERT numbers <b>24 figures</b> (2.1 to 2.24). There is also the chapter banner and small drawings of students beside the boxes. Every figure was read off the zoomed page image. <b>Learn to draw:</b> Fig. 2.4 (rainforest layers) and the trophic pyramid from the text.</p>
+
+ <h3 id="f0">Unnumbered: Chapter-opening banner <span class="pg">p. 21</span></h3>
+ <p><b>Shows:</b> a green, sunlit landscape with a large tree growing on a mossy mound held in a pair of hands (right). A dark green title panel reads "Chapter 2 Life on Earth"; below it, "The Big Questions" with a round badge of two girls in school uniform sitting on cardboard boxes and talking, with small pie-chart icons above them. A QR code (<b>0909CH02</b>) sits beside the questions.</p>
+ 
+
+ <h3 id="f-kids">Unnumbered: students beside the boxes</h3>
+ <p>Small drawings of students in school uniform appear beside most boxes (Let's Explore, Let's Map, Think About It, Don't Miss Out, Questions). They are decoration only; nothing to learn from them.</p>
+ 
+
+ <h3 id="f21">Fig. 2.1 Earth as a giant patchwork quilt <span class="pg">p. 21</span></h3>
+ <p><b>Shows:</b> a painted globe made of colourful quilt patches with stitched edges: blue oceans with swirls, green forests, yellow deserts, white ice, with tiny animals (elephants, giraffes, bears) and trees drawn on the patches.</p>
+ 
+
+ <h3 id="f22">Fig. 2.2 World map showing distribution of biomes (map not to scale) <span class="pg">p. 22</span></h3>
+ <p><b>Shows:</b> an oval world map with the <b>Arctic Circle, Tropic of Cancer, Equator, Tropic of Capricorn, Antarctic Circle</b>. Legend of six biomes: <b>Tropical Rainforest</b> (dark green: Amazon, Congo, Central America, Southeast Asian islands, Western Ghats/NE India, eastern Madagascar, NE Australia), <b>Grassland</b> (light green: prairies, pampas, African savanna, Central Asian steppes, peninsular India, northern Australia), <b>Desert</b> (yellow: Sahara–Arabia, Thar, Central Asia/Gobi, Kalahari/Namib, Atacama, Australia, SW USA), <b>Temperate Deciduous</b> (mid green: eastern USA, Europe, eastern China, Japan, Chile tip), <b>Taiga</b> (blue-green: Canada, northern Europe and Siberia), <b>Tundra</b> (orange: Arctic coasts of North America, Greenland edge, northern Siberia). Antarctica, Greenland and high mountain areas are left white.</p>
+ 
+
+ <h3 id="f23">Fig. 2.3 (Left to right, top to bottom) A beach, Andaman Islands; Dzukou Valley, Nagaland; Nohkalikai Falls, Sohra; Gurudongmar Lake, Sikkim <span class="pg">p. 23</span></h3>
+ <p><b>Shows:</b> four photos: turquoise sea with mangrove trees standing in the water, a sandy beach and a small boat (Andaman); green rolling hills covered with dwarf bamboo (Dzukou, on the Nagaland–Manipur border); a tall waterfall plunging off a cliff into mist (Nohkalikai, near Sohra/Cherrapunji, Meghalaya, India's tallest plunge waterfall); a blue high-altitude lake below snowy peaks (Gurudongmar, ~5,400 m, North Sikkim).</p>
+ 
+
+ <h3 id="f24">Fig. 2.4 Ideal structure of a rainforest biome <span class="pg">p. 24</span></h3>
+ <p><b>Shows:</b> a drawing of rainforest trees with four brackets on the left: <b>Emergent layer, Upper canopy, Understory/Lower canopy, Forest floor</b>. Beside each is a yellow shape: a <b>full circle</b> (emergent), <b>three-quarter circle</b> (upper canopy), <b>half circle</b> (understory), <b>quarter circle</b> (forest floor), showing sunlight. A tall emergent tree rises above the canopy on the right. Two hikers stand at the left, one pointing.</p>
+ 
+
+ <h3 id="f25">Fig. 2.5 Typical grassland landscape <span class="pg">p. 24</span></h3>
+ <p><b>Shows:</b> a golden savanna at sunset with two <b>elephants</b>, <b>lions</b> (a male and lionesses), a tall <b>giraffe</b>, <b>zebras</b> and <b>antelopes</b> at a waterhole, flat-topped acacia trees behind.</p>
+ 
+
+ <h3 id="f26">Fig. 2.6 Life in the Thar Desert <span class="pg">p. 25</span></h3>
+ <p><b>Shows:</b> two photos. Left: two women in bright orange and red Rajasthani dress carrying water pots on their heads across sand, past a thorny tree. Right: a man in a white kurta and red turban leading a line of camels.</p>
+ 
+
+ <h3 id="f27">Fig. 2.7 Camels in deserts: (a) Rajasthan camel; (b) Nubra Valley camel <span class="pg">p. 26</span></h3>
+ <p><b>Shows:</b> (a) a tall, light-brown <b>one-humped</b> camel with short hair against a blue sky; (b) a stocky, dark-brown <b>two-humped</b> camel with thick shaggy fur on its neck, humps and legs, standing on sandy ground.</p>
+ 
+
+ <h3 id="f28">Fig. 2.8 Tundra (left) and the Himalaya (right) <span class="pg">p. 27</span></h3>
+ <p><b>Shows:</b> left: a flat, treeless tundra plain with mossy, rocky ground, low shrubs and snow-streaked hills. Right: a green valley of scattered <b>spruce-like conifers</b> and shrubs with a small blue lake, in front of a long range of <b>snow-covered mountains</b> under a clear sky.</p>
+ 
+
+ <h3 id="f29">Fig. 2.9 The diversity of the aquatic biome <span class="pg">p. 27</span></h3>
+ <p><b>Shows:</b> an underwater scene: a shark and many fish swimming in blue water above corals and sea plants.</p>
+ 
+
+ <h3 id="f210">Fig. 2.10 Biome pyramid <span class="pg">p. 28</span></h3>
+ <p><b>Shows:</b> a triangle divided into four horizontal bands, labelled on the left <b>POLAR REGION, SUBPOLAR, TEMPERATE, TROPICAL</b>. A blue-to-red arrow on the right side runs from <b>HOT</b> (bottom) up to <b>COLD</b> (top); a blue-to-yellow arrow along the base runs from <b>WET</b> to <b>DRY</b>. Numbered biomes: polar band <b>1</b>; subpolar <b>2</b>; temperate <b>3, 4, 5, 6</b>; tropical <b>7, 8, 9, 10, 11</b> (wet to dry). Key: <b>1 Tundra, 2 Coniferous Forest (Boreal Forest), 3 Deciduous Forest, 4 Chaparral, 5 Grassland, 6 Desert, 7 Rainforest, 8 Scrubland, 9 Tropical Seasonal Forest, 10 Savanna, 11 Desert</b>. Drawings: rocks and grass tufts (1), conifers (2), broad-leaved trees, bushes, grass and a cactus (3–6), palms, broad trees, shrubs, acacia-like trees and sand dunes (7–11). The left side has no arrow.</p>
+ <div class="box tip"><b>Learn the logic</b><p>Up = colder; right = drier. Desert appears twice: <b>6</b> = temperate (cold/mid-latitude) desert, <b>11</b> = tropical hot desert.</p></div>
+ 
+
+ <h3 id="f211">Fig. 2.11 Biodiversity in wild animals <span class="pg">p. 29</span></h3>
+ <p><b>Shows:</b> a grid of about 35 small square photos (7 across, 5 down) of wild animals from around the world: birds (peacock, yellow weaver, shoebill, snowy owl, grey owl, starling, guineafowl, marabou stork, secretary bird), a red-and-black beetle, a monitor lizard, a red-headed agama lizard, gazelle, coati, giant panda, cheetahs, African buffalo, lion, baboon, bear, giraffe, elephant, wildebeest, impala and others.</p>
+ 
+
+ <h3 id="f212">Fig. 2.12 (Left to right, top to bottom) Endangered Nilgiri Tahr Wild Goat; Himalayan Snowcock Bird; Indian Spider, Western Ghats; Big Himalayan Yak; Mangrove Forest, Andaman Islands <span class="pg">p. 30</span></h3>
+ <p><b>Shows:</b> five photos: a brown <b>Nilgiri tahr</b> with curved horns on a grassy hill; a grey-and-white streaked <b>Himalayan snowcock</b> on rocks; two hairy <b>tarantula-like spiders</b> on orange ground; a shaggy <b>yak</b> with long horns carrying loads on a mountain path with a man behind; a dense green <b>mangrove forest</b> along calm green water.</p>
+ 
+
+ <h3 id="f213">Fig. 2.13 Political Map of India <span class="pg">p. 31</span></h3>
+ <p><b>Shows:</b> an outline map of India with state boundaries, a grid of <b>70°E, 80°E, 90°E</b> and <b>10°N, 20°N, 30°N</b>, a <b>compass rose</b> (N, E, S, W) top right, labels <b>Arabian Sea, Bay of Bengal, Indian Ocean</b>, and a scale bar <b>200 0 200 400 km</b>. Andaman &amp; Nicobar and Lakshadweep islands are shown. Used for Let's Map 3.</p>
+ 
+
+ <h3 id="f214">Fig. 2.14 Exploring forest canopy in Thenmala <span class="pg">p. 33</span></h3>
+ <p><b>Shows:</b> a steel <b>canopy walkway</b> with stairs and railings winding through dense green forest, with tourists walking on it.</p>
+ 
+
+ <h3 id="f215">Fig. 2.15 Rituals to honour the forest deities <span class="pg">p. 33</span></h3>
+ <p><b>Shows:</b> a painting of a row of tribal women (white saris with red borders, green sashes) and men (white clothes, red-and-white turbans) standing with <b>folded hands</b> before a large tree trunk tied with red and yellow sacred threads; clay pots, leaves and offerings lie at its base.</p>
+ 
+
+ <h3 id="f216">Fig. 2.16 Forest produces from different Indian states (map not to scale) <span class="pg">p. 34</span></h3>
+ <p><b>Shows:</b> a pink map of India with state outlines and drawings of people in regional dress and small icons of forest produce. Legend panel:</p>
+ <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Produce</th><th>States</th></tr></thead><tbody>
+  <tr><td>Timber and bamboo</td><td>Assam, Tripura, Keralam</td></tr>
+  <tr><td>Tendu leaves, mahua flowers, sal seeds, gums</td><td>Madhya Pradesh, Chhattisgarh</td></tr>
+  <tr><td>Herbs like ashwagandha, neem and tulsi</td><td>Himalayan region, Western Ghats</td></tr>
+  <tr><td>Wild fruits, honey, mushrooms and roots</td><td>Jharkhand, Odisha</td></tr>
+  <tr><td>Ecotourism</td><td>Uttarakhand, Assam, Keralam</td></tr>
+  <tr><td>Handicrafts and cottage industries</td><td>Rajasthan, Keralam</td></tr>
+ </tbody></table></div></div>
+ <p>Panel ends: "You may add some examples of forest produces from your own state/UT in the map above." On the map: herb sprigs and an ecotourism (jeep safari) icon in the far north with a boy in a Kashmiri cap; a man in a turban with puppets (Rajasthan); a woman with leaves, mahua flowers and seeds (central India); a man in a pink turban (western India); herb sprigs along the Western Ghats; a woman with a honey pot, mushrooms and roots (Odisha/Jharkhand); two north-eastern women, a jeep icon, bamboo and logs (north-east); a jeep icon, bamboo, logs and a man (Keralam).</p>
+ 
+
+ <h3 id="f217">Fig. 2.17 Connections between forest dwellers and forests <span class="pg">p. 35</span></h3>
+ <p><b>Shows:</b> a central round photo (women carrying large bundles of leaves and wood on their backs from a mountain forest in <b>Sohra, Meghalaya</b>), joined by green lines to five coloured boxes: <b>Knowledge Holders</b> (purple, top), <b>Livelihood and Income</b> (yellow, left), <b>Forest Protection</b> (green, right), <b>Household Needs</b> (blue, bottom left), <b>Cultural and Social Role</b> (pink, bottom right). Box texts are in the <a href="/cbse/class-9/social-science/part-2/life-on-earth/forest-dwellers#dwell">Forest Dwellers</a> table.</p>
+ 
+
+ <h3 id="f218">Fig. 2.18 Traditional tribal livelihoods <span class="pg">p. 36</span></h3>
+ <p><b>Shows:</b> four photos: a woman carrying a huge bamboo basket among stacks of baskets at a market; two women selling small yellow-orange fruits in baskets; women at a roadside market sorting roots (ginger/turmeric) on sacks; two hands, one holding turmeric/ginger rhizomes and the other dried small fish.</p>
+ 
+
+ <h3 id="f219">Fig. 2.19 Some GI-tagged forest products of India (map not to scale) <span class="pg">p. 37</span></h3>
+ <p><b>Shows:</b> a yellow map of India with eight numbered round photos: <b>1</b> honey jars in Jammu &amp; Kashmir; <b>2</b> litchis in Assam; <b>8</b> mandarins on a tree in Meghalaya; <b>7</b> a pineapple in Tripura; <b>4</b> turmeric in Odisha; <b>3</b> colourful wooden toys in Karnataka; <b>6</b> tea leaves at the Tamil Nadu–Keralam–Karnataka junction (Nilgiris); <b>5</b> dried turmeric fingers in Tamil Nadu. Numbers match the list on p. 37.</p>
+ 
+
+ <h3 id="f220">Fig. 2.20 A forest fire <span class="pg">p. 39</span></h3>
+ <p><b>Shows:</b> tall dark tree trunks silhouetted against bright orange flames and smoke in a burning forest.</p>
+ 
+
+ <h3 id="f221">Fig. 2.21 Forest bridge to avoid roadkill <span class="pg">p. 39</span></h3>
+ <p><b>Shows:</b> an aerial view of a wide <b>green overpass</b> (wildlife bridge) covered with soil and plants, crossing a highway that cuts through forest.</p>
+ 
+
+ <h3 id="f222">Fig. 2.22 Community-led protection of forests through self-governance, traditional livelihood, and controlled grazing in Mendha Lekha <span class="pg">p. 40</span></h3>
+ <p><b>Shows:</b> left: an old man in white stands beside a painted signboard in Marathi, Hindi and English: "<b>We have our government in Delhi &amp; Mumbai, In our village we ourselves are the government!</b>" Right: a herd of white and brown cattle walking along a forest track with a herder.</p>
+ 
+
+ <h3 id="f223">Fig. 2.23 Fishermen at work in a maun (lake) at dawn <span class="pg">p. 41</span></h3>
+ <p><b>Shows:</b> two fishermen standing knee-deep in a lake with hand nets, trees silhouetted against a pink and purple dawn sky reflected in the water.</p>
+ 
+
+ <h3 id="f224">Fig. 2.24 Water tanks in Bhandara district, Maharashtra <span class="pg">p. 42</span></h3>
+ <p><b>Shows:</b> a satellite image (School Bhuvan–NCERT Geoportal) of a patchwork of small fields, with a large rounded pale tank bed near the top centre, darker water patches, and a road/stream line on the right.</p>
+ 
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/social-science/part-2/life-on-earth/textbook-notes"><small>Previous section</small><b>Textbook Notes and Questions</b></a><a class="right" href="/cbse/class-9/social-science/part-2/life-on-earth/key-facts"><small>Next section</small><b>Key Terms, Dates and People</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

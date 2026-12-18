@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Textbook Notes and Questions | Class 9 Science Ch 6 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn textbook notes and questions in Class 9 Science Chapter 6 (How Forces Affect Motion). Clear notes, examples and links to how forces affect motion activities…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/how-forces-affect-motion/textbook-notes"><meta property="og:type" content="article"><meta property="og:title" content="Textbook Notes and Questions | Class 9 Science Ch 6 | hundredmarks"><meta property="og:description" content="Learn textbook notes and questions in Class 9 Science Chapter 6 (How Forces Affect Motion). Clear notes, examples and links to how forces affect motion activities…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/how-forces-affect-motion/textbook-notes"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Textbook Notes and Questions | Class 9 Science Ch 6 | hundredmarks"><meta name="twitter:description" content="Learn textbook notes and questions in Class 9 Science Chapter 6 (How Forces Affect Motion). Clear notes, examples and links to how forces affect motion activities…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"Textbook Notes and Questions","headline":"Textbook Notes and Questions","description":"Learn textbook notes and questions in Class 9 Science Chapter 6 (How Forces Affect Motion). Clear notes, examples and links to how forces affect motion activities…","url":"https://hundredmarks.com/cbse/class-9/science/how-forces-affect-motion/textbook-notes","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: How Forces Affect Motion","url":"https://hundredmarks.com/cbse/class-9/science/how-forces-affect-motion"},"teaches":["Textbook Notes and Questions"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"How Forces Affect Motion","item":"https://hundredmarks.com/cbse/class-9/science/how-forces-affect-motion"},{"@type":"ListItem","position":6,"name":"Textbook Notes and Questions","item":"https://hundredmarks.com/cbse/class-9/science/how-forces-affect-motion/textbook-notes"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/how-forces-affect-motion/textbook-notes"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></h2><ol><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter overview</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/introduction-what-causes-motion">Introduction: what causes motion?</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/the-concept-of-force">The Concept of Force</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/balanced-and-unbalanced-forces">Balanced and Unbalanced Forces</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/the-force-of-friction-often-overlooked-but-always-present">The Force of Friction: Often Overlooked but Always Present</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/newton-s-first-law-of-motion">Newton's First Law of Motion</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/newton-s-second-law-of-motion">Newton's Second Law of Motion</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/newton-s-third-law-of-motion">Newton's Third Law of Motion</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/forces-acting-on-a-system-of-objects">Forces Acting on a System of Objects</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/how-forces-affect-motion/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/activities">Activities and Investigations</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 6</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/how-forces-affect-motion">How Forces Affect Motion</a> / <a href="/cbse/class-9/science/how-forces-affect-motion/textbook-notes">Textbook Notes and Questions</a></div><h1>Textbook Notes and Questions</h1><p class="sub">Class 9 Science · Section 9 of 16 · about 12 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="boxes">
+ 
+ <p>Every box and margin note in the chapter, in page order. The three "Note" boxes that are part of the main teaching are also shown inside <a href="/cbse/class-9/science/how-forces-affect-motion/introduction-what-causes-motion#concepts">Concepts</a>. Pause and Ponder and Revise, Reflect, Refine answers are in <a href="/cbse/class-9/science/how-forces-affect-motion/ncert-solutions#exam">Exam corner</a>.</p>
+
+ <h3 id="bx-think">Think It Over <span class="pg">p. 94</span></h3>
+ <p>The opening picture shows three people racing canoes on a lake (<a href="/cbse/class-9/science/how-forces-affect-motion/diagrams#f0">Chapter opener</a>).</p>
+ <ol>
+  <li><b>Why does a canoe move forward when the canoeist pushes water backwards with their paddle, and why does it move faster when they push harder?</b> By the <b>third law</b>, the paddle pushes water backwards and the water pushes the paddle (and canoe) <b>forward</b> with an equal force. Pushing harder makes the forward force larger; by the <b>second law</b> a larger net force gives a larger acceleration, so the canoe's velocity increases more.</li>
+  <li><b>Same paddle force, one canoe empty and one carrying another passenger: which moves faster?</b> The <b>empty canoe</b>. Same force, smaller mass → larger acceleration (a = F/m).</li>
+ </ol>
+
+ <h3 id="bx-links">Cross-reference tags in the margin</h3>
+ <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Page</th><th>Tag</th><th>Topic it links to</th></tr></thead><tbody>
+  <tr><td>94</td><td>Grade 8 <i>Curiosity</i>, Chapter 5</td><td>Effects of force: move, change speed and direction, change shape</td></tr>
+  <tr><td>95</td><td>Grade 6 <i>Curiosity</i>, Chapter 4</td><td>Magnets: like poles repel, unlike poles attract</td></tr>
+  <tr><td>95</td><td>Grade 8 <i>Curiosity</i>, Chapter 5</td><td>Types of forces and their directions</td></tr>
+  <tr><td>95</td><td>Grade 8 <i>Curiosity</i>, Chapter 5</td><td>Spring balance, weight</td></tr>
+  <tr><td>96</td><td>Next Level Up</td><td>Forces at an angle; turning effect of forces</td></tr>
+  <tr><td>97</td><td>Grade 8 <i>Curiosity</i>, Chapter 5</td><td>Force of friction</td></tr>
+  <tr><td>98</td><td>Grade 8 <i>Curiosity</i>, Chapter 5</td><td>Friction depends on the nature of surfaces</td></tr>
+  <tr><td>102</td><td>Grade 8 <i>Curiosity</i>, Chapter 5</td><td>Gravitational force, weight</td></tr>
+  <tr><td>107</td><td>Grade 8 <i>Curiosity</i>, Chapter 5</td><td>Two objects must interact for a force</td></tr>
+  <tr><td>110</td><td>Grade 8 <i>Curiosity</i>, Chapter 5</td><td>Contact and non-contact forces</td></tr>
+  <tr><td>111</td><td>Next Level Up</td><td>Analysing each connected box separately</td></tr>
+ </tbody></table></div></div>
+
+ <h3 id="bx-toc1">Threads of Curiosity: tiny forces <span class="pg">p. 95</span></h3>
+ <ul>
+  <li>The <b>smallest forces we can directly feel</b> are about <b>millinewtons (10<sup>−3</sup> N)</b>, such as a <b>light touch</b>.</li>
+  <li>Scientists can measure far smaller forces, down to <b>yoctonewtons (10<sup>−24</sup> N)</b>, in specialised experiments (as of 2026).</li>
+ </ul>
+ <p class="ncert">Prefixes: milli = 10<sup>−3</sup>, micro = 10<sup>−6</sup>, nano = 10<sup>−9</sup>, pico = 10<sup>−12</sup>, femto = 10<sup>−15</sup>, atto = 10<sup>−18</sup>, zepto = 10<sup>−21</sup>, yocto = 10<sup>−24</sup>. <span class="extra">Beyond NCERT</span></p>
+
+ <h3 id="bx-rtgb1">Ready to Go Beyond / Next Level Up: forces at an angle and turning <span class="pg">p. 96</span></h3>
+ <ul>
+  <li>Forces may act <b>at an angle</b> to each other, not just parallel or opposite. Finding the net force then is for higher grades.</li>
+  <li><b>Equal and opposite forces</b> applied to the <b>two ends of an extended object</b> make it <b>rotate</b> (<a href="/cbse/class-9/science/how-forces-affect-motion/diagrams#f67">Fig. 6.7</a>): turning a <b>handlebar</b> or a <b>tap</b>. Also for higher grades.</li>
+ </ul>
+ <p class="ncert">Such a pair is called a couple; it gives zero net force but a turning effect. <span class="extra">Beyond NCERT</span></p>
+
+ <h3 id="bx-rtgb2">Ready to Go Beyond: other forces on a pushed object <span class="pg">p. 97</span></h3>
+ <ul>
+  <li>Apart from the <b>applied force</b> and <b>friction</b>, other forces act (<a href="/cbse/class-9/science/how-forces-affect-motion/diagrams#f611">Fig. 6.11</a>):</li>
+  <li><b>Gravitational force (weight)</b>, acting <b>downwards</b>.</li>
+  <li><b>Normal force</b>: the force exerted by the <b>surface</b> on which the object is placed, acting <b>upwards, perpendicular to the surface</b>.</li>
+  <li>These two are <b>balanced</b>.</li>
+  <li><b>Air</b> also exerts friction on the moving box, but it is often <b>so small that it can be neglected</b>.</li>
+ </ul>
+
+ <h3 id="bx-whatif">What if … <span class="pg">p. 98</span></h3>
+ <p><b>The force of friction disappears in the world? How will the motion of objects be impacted?</b> Moving objects would never slow down or stop on their own (first law). But we could not <b>walk</b> (feet would slip), <b>start or stop</b> vehicles, hold a pen, tie knots, or keep nails in wood; objects would slide on any slight push. Brakes would not work.</p>
+
+ <h3 id="bx-tas1">Think as a Scientist: a thought experiment <span class="pg">p. 100</span></h3>
+ <ul>
+  <li>A <b>thought experiment</b> is done when the conditions needed are <b>difficult to recreate</b> in the real world.</li>
+  <li>Imagine an object and a horizontal floor so <b>smooth</b> that friction between them is <b>zero</b>. Repeat steps 3 and 4 of <a href="/cbse/class-9/science/how-forces-affect-motion/activities#act61">Activity 6.1</a>.</li>
+  <li><b>Answers:</b> after leaving the rubber band, the velocity will <b>not decrease</b>. The object will <b>never come to rest</b>; it would <b>keep moving forever</b> with constant velocity. This leads to Newton's first law.</li>
+ </ul>
+
+ <h3 id="bx-galileo">Meet a Scientist: Galileo Galilei <span class="pg">p. 100</span></h3>
+ <ul>
+  <li>In <b>ancient times</b> it was well recognised that a force was needed to <b>move a stationary object</b> or to <b>stop a moving one</b>.</li>
+  <li>But was a force needed to <b>keep</b> an object moving with constant velocity? For ages people <b>mistakenly</b> thought yes.</li>
+  <li>Only in the <b>17th century</b>, <b>Galileo Galilei</b> argued through a series of <b>thought experiments</b> that if a body moves on a <b>horizontal plane</b> and <b>all impediments</b> (obstacles, like friction) are removed, it will <b>continue to move indefinitely</b>.</li>
+ </ul>
+ <p class="ncert">The old idea came mainly from Aristotle. Galileo used balls rolling down one inclined plane and up another. <span class="extra">Beyond NCERT</span></p>
+
+ <h3 id="bx-newton">Meet a Scientist: Isaac Newton <span class="pg">p. 100</span></h3>
+ <ul>
+  <li><b>Isaac Newton</b> used the word <b>'inertia'</b> for the <b>tendency of objects to resist change</b> in their state of <b>rest or uniform motion</b>, and used this idea to frame his <b>first law</b>.</li>
+  <li>He presented <b>two more laws</b> of motion in <b>1687</b>. These three laws were a <b>defining moment</b> in the history of science.</li>
+  <li>The <b>unit of force</b> is named after Newton.</li>
+  <li><b>Rule:</b> when a unit is named after a person, its <b>full form begins with a small letter</b> (<b>newton</b>, not Newton) while its <b>symbol is a capital</b> (<b>N</b>, not n). Same for joule (J), watt (W), pascal (Pa).</li>
+ </ul>
+ <p class="ncert">The laws appeared in his book <i>Philosophiæ Naturalis Principia Mathematica</i> (the <i>Principia</i>), 1687. The word "inertia" had earlier been used by Kepler; Newton wrote of "vis inertiae". <span class="extra">Beyond NCERT</span></p>
+
+ <h3 id="bx-tas2">Think as a Scientist: hypothesis 1 <span class="pg">p. 102</span></h3>
+ <ul>
+  <li>Push a ball <b>gently</b> → it moves <b>slowly</b> from rest: <b>small acceleration</b>. A <b>strong push</b> → it moves <b>fast</b>: <b>larger acceleration</b>.</li>
+  <li><b>Hypothesis:</b> for the <b>same object</b>, a larger force gives a larger acceleration (smaller force, smaller acceleration).</li>
+  <li>To test: apply forces of different magnitudes on the <b>same object</b> and <b>same surface</b> and find the acceleration.</li>
+  <li>How to get different forces? Use <b>weights</b>: the gravitational force with which the Earth pulls an object (Grade 8 <i>Curiosity</i>, Ch. 5); it is different for different objects. This is <a href="/cbse/class-9/science/how-forces-affect-motion/activities#act63">Activity 6.3</a>.</li>
+ </ul>
+
+ <h3 id="bx-tas3">Think as a Scientist: hypothesis 2 <span class="pg">p. 103</span></h3>
+ <ul>
+  <li>Apart from force, does acceleration depend on anything else? With the same force, it is <b>easier to set lighter objects in motion</b>.</li>
+  <li><b>Second hypothesis:</b> for the same force, a <b>smaller mass</b> has a <b>larger acceleration</b> (larger mass, smaller acceleration). Tested by <a href="/cbse/class-9/science/how-forces-affect-motion/activities#act64">Activity 6.4</a>.</li>
+ </ul>
+
+ <h3 id="bx-toc2">Threads of Curiosity: how much is 1 N? <span class="pg">p. 104</span></h3>
+ <p>Hold a <b>100 g mass</b> in your palm: the <b>upward force</b> your palm applies on it is <b>around 1 N</b>. (0.1 kg × 9.8 m s<sup>−2</sup> = 0.98 N.)</p>
+
+ <h3 id="bx-note-g">Note: g does not depend on mass <span class="pg">p. 104</span></h3>
+ <p>The acceleration due to gravitational force by the Earth (g) does not depend on the mass of the object.</p>
+
+ <h3 id="bx-toc3">Threads of Curiosity: why not exactly double? <span class="pg">p. 104</span></h3>
+ <ul>
+  <li>By Eq. 6.1, doubling the force in Activity 6.3 should <b>double</b> the acceleration, but you may find a <b>little less than double</b>.</li>
+  <li>Doubling the cart's mass in Activity 6.4 should <b>halve</b> it, but you may get a slightly different value.</li>
+  <li>Reasons given: <b>measurement errors</b> and <b>friction</b> between the cart's wheels and the surface. (One more reason: <a href="/cbse/class-9/science/how-forces-affect-motion/common-mistakes#w-cup">Watch out</a>.)</li>
+ </ul>
+
+ <h3 id="bx-rtgb3">Ready to Go Beyond: momentum <span class="pg">p. 104</span></h3>
+ <ul>
+  <li>The more complete form of the second law uses <b>momentum</b>.</li>
+  <li><b>Momentum = mass × velocity</b>; its direction is the <b>same as velocity</b>.</li>
+  <li>Second law (momentum form): the <b>rate of change of momentum</b> of an object is <b>proportional to the net force</b> and takes place in the <b>direction of the net force</b>.</li>
+  <li>This form works even when the <b>mass is not constant</b> (e.g. a rocket burning fuel).</li>
+ </ul>
+ <p class="ncert">Symbol p = mv; SI unit kg m s<sup>−1</sup>. F = (mv − mu)/t; with constant m this becomes F = m(v − u)/t = ma. <span class="extra">Beyond NCERT</span></p>
+
+ <h3 id="bx-airbag">Bridging Science and Society: airbags <span class="pg">p. 105</span></h3>
+ <ul>
+  <li>Airbags in vehicles (<a href="/cbse/class-9/science/how-forces-affect-motion/diagrams#f619">Fig. 6.19</a>) work for the same reason as the fielder's backward pull.</li>
+  <li>In a <b>collision</b>, when the vehicle comes to an <b>abrupt halt</b>, the airbag <b>inflates quickly</b> into a <b>soft, compressible cushion</b>.</li>
+  <li>Instead of hitting the <b>hard steering wheel or dashboard</b>, the passenger's <b>head and chest</b> push into the bag, so the <b>time</b> of the hit <b>increases</b>.</li>
+  <li><b>Smaller acceleration</b> → <b>reduced force</b> on the person → lower risk of serious injury, especially when <b>combined with seat belts</b>.</li>
+ </ul>
+
+ <h3 id="bx-walk">Bridging Science and Society: friction helps us walk <span class="pg">p. 107</span></h3>
+ <ul>
+  <li>When you push the ground backwards with your foot (your foot <b>tries to slide backwards</b>), friction acts <b>forwards</b>.</li>
+  <li><b>No friction</b> → the foot would <b>slip backwards</b> and you would <b>fall</b>.</li>
+  <li><b>Grooves</b> on soles of footwear increase friction between floor and sole. <b>Treads</b> on tyres increase friction between tyre and road.</li>
+  <li>So it is <b>difficult to walk</b> on <b>wet polished floors or ice</b>, and <b>risky to drive</b> on roads covered with <b>water or snow</b>.</li>
+ </ul>
+
+ <h3 id="bx-note-pairs">Note: forces in pairs <span class="pg">p. 108</span></h3>
+ <p>The forces always occur in pairs, but these two forces act on two different objects.</p>
+
+ <h3 id="bx-toc4">Threads of Curiosity: canoe speed <span class="pg">p. 109</span></h3>
+ <p>Besides how hard one paddles, other factors affect a canoe's speed: <b>drag</b> (resistance of water and air), <b>water currents</b>, <b>mass of the canoe</b>, <b>style of rowing</b>, etc.</p>
+
+ <h3 id="bx-note-balance">Note: third-law pairs do not balance <span class="pg">p. 109</span></h3>
+ <p>Third-law pairs act on two different objects, so they do not balance each other; equal and opposite forces on the same object do balance.</p>
+
+ <h3 id="bx-note-acc">Note: equal forces, unequal accelerations <span class="pg">p. 110</span></h3>
+ <p>Equal-magnitude interaction forces generally produce unequal accelerations because the masses differ.</p>
+
+ <h3 id="bx-rtgb4">Ready to Go Beyond: other external forces on the system <span class="pg">p. 111</span></h3>
+ <ul>
+  <li>Besides F, the external forces on the two-box system are the <b>gravitational force (m<sub>1</sub>g + m<sub>2</sub>g)</b> downwards,</li>
+  <li>balanced by the <b>normal force (N<sub>1</sub> + N<sub>2</sub>)</b> from the ground upwards (<a href="/cbse/class-9/science/how-forces-affect-motion/diagrams#f635">Fig. 6.35</a>).</li>
+ </ul>
+
+ <h3 id="bx-toc5">Threads of Curiosity: the body as one object <span class="pg">p. 111</span></h3>
+ <p>While walking, your <b>arms and legs move in a complex manner</b>, yet your <b>overall motion</b> can be studied by treating your body as a <b>single object</b>. Science often becomes simpler when we stop looking at parts and start looking at the <b>whole</b>.</p>
+
+ <h3 id="ncsum">NCERT's own At a Glance <span class="pg">p. 112</span></h3>
+ <ul>
+  <li>The force of friction acts on an object in the direction opposite to its direction of motion.</li>
+  <li>Newton's first law of motion: An object at rest remains at rest, and an object in motion continues to move with a constant velocity, unless a net force acts upon the object.</li>
+  <li>Newton's second law of motion: When a net force acts on an object, the object accelerates in the direction of the net force. The magnitude of the acceleration is proportional to the magnitude of the net force and is inversely proportional to the mass of the object.</li>
+  <li>Newton's third law of motion: Whenever one object is exerting a force on a second object, the second object is simultaneously exerting an equal and opposite force on the first object.</li>
+ </ul>
+ <p>The box has a line drawing of a girl with a long plait, hands behind her back, looking up (see <a href="/cbse/class-9/science/how-forces-affect-motion/diagrams#f-glance">Figures</a>).</p>
+
+ <h3 id="bx-journey">The Journey Beyond <span class="pg">p. 115</span></h3>
+ <ol>
+  <li><b>Friction investigation and infographic.</b> Does friction depend on <b>how hard the surfaces press</b> each other? Is friction on an object <b>about to move</b> larger than after motion begins? Is friction on a <b>rolling</b> object less than on a <b>sliding</b> one? Make an infographic. Such observations explain why the <b>invention of the wheel</b> was a major milestone in <b>human history</b>.<br><i>Answers:</i> Yes, friction increases with how hard surfaces press (the normal force). Yes, friction just before motion (static) is larger than friction during sliding (kinetic). Yes, rolling friction is much smaller than sliding friction, which is why wheels make moving loads easy.</li>
+  <li><b>Magnet cars.</b> Two toy cars of equal mass, a bar magnet stuck on each (NCERT says Fig. 6.32; it means <a href="/cbse/class-9/science/how-forces-affect-motion/diagrams#f631">Fig. 6.31</a>, see <a href="/cbse/class-9/science/how-forces-affect-motion/common-mistakes#w-fig632">Watch out</a>). Fix a metre scale on a smooth surface; place the cars near its <b>midpoint</b> with <b>like poles touching</b>. Release; record <b>time</b> (two stopwatches) and <b>distance</b> each travels before stopping. Repeat after adding <b>equal masses</b> to both cars. Equal distances in opposite directions? Plot <b>distance travelled versus mass</b>. <b>Analyse and discuss your findings.</b><br><i>Expected:</i> equal masses → nearly equal distances in opposite directions (equal and opposite forces, equal accelerations). Adding mass → smaller acceleration and shorter distances; the graph slopes downwards.</li>
+  <li><b>Rope around a branch</b> (<a href="/cbse/class-9/science/how-forces-affect-motion/diagrams#f643">Fig. 6.43</a>). Wrap a rope <b>once</b> around a rough branch or post, hang a heavy bucket on one end, hold the other end. Add <b>one more turn</b>. Each extra turn increases the <b>'grip'</b> (friction), reducing the force you need, much more than you would expect. Friction does <b>not increase in a simple linear way</b>; small changes in contact can make large changes in force. Friction between a rope and a post lets <b>large ships be held safely at a pier</b>.</li>
+  <li><b>History of ideas.</b> It is often instructive to <b>examine how scientific ideas develop over time</b>. If interested, explore how Newton formulated the laws by reading excerpts of his original work, the <b><i>Principia</i></b>; the text and commentaries are online.</li>
+ </ol>
+ <p class="ncert">The rope effect is the "capstan equation": holding force falls exponentially with the number of turns. <span class="extra">Beyond NCERT</span></p>
+
+ <h3 id="bx-rtgb5">Ready to Go Beyond: limits of Newton's laws <span class="pg">p. 115</span></h3>
+ <p>Newton's laws work over an enormous range, from everyday objects to <b>planets and stars</b>. They need modification only <b>very close to massive objects</b>, at <b>extremely high speeds near the speed of light</b>, and at <b>very small (atomic) scales</b>.</p>
+ <p class="ncert">These are handled by general relativity, special relativity and quantum mechanics. <span class="extra">Beyond NCERT</span></p>
+
+ <h3 id="bx-quest">The Quest Continues… <span class="pg">p. 115</span></h3>
+ <p>In the real world, <b>friction is always present</b> when surfaces are in contact. Scientists try to <b>reduce friction</b> using <b>lubricants</b>, <b>coatings</b> or <b>texturing of surfaces</b>, <b>streamlining shapes</b> of objects, and <b>magnetic levitation</b> (as in maglev trains).</p>
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/how-forces-affect-motion/forces-acting-on-a-system-of-objects"><small>Previous section</small><b>Forces Acting on a System of Objects</b></a><a class="right" href="/cbse/class-9/science/how-forces-affect-motion/activities"><small>Next section</small><b>Activities and Investigations</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCERT Questions and Answers | Class 9 Science Ch 13 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn ncert questions and answers in Class 9 Science Chapter 13 (Earth as a System: Energy, Matter, and Life). Study worked answers to textbook questions, with…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ncert-solutions"><meta property="og:type" content="article"><meta property="og:title" content="NCERT Questions and Answers | Class 9 Science Ch 13 | hundredmarks"><meta property="og:description" content="Learn ncert questions and answers in Class 9 Science Chapter 13 (Earth as a System: Energy, Matter, and Life). Study worked answers to textbook questions, with…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ncert-solutions"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="NCERT Questions and Answers | Class 9 Science Ch 13 | hundredmarks"><meta name="twitter:description" content="Learn ncert questions and answers in Class 9 Science Chapter 13 (Earth as a System: Energy, Matter, and Life). Study worked answers to textbook questions, with…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"NCERT Questions and Answers","headline":"NCERT Questions and Answers","description":"Learn ncert questions and answers in Class 9 Science Chapter 13 (Earth as a System: Energy, Matter, and Life). Study worked answers to textbook questions, with…","url":"https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ncert-solutions","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Earth as a System: Energy, Matter, and Life","url":"https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life"},"teaches":["NCERT Questions and Answers"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Earth as a System: Energy, Matter, and Life","item":"https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life"},{"@type":"ListItem","position":6,"name":"NCERT Questions and Answers","item":"https://hundredmarks.com/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ncert-solutions"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ncert-solutions"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></h2><ol><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter overview</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/introduction-pp-252-253">Introduction pp. 252, 253</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/uneven-heating-of-the-earth">Uneven Heating of the Earth</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/interaction-of-solar-radiation-on-the-earth-s-surface-pp-256-257">Interaction of solar radiation on the Earth's surface pp. 256, 257</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/latitude-and-earth-s-shape">Latitude and Earth's shape</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/role-of-the-atmosphere">Role of the atmosphere</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/local-winds">Local winds</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/planetary-winds">Planetary winds</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ocean-currents-pp-260-261">Ocean currents pp. 260, 261</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/biogeochemical-cycles">Biogeochemical Cycles</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/water-cycle">Water cycle</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/carbon-cycle-pp-262-263">Carbon cycle pp. 262, 263</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/nitrogen-cycle">Nitrogen cycle</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/oxygen-cycle-pp-264-265">Oxygen cycle pp. 264, 265</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/human-impact-on-earth-s-processes-pp-265-266">Human Impact on Earth's Processes pp. 265, 266</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ready-for-new-horizons-end-of-the-book">Ready for New Horizons? (end of the book)</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 13</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Earth as a System: Energy, Matter, and Life</a> / <a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/ncert-solutions">NCERT Questions and Answers</a></div><h1>NCERT Questions and Answers</h1><p class="sub">Class 9 Science · Section 20 of 22 · about 14 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="exam">
+ 
+
+ <h3 id="think-ans">Think It Over: answers <span class="pg">p. 252</span></h3>
+ <details><summary>How does the warming of Arabian Sea water affect the southwest monsoon in India?</summary><p>Warmer sea water evaporates more, so the air holds more moisture. This causes <b>fluctuations in the southwest monsoon</b>: more variable rainfall, with <b>heavy rain and floods</b> in some regions and <b>drought</b> in others (p. 253).</p></details>
+ <details><summary>If a large forest is cleared, how can that affect the flow of a river in that area?</summary><p>Less transpiration → <b>less local rainfall</b>; no roots and leaf litter → rain runs off quickly instead of soaking in → <b>flash floods</b> in the rainy season, <b>less groundwater</b> to feed the river in the dry season (river may shrink or dry up), and <b>soil erosion</b> fills the river with silt.</p></details>
+ <details><summary>What might happen to coastal cities in India if glaciers and polar ice keep melting faster?</summary><p>Melting ice adds water to the oceans → <b>sea level rises</b> → flooding of low-lying areas, coastal erosion, sea water entering groundwater and farms; cities like <b>Mumbai and Chennai</b> are threatened (pp. 253, 262).</p></details>
+ <details><summary>How would increasing carbon dioxide levels in the atmosphere affect the ocean plankton?</summary><p>More CO<sub>2</sub> dissolves in the ocean and makes sea water <b>more acidic</b>. This harms <b>tiny plankton</b> (especially those with carbonate shells) and coral reefs, disrupting marine food chains. Warming also reduces the ocean's capacity to absorb CO<sub>2</sub> (p. 265).</p></details>
+
+ <h3 id="pp">Pause and Ponder: answers</h3>
+ <details><summary>1. Visit the website given below and study the effect of the concentration of greenhouse gas on surface temperature, https://phet.colorado.edu/en/simulations/greenhouse-effect (p. 258)</summary><p>In the PhET "Greenhouse Effect" simulation, raising the greenhouse gas concentration makes more of the outgoing infrared (shown as red waves/photons) get absorbed and re-emitted back down, so the <b>surface temperature rises</b> until a new balance is reached; lowering it makes the surface <b>cooler</b>. With no greenhouse gases the surface is far below freezing. Conclusion: <b>more greenhouse gas → higher surface temperature</b>.</p></details>
+ <details><summary>2. How does the cool mountain breeze benefit agriculture activity, particularly the crops and soil? (p. 261)</summary><p>The night-time mountain breeze brings <b>cool air down into the valley</b>, lowering night temperatures. This reduces <b>water loss</b> from soil and plants, helps <b>dew</b> form (adds moisture), reduces <b>heat stress</b> on crops, and keeps the soil cool and moist. NCERT says these breezes help regulate temperature and moisture and support <b>soil and crop health</b>. (In very cold places it can also bring frost to the valley floor.)</p></details>
+ <details><summary>3. What happens to the warm surface of water from the equator as it travels toward the poles? What impact does this movement have on the area? (p. 261)</summary><p>As it moves poleward it <b>gives away heat</b> to the air and becomes <b>cooler and denser</b>; at high latitudes it sinks and returns towards the equator at depth. Impact: the coastal areas it passes become <b>warmer and milder</b> in winter. Example: the <b>North Atlantic Drift</b> keeps many ports of north-western Europe <b>ice-free</b>, supporting <b>trade and commerce</b>; it also carries nutrients that support marine life.</p></details>
+ <details><summary>4. The CO<sub>2</sub> dissolved in the ocean is disturbed when the global temperature increases. What will happen to marine life? (p. 263)</summary><p>Warmer water <b>holds less dissolved gas</b> (less CO<sub>2</sub> absorbed, and also less oxygen). At the same time, extra atmospheric CO<sub>2</sub> makes sea water <b>more acidic</b>. So: shell-forming organisms (plankton, corals, molluscs) find it hard to build shells; <b>coral bleaching</b>; less oxygen stresses fish; phytoplankton patterns change, disturbing the <b>whole marine food chain</b> and fisheries.</p></details>
+ <details><summary>5. What would happen to plants and animals on Earth if the biogeochemical cycles were disrupted and stopped? Explain by giving a few examples. (p. 265)</summary><p>Nutrients would be locked up and not returned: <b>carbon cycle</b> stopped → CO<sub>2</sub> not returned by respiration/decomposition, so plants would run out of CO<sub>2</sub> for photosynthesis; <b>nitrogen cycle</b> stopped → no nitrates for plants, so no proteins or DNA, plants and then animals die; <b>water cycle</b> stopped → no rain, land dries up; <b>oxygen cycle</b> stopped → no replacement of O<sub>2</sub> for respiration. Dead bodies and wastes would pile up undecomposed. Life could not continue.</p></details>
+ <details><summary>6. Discuss how human activities increase the concentration of greenhouse gases in the atmosphere. What would you do as an individual to reduce the emission of greenhouse gas? (p. 266)</summary><p><b>How</b>: burning coal, oil and gas for electricity, vehicles and industry (CO<sub>2</sub>); <b>deforestation</b> (less CO<sub>2</sub> absorbed, stored carbon released); rice paddies, cattle and landfills (methane); fertiliser overuse (nitrous oxide). <b>What I can do</b>: walk, cycle or use public transport; switch off lights and fans, use LED bulbs and efficient appliances; use solar energy where possible; plant and protect trees; reduce, reuse, recycle; avoid wasting food and water; follow Mission LiFE habits.</p></details>
+
+ <h3 id="whatif-ans">What if ... photosynthesis stopped, what would happen on the Earth? <span class="pg">p. 265</span></h3>
+ <p>No new food would be made, so food chains would collapse (plants, then herbivores, then carnivores die). Oxygen would no longer be restored, so O<sub>2</sub> would slowly fall and CO<sub>2</sub> would build up, increasing global warming. The carbon and oxygen cycles would stop balancing.</p>
+
+ <h3>NCERT in-text questions: answers</h3>
+ <details><summary>Activity 13.1, questions 1–4 (p. 253)</summary><p>See the <a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/introduction-pp-252-253#act131">model answers</a> under Activity 13.1.</p></details>
+ <details><summary>Activity 13.2: Complete Table 13.1 (p. 256)</summary><p>See the <a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/interaction-of-solar-radiation-on-the-earth-s-surface-pp-256-257#act132">filled table</a>: light coloured soil about 0.25–0.40, black soil about 0.05–0.15, ocean water about 0.06–0.10.</p></details>
+ <details><summary>p. 253: Does the solar radiation heat the Earth's surface evenly?</summary><p>No. It varies with <b>latitude</b> (equator vs poles), <b>surface type and albedo</b> (oceans, land, snow, mountains), the Earth's <b>shape and tilt</b> (seasons), and the <b>atmosphere</b> (clouds, gases, dust).</p></details>
+ <details><summary>p. 256: How does the Sun's radiation interact with the Earth's surface and atmosphere, and warm the Earth?</summary><p>Part is reflected by clouds and the atmosphere, part absorbed by them; the rest reaches the surface, where part is reflected (albedo) and part absorbed. The warmed surface re-radiates infrared, which greenhouse gases trap (Fig. 13.5).</p></details>
+
+ <h3 id="rrr">Revise, Reflect, Refine: model answers <span class="pg">pp. 267, 268</span></h3>
+ <ol class="qlist">
+  <li><b>Choose the most appropriate option to describe the role of biogeochemical cycles in an ecosystem.</b><br>(i) To provide food directly to all organisms. (ii) To recycle essential nutrients between biotic and abiotic components. (iii) To create new elements for use by living things. (iv) To remove pollutants and toxins from the organism.<br><b>Answer: (ii)</b> (matches NCERT's answer key, p. 272). Cycles do not make food or new elements, and do not detoxify organisms.</li>
+  <li><b>Which of the following is primarily responsible for warming of the Earth?</b><br>(i) Solar radiation is immediately absorbed by carbon dioxide, which then releases it as heat. (ii) The atmosphere's tiny particles absorb incoming solar radiation, which directly heats the Earth. (iii) The Earth's surface absorbs solar radiation, which is then re-radiated and trapped by greenhouse gases. (iv) The Earth's environment is heated only by the solar radiation reflected by the clouds.<br><b>Answer: (iii)</b> (matches the answer key). The atmosphere is heated mainly from below.</li>
+  <li><b>Explain how climate change affects the water cycle. Illustrate with examples.</b><br>Warmer air holds more moisture: <b>heavier rains</b> in some areas (intensified monsoons) and <b>droughts</b> elsewhere. <b>Melting glaciers</b> raise river flow and, in the long run, sea level (threat to Mumbai, Chennai). <b>Sudden intense rain</b> → more run off, soil erosion, <b>less infiltration</b> → less groundwater, difficult farming in dry months. Warmer Arabian Sea → more evaporation → fluctuating southwest monsoon (floods and droughts).</li>
+  <li><b>Describe how albedo affects the Earth's surface temperature and its climate.</b><br>Albedo is the fraction of sunlight a surface reflects. High albedo surfaces (snow 0.80–0.90, ice) reflect most sunlight and stay cold, keeping polar regions cold; low albedo surfaces (black soil, ocean water, dark roads) absorb more and become warmer. Changing albedo changes climate: melting snow and ice exposes darker land and sea, which absorb more heat and cause more melting (feedback); cities with dark surfaces form urban heat islands; deforestation alters albedo.</li>
+  <li><b>How are mountain and valley breezes formed? Suppose there are two mountains, one covered with grass and another covered with barren rocks; would the temperature of the two mountain breezes be different? If so, how?</b><br>Day: sunny slopes heat faster than the valley floor; warm air rises over the slopes (low pressure) and cooler valley air moves up the slopes (<b>valley breeze</b>). Night: slopes lose heat faster; cool dense air flows down into the valley (<b>mountain breeze</b>). <b>Yes, different</b>: bare rock absorbs a lot of heat by day and keeps re-radiating it for some time after sunset, so air over it cools more slowly and its mountain breeze is <b>relatively warmer</b> (and starts later). Grass has moisture (transpiration, dew) and does not store much heat, so the air over it cools quickly and its mountain breeze is <b>cooler</b>.</li>
+  <li><b>You have witnessed weather phenomena, such as winds, storms, rainfall, etc. Which atmospheric layer is mainly responsible for such phenomena and what is the primary reason for its occurrence?</b><br>The <b>troposphere</b> (0–12 km). It is <b>heated from the Earth's surface</b>, so temperature decreases with height (~6.5 °C/km); warm air rises and cool air sinks (vertical mixing), and it holds almost all the water vapour, so clouds, rain, winds and storms form here. The stratosphere above, warming with height, stops vertical mixing and keeps weather confined to the troposphere.</li>
+  <li><b>Explain the processes involved in the nitrogen cycle. How would life on Earth be affected if nitrogen were not cycled?</b><br>Nitrogen fixation (<i>Rhizobium</i>, <i>Azotobacter</i>, lightning, Haber-Bosch: N<sub>2</sub> → ammonia); nitrification (<i>Nitrosomonas</i>: ammonia → nitrite; <i>Nitrobacter</i>: nitrite → nitrate); assimilation (plants absorb nitrates; animals eat plants); ammonification (decomposers return ammonia from dead matter and wastes); denitrification (<i>Pseudomonas</i>: nitrate → N<sub>2</sub>). Without cycling, soil nitrogen would run out, plants could not make proteins and nucleic acids, crops would fail, and animals (which get nitrogen only from food) would die. Dead matter would not be recycled.</li>
+  <li><b>What are the impacts of deforestation on the Earth's oxygen and carbon cycles? What are the other consequences of deforestation?</b><br>Oxygen and carbon: less photosynthesis, so <b>less CO<sub>2</sub> absorbed</b> and <b>less O<sub>2</sub> released</b>; burning or rotting trees release stored carbon as CO<sub>2</sub> → more greenhouse warming. Other consequences: less transpiration → <b>less local rainfall</b>; changed surface <b>albedo</b>; <b>soil erosion</b> (no roots), floods and silted rivers; <b>habitat loss</b> and decline in <b>biodiversity</b>.</li>
+  <li><b>Explain with suitable diagram the path that carbon takes to go back to the atmosphere. You may start from plants using CO<sub>2</sub> from the atmosphere.</b><br>Draw Fig. 13.13 in simple form. Path: CO<sub>2</sub> in air → <b>photosynthesis</b> → glucose in plants → (a) plant <b>respiration</b> → CO<sub>2</sub>; (b) eaten by animals → animal respiration → CO<sub>2</sub>; (c) dead plants/animals → <b>decomposition</b> → CO<sub>2</sub>; (d) buried for millions of years → <b>fossil fuels</b> → <b>combustion</b> → CO<sub>2</sub>. Also: CO<sub>2</sub> ↔ ocean (carbonate/bicarbonate, shells) → released back.
+   <div class="flow"><span>CO<sub>2</sub> in air</span><i>→</i><span>Photosynthesis (plants)</span><i>→</i><span>Animals eat plants</span><i>→</i><span>Respiration / decomposition / burning of fossil fuels</span><i>→</i><span>CO<sub>2</sub> in air</span></div></li>
+  <li><b>Why is an excess of CO<sub>2</sub> in the atmosphere considered undesirable even though it is required by plants?</b><br>Plants need some CO<sub>2</sub>, and some is needed to keep Earth warm, but the balance is critical. Excess CO<sub>2</sub> <b>traps more heat</b> (enhanced greenhouse effect) → global warming, melting glaciers and Arctic sea ice, sea-level rise, extreme weather and changing rainfall that threatens agriculture; it also <b>acidifies the oceans</b>, harming plankton and corals. Plants cannot absorb it all; forests are being cut and sinks are saturated.</li>
+  <li><b>How is heat lost from the surface of the Earth? What is its significance?</b><br>The surface <b>re-radiates</b> absorbed solar energy as <b>infrared radiation</b> (all objects radiate heat); some heat is also carried up by rising warm air and by evaporation of water. Significance: it keeps the Earth's <b>energy balance</b> (otherwise the Earth would keep heating); part of this outgoing heat is trapped by greenhouse gases, keeping the Earth warm enough for life, and the warm air rising from the surface drives winds and weather. Too much trapping (excess CO<sub>2</sub>) causes global warming.</li>
+  <li><b>If the Earth were a flat disc instead of a sphere, how would the patterns of solar radiation and temperature be different?</b><br>A flat disc facing the Sun would receive rays at <b>the same angle everywhere</b>, so insolation would be <b>nearly uniform</b>; there would be no hot equator and cold poles, so <b>no large temperature differences</b> with latitude and hence much weaker <b>pressure belts, planetary winds and ocean currents</b>. (If tilted, one side would get slanting rays everywhere; day and night and seasons would also be very different.)</li>
+  <li><b>Suppose there is a rise in atmospheric temperature on Earth. How would this affect the cryosphere, hydrosphere and biosphere?</b><br>Cryosphere: glaciers, snow and polar ice <b>melt faster</b>. Hydrosphere: more evaporation, heavier rain in some places and droughts in others, rivers flood, <b>sea level rises</b>, oceans warm and absorb less CO<sub>2</sub>. Biosphere: coastal flooding and <b>habitat loss</b>, coral reefs and plankton harmed, crops affected by changing rainfall, species shift or die out.</li>
+  <li><b>Explain how the Earth's atmosphere helps in maintaining a suitable temperature for life to survive on the Earth.</b><br>(1) It <b>partly absorbs incoming radiation</b>: the ozone layer blocks harmful UV, clouds and gases absorb and reflect some sunlight, so the day is not too hot. (2) It <b>traps outgoing heat</b>: greenhouse gases (CO<sub>2</sub>, CH<sub>4</sub>, water vapour) absorb the infrared re-radiated by the surface, so nights and the whole planet are not too cold. Winds and clouds also spread heat around. Without the atmosphere the Earth would be too cold for life (Moon-like extremes).</li>
+  <li><b>Describe the interrelationship between different spheres of the Earth. Illustrate with example how these spheres function in a delicate balance.</b><br>The five spheres (geosphere, hydrosphere, cryosphere, atmosphere, biosphere) constantly exchange energy and matter; a change in one affects the others. Example 1 (Fig. 13.1): Sun heats the air → snow melts (cryosphere) → lake fills (hydrosphere) → grass grows on soil (geosphere) → sheep graze (biosphere); less snowfall → lower lake → less grass. Example 2: warmer Arabian Sea → more evaporation → erratic monsoon → floods and droughts → crops and people affected. Example 3: water cycle links glaciers, rivers, moisture, soil and crops. The balance is delicate because human actions (CO<sub>2</sub>, deforestation) can disturb all spheres together.</li>
+ </ol>
+ <p class="ncert">NCERT answer key (p. 272), Chapter 13, Revise, Reflect, Refine: 1. (ii) 2. (iii). Our answers match. Pages 271–272 also hold the answer keys for Chapters 2 to 12 (covered in those chapters' notes).</p>
+
+ <h3 id="journey-ans">The Journey Beyond: hints</h3>
+ <details><summary>All-ocean planet vs all-land planet: how would the wind patterns compare with Earth's?</summary><p>Both would still have rising air at the equator and sinking air near 30° and at the poles, so the <b>same basic belts</b>, deflected by rotation. The <b>all-ocean planet</b> would have very <b>smooth, regular, steady</b> zonal winds (water heats and cools slowly, no continents to disturb them), with <b>no monsoons or land/sea breezes</b> and smaller day–night and seasonal changes. The <b>all-land planet</b> would have <b>large day–night and seasonal temperature swings</b>, stronger but more irregular winds and pressure systems, and very little moisture (little rain). Earth's mix of land and sea breaks the belts into cells and creates monsoons and land/sea breezes.</p></details>
+ <details><summary>Meal: where did the carbon and nitrogen come from?</summary><p>Example roti and dal: wheat and pulse plants made starch and protein from <b>CO<sub>2</sub> + water using sunlight</b> (photosynthesis). Pulses (legumes) got nitrogen through <b>Rhizobium in root nodules</b>; wheat got nitrate from soil, much of it from <b>urea/fertilisers made by Haber-Bosch</b>. Extra CO<sub>2</sub>/nitrogen added by: tractors and diesel pumps, fertiliser manufacture and overuse, transport, packaging, cooking on LPG or wood, electricity for milling and refrigeration, food waste in landfills.</p></details>
+ <details><summary>IMD rainfall trend</summary><p>Collect June–September totals for 5 years in the 1980s and 5 years in the 2020s, average each, and count days above 50 mm. Many Indian stations show <b>more heavy-rain days</b> but similar or fewer total rainy days, linked to a <b>warmer Arabian Sea</b> (more moisture) and to <b>urbanisation and loss of forests</b> (more run off, local heating). Present it as a table and bar graph.</p></details>
+
+ 
+ 
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/common-mistakes"><small>Previous section</small><b>Common Mistakes and Points to Remember</b></a><a class="right" href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life/quick-revision"><small>Next section</small><b>Quick Revision</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>

@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCERT Questions and Answers | Class 9 Science Ch 7 | hundredmarks</title>
+
+
+<meta name="robots" content="index, follow">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#1f2430; --muted:#5b6272; --line:#e3e6ec; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#1d6fd6; --accent-soft:#e8f1fc;
+  --green:#2f7d32; --green-soft:#eaf5ea;
+  --amber:#a15c00; --amber-soft:#fff4e0;
+  --red:#b3261e; --red-soft:#fdecea;
+  --purple:#5b3fb5; --purple-soft:#f0ecfb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.75}
+a{color:var(--accent)}
+.topbar{background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;position:sticky;top:0;z-index:5}
+.topbar .brand{font-weight:800;color:var(--ink);text-decoration:none}
+.topbar .brand span{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+aside{padding-top:28px;min-width:0}
+main{min-width:0}
+aside nav{position:sticky;top:72px;font-size:15px;line-height:1.45}
+aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:s}
+aside li{counter-increment:s;margin:0}
+aside li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+aside li a::before{content:counter(s);font-weight:800;color:var(--muted);min-width:16px}
+aside li a:hover{background:var(--accent-soft)}
+aside li a.here{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{max-width:760px;padding:24px 0 80px}
+.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+h1{font-size:38px;line-height:1.2;margin:10px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 24px;font-size:17px}
+h2{font-size:27px;line-height:1.3;margin:52px 0 12px;font-weight:800}
+h3{font-size:21px;margin:30px 0 8px;font-weight:700}
+p{margin:0 0 16px}
+.box{border-radius:14px;padding:18px 22px;margin:22px 0;border:1px solid var(--line);background:var(--card)}
+.box.def{background:var(--accent-soft);border-color:#bcd6f5}
+.box.warn{background:var(--amber-soft);border-color:#f3d39b}
+.box.tip{background:var(--green-soft);border-color:#bfe0c0}
+.box .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px}
+.box.def .label{color:var(--accent)} .box.warn .label{color:var(--amber)} .box.tip .label{color:var(--green)}
+.box p:last-child{margin-bottom:0}
+.big{font-size:21px;font-weight:700;line-height:1.5}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:16px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2f4f8;font-weight:800}
+tr:last-child td{border-bottom:none}
+.yes{color:var(--green);font-weight:800}.no{color:var(--red);font-weight:800}
+.lab{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.lab svg{width:100%;height:auto;display:block}
+.lab svg{font-family:Nunito,system-ui,sans-serif;font-size:15px}
+.lab-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple);margin-bottom:6px}
+.obs{background:#f7f8fb;border-radius:10px;padding:10px 14px;margin:10px 0 0;font-size:16px;line-height:1.55;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13px;font-weight:700;padding:4px 12px;border-radius:20px;background:#f1f2f5;color:#9aa0ad;transition:all .35s}
+.chips span.on{background:var(--green-soft);color:var(--green);box-shadow:0 0 0 1px #bfe0c0}
+.chips span.on::before{content:"✓ "}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--accent);color:#fff;cursor:pointer}
+.ctrl button.ghost{background:#eef1f6;color:var(--ink)}
+.ctrl button:disabled{opacity:.35;cursor:not-allowed}
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;text-align:center}
+.signs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.sign{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.sign svg{flex:0 0 52px;width:52px;height:52px}
+.sign b{display:block;font-size:18px}
+.sign span{font-size:15px;color:var(--muted);line-height:1.5}
+.activity{border-left:5px solid var(--purple);background:var(--purple-soft);padding:14px 20px;border-radius:0;margin:18px 0}
+.activity .label{color:var(--purple);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.activity ol{margin:6px 0 0;padding-left:22px}
+.see{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.see div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.see b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px dashed #c9ced8;border-radius:10px;padding:10px 14px;font-size:16px;margin:10px 0 18px;overflow-x:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"Show answer";float:right;font-size:13px;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:20px;margin-left:10px}
+details[open] summary::after{content:"Hide"}
+details .ans{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.q-num{color:var(--purple);font-weight:800;margin-right:6px}
+.faq details summary::after{content:"+"; background:none;font-size:22px;line-height:1;padding:0}
+.faq details[open] summary::after{content:"−"}
+.keys li{margin-bottom:6px}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px}
+.next a{flex:1;border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.next a small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.next a b{color:var(--accent)}
+.next a.right{text-align:right}
+@media (prefers-reduced-motion:no-preference){
+  .flame{animation:flick .7s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+  .glow{animation:pulse 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.75;transform:scale(1.08)}}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  aside{padding-top:16px}
+  aside nav{position:static}
+  aside ol{display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}
+  aside li a{white-space:nowrap;border:1px solid var(--line);background:#fff}
+  h1{font-size:30px}
+  h2{font-size:24px}
+  .signs,.see{grid-template-columns:1fr}
+  .lab{padding:12px}
+  .lab{overflow-x:auto}
+  .lab>svg{min-width:540px}
+  .lab .lab-tag::after{content:" · swipe the picture sideways";color:var(--muted);text-transform:none;letter-spacing:0;font-weight:600}
+  body{font-size:17px}
+}
+/* ---- shared widgets ---- */
+.atom{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;margin:2px;border:1.5px solid rgba(0,0,0,.18);box-sizing:border-box}
+.atom.light{color:#1f2430}
+.ac-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px dashed var(--line)}
+.ac-row:last-child{border-bottom:none}
+.ac-row .el{min-width:110px;font-weight:700}
+.ac-row .n{margin-left:auto;font-weight:800;font-size:20px;color:var(--purple)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pick button{font:inherit;font-size:16px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;cursor:pointer}
+.pick button.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:800}
+.inrow{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:8px 0}
+.inrow input{font:inherit;font-size:17px;padding:8px 12px;border:1px solid #c9ced8;border-radius:10px;width:220px}
+.inrow .err{color:var(--red);font-size:13px;width:100%;min-height:18px}
+.work{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;background:#f7f8fb;border-radius:10px;padding:10px 14px;margin-top:10px;line-height:1.7}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:24px 0}
+.tool .lab-tag{margin-bottom:4px}
+.big-eq{font-size:24px;font-weight:700;text-align:center;margin:14px 0;letter-spacing:.01em}
+.ok{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}
+.bal-eq{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 10px;margin:16px 0 10px}
+.bal-sp{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bal-f{font-size:24px;font-weight:700}
+.bal-f em{font-style:normal;color:var(--purple);margin-right:1px}
+.bal-op{font-size:24px;font-weight:800;padding-bottom:2px;color:var(--muted)}
+.bal-step{display:flex;align-items:center;gap:6px;background:#f2f4f8;border-radius:20px;padding:2px}
+.bal-step button{font:inherit;width:30px;height:30px;border-radius:50%;border:0;background:#fff;font-size:18px;font-weight:800;cursor:pointer;color:var(--accent);box-shadow:0 0 0 1px var(--line)}
+.bal-step b{min-width:16px;text-align:center}
+#bal-table td:nth-child(2),#bal-table td:nth-child(3){font-weight:800}
+#bal-table.done{box-shadow:0 0 0 2px #bfe0c0}
+.arrow-cond{display:inline-flex;flex-direction:column;align-items:center;line-height:1;vertical-align:middle;margin:0 4px}
+.arrow-cond small{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:-4px}
+.ctrl button.on{box-shadow:0 0 0 2px var(--accent);color:var(--accent)}
+figure.photo img{width:100%;height:auto;border-radius:10px;display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.card b{display:block;font-size:18px;margin:2px 0 4px;color:var(--accent)}
+.card span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+.other-h{margin-top:26px!important}
+.other-ch{list-style:none;margin:0;padding:0}
+.other-ch a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.other-ch a:hover{background:var(--accent-soft)}
+@media (max-width:900px){.other-h,.other-ch{display:none}}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.12)}
+.ind-table{font-size:14px;min-width:640px}
+.ind-table td,.ind-table th{padding:8px 10px}
+.ind-table td.done{background:#fbfcfe}
+.tbtn{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 10px;cursor:pointer;color:var(--accent)}
+.tbtn:hover{background:var(--accent-soft)}
+.brand-sub{margin-left:12px;padding-left:12px;border-left:1px solid var(--line);color:var(--muted);text-decoration:none;font-weight:700;font-size:15px}
+.eq{white-space:pre-line}
+.rt-t{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px}.rt-t th{text-align:left;width:38%;color:#5b6272;font-weight:700;padding:5px 8px;border-bottom:1px solid var(--line)}.rt-t td{padding:5px 8px;border-bottom:1px solid var(--line)}
+
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 24px}
+.tscroll>table{margin:0;min-width:100%}
+.tscroll>table td,.tscroll>table th{min-width:84px}
+/* ---- maths ---- */
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.15;font-size:.95em}
+.fr>span:last-child{border-top:1.6px solid currentColor;padding-top:1px}
+.fr>span{padding:0 3px}
+.rad{border-top:1.6px solid currentColor;padding:0 2px 0 1px}
+.reveal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0}
+.reveal .st{padding:8px 0 8px 14px;border-left:3px solid var(--accent-soft);margin:4px 0}
+.reveal .st b.r{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-top:2px}
+.rv-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.rv-bar .tbtn{font-size:14px;padding:5px 12px}
+.rv-bar .tbtn:disabled{color:#9aa0ad;cursor:default;background:#f7f8fb}
+.proof td:first-child{width:34px;color:var(--muted);font-weight:800}
+.proof td:last-child{color:var(--muted);font-size:15px}
+.box.mist{background:#fdecea;border-color:#f3b8b2}
+.box.mist .label{color:var(--red)}
+.mcq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq button{font:inherit;font-size:16px;display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;margin:6px 0;cursor:pointer}
+.mcq button.right{border-color:#2e7d32;background:#e8f5e9}
+.mcq button.wrong{border-color:#c62828;background:#fdecea}
+.mcq .fb{font-size:15px;margin-top:6px;min-height:20px}
+.pw{display:inline-block;padding:1px 6px;border-radius:6px;font-weight:800}
+.pw.min{background:#e6f0fd;color:#1d6fd6}.pw.max{background:#fff1d6;color:#9a5b00}
+.sq{white-space:nowrap}.sq>span{border-top:1.6px solid currentColor;padding:0 2px;margin-left:1px}
+</style>
+<link rel="stylesheet" href="/assets/lesson-shell.css?v=66aba5bdffe4"><link rel="icon" href="/assets/favicon.svg?v=ce0969fe9c3a" type="image/svg+xml"><meta name="theme-color" content="#254dd9"><style>:root{--bg:#f7f9fc;--accent:#254dd9}.wrap{max-width:1180px}main{padding:24px 0 70px}.site-header .brand{font-size:28px}.site-header nav{line-height:1.2}.site-header{line-height:1.4}aside nav{top:100px;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}aside .other-ch a::before{content:none}aside .other-ch li{counter-increment:none}aside h2{letter-spacing:.04em}article h1{font-size:38px;letter-spacing:-1.1px;line-height:1.18}article h2{margin-top:45px}article a:hover{text-decoration:underline}article .next a:hover,article .next a:focus-visible{background:#edf2ff;text-decoration:none}article .next a:hover *,article .next a:focus-visible *{text-decoration:none}article a:has(.katex):hover{text-decoration:none}@media(max-width:900px){aside nav{position:static;max-height:none;overflow-y:visible}}.curriculum-note{font-size:14px;background:#edf2fc;border-radius:8px;padding:12px 15px;margin:20px 0;color:#42577a}.site-header a{white-space:nowrap}@media(max-width:650px){aside nav{position:static;max-height:none;overflow-y:visible}.site-header nav{gap:15px}article h1{font-size:32px}.wrap{padding:0 20px}main{padding:15px 0 45px}}figure.photo img{max-width:100%;height:auto;display:block;border-radius:10px}</style><script defer src="/assets/analytics.js?v=2da28103da87"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8394398630107509" crossorigin="anonymous"></script><link rel="stylesheet" href="/assets/katex/katex.min.css?v=1a18155222e8"><link rel="stylesheet" href="/assets/equations.css?v=73e0addcc299"><script defer src="/assets/katex/katex.min.js?v=fa140498b8cf"></script><script defer src="/assets/katex/mhchem.min.js?v=aaf20145c0b8"></script><script type="module" src="/assets/equations.mjs?v=41ad9d31c385"></script><meta name="description" content="Learn ncert questions and answers in Class 9 Science Chapter 7 (Work, Energy, and Simple Machines). Study worked answers to textbook questions, with explanations…"><link rel="canonical" href="https://hundredmarks.com/cbse/class-9/science/work-energy-and-simple-machines/ncert-solutions"><meta property="og:type" content="article"><meta property="og:title" content="NCERT Questions and Answers | Class 9 Science Ch 7 | hundredmarks"><meta property="og:description" content="Learn ncert questions and answers in Class 9 Science Chapter 7 (Work, Energy, and Simple Machines). Study worked answers to textbook questions, with explanations…"><meta property="og:url" content="https://hundredmarks.com/cbse/class-9/science/work-energy-and-simple-machines/ncert-solutions"><meta property="og:site_name" content="hundredmarks"><meta property="og:image" content="https://hundredmarks.com/assets/hundredmarks-logo.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="NCERT Questions and Answers | Class 9 Science Ch 7 | hundredmarks"><meta name="twitter:description" content="Learn ncert questions and answers in Class 9 Science Chapter 7 (Work, Energy, and Simple Machines). Study worked answers to textbook questions, with explanations…"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://hundredmarks.com/#website","name":"hundredmarks","url":"https://hundredmarks.com/"},{"@type":"Organization","@id":"https://hundredmarks.com/#organization","name":"hundredmarks","url":"https://hundredmarks.com/","logo":"https://hundredmarks.com/assets/hundredmarks-logo.png"},{"@type":"LearningResource","name":"NCERT Questions and Answers","headline":"NCERT Questions and Answers","description":"Learn ncert questions and answers in Class 9 Science Chapter 7 (Work, Energy, and Simple Machines). Study worked answers to textbook questions, with explanations…","url":"https://hundredmarks.com/cbse/class-9/science/work-energy-and-simple-machines/ncert-solutions","inLanguage":"en-IN","educationalLevel":"CBSE Class 9","learningResourceType":"Study notes","isPartOf":{"@type":"Course","name":"Class 9 Science: Work, Energy, and Simple Machines","url":"https://hundredmarks.com/cbse/class-9/science/work-energy-and-simple-machines"},"teaches":["NCERT Questions and Answers"],"provider":{"@id":"https://hundredmarks.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hundredmarks.com/"},{"@type":"ListItem","position":2,"name":"CBSE","item":"https://hundredmarks.com/cbse"},{"@type":"ListItem","position":3,"name":"Class 9","item":"https://hundredmarks.com/cbse/class-9"},{"@type":"ListItem","position":4,"name":"Science","item":"https://hundredmarks.com/cbse/class-9/science"},{"@type":"ListItem","position":5,"name":"Work, Energy, and Simple Machines","item":"https://hundredmarks.com/cbse/class-9/science/work-energy-and-simple-machines"},{"@type":"ListItem","position":6,"name":"NCERT Questions and Answers","item":"https://hundredmarks.com/cbse/class-9/science/work-energy-and-simple-machines/ncert-solutions"}]}]}</script><link rel="stylesheet" href="/assets/grade-lessons.css"><script defer src="/assets/section-tools.js"></script></head><body data-chapter="/cbse/class-9/science/work-energy-and-simple-machines/ncert-solutions"><header class="site-header"><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><nav aria-label="Main navigation"><a href="/cbse">CBSE</a><a href="/icse">ICSE <small>Coming soon</small></a><a href="/cbse/class-8">Class 8</a><a class="nav-cta" aria-current="location" href="/cbse/class-9">Class 9</a><a href="/cbse/class-10">Class 10</a></nav></header><div class="wrap"><aside><nav aria-label="Chapter sections"><h2><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter 7 · Work, Energy, and Simple Machines</a></h2><ol><li><a href="/cbse/class-9/science/work-energy-and-simple-machines">Chapter overview</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/introduction-a-simpler-way-to-analyse-motion">Introduction: a simpler way to analyse motion</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/work-done-by-a-constant-force">Work Done by a Constant Force</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/when-is-work-done-equal-to-zero">When is work done equal to zero?</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/positive-and-negative-work-done">Positive and negative work done</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/the-work-energy-theorem">The Work-Energy Theorem</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/forms-of-energy">Forms of Energy</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/kinetic-energy">Kinetic energy</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/potential-energy">Potential energy</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/conservation-of-mechanical-energy">Conservation of mechanical energy</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/power">Power</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/simple-machines">Simple Machines</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/pulley">Pulley</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/inclined-plane">Inclined plane</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/lever">Lever</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/textbook-notes">Textbook Notes and Questions</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/activities">Activities and Investigations</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/diagrams">Diagrams and Visual Guide</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/formulas-and-numericals">Formulas, Units and Numericals</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/common-mistakes">Common Mistakes and Points to Remember</a></li><li><a class="here" aria-current="page" href="/cbse/class-9/science/work-energy-and-simple-machines/ncert-solutions">NCERT Questions and Answers</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/quick-revision">Quick Revision</a></li><li><a href="/cbse/class-9/science/work-energy-and-simple-machines/chapter-test">Chapter Practice and Self-Check</a></li></ol><h2 class="other-h">Other chapters</h2><ul class="other-ch"><li><a href="/cbse/class-9/science/exploration-entering-the-world-of-secondary-science">Chapter 1 · Exploration: Entering the World of Secondary Science</a></li><li><a href="/cbse/class-9/science/cell-the-building-block-of-life">Chapter 2 · Cell: The Building Block of Life</a></li><li><a href="/cbse/class-9/science/tissues-in-action">Chapter 3 · Tissues in Action</a></li><li><a href="/cbse/class-9/science/describing-motion-around-us">Chapter 4 · Describing Motion Around Us</a></li><li><a href="/cbse/class-9/science/exploring-mixtures-and-their-separation">Chapter 5 · Exploring Mixtures and their Separation</a></li><li><a href="/cbse/class-9/science/how-forces-affect-motion">Chapter 6 · How Forces Affect Motion</a></li><li><a href="/cbse/class-9/science/journey-inside-the-atom">Chapter 8 · Journey Inside the Atom</a></li><li><a href="/cbse/class-9/science/atomic-foundations-of-matter">Chapter 9 · Atomic Foundations of Matter</a></li><li><a href="/cbse/class-9/science/sound-waves-characteristics-and-applications">Chapter 10 · Sound Waves: Characteristics and Applications</a></li><li><a href="/cbse/class-9/science/reproduction-how-life-continues">Chapter 11 · Reproduction: How Life Continues</a></li><li><a href="/cbse/class-9/science/patterns-in-life-diversity-and-classification">Chapter 12 · Patterns in Life: Diversity and Classification</a></li><li><a href="/cbse/class-9/science/earth-as-a-system-energy-matter-and-life">Chapter 13 · Earth as a System: Energy, Matter, and Life</a></li></ul></nav></aside><main><article><div class="curriculum-note"><a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> · Chapter 7</div><div class="crumbs"><a href="/">Home</a> / <a href="/cbse">CBSE</a> / <a href="/cbse/class-9">Class 9</a> / <a href="/cbse/class-9/science">Science</a> / <a href="/cbse/class-9/science/work-energy-and-simple-machines">Work, Energy, and Simple Machines</a> / <a href="/cbse/class-9/science/work-energy-and-simple-machines/ncert-solutions">NCERT Questions and Answers</a></div><h1>NCERT Questions and Answers</h1><p class="sub">Class 9 Science · Section 20 of 22 · about 18 minutes to read</p><div class="ctrl study-controls"><button id="hm-complete" type="button" aria-pressed="false">Mark as studied</button><button id="hm-print" class="ghost" type="button">Print notes</button><span id="hm-saved" role="status"></span></div><section id="exam">
+ 
+
+ <h3>NCERT in-text questions: answers</h3>
+ <details><summary>Is there a simpler and more powerful way to understand such situations? (p. 116)</summary><p>Yes: the ideas of <b>work and energy</b> (work-energy theorem, conservation of mechanical energy). They give final speeds or positions without following every step of the motion.</p></details>
+ <details><summary>Does this cause the object to gain capacity to do further work? (p. 120)</summary><p>Yes. Positive work done on an object increases its energy, which it can use to do work on another object (the thrown ball knocks down the wickets).</p></details>
+ <details><summary>But how did the ball or the pot get their energy? (p. 120)</summary><p>From work done on them: the fielder's throw (ball) and the work done in raising the pot to a height.</p></details>
+ <details><summary>How much is the energy possessed by an object by virtue of its motion? (p. 121)</summary><p>K = ½mv<sup>2</sup> (derived from the work-energy theorem).</p></details>
+ <details><summary>What if the box is too heavy for you to lift directly? Does this method (a smooth inclined plank) require a smaller force? (p. 131)</summary><p>Use an inclined plane. Yes, the force needed is smaller (mg × h/L), but it acts over a longer distance L.</p></details>
+ <details><summary>By applying a small force at one end of the lever, a larger force can be applied on the object on the other end. How is this possible? (p. 133)</summary><p>The work done at both ends is equal: F<sub>1</sub>d<sub>1</sub> = F<sub>2</sub>d<sub>2</sub>. The effort end moves a larger distance (longer arm), so the load end, moving a smaller distance, exerts a larger force.</p></details>
+ <p>Activity questions (depression in sand, spring balance reading, stapler, pendulum level) are answered in <a href="/cbse/class-9/science/work-energy-and-simple-machines/activities#activities">Activities</a>.</p>
+
+ <h3 id="pp">Pause and Ponder: model answers</h3>
+ <details id="pp1"><summary>1. In the previous chapter, a weightlifter is shown holding a barbell steady in her hands (Fig. 6.8). Is she doing any work on the barbell while holding it steady? (p. 119)</summary><p><b>No.</b> The barbell has no displacement (s = 0), so W = F × 0 = 0, though she applies a large force and gets tired (her muscles use internal energy).</p></details>
+ <details id="pp2"><summary>2. Is the work done by friction on the stack of coins that travels on a rough surface (Fig. 6.13c) — positive, negative or zero? (p. 119)</summary><p><b>Negative.</b> Friction acts opposite to the coins' displacement, so it does negative work and the coins' kinetic energy decreases until they stop. (The figure meant is 6.13b; see <a href="/cbse/class-9/science/work-energy-and-simple-machines/common-mistakes#w-pp2">Watch out</a>.)</p></details>
+ <details id="pp3"><summary>3. When you pedal a bicycle on a flat road, your muscles supply energy. In what forms does this muscular energy appear as you ride? (p. 121)</summary><p>(i) <b>Kinetic energy</b> of you and the bicycle (while speeding up); (ii) <b>thermal energy (heat)</b>: friction in the chain, bearings and tyres, air resistance warming the air, and your body warming up; (iii) a little <b>sound</b> energy. On a flat road PE does not change. At constant speed, almost all of it goes into overcoming friction and air resistance as heat.</p></details>
+ <details id="pp4"><summary>4. Two objects A and B of mass m and 4 m have the same kinetic energy. What is the ratio of the magnitude of velocities of A and B? (p. 123)</summary><p>½ m v<sub>A</sub><sup>2</sup> = ½ (4m) v<sub>B</sub><sup>2</sup> → v<sub>A</sub><sup>2</sup> = 4 v<sub>B</sub><sup>2</sup> → v<sub>A</sub> : v<sub>B</sub> = <b>2 : 1</b>.</p></details>
+ <details id="pp5"><summary>5. Does the kinetic energy of an object which moves with constant velocity change with its position? (p. 123)</summary><p><b>No.</b> K = ½mv<sup>2</sup> depends only on mass and speed, not on position. Constant velocity → no net force → no net work → K constant.</p></details>
+ <details id="pp6"><summary>6. Does the potential energy of an object near the surface of the Earth change if it moves with constant velocity in the horizontal direction? What if the object is gradually raised in the vertical direction? (p. 126)</summary><p>Horizontal: <b>no change</b>, because h stays the same (U = mgh). Raised vertically: PE <b>increases</b> by mg × (rise in height).</p></details>
+ <details id="pp7"><summary>7. For the situation depicted in Fig. 7.19, calculate the mechanical energy of the ball just before it hits the ground and show that even at this position, it is mgh. (p. 129)</summary><div class="calc eq">Just before the ground: h′ = 0  →  PE = mg × 0 = 0
+Speed: v² = u² + 2gh = 0 + 2gh
+KE = ½mv² = ½m(2gh) = mgh
+Mechanical energy = 0 + mgh = mgh  (same as at A)</div></details>
+ <details id="pp8"><summary>8. You may have seen an exhibit like that in Fig. 7.22 in a science park, where a ball is released from the highest point. Describe how the kinetic energy and potential energy change at points A, B and C. Why do subsequent points, such as C, D and E, usually have lower heights compared to the previous ones? Could it have anything to do with the energy lost due to friction? (p. 129)</summary><p><b>A</b> (top of first hump): PE high, KE low (but not zero, so the ball goes over). <b>B</b> (valley): PE lowest, KE highest (fastest). <b>C</b> (next hump): PE rises again, KE falls. <b>Yes</b>, friction (and air resistance) turn some mechanical energy into heat and sound at every stage, so the ball's mechanical energy keeps decreasing. Each hump must be lower than the ball's remaining energy allows, or the ball would stop and roll back.</p></details>
+ <details id="pp9"><summary>9. Explain why roads on hills are built to wind around in gentle slopes rather than going straight up (Fig. 4.26)? (p. 132)</summary><p>A winding road is a long <b>inclined plane</b> with small slope. MA = L/h is large, so vehicles need a much <b>smaller force</b> (engines can manage it, tyres don't slip) to gain the same height, though they travel a longer distance. Gentle slopes are also safer for braking going downhill.</p></details>
+ <details id="pp10"><summary>10. To reach a higher floor, we find climbing an inclined ladder easier in comparison to climbing a vertical ladder (Fig. 7.30). Explain why. (p. 132)</summary><p>An inclined ladder works like an inclined plane: you gain the same height over a longer path, so each step needs a <b>smaller upward effort</b>, and part of your weight is supported by the ladder through your feet. On a vertical ladder you must lift your <b>whole weight</b> straight up, much of it with your arms. The total work (mgh) is the same.</p></details>
+ <details id="pp11"><summary>11. Why is it easier to open the lid of a can by using a spoon as shown in Fig. 7.35? (p. 135)</summary><p>The spoon acts as a <b>Class I lever</b>: the can's rim is the fulcrum, the lid's edge (load) is very close to it, and your hand (effort) is far away. Effort arm ≫ load arm, so MA = effort arm/load arm is large and a small push gives a big lifting force on the lid.</p></details>
+ <details id="pp12"><summary>12. Why do you push an object closer to scissors fulcrum when you want to cut an object which is hard? (p. 135)</summary><p>Moving the object nearer the pivot makes the <b>load arm shorter</b>; with the same effort arm (handles), MA = effort arm/load arm increases, so the blades apply a <b>larger force</b> on the hard object for the same effort.</p></details>
+ <details id="pp13"><summary>13. Throughout history, many designs of perpetual machines (using wheels, weights or magnets) have been proposed but none actually work. Why do all real machines eventually slow down and stop? Explain in terms of work and energy. (p. 135)</summary><p>A machine can only give out as much work as the energy put in (conservation of energy). In every real machine, <b>friction and air resistance do negative work</b>, turning part of the mechanical energy into heat (and sound). Without a continuous supply of energy (fuel, electricity, push), its mechanical energy keeps falling until it stops. A perpetual machine would create energy from nothing, which is impossible.</p></details>
+
+ <h3>Revise, Reflect, Refine: model answers <span class="pg">pp. 136 to 138</span></h3>
+ <details><summary>1. State whether True or False. (i) Work is said to be done when a force is applied, even if the object does not move. (ii) Lifting a bucket vertically upward results in positive work done on the bucket. (iii) The SI unit for both work and energy is joule (J). (iv) A motionless stretched rubber band has kinetic energy. (v) Energy can change from one form to another.</summary>
+  <p>(i) <b>False</b>: no displacement, no work. (ii) <b>True</b>: force and displacement both upward. (iii) <b>True</b>. (iv) <b>False</b>: it has <b>potential</b> (elastic) energy, not kinetic. (v) <b>True</b>.</p></details>
+ <details><summary>2. Fill in the blanks. (i) Work done = ______ × ______ (in the direction of force). (ii) 1 joule of work is done when a force of ______ newton displaces an object by 1 metre in the direction of the force. (iii) The expression for kinetic energy of a body of mass m and velocity v is ______. (iv) The potential energy of an object of mass m at a small height h from the Earth's surface is ______. (v) Power is defined as the ______ at which work is done.</summary>
+  <p>(i) <b>force × displacement</b>; (ii) <b>1</b>; (iii) <b>½mv<sup>2</sup></b>; (iv) <b>mgh</b>; (v) <b>rate</b>.</p></details>
+ <details><summary>3. When a ball thrown upwards reaches its highest point, tick which of the following statement(s) are correct? (i) The force acting on the ball is zero. (ii) The acceleration of the ball is zero. (iii) Its kinetic energy is zero. (iv) Its potential energy is maximum.</summary>
+  <p>Correct: <b>(iii) and (iv)</b>. (i) is wrong: gravity mg still acts. (ii) is wrong: acceleration is g (downwards). At the top v = 0 so KE = 0, and h is greatest so PE is maximum.</p></details>
+ <details><summary>4. For each of the following situations, identify the energy transformation that takes place: (i) a truck moving uphill, (ii) unwinding of a watch spring, (iii) photosynthesis in green leaves, (iv) water flowing from a dam, (v) burning of a matchstick, (vi) explosion of a fire cracker, (vii) speaking into a microphone, (viii) a glowing electric bulb, and (ix) a solar panel.</summary>
+  <div class="tw"><div class="tscroll"><table class="stack"><thead><tr><th>Situation</th><th>Transformation</th></tr></thead><tbody>
+   <tr><td>(i) Truck moving uphill</td><td>Chemical (fuel) → kinetic + gravitational potential (+ heat, sound)</td></tr>
+   <tr><td>(ii) Unwinding watch spring</td><td>Elastic potential → kinetic (moving gears and hands) (+ a little heat)</td></tr>
+   <tr><td>(iii) Photosynthesis</td><td>Light (solar) → chemical (stored in glucose)</td></tr>
+   <tr><td>(iv) Water flowing from a dam</td><td>Gravitational potential → kinetic (→ electrical in a hydro plant)</td></tr>
+   <tr><td>(v) Burning matchstick</td><td>Chemical → heat + light</td></tr>
+   <tr><td>(vi) Fire cracker explosion</td><td>Chemical → heat, light, sound and kinetic</td></tr>
+   <tr><td>(vii) Speaking into a microphone</td><td>Sound → electrical</td></tr>
+   <tr><td>(viii) Glowing electric bulb</td><td>Electrical → light + heat</td></tr>
+   <tr><td>(ix) Solar panel</td><td>Light (solar) → electrical</td></tr>
+  </tbody></table></div></div></details>
+ <details><summary>5. A student is slowly lifted straight up in an elevator from the ground level to the top floor of a building. Later, the same student climbs the staircase, all the way to the top. Given that the height of the building is h = 72.5 m, acceleration due to gravity is g = 10 m s<sup>−2</sup>, and student's mass is m = 50 kg. (i) Find the gain in the potential energy if the student is lifted straight up to the top. (ii) Find the gain in the potential energy when the student climbs the stairs to the same top. (iii) What do you conclude about the dependence of the potential energy on the path taken?</summary>
+  <div class="calc eq">(i)  ΔU = mgh = 50 × 10 × 72.5 = 36250 J
+(ii) ΔU = 36250 J (same height gained)
+(iii) Gravitational PE depends only on the height (initial and final positions), not on the path taken.</div></details>
+ <details><summary>6. A crane lifts a mass m to the 10th floor of a building in a certain time. It then raises the same mass to the 20th floor of the same building in double the time. How much more energy and power are required? Assume that the height of all floors is equal.</summary>
+  <p>Let each floor be h, first time t. <b>Usual reading (both lifts from the ground):</b> E<sub>1</sub> = mg(10h); E<sub>2</sub> = mg(20h) = <b>2E<sub>1</sub></b>, i.e. <b>twice the energy</b> (E<sub>1</sub> more). P<sub>1</sub> = E<sub>1</sub>/t; P<sub>2</sub> = 2E<sub>1</sub>/2t = P<sub>1</sub>, so <b>no more power</b> is needed (same power). <b>If it means from the 10th to the 20th floor:</b> energy is the same (mg × 10h) and power is <b>half</b>.</p></details>
+ <details><summary>7. Which factors determine the energy required to raise a flag from the ground to the top of a tall flagpole using a pulley? Does raising the flag slowly or quickly change the amount of work done? If the speed at which the flag is raised is doubled, how does the power requirement change? Explain your answers.</summary>
+  <p>Energy = mgh: the <b>mass of the flag</b> (and any rope raised with it), <b>g</b> and the <b>height of the pole</b>, plus extra work against <b>friction</b> in the pulley. Speed does <b>not</b> change the work (same force over the same distance at steady speed). Doubling the speed halves the time, so <b>power doubles</b> (P = W/t, or P = F × v).</p></details>
+ <details><summary>8. A man of mass 60 kg rides a scooter of mass 100 kg. He accelerates the scooter to a velocity v. The next day, his son with a mass of 40 kg joins him as a passenger. If the scooter reaches the same speed on both days in the same time interval, what is the ratio of the fuel of the tank used on the two days? Assume that the energy transfer to the scooter happens entirely due to fuel, and no other losses occur due to air resistance and friction.</summary>
+  <div class="calc eq">Day 1 mass = 60 + 100 = 160 kg;  Day 2 mass = 160 + 40 = 200 kg
+Fuel ∝ KE = ½Mv² (same v)  →  ratio = 160 : 200 = 4 : 5</div></details>
+ <details><summary>9. On a seesaw with sliding seats, a child is sitting on one side and an adult on the other side. The adult weighs twice that of the child. The seesaw however is balanced. Draw a figure which depicts this situation showing the distances from the fulcrum where the child and the adult are seated.</summary>
+  <p>Child weight W at distance d; adult 2W at distance x: W × d = 2W × x → <b>x = d/2</b>. Draw a plank on a triangular fulcrum; the <b>child at distance 2a</b> on one side, the <b>adult at distance a</b> on the other (e.g. child 2 m, adult 1 m), with arrows W (child) and 2W (adult) pointing down.</p>
+  <div class="sk"><svg viewBox="0 0 360 140" role="img" aria-label="Seesaw sketch: fulcrum in the middle, child 2 m away on the left with weight W, adult 1 m away on the right with weight 2W"><line x1="20" y1="70" x2="340" y2="70" stroke="currentColor" stroke-width="5" /><path d="M180 72 L165 110 L195 110 Z" fill="#ff9f1c" /><line x1="10" y1="112" x2="350" y2="112" stroke="currentColor" /><g stroke="#2f74d0" stroke-width="3"><path d="M40 30 V62" /><path d="M33 54 L40 64 L47 54" fill="none" /><path d="M260 20 V62" /><path d="M253 54 L260 64 L267 54" fill="none" /></g><g font-family="Lexend,sans-serif" font-size="13" fill="currentColor"><text x="20" y="22">Child, W</text><text x="232" y="14">Adult, 2W</text><text x="90" y="92">2 m</text><text x="212" y="92">1 m</text><text x="156" y="132">Fulcrum</text></g><g stroke="currentColor"><path d="M40 82 H178" /><path d="M182 82 H260" /></g></svg></div></details>
+ <details><summary>10. A ball of mass 2 kg is thrown up with a velocity of 20 m s<sup>−1</sup>. (i) Identify the sign of the work done by gravity on the ball during its upward motion and its downward motion. (ii) If the ball reaches a height of 19.4 m, how much work was done by air resistance (assume g = 10 m s<sup>−2</sup>).</summary>
+  <p>(i) Upward: gravity (down) opposite to displacement (up) → <b>negative</b>. Downward: same direction → <b>positive</b>.</p>
+  <div class="calc eq">(ii) Initial KE = ½ × 2 × 20² = 400 J
+PE at top = mgh = 2 × 10 × 19.4 = 388 J (KE = 0 at top)
+Work by air resistance = change in mechanical energy = 388 − 400 = −12 J
+(Without air resistance it would rise 400/20 = 20 m.)</div></details>
+ <details id="q11"><summary>11. A 10.0 kg block is moving on horizontal floor with negligible friction. As shown in the Fig. 7.37, a variable force is applied on the block in its direction of motion from its position at 0 m till 4 m. If the block had a kinetic energy of 180 J when it was at 0 m, find the block's speed (i) at 0 m, and (ii) at 4 m. Does the block have negative acceleration in any portion of its motion?</summary>
+  <div class="calc eq">(i)  180 = ½ × 10 × v²  →  v² = 36  →  v = 6 m s⁻¹
+Work = area under F-s graph (Fig. 7.37):
+  0–1 m: ½ × 1 × 50 = 25 J;  1–3 m: 2 × 50 = 100 J;  3–4 m: ½ × 1 × 50 = 25 J
+  Total = 150 J
+(ii) KE at 4 m = 180 + 150 = 330 J  →  v² = 2 × 330/10 = 66  →  v ≈ 8.1 m s⁻¹</div>
+  <p><b>No negative acceleration.</b> The force is always in the direction of motion (zero only at 0 m and 4 m), and friction is negligible, so the block speeds up (or keeps its speed) throughout.</p></details>
+ <details><summary>12. The gravitational attraction on the surface of the Moon (lunar surface) is about 1/6th of that on the surface of the Earth. An astronaut can throw a ball up to a height of 8 m from the surface of the Earth. How far up will the ball thrown with the same upward velocity travel from the surface of the Moon?</summary>
+  <div class="calc eq">Same initial KE: ½mu² = mgh  →  h = u²/2g  →  h ∝ 1/g
+h(Moon) = 6 × 8 m = 48 m</div></details>
+ <details><summary>13. A 1000 kg car is moving along a road at a constant speed. Suddenly, the driver notices some obstruction ahead and applies the brakes to come to a complete stop. The graphical representation of motion of the car starting from the instant the driver spots the traffic ahead is shown in Fig. 7.38. (i) Describe how the car moves between positions A and B. (ii) Calculate the kinetic energy of the car at A. (iii) State the work done by the brakes in bringing the car to a halt between B and C. (iv) What does the kinetic energy of the car transform into?</summary>
+  <p>(i) A to B (0 to 1 s): <b>uniform motion</b> at constant speed 35 m s<sup>−1</sup> (the driver's <b>reaction time</b>; it covers 35 m). B to C: uniform deceleration to rest in 2 s.</p>
+  <div class="calc eq">(ii) K = ½ × 1000 × 35² = 500 × 1225 = 612500 J
+(iii) Work by brakes = change in KE = 0 − 612500 = −612500 J</div>
+  <p>(iv) Mostly into <b>heat (thermal energy)</b> in the brake pads, discs, tyres and road, plus some <b>sound</b>. (Extra: deceleration 17.5 m s<sup>−2</sup>; braking distance 35 m; braking force 17500 N.)</p></details>
+ <details id="q14"><summary>14. The potential energy-displacement graph of a 0.5 kg ball moving along a frictionless track is shown in Fig. 7.39. At O, the velocity of the ball is 0 m s<sup>−1</sup> and potential energy is 30 J. Calculate the velocity of the ball at P, Q and R.</summary>
+  <div class="calc eq">Total mechanical energy = KE + PE at O = 0 + 30 = 30 J (constant, frictionless)
+P: PE = 20 J → KE = 10 J → v² = 2 × 10/0.5 = 40 → v ≈ 6.3 m s⁻¹
+Q: PE = 30 J → KE = 0 → v = 0 (the ball stops here and turns back)
+R: PE = 40 J &gt; 30 J → KE would be −10 J: impossible. The ball never reaches R.</div>
+  <p>Write it this way in the exam: "the ball cannot reach R because its total energy (30 J) is less than the PE at R (40 J)". See <a href="/cbse/class-9/science/work-energy-and-simple-machines/common-mistakes#w-q14">Watch out</a>. (It passes the middle hump, about 19 J, easily.)</p></details>
+ <details><summary>15. A coconut of mass 1.5 kg falls from the top of a coconut tree onto the wet sand on a beach. The height of the tree is 10 m. On impact, the coconut comes to rest by making a depression in the sand. (i) Calculate the velocity of the coconut just before it hits the sand. (ii) Assume that the average resistive force of sand is 3000 N and all of the coconut's energy is used to create the depression in the sand. Calculate the depth of the depression the coconut makes in the sand. Assume g = 10 m s<sup>−2</sup>.</summary>
+  <div class="calc eq">(i)  v = √(2gh) = √(2 × 10 × 10) = √200 ≈ 14.1 m s⁻¹
+(ii) Energy = mgh = 1.5 × 10 × 10 = 150 J (= KE just before impact)
+     Work by sand = −3000 N × d = −150 J  →  d = 150/3000 = 0.05 m = 5 cm</div></details>
+
+ 
+ 
+ 
+</section><nav class="next" aria-label="Section navigation"><a href="/cbse/class-9/science/work-energy-and-simple-machines/common-mistakes"><small>Previous section</small><b>Common Mistakes and Points to Remember</b></a><a class="right" href="/cbse/class-9/science/work-energy-and-simple-machines/quick-revision"><small>Next section</small><b>Quick Revision</b></a></nav></article></main></div><footer class="site-footer"><div><a class="brand" href="/" aria-label="hundredmarks home"><img src="/assets/hundredmarks-logo.png?v=b3f603312045" width="260" height="70" alt="hundredmarks"></a><p>One word. A world of learning.</p></div><div><nav aria-label="Website information"><a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/advertising-policy">Advertising</a></nav><p>Current library: CBSE Class 8 Science; Class 9 Science and Social Science; Class 10 Science, Maths, Political Science and Economics.</p></div></footer></body></html>
